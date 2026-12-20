@@ -1,0 +1,108 @@
+{
+  "slug": "2026-02-06_e6affaa0",
+  "date": "2026-02-06",
+  "title": "Lots More With Charlie McElligott on This Week's SaaSpocalypse",
+  "guests": [{"name": "Charlie McElligott", "affiliation": "Nomura"}],
+  "summary": "McElligott argues the early-February selloff across software, crypto and metals was a positioning and leverage unwind, not a debasement-thesis failure: gross exposures hit multi-year extremes and market-neutral multi-strat de-grossing, leveraged ETFs and vol-targeting amplified moves. He sees AI capex turning into a credit-supply and private-credit story, and software as a liquidity-crunched sector under existential pressure.",
+  "themes": ["software_saas", "equities_valuation", "crypto_tokenization", "private_credit"],
+  "claims": [
+    {
+      "speaker": "Charlie McElligott",
+      "speaker_role": "guest",
+      "theme": "crypto_tokenization",
+      "subject": "Bitcoin price",
+      "claim": "Bitcoin did not participate in the debasement rally in gold and silver and instead trades like SaaS software, because its holders overlap with tech holders stuffed in restricted stock.",
+      "quote": "Bitcoin is trading like software. It's trading like SaaS, which is going through an existential crisis right now for really justified reasons",
+      "kind": "thesis",
+      "horizon": "early 2026",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Charlie McElligott",
+      "speaker_role": "guest",
+      "theme": "software_saas",
+      "subject": "software sector selloff",
+      "claim": "The software selloff is a liquidity crunch and sector-specific existential crisis driven by AI tools like Claude, not by macro debasement concerns.",
+      "quote": "it's not really about debasement. right this is a digital phenomenon this is a liquidity crunch",
+      "kind": "thesis",
+      "horizon": "February 2026 selloff",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Charlie McElligott",
+      "speaker_role": "guest",
+      "theme": "rates_bonds_fiscal",
+      "subject": "investment grade credit spreads",
+      "claim": "Heavy hyperscaler debt issuance to fund the AI capex race will widen investment-grade spreads, not via a shock but because supply is too large with spreads too tight.",
+      "quote": "the magnitude of that supply in the investment grade market is simply going to widen spreads.",
+      "kind": "forecast",
+      "horizon": "2026",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Charlie McElligott",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "OpenAI funding",
+      "claim": "OpenAI must raise roughly $100 to $200 billion over the next couple of months, and whether it can is a major point of skepticism for markets.",
+      "quote": "in the next two months, they got to come up with like anywhere from $100 to $200 billion.",
+      "kind": "forecast",
+      "horizon": "next two months from Feb 2026",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Charlie McElligott",
+      "speaker_role": "guest",
+      "theme": "equities_valuation",
+      "subject": "stock buybacks and equity volatility",
+      "claim": "As mega-cap tech burns cash on AI capex and shifts to debt, it stops buying back stock, removing a passive bid and volatility shock absorber that supported the S&P 500 for 15 years.",
+      "quote": "you're no longer buying back stock as this vol shock absorber and passive bid into the market",
+      "kind": "thesis",
+      "horizon": "2026",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Charlie McElligott",
+      "speaker_role": "guest",
+      "theme": "private_credit",
+      "subject": "private credit software exposure",
+      "claim": "The software selloff has become a backdoor credit story, with BDCs and private credit exposed to software loans with tricky valuations and little buffer.",
+      "quote": "by the way now it's also become a backdoor credit story where it's not simply the spread widening from the hyperscalers it's people worrying now about private credit",
+      "kind": "thesis",
+      "horizon": "early 2026",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Charlie McElligott",
+      "speaker_role": "guest",
+      "theme": "equities_valuation",
+      "subject": "market structure and crash dynamics",
+      "claim": "Vol-targeting, risk-parity and market-neutral multi-strat stop-outs mean modern market structure feeds momentum and creates faster, more violent crashes.",
+      "quote": "We create crashes because all of modern, anybody who's like on a VAR model is actually a momentum trader, right?",
+      "kind": "thesis",
+      "horizon": "structural",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Charlie McElligott",
+      "speaker_role": "guest",
+      "theme": "software_saas",
+      "subject": "AI and SaaS software disruption",
+      "claim": "AI coding tools are hitting SaaS company bottom lines so quickly that the whole software industry is facing an existential crisis.",
+      "quote": "that is happening so fast that software is going through this existential crisis.",
+      "kind": "thesis",
+      "horizon": "2026",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    }
+  ],
+  "best_analogy": {"speaker": "Charlie McElligott", "quote": "the concentric circles of VC boys and tech boys and SaaS bros and Bitcoin bros has a lot of overlap. It's all the Bs, boys and bros. It's not a Venn diagram. It's just a circle."},
+  "funny_moment": {"quote": "Satoshi Nakamoto is calling up Warren Buffett. I don't know if that's the case. Pulling up David Sachs. Offering 10% of us.", "context": "Riffing on who might step in as a savior to stop the crypto bleed."}
+}

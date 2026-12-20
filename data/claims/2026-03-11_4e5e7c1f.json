@@ -1,0 +1,96 @@
+{
+  "slug": "2026-03-11_4e5e7c1f",
+  "date": "2026-03-11",
+  "title": "War in Iran Is Creating a Fertilizer Crisis Like Never Before",
+  "guests": [{"name": "Alexis Maxwell", "affiliation": "Bloomberg Intelligence"}],
+  "summary": "The Iran war and Hormuz closure hit urea and ammonia supply just before northern hemisphere planting, with China exports banned and Russian supply hard to source, so this is a supply-side shock unlike 2007-08. Maxwell expects record urea-to-corn price ratios, reduced nitrogen application and lower US corn yields, with food-price effects arriving over a year or two.",
+  "themes": ["iran_war", "food_agriculture", "commodities_metals"],
+  "claims": [
+    {
+      "speaker": "Alexis Maxwell",
+      "speaker_role": "guest",
+      "theme": "food_agriculture",
+      "subject": "urea to corn price ratio",
+      "claim": "The urea-to-corn price ratio will set a new all-time record that week, exceeding the prior high of 143.",
+      "quote": "I expect once we have prices settle on Friday, that we'll set a new record for the most expensive that urea has ever been to a corn farmer.",
+      "kind": "forecast",
+      "horizon": "week of March 13, 2026",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Alexis Maxwell",
+      "speaker_role": "guest",
+      "theme": "food_agriculture",
+      "subject": "US corn yield",
+      "claim": "US corn yield could fall to about 182 bushels per acre in 2026 from 186 last year as farmers cut nitrogen application, weather permitting.",
+      "quote": "Last year, we had a yield of 186 bushels per acre. I'm thinking at this point that we could see the U.S. corn yield be 182 bushels.",
+      "kind": "forecast",
+      "horizon": "2026 US corn harvest",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Alexis Maxwell",
+      "speaker_role": "guest",
+      "theme": "food_agriculture",
+      "subject": "urea price",
+      "claim": "If the Strait of Hormuz reopened, urea prices would snap back toward pre-war levels, since record urea-to-corn ratios will destroy demand.",
+      "quote": "if the straight reopened next week, you know, you would see urea prices sort of snap back to before, maybe you would see them snap back to where they were before this war.",
+      "kind": "forecast",
+      "horizon": "if Hormuz reopens",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Alexis Maxwell",
+      "speaker_role": "guest",
+      "theme": "iran_war",
+      "subject": "Strait of Hormuz shipping",
+      "claim": "Even after the strait reopens it would take at least two to three weeks before Gulf fertilizer flows resume, because plants shut down preemptively and need restart, loading and transit.",
+      "quote": "once this has a clear end date, at least two to three weeks before we see fertilizer come back out of the nose.",
+      "kind": "forecast",
+      "horizon": "after Hormuz reopens",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Alexis Maxwell",
+      "speaker_role": "guest",
+      "theme": "food_agriculture",
+      "subject": "food prices and fertilizer costs",
+      "claim": "Lower yields from the fertilizer shock will feed through the food production system over roughly a year or two.",
+      "quote": "Lower yields is going to be something that will move through the food production system over a time span of about a year or two.",
+      "kind": "forecast",
+      "horizon": "2026-2028",
+      "specificity": "vague",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Alexis Maxwell",
+      "speaker_role": "guest",
+      "theme": "food_agriculture",
+      "subject": "fertilizer supply shock",
+      "claim": "This fertilizer price spike is a supply-side crisis (China export ban, Russia hard to source, Hormuz choke point), unlike the demand-driven 2007-08 cycle, keeping prices at mid-cycle levels far longer than expected.",
+      "quote": "this time, this is a supply side crisis. You know, I think about this as like a three-legged stool. We've taken China out of the market.",
+      "kind": "thesis",
+      "horizon": "ongoing",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Alexis Maxwell",
+      "speaker_role": "guest",
+      "theme": "food_agriculture",
+      "subject": "US farm economy and bankruptcies",
+      "claim": "US farmers are best placed to weather the shock versus EU or India, and they will respond by cutting application rates, switching corn to soybeans, or switching nitrogen products.",
+      "quote": "I do think that U.S. farmers are probably best poised to weather this storm compared to farmers in, let's say, the European Union or India at this point.",
+      "kind": "thesis",
+      "horizon": "2026 planting season",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    }
+  ],
+  "best_analogy": {"speaker": "Alexis Maxwell", "quote": "I think of phosphate to the Moroccan economy a little bit like oil to the Saudi economy."},
+  "funny_moment": {"quote": "Everyone knows after they're three years old, you don't have to feed them anymore. They fend for themselves.", "context": "Joe riffs on Alexis's analogy of fertilizer timing to feeding vitamins to a growing child."}
+}

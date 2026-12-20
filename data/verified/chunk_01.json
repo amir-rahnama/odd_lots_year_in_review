@@ -1,0 +1,401 @@
+[
+ {
+  "id": "755",
+  "verdict": "mixed",
+  "outcome": "Brent futures dipped to about $72 on July 1 (lowest since Feb 26), then the ceasefire collapsed on July 7-8 and futures passed $100 on July 23, peaking near $109 on Sept 15.",
+  "reasoning": "Technically it fell a little below $74 as hedged ('not necessarily a floor'), but the dip was marginal and the broader path was sharply higher; graded on Brent futures.",
+  "sources": [
+   "https://www.eia.gov/todayinenergy/detail.php?id=68245",
+   "https://www.eia.gov/todayinenergy/detail.php?id=67865",
+   "https://www.cnbc.com/2026/06/19/oil-prices-wti-brent-crude-us-iran-deal-strait-hormuz-shipping-recovery.html"
+  ]
+ },
+ {
+  "id": "756",
+  "verdict": "mostly_right",
+  "outcome": "Prices round-tripped to about $70-72 within days of the June 17 Hormuz reopening, consistent with an oversupplied pre-war market cushioning the shock; the later re-closure pushed futures back to $100-109 and spot to $132.",
+  "reasoning": "The oversupply cushion thesis held through June, but it was tested again after July when the Strait closed anew.",
+  "sources": [
+   "https://www.eia.gov/todayinenergy/detail.php?id=68245",
+   "https://www.eia.gov/todayinenergy/detail.php?id=67865"
+  ]
+ },
+ {
+  "id": "873",
+  "verdict": "right",
+  "outcome": "After the July 23 break above $100, Brent futures traded between $79 and $98 until Sept 8, then peaked at $109 on Sept 15 (spot as high as $132); spot averaged about $124 in October.",
+  "reasoning": "Prices stayed mostly under $100 for roughly six weeks after the call and then broke higher, matching 'for a bit, not for a long time' (futures measure).",
+  "sources": [
+   "https://www.eia.gov/todayinenergy/detail.php?id=68245",
+   "https://www.eia.gov/todayinenergy/detail.php?id=67865"
+  ]
+ },
+ {
+  "id": "1108",
+  "verdict": "right",
+  "outcome": "On Sept 22-23 US diesel futures fell on export-ban reports; on Oct 3 Trump said 'we were never going to do it' and the G7 agreed to release 100 million barrels and avoid energy export restrictions, with Europe still short of diesel.",
+  "reasoning": "The ban was dropped and the market reaction to the threat was a fall in US futures, as claimed.",
+  "sources": [
+   "https://fortune.com/2026/10/03/us-diesel-export-ban-record-prices-trump-europe-g7-reserves-release/",
+   "https://www.investing.com/news/commodities-news/us-diesel-futures-fall-after-report-of-export-ban-plan-which-the-white-house-denies-4913755"
+  ]
+ },
+ {
+  "id": "1264",
+  "verdict": "condition_not_met",
+  "outcome": "The Iran risk premium did not end: Hormuz remained effectively closed (about 1 ship transited on Dec 13), talks were deadlocked and Brent rose 5% in the week to Dec 19 as Iran escalated ship attacks, after a Dec 11 close of $84.77.",
+  "reasoning": "The conditional ('if the geopolitical risk premium ends') never occurred by year-end.",
+  "sources": [
+   "https://www.thenationalnews.com/business/energy/2026/12/19/oil-prices-post-5-per-cent-weekly-gain-as-iran-escalates-hormuz-attacks/",
+   "https://en.wikipedia.org/wiki/2026_Strait_of_Hormuz_crisis"
+  ]
+ },
+ {
+  "id": "20",
+  "verdict": "right",
+  "outcome": "The US and Israel launched large-scale strikes on Iran on Feb 28, 2026 (Operation Epic Fury), killing Ali Khamenei.",
+  "reasoning": "Israeli strikes on Iran occurred well within H1 2026.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Timeline_of_the_2026_Iran_war",
+   "https://commonslibrary.parliament.uk/research-briefings/cbp-10637/"
+  ]
+ },
+ {
+  "id": "21",
+  "verdict": "right",
+  "outcome": "No US strikes on Iran were reported in the month after Jan 7; US-Israeli bombing began Feb 28, about seven weeks later.",
+  "reasoning": "The one-month horizon passed without direct US military action, though the war came soon after.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Timeline_of_the_2026_Iran_war",
+   "https://commonslibrary.parliament.uk/research-briefings/cbp-10637/"
+  ]
+ },
+ {
+  "id": "54",
+  "verdict": "mostly_right",
+  "outcome": "The blackout began Jan 8 and was relaxed on Jan 28 after about 20 days, though restrictions and a whitelist regime persisted; a separate wartime blackout ran Feb 28 to late May.",
+  "reasoning": "Total blackout lasted about three weeks ('weeks' horizon) but connectivity was only partly restored.",
+  "sources": [
+   "https://www.iranintl.com/en/202601282039",
+   "https://en.wikipedia.org/wiki/2026_Internet_blackout_in_Iran"
+  ]
+ },
+ {
+  "id": "55",
+  "verdict": "right",
+  "outcome": "The rial kept collapsing (about 1.5m per dollar in January to about 2.9m by Dec 20) and Iranian CPI was up 87.9% y/y in July; no spending response reversed it.",
+  "reasoning": "The economic-hardship diagnosis and inability to spend out of it are consistent with later data; the causal claim is a judgment.",
+  "sources": [
+   "https://alanchand.com/en/currencies-price",
+   "https://www.iranintl.com/en/202601061682"
+  ]
+ },
+ {
+  "id": "56",
+  "verdict": "mixed",
+  "outcome": "TEDPIX rose about 91% nominal to a record 7.77m by Sept 30 and stood near 10.06m on Dec 13 despite the war, but inflation near 88% and rial depreciation of roughly 50% left real and dollar returns far smaller. The 3.5x P/E figure could not be verified.",
+  "reasoning": "Stocks did not stay depressed in nominal terms, but the rally largely reflects currency debasement, so 'priced for war' is only partly supported.",
+  "sources": [
+   "https://www.gurufocus.com/news/9103205/irans-tedpix-index-soars-908-amid-economic-turbulence",
+   "https://www.aljazeera.com/economy/2026/5/20/controlled-reopening-ends-iran-lengthy-stock-market-shutdown"
+  ]
+ },
+ {
+  "id": "57",
+  "verdict": "right",
+  "outcome": "The rial fell from about 1.5m per dollar in mid-January to about 2.9m on the open market by Dec 20, with a roughly 3m low in late November (over 60% depreciation in under a year).",
+  "reasoning": "The fast-falling-rial thesis was borne out.",
+  "sources": [
+   "https://alanchand.com/en/currencies-price",
+   "https://www.iranintl.com/en/202601061682"
+  ]
+ },
+ {
+  "id": "265",
+  "verdict": "mixed",
+  "outcome": "Iran-linked Handala ran a destructive wiper attack on Stryker on Mar 11, a day before the call, and Iran later struck AWS data centers in the UAE by drone; Israeli/US cyber operations on Feb 28 disrupted Iranian communications.",
+  "reasoning": "The 'drones caused more chaos than exploits' thesis is defensible, but 'nothing significant in destruction' is contradicted by the Stryker wiper attack.",
+  "sources": [
+   "https://krebsonsecurity.com/2026/03/iran-backed-hackers-claim-wiper-attack-on-medtech-firm-stryker/",
+   "https://en.wikipedia.org/wiki/Cyberwarfare_during_the_2026_Iran_war"
+  ]
+ },
+ {
+  "id": "278",
+  "verdict": "mostly_right",
+  "outcome": "China stayed out of direct military action and sent envoy Zhai Jun and co-proposed a five-point ceasefire plan with Pakistan (Mar 31), though reports say it supplied MANPADS, intelligence and rebuild help to Iran and its mediation was mostly indirect.",
+  "reasoning": "Non-involvement and mediation held overtly; covert support and weak mediation temper it.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/China_in_the_2026_Iran_war",
+   "https://www.uscc.gov/research/enabling-iran-timeline-chinas-role-during-and-after-operation-epic-fury"
+  ]
+ },
+ {
+  "id": "283",
+  "verdict": "mixed",
+  "outcome": "CENTCOM said launch rates fell about 90% from day 1 by mid-March. A ceasefire came on Apr 8 and an MOU on June 17 without regime change, but both collapsed (July 8) and the war was still unresolved in December.",
+  "reasoning": "Launch-rate flattening was right; the war was paused without political change, yet no durable end came, so 'needs political change' is neither confirmed nor refuted.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Timeline_of_the_2026_Iran_war",
+   "https://commonslibrary.parliament.uk/research-briefings/cbp-10637/"
+  ]
+ },
+ {
+  "id": "285",
+  "verdict": "right",
+  "outcome": "The US-Israel war on Iran began Feb 28, 2026, about eight months after the June 2025 12-day war, so his self-assessment that the return came in under a year holds.",
+  "reasoning": "A retrospective statement on his own earlier prediction, consistent with the timeline.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Timeline_of_the_2026_Iran_war",
+   "https://commonslibrary.parliament.uk/research-briefings/cbp-10637/"
+  ]
+ },
+ {
+  "id": "303",
+  "verdict": "mostly_right",
+  "outcome": "The Apr 8 ceasefire and June 17 MOU gave off-ramps, but both collapsed; by December the US blockade continued, Hormuz stayed shut, Trump said 'we don't need a deal' and a House resolution to curb involvement passed 213-208.",
+  "reasoning": "No clean, durable exit emerged, consistent with the 'strategic trap' thesis, though temporary pauses occurred.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Timeline_of_the_2026_Iran_war",
+   "https://commonslibrary.parliament.uk/research-briefings/cbp-10637/",
+   "https://www.cnbc.com/2026/12/11/iran-oil-trump-blockade-strait-hormuz.html"
+  ]
+ },
+ {
+  "id": "304",
+  "verdict": "condition_not_met",
+  "outcome": "The US struck military sites on Kharg on Mar 13 but spared oil infrastructure and never seized the island; it used a naval blockade instead (reimposed mid-July), which zeroed Iranian crude exports by November without Iranian capitulation.",
+  "reasoning": "The conditional (US takes Kharg) did not occur, though the blockade outcome is consistent with Iran preferring financial pressure to surrender.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2026_Kharg_Island_attack",
+   "https://www.cnbc.com/2026/12/11/iran-oil-trump-blockade-strait-hormuz.html"
+  ]
+ },
+ {
+  "id": "305",
+  "verdict": "mostly_right",
+  "outcome": "The Islamic Republic did not collapse: Mojtaba Khamenei and the IRGC remained in control in December, and China is reportedly helping rebuild missile/drone stocks. The war had not ended by year-end.",
+  "reasoning": "Regime survival and rebuilding hold; the 'war will end' part is unresolved.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2026_Iran_war",
+   "https://en.wikipedia.org/wiki/China_in_the_2026_Iran_war"
+  ]
+ },
+ {
+  "id": "306",
+  "verdict": "mixed",
+  "outcome": "Gulf states bought US air defense (a $16.5bn arms approval in March, THAAD/Patriot orders) and set up a unified GCC air defense command, but also built Turkey/Pakistan links (Mecca defense pact Aug 7) and Saudi-UAE splits widened.",
+  "reasoning": "Near-term reliance on US interceptors was right; 'closer regional links with each other' was largely wrong given the Saudi-UAE split and the hedging toward Turkey and Pakistan.",
+  "sources": [
+   "https://www.aljazeera.com/economy/2026/3/19/us-approves-16-5bn-arms-deal-to-gulf-states-amid-rising-iran-tensions",
+   "https://foreignpolicy.com/2026/07/01/saudi-qatar-pakistan-turkey-egypt-uae-axis-alliance-iran-middle-east/"
+  ]
+ },
+ {
+  "id": "310",
+  "verdict": "mixed",
+  "outcome": "About 40,000 expats left in Q1 and Dubai real estate bonds fell into distress in March, but Dubai's population topped its prewar peak by August and prices fell only 1.7% y/y in August (first decline since 2021).",
+  "reasoning": "The exodus was brief and the correction mild, so the conditional was only partly triggered and the outcome was modest.",
+  "sources": [
+   "https://www.semafor.com/article/08/05/2026/dubai-population-tops-prewar-peak-countering-fears-of-expat-exodus",
+   "https://www.bloomberg.com/news/articles/2026-03-24/six-dubai-real-estate-bonds-fall-into-distress-as-war-rolls-on"
+  ]
+ },
+ {
+  "id": "311",
+  "verdict": "right",
+  "outcome": "Dubai arrivals and DXB traffic collapsed when missiles hit (H1 passengers down 31%, March hotel occupancy 36%) and recovered as the city re-stabilised (66% in August, population record by November).",
+  "reasoning": "Revenue tracked perceived safety closely, supporting the sentiment thesis.",
+  "sources": [
+   "https://www.gulftoday.ae/news/2026/11/24/dubai-welcomes-968m-visitors-in-2026-outlines-tourism-priorities-for-2027",
+   "https://www.semafor.com/article/08/05/2026/dubai-population-tops-prewar-peak-countering-fears-of-expat-exodus"
+  ]
+ },
+ {
+  "id": "312",
+  "verdict": "mixed",
+  "outcome": "The conflict lasted over nine months, but Gulf SWFs still deployed about $102bn in the first nine months (Mubadala $26.2bn); QIA cut its pace by about $2bn a quarter and KIA/QIA withdrawals could cause the first AUM decline in a decade.",
+  "reasoning": "Strain and selective retrenchment appeared, but no broad pullback from private credit and AI funding.",
+  "sources": [
+   "https://www.financemiddleeast.com/analysis/gulf-swfs-face-yoy-aum-decline-in-fy26/",
+   "https://fortune.com/2026/10/07/saudi-economic-transformation-collides-war-falling-fdi/"
+  ]
+ },
+ {
+  "id": "313",
+  "verdict": "mixed",
+  "outcome": "The $55bn EA LBO closed on Aug 4, 2026 (initially targeted for Q1 FY27), a modest slip; I found no clear evidence of Abu Dhabi or Saudi LPs getting 'wishy-washy' in fundraising.",
+  "reasoning": "A possible delay in the EA deal but the LP early-warning signal is not documented.",
+  "sources": [
+   "https://www.cnbc.com/2026/08/05/saudi-wealth-fund-jared-kushner-ea-sports-deal.html",
+   "https://www.cfr.org/articles/disappearing-gulf-capital-the-iran-war-risk-wall-street-isnt-watching"
+  ]
+ },
+ {
+  "id": "314",
+  "verdict": "mostly_right",
+  "outcome": "With the war lasting beyond nine months, analysts reported the war had shaken Gulf-Washington ties (MEI, Sept 30) and Saudi Arabia, Qatar, Turkey and Pakistan formed a defense bloc, although US arms sales continued.",
+  "reasoning": "The conditional (months-long war) was met and a fracture appeared, though not a full rupture.",
+  "sources": [
+   "https://mei.edu/publication/gulf-the-war-has-shaken-relations-with-washington/",
+   "https://foreignpolicy.com/2026/07/01/saudi-qatar-pakistan-turkey-egypt-uae-axis-alliance-iran-middle-east/"
+  ]
+ },
+ {
+  "id": "415",
+  "verdict": "right",
+  "outcome": "Gulf defense budgets rose sharply: Saudi 2026 defense budget reported at $82bn (from $68bn), spending expected up about 20% over three years, and large interceptor orders.",
+  "reasoning": "Directly confirmed by procurement and budget data.",
+  "sources": [
+   "https://www.agbi.com/analysis/defence/2026/04/gulf-defence-spending-expected-to-rise-by-20/",
+   "https://www.semafor.com/article/07/17/2026/gulf-states-are-rearming-rapidly-as-iran-war-reignites"
+  ]
+ },
+ {
+  "id": "416",
+  "verdict": "right",
+  "outcome": "Saudi exports fell from about 7m b/d to under 4m b/d in March-April and recovered to about 5.5m by September, while annualised export revenue rose to about $210bn from about $150bn pre-war.",
+  "reasoning": "Price gains outweighed the volume loss; the April claim was later confirmed.",
+  "sources": [
+   "https://fortune.com/2026/09/28/saudi-arabia-oil-windfall-crude-prices-exports-iran-war-winner-hormuz-red-sea/"
+  ]
+ },
+ {
+  "id": "418",
+  "verdict": "right",
+  "outcome": "Dubai ended November with 4.85m residents, 266,796 above the start of the year; after an initial loss of about 40-61k, the city passed its prewar peak by August, with growth of about 830 a day versus about 1,000 a day a year earlier.",
+  "reasoning": "Residents proved sticky and inflows slowed only modestly.",
+  "sources": [
+   "https://www.semafor.com/article/08/05/2026/dubai-population-tops-prewar-peak-countering-fears-of-expat-exodus",
+   "https://www.arabianbusiness.com/life/dubais-population-just-hit-4-74-million-this-is-what-it-means-for-your-rent"
+  ]
+ },
+ {
+  "id": "419",
+  "verdict": "mostly_right",
+  "outcome": "The UAE leaned into Israel (reportedly allowing Israeli-operated Iron Dome) and the US; Qatar signed Turkish defense deals and bought Patriots; Saudi Arabia chose a Turkey-Pakistan-Qatar-Egypt axis (Mecca pact, Aug 7).",
+  "reasoning": "Directional split matches, though the war had not ended so 'post-war' is loose.",
+  "sources": [
+   "https://foreignpolicy.com/2026/07/01/saudi-qatar-pakistan-turkey-egypt-uae-axis-alliance-iran-middle-east/",
+   "https://www.al-monitor.com/originals/2026/11/how-iran-war-driving-turkeys-defense-deals-qatar-gulf-states"
+  ]
+ },
+ {
+  "id": "420",
+  "verdict": "right",
+  "outcome": "Iran closed Hormuz, drove Dated Brent to a record $144.42 (Apr 7) and shut in up to 10.9m b/d of Middle East output (May), and still held power in December.",
+  "reasoning": "The cornered-state-punches-above-weight thesis fits the data; the successor-regime lesson is untestable.",
+  "sources": [
+   "https://www.cnbc.com/2026/04/08/dated-brent-oil-price-iran-war-ceasefire-strait-hormuz.html",
+   "https://www.eia.gov/todayinenergy/detail.php?id=67865"
+  ]
+ },
+ {
+  "id": "431",
+  "verdict": "mostly_right",
+  "outcome": "IMF (Oct) projects 2026 GDP of -3.9% UAE, -3.3% Saudi and double-digit contractions in Qatar, Kuwait, Bahrain and Iraq, while Russia's Urals hit about $116 and Wood Mackenzie sees a $1tn windfall for non-Gulf producers; Saudi Arabia, via its pipeline, was an exception.",
+  "reasoning": "Most Gulf exporters lost and Russia and others gained, but Saudi revenue rose, so 'the Gulf are not the winners' is not universal.",
+  "sources": [
+   "https://www.imf.org/en/publications/weo/issues/2026/10/13/world-economic-outlook-october-2026",
+   "https://www.axios.com/2026/03/11/oil-iran-china-russia"
+  ]
+ },
+ {
+  "id": "434",
+  "verdict": "mostly_right",
+  "outcome": "Saudi Arabia's current account swung back to a $9.5bn deficit in Q2 2026 despite $100 oil and its 2026 fiscal deficit is projected at about $65bn, 48% above budget.",
+  "reasoning": "Consistent with a high breakeven and net drain; the exact $95 figure and eurodollar-system effect were not directly verified.",
+  "sources": [
+   "https://agsi.org/analysis/saudi-current-account-back-in-deficit-in-the-second-quarter/"
+  ]
+ },
+ {
+  "id": "554",
+  "verdict": "mixed",
+  "outcome": "A tentative deal on June 14 led to the Islamabad Memorandum on June 17, with Hormuz reopening, but Iran resumed ship attacks on July 8 and the war and a US blockade were ongoing in December.",
+  "reasoning": "A near-term wind-down came inside the window but did not stick, so 'declare victory and stop' was only temporarily right.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Timeline_of_the_2026_Iran_war",
+   "https://commonslibrary.parliament.uk/research-briefings/cbp-10637/"
+  ]
+ },
+ {
+  "id": "557",
+  "verdict": "right",
+  "outcome": "The IMF's Oct WEO cut 2026-27 growth by about 0.8-1.1pp in China, 0.3pp in the euro area and 0.1pp in the US; US growth held at 2.3%.",
+  "reasoning": "The US was least affected among the majors and Europe and China took larger hits.",
+  "sources": [
+   "https://www.imf.org/en/publications/weo/issues/2026/10/13/world-economic-outlook-october-2026"
+  ]
+ },
+ {
+  "id": "872",
+  "verdict": "mostly_wrong",
+  "outcome": "As of Dec 20, five months later, the US was still conducting strikes and a naval blockade, Hormuz remained closed and Trump said on Nov 12 'We don't need a deal'; only a narrow House vote (213-208, Dec 11) signalled political pushback.",
+  "reasoning": "The call was that the US would not keep fighting for long; it kept escalating through the horizon, with only early signs of congressional resistance.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Timeline_of_the_2026_Iran_war",
+   "https://commonslibrary.parliament.uk/research-briefings/cbp-10637/",
+   "https://www.thenationalnews.com/business/energy/2026/12/19/oil-prices-post-5-per-cent-weekly-gain-as-iran-escalates-hormuz-attacks/"
+  ]
+ },
+ {
+  "id": "874",
+  "verdict": "right",
+  "outcome": "The regime under Mojtaba Khamenei and the IRGC was still in control in December after nearly ten months of war, with an economy in crisis.",
+  "reasoning": "The survival claim holds; the causal 'pain threshold' explanation is a judgment.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2026_Iran_war"
+  ]
+ },
+ {
+  "id": "875",
+  "verdict": "mostly_right",
+  "outcome": "A limited June 17 MOU was signed but expired in August; as of December talks were deadlocked, Rubio called Iran's seven conditions 'absurd' and there was no sanctions-lifting accord or economic opening.",
+  "reasoning": "No pivot to a sanctions-lifting deal occurred, though a brief MOU shows some pragmatism.",
+  "sources": [
+   "https://www.aljazeera.com/news/2026/8/17/us-iran-memorandum-of-understanding-expires-how-and-why-it-fell-apart",
+   "https://en.wikipedia.org/wiki/2025%E2%80%932026_Iran%E2%80%93United_States_negotiations"
+  ]
+ },
+ {
+  "id": "876",
+  "verdict": "mostly_right",
+  "outcome": "China's special envoy visited Iran on Nov 9 seeking closer ties, Iran exempted Chinese ships from Hormuz restrictions and Chinese engineers reportedly helped rebuild its missile/drone production, though Chinese oil purchases fell to about 300k b/d under the blockade.",
+  "reasoning": "Iran's orientation toward China is well supported; actual Chinese investment flows were not verified.",
+  "sources": [
+   "https://news.cgtn.com/news/2026-11-09/China-s-special-envoy-visits-Iran-seeking-to-build-stronger-ties--1RVOXy6y10I/p.html",
+   "https://www.aljazeera.com/news/2026/11/6/why-is-iran-exempting-india-china-qatar-iraq-from-hormuz-restrictions"
+  ]
+ },
+ {
+  "id": "2",
+  "verdict": "right",
+  "outcome": "In 2025 bitcoin finished roughly flat to down (about $87.5k at the 2026 open) while gold rallied strongly; in 2026 bitcoin fell a further 48% to about $47k by Dec 20 (low $40.9k on Dec 5).",
+  "reasoning": "Bitcoin did not behave as a safe haven in 2025 and the narrative weakened further in 2026.",
+  "sources": [
+   "https://www.coinglass.com/currencies/BTC/historical-data/2026",
+   "https://finance.yahoo.com/markets/crypto/articles/bitcoin-gold-2026-worst-performing-023000036.html"
+  ]
+ },
+ {
+  "id": "140",
+  "verdict": "mostly_right",
+  "outcome": "Bitcoin fell from about $87.5k to about $47k in 2026, moving with tech and AI stocks (it tumbled on equity sell-offs), and did not join the gold/silver run; later gold itself fell about 16% YTD by early December and BTC's gold correlation rose to about 0.5.",
+  "reasoning": "The 'trades like software, not debasement hedge' description held, though the Nasdaq link weakened later in the year.",
+  "sources": [
+   "https://www.coinglass.com/currencies/BTC/historical-data/2026",
+   "https://www.fool.com/investing/2026/12/03/stocks-are-up-but-gold-and-bitcoin-are-down-big-in-2026-which-is-the-best-buy-before-year-end/"
+  ]
+ },
+ {
+  "id": "1402",
+  "verdict": "mostly_right",
+  "outcome": "Nexperia is operationally split: the Chinese unit builds domestic wafer and packaging supply while the rest looks to India, Malaysia and the Philippines; court-appointed administrators proposed a 'Two Circles' split that Wingtech rejected (Nov), and Nexperia sued Wingtech for $2bn on Oct 8.",
+  "reasoning": "De facto bifurcation of supply chains is under way, though the formal separation has not been agreed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2025%E2%80%932026_Nexperia_dispute",
+   "https://www.squirepattonboggs.com/insights/publications/new-dutch-court-orders-in-the-nexperia-dispute/"
+  ]
+ }
+]

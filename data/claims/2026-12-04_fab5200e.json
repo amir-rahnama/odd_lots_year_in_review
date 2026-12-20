@@ -1,0 +1,84 @@
+{
+  "slug": "2026-12-04_fab5200e",
+  "date": "2026-12-04",
+  "title": "Bing Gordon on the Gamification of Everything (Correct)",
+  "guests": [{"name": "Bing Gordon", "affiliation": "Former Electronic Arts CCO; ex-Kleiner Perkins; author of Everybody Wins"}],
+  "summary": "Gordon argues game design is applied motivation, which explains subscriptions like Amazon Prime and why modern blockbusters balloon in cost as games become never-ending services. He sees generative AI as the next platform shift for gaming, speeding iteration and art production, with quality perceived through intent, and says agents gaming their incentives is an edge-condition problem to be managed with reversibility and incentives.",
+  "themes": ["ai_industry", "ai_jobs_economy"],
+  "claims": [
+    {
+      "speaker": "Bing Gordon",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "generative AI in video games",
+      "claim": "Generative AI will become a platform for gaming like mobile was, and platform shifts tend to multiply the industry's previous highs by about 10x, possibly 100x.",
+      "quote": "platform technology platforms tend to 10 X the previous highs.",
+      "kind": "forecast",
+      "horizon": "coming years",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Bing Gordon",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "generative AI in video games",
+      "claim": "AI will cut the time game studios spend waiting for artists to build worlds, speeding up blockbuster development.",
+      "quote": "I think one of the benefits of AI for gaming is we're going to spend less time waiting for the artist to create the worlds.",
+      "kind": "forecast",
+      "horizon": "coming years",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Bing Gordon",
+      "speaker_role": "guest",
+      "theme": "ai_jobs_economy",
+      "subject": "AI and white-collar jobs",
+      "claim": "At Duolingo, AI tools let a team produce about ten times as much content per person, with the best outputs shipped, after a first draft built by two people with agents.",
+      "quote": "you can turn out about 10 times as much stuff per human as you used to be able to do.",
+      "kind": "thesis",
+      "horizon": "as of late 2026",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Joe Weisenthal",
+      "speaker_role": "host",
+      "theme": "ai_industry",
+      "subject": "AI model capabilities",
+      "claim": "Taking scaling laws seriously, today's best AI models will look like child's play next to the models of 2027.",
+      "quote": "Today's best AI models are going to be child's play to the AI models that exist in 2027.",
+      "kind": "forecast",
+      "horizon": "2027",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Bing Gordon",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "AI disclosure in games",
+      "claim": "Disclosing AI use currently hurts perceived quality and sales, but people will eventually see LLMs as the next word processor and stop asking about AI use.",
+      "quote": "there's going to be a time where you look back and go, oh, this LLM is the next generation word processor.",
+      "kind": "forecast",
+      "horizon": "future",
+      "specificity": "vague",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Bing Gordon",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "data as an AI moat",
+      "claim": "Valuable data is the new moat, so firms like defense contractors are keeping data away from public LLMs, and AI companies are stacking revenue and data.",
+      "quote": "I think this data as a moat is a new reality more so than ever",
+      "kind": "thesis",
+      "horizon": "",
+      "specificity": "vague",
+      "checkable_by_dec_2026": false
+    }
+  ],
+  "best_analogy": {"speaker": "Bing Gordon", "quote": "I think ascribing intent is a little like putting a beautiful frame around the Mona Lisa. You know, if it was a cardboard frame, you'd like it less."},
+  "funny_moment": {"quote": "Chuck Yeager, if you crashed, his face would come up on the screen and say, you're no friend of mine.", "context": "Gordon describes the 1986 'AI insults' in Chuck Yeager's flight trainer, in response to Tracy wanting a cranky chess grandmaster."}
+}

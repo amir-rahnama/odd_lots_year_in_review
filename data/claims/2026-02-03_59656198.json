@@ -1,0 +1,48 @@
+{
+  "slug": "2026-02-03_59656198",
+  "date": "2026-02-03",
+  "title": "The Surprising Similarity Between the US and Chinese Internets",
+  "guests": [{"name": "Yi-Ling Liu", "affiliation": "Author, The Wall Dancers"}],
+  "summary": "Liu argues the US and Chinese internets evolved in strikingly similar ways, toward nationalism, tribalism and centralized control, because power over technology has concentrated in a few hands regardless of political system. Chinese censorship works through deliberate vagueness and pre-emptive self-censorship rather than clear red lines.",
+  "themes": ["china", "geopolitics_other"],
+  "claims": [
+    {
+      "speaker": "Yi-Ling Liu",
+      "speaker_role": "guest",
+      "theme": "china",
+      "subject": "centralization of internet platforms",
+      "claim": "The US and Chinese internets converged on similar pathologies because technology has been centralized in a few hands, whether the state or tech oligarchs, regardless of political system.",
+      "quote": "my overarching thesis is that we've allowed too much of technology to be centralized within the hands of a few people.",
+      "kind": "thesis",
+      "horizon": "structural",
+      "specificity": "vague",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Yi-Ling Liu",
+      "speaker_role": "guest",
+      "theme": "china",
+      "subject": "Chinese vs US social media content",
+      "claim": "The popular idea that Chinese short video feeds are educational while American ones are slop is overstated and reveals American anxieties; Chinese platforms are also full of slop.",
+      "quote": "the Chinese internet is full of like crazy slop too.",
+      "kind": "thesis",
+      "horizon": "current",
+      "specificity": "vague",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Joe Weisenthal",
+      "speaker_role": "host",
+      "theme": "geopolitics_other",
+      "subject": "internet censorship and national control",
+      "claim": "Leaders in democracies increasingly envy China's controlled internet, and the splintering of the internet along national rules will be one of the biggest stories of our time.",
+      "quote": "a lot of the leaders around the world are looking at China in a seemingly more controlled internet, like with jealousy, right?",
+      "kind": "forecast",
+      "horizon": "coming years",
+      "specificity": "vague",
+      "checkable_by_dec_2026": false
+    }
+  ],
+  "best_analogy": {"speaker": "unclear", "quote": "It was sort of like a reverse Berlin Wall moment in which the West Germans were the ones flooding into the other side"},
+  "funny_moment": {"quote": "I need to prove to myself that it wasn't just luck. So I need to start from zero and try again.", "context": "Tracy mocking Joe's idea of restarting their social media followings from zero on Weibo, in Mandarin."}
+}

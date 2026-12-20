@@ -1,0 +1,96 @@
+{
+  "slug": "2026-04-24_a70f0f76",
+  "date": "2026-04-24",
+  "title": "James Bosworth on the \"Orange Wave\" Happening Across Latin America",
+  "guests": [{"name": "James Bosworth", "affiliation": "Hxagon / Latin America Risk Report"}],
+  "summary": "Bosworth argues Latin America has undergone an 'orange shift' of leaders aligning with Trump that will fade by 2029 as the anti-incumbent pendulum swings back, and that leaders are being hurt domestically by rising costs from the Hormuz shock. He gives concrete probabilities: Cuba aligning with Trump within 12 months at 70-80%, Lula likely reelected, and Argentine inflation ending the year around 40-45%.",
+  "themes": ["latam", "us_politics", "geopolitics_other", "inflation"],
+  "claims": [
+    {
+      "speaker": "James Bosworth",
+      "speaker_role": "guest",
+      "theme": "latam",
+      "subject": "Cuba regime and US alignment",
+      "claim": "There is a 70-80% chance Cuba aligns with the Trump administration within 12 months via a Venezuela-style deal, with Diaz-Canel likely forced out but the Communist Party staying.",
+      "quote": "I would say odds that Cuba finds itself aligned with the Trump administration, which is a little different than regime change, are close to 70 to 80 percent right this moment, within the next 12 months.",
+      "kind": "forecast",
+      "horizon": "within 12 months of April 2026",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "James Bosworth",
+      "speaker_role": "guest",
+      "theme": "latam",
+      "subject": "Brazil 2026 presidential election",
+      "claim": "Lula is much more likely to be reelected than not, facing Flavio Bolsonaro in the two-way race he wanted.",
+      "quote": "I think my belief is that he's much more likely to be reelected than not.",
+      "kind": "forecast",
+      "horizon": "October 2026 election",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "James Bosworth",
+      "speaker_role": "guest",
+      "theme": "latam",
+      "subject": "Argentina inflation",
+      "claim": "Given the Hormuz shock, Argentine inflation will end 2026 closer to 40-45% than the 20-25% some predicted.",
+      "quote": "We're much likelier to be closer to 40 or 45 percent than we are to 25 percent by the end of this year.",
+      "kind": "forecast",
+      "horizon": "end of 2026",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "James Bosworth",
+      "speaker_role": "guest",
+      "theme": "latam",
+      "subject": "Argentina economy and Peronist return",
+      "claim": "Argentina's economy will crash once markets believe the Peronists may return, with a repeat of the 2019 dynamic possible in 2027.",
+      "quote": "We could see a repeat in 2027 of what we saw in 2019.",
+      "kind": "forecast",
+      "horizon": "2027",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "James Bosworth",
+      "speaker_role": "guest",
+      "theme": "latam",
+      "subject": "Latin American leaders' approval and cost of living",
+      "claim": "The Hormuz energy shock is eroding approval for leaders across the spectrum, such as Chile's new president, who dropped from about 55% to about 40% in a month, and Milei below 35%.",
+      "quote": "He was sitting about 55% when he was inaugurated. Today, he's closer to 40 according to multiple polls.",
+      "kind": "thesis",
+      "horizon": "April 2026",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "James Bosworth",
+      "speaker_role": "guest",
+      "theme": "latam",
+      "subject": "Latin America political pendulum after Trump",
+      "claim": "The orange shift ends by 2029; Latin America will swing back from the right as the long anti-incumbent cycle bites, regardless of alignment with Trump.",
+      "quote": "this shift in Latin America has a drop dead date. It ends in January 2029 when Trump leaves office.",
+      "kind": "forecast",
+      "horizon": "2029-2030",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "James Bosworth",
+      "speaker_role": "guest",
+      "theme": "latam",
+      "subject": "Bukele-style security populism",
+      "claim": "Bukele's model works as a campaign strategy but not as a security strategy in larger countries; Ecuador's Noboa has seen crime rise and popularity fall.",
+      "quote": "it has not worked in terms of a security strategy wherever it's been implemented by politicians.",
+      "kind": "thesis",
+      "horizon": "ongoing",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    }
+  ],
+  "best_analogy": {"speaker": "Joe Weisenthal", "quote": "it's a little bit like the pod shop model, right, where you have a lot of different players."},
+  "funny_moment": {"quote": "In some ways, she's like an AI. She just agrees with everybody when she talks to them.", "context": "Bosworth describing Venezuela's Delcy Rodriguez telling every counterpart what they want to hear."}
+}

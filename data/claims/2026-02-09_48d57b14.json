@@ -1,0 +1,84 @@
+{
+  "slug": "2026-02-09_48d57b14",
+  "date": "2026-02-09",
+  "title": "Ricardo Hausmann Explains How the Venezuelan Economy Collapsed",
+  "guests": [{"name": "Ricardo Hausmann", "affiliation": "Harvard Kennedy School, Growth Lab"}],
+  "summary": "Hausmann argues Venezuela's collapse came from the erosion of property, political and information rights under Chavez and Maduro combined with oil price volatility, not from sanctions. He says no serious investor will commit while the Maduro-era clique and hydrocarbon law remain, so the US should sequence political transition before economic recovery.",
+  "themes": ["latam", "oil_energy", "geopolitics_other", "us_politics"],
+  "claims": [
+    {
+      "speaker": "Ricardo Hausmann",
+      "speaker_role": "guest",
+      "theme": "latam",
+      "subject": "Venezuela foreign investment",
+      "claim": "Serious investors will not enter Venezuela while the legal and exchange-rate system is chaotic and the regime lacks legitimacy.",
+      "quote": "I don't think any serious investor is going to go into such a messy situation.",
+      "kind": "forecast",
+      "horizon": "while Maduro-era clique remains",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Ricardo Hausmann",
+      "speaker_role": "guest",
+      "theme": "latam",
+      "subject": "Venezuela economic recovery",
+      "claim": "Rubio's phasing of stabilization then recovery then political transition is backwards: there will be little recovery until the rules of the game and citizens' rights are established.",
+      "quote": "there's going to be very little recovery unless you know what is the rules of the game, what are the rights that people have.",
+      "kind": "forecast",
+      "horizon": "2026",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Ricardo Hausmann",
+      "speaker_role": "guest",
+      "theme": "oil_energy",
+      "subject": "Venezuela oil production",
+      "claim": "Under Venezuela's hydrocarbons law, production must run through the bankrupt state oil company with 51% control, so US oil companies legally cannot just return, and no legitimate body exists to change the law.",
+      "quote": "Well, the law doesn't allow for those companies to go back.",
+      "kind": "thesis",
+      "horizon": "near term",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Ricardo Hausmann",
+      "speaker_role": "guest",
+      "theme": "latam",
+      "subject": "Venezuela political transition",
+      "claim": "A transition to an elected government can happen quickly and without conflict if the US puts enough pressure on the clique holding the government, because Venezuela has a united opposition majority.",
+      "quote": "that transition can be done quickly and without conflict if enough pressure is put on the clique that has sequestered the government.",
+      "kind": "forecast",
+      "horizon": "coming months",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Ricardo Hausmann",
+      "speaker_role": "guest",
+      "theme": "us_politics",
+      "subject": "US policy toward Venezuela",
+      "claim": "He expects the Trump administration to move toward demanding an election timetable, release of political prisoners and a free press, backed by the threat of force.",
+      "quote": "I think it does. And I think you might see them moving in this direction in the coming days and weeks.",
+      "kind": "forecast",
+      "horizon": "days and weeks after Feb 2026",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Ricardo Hausmann",
+      "speaker_role": "guest",
+      "theme": "latam",
+      "subject": "Venezuela sanctions vs structural collapse",
+      "claim": "The collapse of Venezuela's oil industry and economy predated sanctions and was caused by firing oil workers, expropriations and policy, not by US sanctions.",
+      "quote": "So this destruction way precedes any sanctions.",
+      "kind": "thesis",
+      "horizon": "historical",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    }
+  ],
+  "best_analogy": null,
+  "funny_moment": {"quote": "I wonder how much vacancy there is at the apartment complex where Assad is living in Moscow.", "context": "Tracy musing about exile retirement packages as a way to get Maduro's clique to step aside."}
+}

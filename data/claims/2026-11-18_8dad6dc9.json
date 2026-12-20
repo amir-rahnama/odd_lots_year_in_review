@@ -1,0 +1,72 @@
+{
+  "slug": "2026-11-18_8dad6dc9",
+  "date": "2026-11-18",
+  "title": "How GTA VI Became the Most Expensive Video Game Ever Made",
+  "guests": [{"name": "Jason Schreier", "affiliation": "Bloomberg News"}],
+  "summary": "Schreier argues GTA VI took 13 years and a reported $1 billion-plus budget because Rockstar could afford to wait, thanks to GTA Online's steady revenue, and that it is an anomaly in an industry where budgets have ballooned faster than sales. He expects record first-day sales, while AI-driven GPU and memory shortages are pushing console prices up.",
+  "themes": ["other", "chips_compute", "equities_valuation"],
+  "claims": [
+    {
+      "speaker": "Jason Schreier",
+      "speaker_role": "guest",
+      "theme": "other",
+      "subject": "GTA VI sales",
+      "claim": "GTA VI could reach double GTA V's first-day revenue of about $800 million, because fan fervor is higher than for GTA V.",
+      "quote": "I wouldn't be shocked if this hit double that in its first day, because we're seeing a level of fervor that was not there for GTA V.",
+      "kind": "forecast",
+      "horizon": "launch day, November 19, 2026",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Tracy Alloway",
+      "speaker_role": "host",
+      "theme": "other",
+      "subject": "GTA VI sales",
+      "claim": "Tracy says GTA VI, which cost around a billion dollars, will probably generate about $5 billion in revenue relatively quickly.",
+      "quote": "it costs maybe a billion dollars to make and it's probably going to make five billion dollars worth of revenue relatively quickly.",
+      "kind": "forecast",
+      "horizon": "soon after launch",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Jason Schreier",
+      "speaker_role": "guest",
+      "theme": "other",
+      "subject": "Video game industry budgets",
+      "claim": "GTA VI is an anomaly that only Rockstar can pull off, since it is sure to make its money back, while most of the games industry is trying to cut budgets as sales haven't kept pace.",
+      "quote": "I think GTA 6 is actually an anomaly.",
+      "kind": "thesis",
+      "horizon": "ongoing",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Jason Schreier",
+      "speaker_role": "guest",
+      "theme": "chips_compute",
+      "subject": "Console prices and AI chip demand",
+      "claim": "AI data center demand for GPUs and memory has already raised console prices, and there is widespread industry fear that the next PlayStation could cost over $1,000.",
+      "quote": "the next PlayStation, the next iteration of consoles could cost more than $1,000",
+      "kind": "forecast",
+      "horizon": "next console generation",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Jason Schreier",
+      "speaker_role": "guest",
+      "theme": "other",
+      "subject": "GTA VI expansions",
+      "claim": "Rockstar could easily release some kind of expansion to GTA VI's huge world within a year or two, though a new full game would likely take another seven or eight years.",
+      "quote": "that is very easy to imagine happening within the next year or two, them coming out with some sort of expansion to this game.",
+      "kind": "forecast",
+      "horizon": "within one to two years",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    }
+  ],
+  "best_analogy": {"speaker": "Jason Schreier", "quote": "my son is about to get married. And I told him, you can have an unlimited budget for your wedding. And he surpassed it."},
+  "funny_moment": {"quote": "The Grand Theft Auto 7 is going to be 21 years from now.", "context": "Joe riffs on the widening gaps between GTA releases, comparing the pattern to a Fibonacci sequence."}
+}

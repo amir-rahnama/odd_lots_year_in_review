@@ -1,0 +1,72 @@
+{
+  "slug": "2026-05-28_5c7cfcd5",
+  "date": "2026-05-28",
+  "title": "Brendan Greeley on the Real 500-Year History of the Dollar",
+  "guests": [{"name": "Brendan Greeley", "affiliation": "Financial Times contributing editor; Princeton PhD candidate; author of The Almighty Dollar"}],
+  "summary": "Greeley argues the dollar predates the US by centuries, descending from a Bohemian silver coin copied across Europe and Spain's empire, so monetary sovereignty is something fought for, not assumed. He argues the dollar's value rests on bank assets, regulation and deposit insurance rather than 'fiat', and that the Eurodollar system and Fed swap lines show anyone can make dollars while the Fed backstops them.",
+  "themes": ["dollar_fx", "rates_bonds_fiscal"],
+  "claims": [
+    {
+      "speaker": "Brendan Greeley",
+      "speaker_role": "guest",
+      "theme": "dollar_fx",
+      "subject": "what backs the US dollar",
+      "claim": "Calling the dollar 'fiat' hides that its value comes from the assets on bank balance sheets and decades of banking regulation and deposit insurance.",
+      "quote": "The problem with saying that it's fiat means that we fail to understand how important all these regulations are.",
+      "kind": "thesis",
+      "horizon": "ongoing",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Brendan Greeley",
+      "speaker_role": "guest",
+      "theme": "dollar_fx",
+      "subject": "US bank deregulation and the dollar",
+      "claim": "If the US deregulates banks, it risks eroding the meaning and value of bank dollars.",
+      "quote": "And if we start to deregulate, we run into trouble because all of a sudden we run the risk that our dollars might not have meaning anymore.",
+      "kind": "forecast",
+      "horizon": "conditional on bank deregulation",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Brendan Greeley",
+      "speaker_role": "guest",
+      "theme": "dollar_fx",
+      "subject": "Fed dollar swap lines",
+      "claim": "Fed swap lines, not military power, are the most important tool of dollar diplomacy, and the dollar is global because Eurodollar banking bloomed first and the Fed backstopped it later.",
+      "quote": "I think far more important than aircraft carriers are swap lines to the dollar.",
+      "kind": "thesis",
+      "horizon": "ongoing",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Brendan Greeley",
+      "speaker_role": "guest",
+      "theme": "rates_bonds_fiscal",
+      "subject": "US Treasuries as safe asset",
+      "claim": "Treasuries have no comparable substitute in either volume or security, which underpins the Fed's balance sheet and the dollar's meaning.",
+      "quote": "There's nothing else comparable to the volume of treasuries, and there's almost nothing else comparable to the security of treasuries.",
+      "kind": "thesis",
+      "horizon": "ongoing",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Joe Weisenthal",
+      "speaker_role": "host",
+      "theme": "dollar_fx",
+      "subject": "dollar reserve currency status",
+      "claim": "Joe speculates the dollar could outlive US global hegemony and still be widely used as a standard.",
+      "quote": "And everyone still uses like the dollar. The dollar still exists.",
+      "kind": "forecast",
+      "horizon": "long run, after US hegemony fades",
+      "specificity": "vague",
+      "checkable_by_dec_2026": false
+    }
+  ],
+  "best_analogy": {"speaker": "Joe Weisenthal", "quote": "it's like anyone could make a CD that fits in a CD player."},
+  "funny_moment": {"quote": "So the dog's name is J.K. Growling.", "context": "Greeley explains that an internet mob, led by J.K. Rowling, made him get a dog after his daughter begged for one on Twitter."}
+}

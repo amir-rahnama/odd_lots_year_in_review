@@ -1,0 +1,96 @@
+{
+  "slug": "2026-07-10_59c7d65a",
+  "date": "2026-07-10",
+  "title": "The Korean Levered ETFs Shaking Markets All Around the World",
+  "guests": [{"name": "Alexander Altmann", "affiliation": "Barclays (Global Head of Equities Tactical Strategies)"}],
+  "summary": "Barclays' Alex Altmann argues that fast-growing single-stock levered ETFs, especially in Korea and on memory chips, add a mechanical short-gamma flow to the market. He says households have never been so exposed to equities, so a 20% equity drop would hit consumption, and that Barclays' timing model and real-yield-implied multiples point to poor near-term risk/reward even though he does not call a crash.",
+  "themes": ["equities_valuation", "chips_compute", "rates_bonds_fiscal"],
+  "claims": [
+    {
+      "speaker": "Alexander Altmann",
+      "speaker_role": "guest",
+      "theme": "equities_valuation",
+      "subject": "Levered ETFs and market gamma",
+      "claim": "Altmann argues that daily rebalancing by large levered ETFs creates non-discretionary flows that add a new short-gamma dimension, making the market's net gamma profile more negative.",
+      "quote": "you're creating a new short gamma dimension in the market that was relatively small only a couple of years ago.",
+      "kind": "thesis",
+      "horizon": "ongoing",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Alexander Altmann",
+      "speaker_role": "guest",
+      "theme": "real_economy_labor",
+      "subject": "US recession",
+      "claim": "Altmann says a 20% drop in the S&P would wipe out about $16 trillion of household wealth and, given record household equity exposure, would immediately cause a US consumption-led recession.",
+      "quote": "It's your recession straight out the gate.",
+      "kind": "forecast",
+      "horizon": "conditional on a 20% S&P drawdown",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Alexander Altmann",
+      "speaker_role": "guest",
+      "theme": "equities_valuation",
+      "subject": "S&P 500",
+      "claim": "Altmann says Barclays' equity timing indicator (flashing a warning since late May) implies a poor risk/reward for the S&P over the next two months, though it is not a crash call.",
+      "quote": "the forward return profile of the S&P from an asymmetry perspective on a tactical two-month time horizon is just not great right now.",
+      "kind": "forecast",
+      "horizon": "next two months (about 42 trading days) from July 2026",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Alexander Altmann",
+      "speaker_role": "guest",
+      "theme": "equities_valuation",
+      "subject": "S&P 500 valuation vs real yields",
+      "claim": "Altmann argues that, with 10-year real yields near the 95th percentile (about 2.3%), equity multiples are too high and imply roughly 10% multiple contraction even against a post-Covid, higher-margin benchmark.",
+      "quote": "you're still talking about basically a 10% multiple contraction",
+      "kind": "thesis",
+      "horizon": "unspecified",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Alexander Altmann",
+      "speaker_role": "guest",
+      "theme": "rates_bonds_fiscal",
+      "subject": "Dealer balance sheet capacity and financing rates",
+      "claim": "Altmann says dealer balance sheet is scarce and will stay scarce while the S&P is this high; levered ETFs are only one of many factors (with multi-managers and higher spot levels) squeezing financing rates.",
+      "quote": "balance sheet capacity is scarce and it will remain scarce",
+      "kind": "forecast",
+      "horizon": "so long as equities stay at current high levels",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Alexander Altmann",
+      "speaker_role": "guest",
+      "theme": "real_economy_labor",
+      "subject": "US recession",
+      "claim": "Altmann says that with earnings strong, AI driving the economy and a massive fiscal deficit, a fundamental economic downturn is hard to create right now.",
+      "quote": "whilst that environment is happening, it's quite hard to create any kind of fundamental economic downturn.",
+      "kind": "thesis",
+      "horizon": "while deficit spending and AI capex continue",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Tracy Alloway",
+      "speaker_role": "host",
+      "theme": "ai_industry",
+      "subject": "AI and the stock market wealth effect",
+      "claim": "Alloway argues the economy now depends on AI via the stock market, since AI drives stocks, wealth effects and consumption (an 'AI impact squared').",
+      "quote": "It's like AI is the stock market and therefore AI is the economy as well.",
+      "kind": "thesis",
+      "horizon": "current",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    }
+  ],
+  "best_analogy": {"speaker": "Alexander Altmann", "quote": "knowledge is knowing that tomato is a fruit, but wisdom is knowing that it doesn't go in a fruit salad."},
+  "funny_moment": {"quote": "I will say we get a higher listenership on episodes when our guest has a British accent.", "context": "Tracy teases Barclays' Alex Altmann about his accent after asking whether equity derivatives strategists matter more now."}
+}

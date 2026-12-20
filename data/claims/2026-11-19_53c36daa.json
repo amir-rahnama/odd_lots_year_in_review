@@ -1,0 +1,147 @@
+{
+  "slug": "2026-11-19_53c36daa",
+  "date": "2026-11-19",
+  "title": "This Is The Problem With AI's Most Bullish Chart",
+  "guests": [
+    {"name": "Stanley Lee", "affiliation": "Liquid Compute"},
+    {"name": "Paul Kedrosky", "affiliation": "SK Ventures"}
+  ],
+  "summary": "Rising GPU rental indices are not a clean demand signal: Lee argues they reflect tightening credit and venture-equity-funded buyers who cannot lock in term capacity, leaving the mid-market neocloud ecosystem fragile if Nvidia pulls back. Kedrosky argues that 'number goes up' conflates rental prices with the ability to service the capex financing, which implies $3-6 trillion of annual AI revenue by 2032 and an Nvidia-as-fractional-reserve-bank that could unwind geometrically.",
+  "themes": ["ai_industry", "chips_compute", "private_credit", "equities_valuation"],
+  "claims": [
+    {
+      "speaker": "Stanley Lee",
+      "speaker_role": "guest",
+      "theme": "chips_compute",
+      "subject": "GPU rental prices",
+      "claim": "Rising spot and short-term GPU rental prices are as much a function of buyers' cost of capital and inability to lock in term contracts as of underlying demand, so the chart is less bullish than it looks.",
+      "quote": "the spot and the short term market is just as much of a function. I think it's even more of a function right now of cost of capital than underlying demand dynamics.",
+      "kind": "thesis",
+      "horizon": "current market",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Stanley Lee",
+      "speaker_role": "guest",
+      "theme": "private_credit",
+      "subject": "neocloud consolidation and defaults",
+      "claim": "Tighter lending (LTVs falling from 70-80% to 50-60%, higher prepayments) will catalyze consolidation and distress among mid-market neoclouds, with some failing.",
+      "quote": "this is what's going to truly catalyze the consolidation of neoclouds",
+      "kind": "forecast",
+      "horizon": "coming months to a year",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Stanley Lee",
+      "speaker_role": "guest",
+      "theme": "private_credit",
+      "subject": "GPU-backed loan LTVs",
+      "claim": "GPU loan LTVs have fallen from about 80% over the summer to 70% after Labor Day and lenders now ask for 50 to 60%.",
+      "quote": "We were seeing 80 percent LTV loans get priced over the summer. I think post Labor Day, it was more 70 percent. And now people are asking for 50 to 60 percent.",
+      "kind": "thesis",
+      "horizon": "Nov 2026",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Stanley Lee",
+      "speaker_role": "guest",
+      "theme": "chips_compute",
+      "subject": "GPU residual value hedges",
+      "claim": "Demand for puts on GPU rental indices (B300) from private credit is surging as lenders seek to floor recovery values, replacing the implicit Nvidia backstop.",
+      "quote": "what it looks like will be a strip of put options on our index, usually the B300 index.",
+      "kind": "thesis",
+      "horizon": "near term",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Stanley Lee",
+      "speaker_role": "guest",
+      "theme": "chips_compute",
+      "subject": "Nvidia financing of neoclouds",
+      "claim": "If Nvidia pulls back from financing and backstopping neoclouds while credit tightens, it would be a major stressor, and the floor in GPU rental charts could fall out with far fewer bids hit than people think.",
+      "quote": "if financial conditions get more conservative in the market, which they already are, and NVIDIA simultaneously gets more and more conservative, that will be a major stressor on the ecosystem.",
+      "kind": "forecast",
+      "horizon": "if Nvidia turns conservative under new management",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Paul Kedrosky",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "AI capex",
+      "claim": "To earn a reasonable return on the roughly $10 trillion AI data center buildout, annual AI revenue would need to reach about $3 to $6 trillion by around 2032.",
+      "quote": "something like $3 to $6 trillion in terms of annual revenues by, say, the 2032 timeframe, if you're one of those hopeful optimists who think it's required that you actually earn a reasonable rate of return.",
+      "kind": "thesis",
+      "horizon": "by 2032",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Paul Kedrosky",
+      "speaker_role": "guest",
+      "theme": "ai_jobs_economy",
+      "subject": "AI productivity gains outside coding",
+      "claim": "AI productivity gains are confined to coding because software has ground truth; recursive looping on ground-truth-free white-collar work yields exploding errors, so revenue will not generalize easily to normal enterprise users.",
+      "quote": "if you let models loop recursively on things that don't have ground truth, you get exploding errors. You don't get better product.",
+      "kind": "thesis",
+      "horizon": "ongoing",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Paul Kedrosky",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "Anthropic business model and IPO",
+      "claim": "Anthropic is being forced up-market into verticals and its own data center construction, with future obligations closer to $800 billion, and it will face data-sharing reticence from customers who fear being competed with.",
+      "quote": "which look like more like $800 billion than the commitments that they had, which were purely lease-based.",
+      "kind": "thesis",
+      "horizon": "next few years",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Paul Kedrosky",
+      "speaker_role": "guest",
+      "theme": "chips_compute",
+      "subject": "Nvidia as central bank of AI",
+      "claim": "Nvidia's circular financing works like a fractional reserve banking system, and when it reverses (more 'discerning' about neoclouds) it will unwind geometrically, not linearly.",
+      "quote": "when they begin to go in reverse, they don't go in reverse linearly either. They go in reverse geometrically because all of that pulls back to the core.",
+      "kind": "forecast",
+      "horizon": "as Nvidia reduces neocloud financing",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Paul Kedrosky",
+      "speaker_role": "guest",
+      "theme": "private_credit",
+      "subject": "data center loan spreads",
+      "claim": "Know-your-customer rules on loans, including those originating outside the US, will make data center and neocloud loans harder to get, more expensive, and wider in spread.",
+      "quote": "That's going to mean that loans become harder to get, more expensive, and spreads go out.",
+      "kind": "forecast",
+      "horizon": "near term",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Paul Kedrosky",
+      "speaker_role": "guest",
+      "theme": "us_politics",
+      "subject": "data center construction and midterms",
+      "claim": "Post-midterms, a go-slow Texas governor-elect and anti-data-center politics will materially slow US data center construction, undercutting the de facto private-sector stimulus.",
+      "quote": "we have a go slow governor-elect coming in that even slowing it down is material in terms of the impact.",
+      "kind": "forecast",
+      "horizon": "2027 onward",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    }
+  ],
+  "best_analogy": {"speaker": "Paul Kedrosky", "quote": "this for me is like the drunk guy looking for his keys in a field, you know, because it's like, well, I'd rather look under the lamppost because it's easier to find it there."},
+  "funny_moment": {"quote": "they're like jilted boyfriends. They all want their girlfriend to come back. Bring it back. Let's go back to last night.", "context": "Kedrosky describes how venture capitalists feel after the Jensen/Nvidia scandal and jokes about sending Indigo Girls mixtapes."}
+}

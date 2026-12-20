@@ -1,0 +1,108 @@
+{
+  "slug": "2026-06-22_ec8ef41e",
+  "date": "2026-06-22",
+  "title": "Grace Shao on What the World Should Know About Chinese AI",
+  "guests": [{"name": "Grace Shao", "affiliation": "Independent AI researcher, AI Proem Substack"}],
+  "summary": "Shao argues Chinese AI is pragmatic and open-source by necessity: compute, capital and talent constraints push labs to specialize and focus on post-training, while open-weight models are already monetizing through managed inference and winning US app-layer customers. She argues China's real edge is hardware and manufacturing, energy is not the bottleneck, and physical AI is held back by data and batteries rather than lack of models.",
+  "themes": ["china", "ai_industry", "chips_compute"],
+  "claims": [
+    {
+      "speaker": "Grace Shao",
+      "speaker_role": "guest",
+      "theme": "china",
+      "subject": "Chinese open-source AI labs revenue",
+      "claim": "Listed Chinese open-source labs like Minimax and Zhipu are making money through managed inference and project end-of-year ARR of $1-1.2 billion.",
+      "quote": "their end of year AAR projection is anywhere between one to 1.2 billion right now.",
+      "kind": "forecast",
+      "horizon": "end of 2026",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Grace Shao",
+      "speaker_role": "guest",
+      "theme": "china",
+      "subject": "Chinese AI hardware advantage",
+      "claim": "Within about three years China will have more hardware breakthroughs and a lot of edge because of its domestic supply chain and know-how.",
+      "quote": "Hardware side, China is definitely going to have, I think, more breakthroughs and have a lot of edge.",
+      "kind": "forecast",
+      "horizon": "three years",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Grace Shao",
+      "speaker_role": "guest",
+      "theme": "china",
+      "subject": "Chinese AI energy supply",
+      "claim": "Energy is not the biggest bottleneck for Chinese AI because the new grid and renewable buildout were created ahead of demand.",
+      "quote": "Honestly, energy is probably not the biggest bottleneck right now in China.",
+      "kind": "thesis",
+      "horizon": "current",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Grace Shao",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "Chinese open-source models in US applications",
+      "claim": "American AI-native companies are increasingly building on Chinese open-source models like GLM and Kimi because of cost, using Opus as judge.",
+      "quote": "Now it's actually a lot of AI Native American enterprises building on Chinese open source.",
+      "kind": "thesis",
+      "horizon": "current",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Grace Shao",
+      "speaker_role": "guest",
+      "theme": "china",
+      "subject": "Chinese AI labs trailing US frontier",
+      "claim": "Chinese labs trail the US by about six to nine months partly because they focus on post-training and buy proprietary datasets cheaply after exclusivity windows expire.",
+      "quote": "the Chinese lab will wait out that exclusivity contract, three to six months time, let's say, and then pay a fraction, if not like a tenth of that price, the same data set.",
+      "kind": "thesis",
+      "horizon": "current",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Grace Shao",
+      "speaker_role": "guest",
+      "theme": "china",
+      "subject": "physical AI and humanoid robots",
+      "claim": "Humanoids and quadrupeds cannot yet be powered by LLMs and are held back by lack of 3D physical data, integration, and battery life of about two hours.",
+      "quote": "these hardwares, these humanoids, quadrupeds, dogs, whatever you want to call them, they cannot be powered by LLMs.",
+      "kind": "thesis",
+      "horizon": "current",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Grace Shao",
+      "speaker_role": "guest",
+      "theme": "china",
+      "subject": "Moonshot IPO",
+      "claim": "Moonshot (Kimi) is preparing to list in Hong Kong next year, following Zhipu and Minimax.",
+      "quote": "Moonshot is, you know, in preparation to go public next year.",
+      "kind": "forecast",
+      "horizon": "2027",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Joe Weisenthal",
+      "speaker_role": "host",
+      "theme": "china",
+      "subject": "China manufacturing edge",
+      "claim": "China's manufacturing edge will keep compounding, giving it a huge potential advantage in physical AI.",
+      "quote": "how is the massive manufacturing edge that China has not going to just keep compounding itself?",
+      "kind": "forecast",
+      "horizon": "next several years",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    }
+  ],
+  "best_analogy": {"speaker": "Grace Shao", "quote": "it's kind of like knowing what the answer to the homework is and working backwards."},
+  "funny_moment": {"quote": "why are you a caveman? Don't you know how to like scan the QR code on your table?", "context": "Shao recalls that after COVID no one would take her order at a Shanghai restaurant because she did not scan the QR code."}
+}

@@ -1,0 +1,80 @@
+{
+  "slug": "2026-01-05_ae64b6ad",
+  "date": "2026-01-05",
+  "title": "What Really Happens at a Fed Research Conference",
+  "guests": [
+    {"name": "Omar Barbiero", "affiliation": "Federal Reserve Bank of Boston"},
+    {"name": "Sebnem Kalemli-Ozcan", "affiliation": "Brown University"},
+    {"name": "Tommaso Monacelli", "affiliation": "Universita Bocconi"},
+    {"name": "Ludwig Straub", "affiliation": "Harvard University"},
+    {"name": "Paul Antras", "affiliation": "Harvard University"},
+    {"name": "Susan Collins", "affiliation": "Federal Reserve Bank of Boston"},
+    {"name": "Egon Zakrajsek", "affiliation": "Federal Reserve Bank of Boston"}
+  ],
+  "summary": "An inside look at the Boston Fed's annual research conference. The research on display argues the US is far more exposed to global shocks via trade, production and finance networks than the conventional 'closed economy' view holds, and that supply-chain disruption amplifies energy shocks into persistent inflation, though discussants push back that some of this is just demand.",
+  "themes": ["tariffs_trade", "inflation", "fed_policy"],
+  "claims": [
+    {
+      "speaker": "Sebnem Kalemli-Ozcan",
+      "speaker_role": "guest",
+      "theme": "tariffs_trade",
+      "subject": "US exposure to global shocks",
+      "claim": "Once trade, production and financial networks are accounted for, the US is highly vulnerable to global shocks, contrary to the conventional view of a relatively closed, insulated economy.",
+      "quote": "when you have this type of a comprehensive view of the network, global network, as trade, production, and finance, then I think U.S. becomes very vulnerable to global shocks and global risks.",
+      "kind": "thesis",
+      "horizon": "structural",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Tommaso Monacelli",
+      "speaker_role": "guest",
+      "theme": "inflation",
+      "subject": "Supply chain disruptions and energy price shocks",
+      "claim": "Oil and gas shocks get amplified into persistent inflation when supply chains are already disrupted, so central banks should react far more strongly to energy shocks in those states than the usual 'look through' approach.",
+      "quote": "in those states of the world, the central bank should be very, very reactive, way more reactive to oil shocks or energy price shocks than in periods where supply chain disruptions are minimal.",
+      "kind": "thesis",
+      "horizon": "policy rule",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Ludwig Straub",
+      "speaker_role": "guest",
+      "theme": "inflation",
+      "subject": "Post-COVID inflation causes",
+      "claim": "Much of what looks like a supply chain or energy shock in the post-COVID inflation was really a consequence of strong demand and fiscal stimulus running up the marginal cost curve.",
+      "quote": "I tend to think that not all that looks like an energy shock is really, truly a shock rather than just a consequence of increased demand.",
+      "kind": "thesis",
+      "horizon": "historical",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Paul Antras",
+      "speaker_role": "guest",
+      "theme": "tariffs_trade",
+      "subject": "US tariff levels and optimal tariff models",
+      "claim": "Standard trade models imply optimal uniform US tariffs in the 20-40% range, which would make the current environment a 'sweet spot', but Antras doubts these models fit the data.",
+      "quote": "Standard models of the type that Chemnum talked about without the nominal rigidities would also predict optimal uniform tariffs that are very high, 20-40% range.",
+      "kind": "thesis",
+      "horizon": "n/a",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Egon Zakrajsek",
+      "speaker_role": "guest",
+      "theme": "fed_policy",
+      "subject": "Economists' models of global order change",
+      "claim": "Decades of globalization and rules-based trade were taken for granted, and the shift now underway leaves economists lacking theoretical frameworks to guide policy.",
+      "quote": "we're now grappling with monumental change. And we lack models. We lack theoretical frameworks to understand these changes.",
+      "kind": "thesis",
+      "horizon": "current",
+      "specificity": "vague",
+      "checkable_by_dec_2026": false
+    }
+  ],
+  "best_analogy": {"speaker": "Tommaso Monacelli", "quote": "think of an airport, like a hub, where a lot of flights"},
+  "funny_moment": {"quote": "I love economists and their long title, the John Maynard Keynes chair of the Ludwig Wein, Mises and Dowd seat at the University of, you know, whatever.", "context": "Joe riffing on absurdly long endowed professorship titles while introducing a Brown economist."}
+}

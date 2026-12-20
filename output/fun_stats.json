@@ -1,0 +1,319 @@
+{
+  "episodes": 200,
+  "hours": 164.8,
+  "words": 1739903,
+  "filler_totals": {
+    "you know": 8573,
+    "sort of": 4157,
+    "kind of": 4095,
+    "I mean": 2209,
+    "right?": 2809,
+    "totally": 358
+  },
+  "most_filler_dense": [
+    [
+      33.9,
+      "2026-04-20",
+      "Jack McClendon on Why It's So Hard to Create a New American Oil Boom"
+    ],
+    [
+      32.64,
+      "2026-10-21",
+      "James Robinson on What It Looks Like When a State is Failing"
+    ],
+    [
+      32.23,
+      "2026-12-07",
+      "Why Everyone Is Sounding the Alarm About Post-Quantum Cryptography"
+    ],
+    [
+      30.79,
+      "2026-02-16",
+      "Ray Wang on How AI Is Causing DRAM Prices to Surge"
+    ],
+    [
+      27.5,
+      "2026-06-12",
+      "How a Vibecoded Newsletter Is Making the Hay Market More Transparent"
+    ]
+  ],
+  "least_filler_dense": [
+    [
+      4.2,
+      "2026-09-21",
+      "How LA Is Quietly Becoming America's New Industrial Tech Hub"
+    ],
+    [
+      4.79,
+      "2026-05-01",
+      "How Taiwan Became the World's Most Perilous Geopolitical Chokepoint"
+    ],
+    [
+      5.04,
+      "2026-03-07",
+      "Henry Blodget on the Software Selloff Hysteria and the Problem for OpenAI"
+    ],
+    [
+      5.05,
+      "2026-04-21",
+      "Brad Jacobs on His Big Bet on Building Insulation"
+    ],
+    [
+      5.35,
+      "2026-04-30",
+      "BlackRock's Rob Goldstein on the Next Megatrends in Finance"
+    ]
+  ],
+  "fastest_talking": [
+    [
+      213,
+      "2026-07-03",
+      "How a Major Grocery Store Chain Can Dramatically Lower the Cost of Food"
+    ],
+    [
+      212,
+      "2026-06-25",
+      "How the 1994 World Cup Transformed the Business of Football Forever"
+    ],
+    [
+      208,
+      "2026-04-17",
+      "Planet Money Turned Everyday Annoyances Into an Economics Book"
+    ],
+    [
+      207,
+      "2026-01-02",
+      "The Business of Butterworth's, the Hottest New Restaurant in Washington DC"
+    ],
+    [
+      205,
+      "2026-02-23",
+      "Alison Roman's Plan to Conquer the Tomato Sauce Market"
+    ]
+  ],
+  "slowest_talking": [
+    [
+      132,
+      "2026-01-08",
+      "Here's What Could Happen to Venezuela's Messy $170 Billion of Debt"
+    ],
+    [
+      134,
+      "2026-05-23",
+      "Architect Norman Foster on Why the West Struggles to Build Big"
+    ],
+    [
+      140,
+      "2026-12-10",
+      "How Bloomberg Economics Built a Totally New Way to Track Inflation"
+    ],
+    [
+      144,
+      "2026-10-19",
+      "Don Wilson on the GPU Market's Trillion Dollar Question"
+    ],
+    [
+      146,
+      "2026-03-02",
+      "How the Speed of a Trade Got Down to Nearly the Speed of Light"
+    ]
+  ],
+  "longest": [
+    [
+      77.9,
+      "2026-10-12",
+      "Nate Soares on How AI Really Could Kill Us All"
+    ],
+    [
+      74.1,
+      "2026-11-19",
+      "This Is The Problem With AI's Most Bullish Chart"
+    ],
+    [
+      72.7,
+      "2026-09-12",
+      "Robert Friedland on the World's Monumental Shortage of Copper"
+    ]
+  ],
+  "shortest": [
+    [
+      19.9,
+      "2026-06-16",
+      "The Iran War\u2019s Lasting Scars Across Asia"
+    ],
+    [
+      22.7,
+      "2026-01-16",
+      "Lots More on the Protests and Financial Crisis in Iran"
+    ],
+    [
+      25.5,
+      "2026-09-28",
+      "Why Building a Crosswalk in LA Is Kafkaesque"
+    ]
+  ],
+  "most_food_talk": [
+    [
+      19.93,
+      "2026-06-11",
+      "Why Tomatoes Are the Most Expensive They've Been in Four Decades"
+    ],
+    [
+      12.79,
+      "2026-10-24",
+      "How a Chicago Restaurant Has Stayed Open For Nearly Three Decades"
+    ],
+    [
+      12.56,
+      "2026-01-02",
+      "The Business of Butterworth's, the Hottest New Restaurant in Washington DC"
+    ],
+    [
+      7.95,
+      "2026-02-23",
+      "Alison Roman's Plan to Conquer the Tomato Sauce Market"
+    ],
+    [
+      7.57,
+      "2026-08-07",
+      "How a Sardine Gets From the Ocean to a Can"
+    ]
+  ],
+  "least_finance_vocab": [
+    [
+      0.11,
+      "2026-02-03",
+      "The Surprising Similarity Between the US and Chinese Internets"
+    ],
+    [
+      0.27,
+      "2026-08-17",
+      "What the OpenAI-Hugging Face Hack Really Tells Us About AI Danger"
+    ],
+    [
+      0.3,
+      "2026-05-30",
+      "How the Invention of Rope Gave Us Modern Civilization"
+    ],
+    [
+      0.4,
+      "2026-08-20",
+      "Nick Bostrom on What Happens if AI Solves All of Our Problems"
+    ],
+    [
+      0.6,
+      "2026-05-25",
+      "What It Takes to Run One of London's Most Popular Pubs"
+    ]
+  ],
+  "most_trillions": [
+    [
+      12,
+      "2026-09-07",
+      "Why Money Launderers Love $100 Bills"
+    ],
+    [
+      11,
+      "2026-10-12",
+      "Nate Soares on How AI Really Could Kill Us All"
+    ],
+    [
+      11,
+      "2026-10-29",
+      "What Wall Street Really Thinks About the AI Trade Now"
+    ],
+    [
+      6,
+      "2026-11-19",
+      "This Is The Problem With AI's Most Bullish Chart"
+    ],
+    [
+      5,
+      "2026-02-20",
+      "A16Z's David George on How Private and Public Markets Fused Into One"
+    ]
+  ],
+  "biggest_numbers_said": [
+    [
+      "500 trillion",
+      "2026-02-12",
+      "New CFTC Chairman Michael Selig on How to Regulate Prediction Markets"
+    ],
+    [
+      "100 trillion",
+      "2026-09-07",
+      "Why Money Launderers Love $100 Bills"
+    ],
+    [
+      "80 trillion",
+      "2026-01-22",
+      "Pimco CEO Manny Roman on Japanese Bonds and the Sell America Trade"
+    ],
+    [
+      "76 trillion",
+      "2026-10-20",
+      "CME's Terry Duffy on the Disconcerting State of Finance Regulation"
+    ],
+    [
+      "40 trillion",
+      "2026-05-29",
+      "Gita Gopinath on Why Interest Rates Have Surged All Around the World"
+    ],
+    [
+      "32 trillion",
+      "2026-09-03",
+      "What's Behind the Big Surge in US Government Bond Yields"
+    ],
+    [
+      "30 trillion",
+      "2026-10-29",
+      "What Wall Street Really Thinks About the AI Trade Now"
+    ],
+    [
+      "20 trillion",
+      "2026-06-01",
+      "The Hidden Plumbing of Commodity Finance"
+    ]
+  ],
+  "total_billion": 424,
+  "total_trillion": 141,
+  "name_check": {
+    "tracy": 1058,
+    "joe": 1016
+  },
+  "title_first_words": [
+    [
+      "How",
+      29
+    ],
+    [
+      "The",
+      22
+    ],
+    [
+      "Why",
+      19
+    ],
+    [
+      "What",
+      17
+    ],
+    [
+      "This",
+      6
+    ],
+    [
+      "Lots",
+      4
+    ],
+    [
+      "James",
+      4
+    ],
+    [
+      "War",
+      4
+    ]
+  ],
+  "titles_with_really": 6
+}

@@ -1,0 +1,96 @@
+{
+  "slug": "2026-09-25_77d27e49",
+  "date": "2026-09-25",
+  "title": "Hollywood Was Cooked Before AI, and Now It's Only Getting Worse",
+  "guests": [{"name": "Hayes Davenport", "affiliation": "LA Material; Hollywood Handbook podcast"}],
+  "summary": "Davenport argues Hollywood's slump is mostly pre-AI: LA shoot days have halved since 2016 because of cable decline, streaming consolidation, strikes, and tax-break flight to other places. AI is the next threat, especially to below-the-line crews and comedy, but writers rooms have not yet been replaced, and he thinks competition from free algorithmic content is the bigger long-run pressure.",
+  "themes": ["real_economy_labor", "ai_jobs_economy"],
+  "claims": [
+    {
+      "speaker": "Hayes Davenport",
+      "speaker_role": "guest",
+      "theme": "real_economy_labor",
+      "subject": "Los Angeles film and TV production",
+      "claim": "LA shoot days peaked around 40,000 in 2016 and have fallen to under 20,000, so Hollywood's decline predates AI and has roughly halved production.",
+      "quote": "shoot days fell again to under 20,000. So that is half of what it was in 2016.",
+      "kind": "thesis",
+      "horizon": "2016 to 2025",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Hayes Davenport",
+      "speaker_role": "guest",
+      "theme": "real_economy_labor",
+      "subject": "TV writers rooms",
+      "claim": "Large TV writers rooms like Family Guy's 30-writer staff are gone for good, as streaming economics and post-strike rules push toward mini rooms and single-writer prestige shows.",
+      "quote": "that does not exist anymore and never ever will again.",
+      "kind": "forecast",
+      "horizon": "permanent",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Hayes Davenport",
+      "speaker_role": "guest",
+      "theme": "ai_jobs_economy",
+      "subject": "AI and Hollywood writing jobs",
+      "claim": "AI can already do outlines and is not far from being able to write scripts, though comedy is the hardest genre for it.",
+      "quote": "it's not in like the distant future that it'll be able to do that stuff.",
+      "kind": "forecast",
+      "horizon": "near future",
+      "specificity": "vague",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Hayes Davenport",
+      "speaker_role": "guest",
+      "theme": "ai_jobs_economy",
+      "subject": "AI and below-the-line film jobs",
+      "claim": "Below-the-line production jobs like hair, makeup, set design and grips are on an immediate precipice from AI, with large ripple effects on the LA economy.",
+      "quote": "that is sort of on an immediate precipice when it comes to yeah ai",
+      "kind": "forecast",
+      "horizon": "near term",
+      "specificity": "vague",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Hayes Davenport",
+      "speaker_role": "guest",
+      "theme": "equities_valuation",
+      "subject": "Media content library valuations",
+      "claim": "Marquee shows like Family Guy and The Office stay valuable, but big chunks of studio content libraries are becoming less valuable as old content competes with the entire back catalog.",
+      "quote": "some big chunks of the library i think are also becoming less and less valuable as well as of 2026",
+      "kind": "thesis",
+      "horizon": "2026",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Hayes Davenport",
+      "speaker_role": "guest",
+      "theme": "real_economy_labor",
+      "subject": "Hollywood comedy production",
+      "claim": "Comedy productions are in decline while horror is the most alive genre, because horror can be made mid-budget and still be commercially viable.",
+      "quote": "comedy is in decline in terms of the productions that are getting done, for sure.",
+      "kind": "thesis",
+      "horizon": "ongoing",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Hayes Davenport",
+      "speaker_role": "guest",
+      "theme": "housing_cities",
+      "subject": "Los Angeles studio real estate",
+      "claim": "Studio space financed around the 2016 production peak now faces weak demand, creating problems in LA studio real estate.",
+      "quote": "now it is done and the demand is not exactly what it was. And so we're seeing issues in the studio real estate.",
+      "kind": "thesis",
+      "horizon": "current",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    }
+  ],
+  "best_analogy": {"speaker": "Hayes Davenport", "quote": "That movie is like a time capsule now."},
+  "funny_moment": {"quote": "the 10-year yield doesn't care about your feelings. And frankly, it doesn't care about mine either.", "context": "Joe reveals an AI-generated tweet in his style, which he reluctantly admits is kind of good."}
+}

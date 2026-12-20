@@ -1,0 +1,132 @@
+{
+  "slug": "2026-12-17_f2baaa70",
+  "date": "2026-12-17",
+  "title": "What a Major Compute Buyer Is Seeing in the Market Right Now",
+  "guests": [{"name": "Erik Bernhardsson", "affiliation": "Modal"}],
+  "summary": "Bernhardsson, a top-100 compute buyer, says the GPU market is fragmented (about 300 neoclouds, no real spot market) and resembles freight brokerage, with credit-market pullback pushing prepayments from 30% to 40-50% and artificially tightening rental prices. He expects GPU prices to fall in the long run, thinks GPU lifetimes are longer than assumed, and argues open and specialized models will keep a large market against frontier general models.",
+  "themes": ["chips_compute", "ai_industry", "private_credit"],
+  "claims": [
+    {
+      "speaker": "Erik Bernhardsson",
+      "speaker_role": "guest",
+      "theme": "chips_compute",
+      "subject": "GPU rental prices",
+      "claim": "GPU rental prices are elevated because supply lags demand, but in the long run they will come down because hardware always depreciates; the short-term direction is uncertain.",
+      "quote": "In the long run, like these prices will come down. I don't know in the short term.",
+      "kind": "forecast",
+      "horizon": "long run",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Erik Bernhardsson",
+      "speaker_role": "guest",
+      "theme": "chips_compute",
+      "subject": "GPU rental prices",
+      "claim": "The recent easing in prices, due to chips returning from Chinese labs in Southeast Asia after export-control crackdowns, is probably a moment-in-time effect and not likely to continue.",
+      "quote": "Is this going to continue? Probably not. It's probably just a moment in time thing.",
+      "kind": "forecast",
+      "horizon": "coming months",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Erik Bernhardsson",
+      "speaker_role": "guest",
+      "theme": "chips_compute",
+      "subject": "GPU depreciation",
+      "claim": "GPUs' economic lifetime looks like six or seven years rather than the three or four years assumed five years ago, so residual value is higher than expected.",
+      "quote": "Now it's quite clear that the economic lifetime could be six or seven years.",
+      "kind": "thesis",
+      "horizon": "",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Erik Bernhardsson",
+      "speaker_role": "guest",
+      "theme": "chips_compute",
+      "subject": "GPU spot market",
+      "claim": "A real GPU spot market does not exist outside hyperscalers; published spot indexes show direction but their levels do not match what a major buyer sees, and rising rental prices partly reflect credit-driven prepayment demands.",
+      "quote": "Yeah, there's no spot market. Or just if there is one, like I would love to find it.",
+      "kind": "thesis",
+      "horizon": "",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Erik Bernhardsson",
+      "speaker_role": "guest",
+      "theme": "private_credit",
+      "subject": "neocloud financing",
+      "claim": "Credit markets pulling back from neoclouds has pushed prepayment requirements on multi-year GPU deals from about 30% to 40-50%, shifting credit risk onto customers.",
+      "quote": "Now we're seeing as much as 40 or 50% on three years, sometimes five-year deals you have to pay 50% up front.",
+      "kind": "thesis",
+      "horizon": "as of Dec 2026",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Erik Bernhardsson",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "Nvidia circular financing",
+      "claim": "Alarm bells about Nvidia circularity are overplayed: Nvidia mainly gives selective discounts to keep CUDA relevant and market fragmented, which explains roughly 300 neoclouds.",
+      "quote": "the sort of like alarm bells around circularity are a little overplayed.",
+      "kind": "thesis",
+      "horizon": "",
+      "specificity": "vague",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Erik Bernhardsson",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "open-source AI models",
+      "claim": "Frontier closed models will stay better, but there will always be large demand for cheaper, good-enough open-source models, and specialized models will outperform general LLMs on sub-problems such as molecular simulation.",
+      "quote": "the frontier models, I suspect will always be better, but there is a segment of the market that want lower cost of intelligence.",
+      "kind": "forecast",
+      "horizon": "long run",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Erik Bernhardsson",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "AI cybersecurity",
+      "claim": "AI agents' offensive capabilities mean a long winter for anyone running cloud infrastructure, and Modal has two-thirds of its tech team on security, expected to continue for the next few months.",
+      "quote": "it's a long winter for anyone who runs infrastructure or software in the cloud, including Modal.",
+      "kind": "forecast",
+      "horizon": "next few months",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Tracy Alloway",
+      "speaker_role": "host",
+      "theme": "ai_industry",
+      "subject": "AI capex",
+      "claim": "AI financing and capex forecasts for 2027 are still rising even as free cash flow falls, widening the gap and bringing a crunch time for proving revenue.",
+      "quote": "next year they're expected to spend even more",
+      "kind": "forecast",
+      "horizon": "2027",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Tracy Alloway",
+      "speaker_role": "host",
+      "theme": "chips_compute",
+      "subject": "neocloud capacity cycle",
+      "claim": "The neocloud and GPU market looks like cyclical freight brokerage, where capacity can expand very quickly despite the hockey-stick demand narrative.",
+      "quote": "It starts to feel very trucking market to me where like actually maybe capacity can kind of expand very quickly.",
+      "kind": "thesis",
+      "horizon": "",
+      "specificity": "vague",
+      "checkable_by_dec_2026": false
+    }
+  ],
+  "best_analogy": {"speaker": "Joe Weisenthal", "quote": "to some extent, is modal like a Twilio for AI compute?"},
+  "funny_moment": {"quote": "some other times we got in hooked up because someone was like golfing with someone had a cousin that was selling GPUs.", "context": "Bernhardsson on how Modal sources GPU capacity through WhatsApp groups and random contacts in a fragmented market."}
+}

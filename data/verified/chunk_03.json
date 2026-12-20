@@ -1,0 +1,408 @@
+[
+ {
+  "id": "644",
+  "verdict": "mostly_right",
+  "outcome": "By December 2026 compute and memory price risk had attracted multiple products: CME/Silicon Data and ICE/Ornn announced compute futures (May 2026), Kalshi/Polymarket listed GPU and DDR5 price contracts, and Coinbase listed DRAM ETF perps (July). But the regulated CME futures had not started trading, with CFTC review extended to Jan 8, 2027.",
+  "reasoning": "The 'great candidate, uptake uncertain' call was hedged and matches heavy exchange interest but unproven, still-stalled regulated futures.",
+  "sources": [
+   "https://www.cmegroup.com/media-room/press-releases/2026/8/11/cme-group-and-silicondatatolaunchcomputefuturesonoctober5tounloc",
+   "https://www.kineticalpha.com/research/compute-forward-curves"
+  ]
+ },
+ {
+  "id": "667",
+  "verdict": "right",
+  "outcome": "Kalshi launched GPU rental price contracts (H100/H200/B200/A100) as early as March 2026 plus DDR5 price contracts, and Polymarket added a compute market with forwards out to Dec 2028; Kalshi published compute forward curves on July 14, 2026, before any exchange-listed futures traded.",
+  "reasoning": "Prediction markets did list compute and DRAM-price contracts well ahead of CME/ICE, exactly the speed advantage described.",
+  "sources": [
+   "https://www.kineticalpha.com/research/compute-forward-curves",
+   "https://www.allium.so/reports/gpu-rental-prediction-markets"
+  ]
+ },
+ {
+  "id": "668",
+  "verdict": "mostly_right",
+  "outcome": "In Dec 2026 H100s (launched 2022) still rent at roughly $2.5-2.9/hr and the H100 rental index is up ~60% since Dec 2025; A100s still rent at ~$1.6/hr six years on, and hyperscalers book 5.5-6 year lives. The 6-8 year claim for H100 cannot be fully tested until ~2028-2030.",
+  "reasoning": "The core point (GPUs not worthless after two years) is clearly supported so far, but the specific 6-8 year horizon is still running, so not a clean 'right'.",
+  "sources": [
+   "https://www.spheron.network/blog/gpu-price-index-december-2026-h100-h200-b200-and-b300-rates/",
+   "https://www.mercatus-ai.com/blog/h100-resale-value"
+  ]
+ },
+ {
+  "id": "669",
+  "verdict": "mostly_right",
+  "outcome": "Through late 2026 demand outran supply: IDC and BCG describe an AI capacity shortage (BCG puts supply ~19% short at end-2026), and Nvidia's Q3 FY27 data center revenue was $107.6B, up 110% y/y. Rentals eased 20-40% in early December, but because of an export-control supply shock rather than weaker demand.",
+  "reasoning": "The near-term part is borne out; 'medium term' (a few years out) has not elapsed.",
+  "sources": [
+   "https://www.idc.com/resource-center/blog/ai-is-short-of-capacity-not-demand/",
+   "https://www.bcg.com/publications/2026/ai-data-center-supply-demand-outlook",
+   "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/"
+  ]
+ },
+ {
+  "id": "670",
+  "verdict": "mostly_right",
+  "outcome": "Power and grid connection were widely identified as the binding constraint on AI data centers in 2026 (Gartner: 40% of AI data centers power-constrained by 2027; multi-year interconnection queues). By Q4, however, financing also became a binding constraint, with Nvidia flagging neocloud capital-raising delays and Nscale pausing a project.",
+  "reasoning": "Power-first bottleneck is well supported for mid-2026; the 'rather than financing' contrast aged less well by year-end, and specifics (transformers, electricians) were not independently checked.",
+  "sources": [
+   "https://www.spheron.network/blog/ai-data-center-power-constraints-2026/",
+   "https://finance.yahoo.com/markets/article/coreweave-nebius-and-iren-stocks-sink-as-analyst-cuts-neocloud-spending-forecast-155017936.html"
+  ]
+ },
+ {
+  "id": "672",
+  "verdict": "right",
+  "outcome": "No liquid GPU futures market exists as of December 2026: CME's compute futures (planned Oct 5) were delayed by the CFTC to at least Jan 8, 2027 over manipulation risk, and Kalshi/Polymarket GPU markets are thin (Kalshi ~$4.4M cumulative volume).",
+  "reasoning": "Both the no-near-term-commoditization forecast and the cited reasons (opaque, non-fungible pricing) match events.",
+  "sources": [
+   "https://startupfortune.com/cmes-nvidia-gpu-rental-futures-delayed-again-as-cftc-extends-review-to-january/",
+   "https://www.allium.so/reports/gpu-rental-prediction-markets"
+  ]
+ },
+ {
+  "id": "674",
+  "verdict": "right",
+  "outcome": "No inference pullback materialized: Nvidia's Q3 FY27 (Oct quarter) revenue was $115.8B, up 103% y/y, with data center $107.6B, and analysts describe a capacity-not-demand shortage through year-end.",
+  "reasoning": "Demand through the rest of 2026 stayed strong; later neocloud stock weakness was driven by financing, not lab inference demand.",
+  "sources": [
+   "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/",
+   "https://www.idc.com/resource-center/blog/ai-is-short-of-capacity-not-demand/"
+  ]
+ },
+ {
+  "id": "690",
+  "verdict": "mostly_right",
+  "outcome": "Long-term rentals did rise sharply: SemiAnalysis's one-year H100 index went from $1.70/hr (Oct 2025) to a $2.82 composite by April 2026, and the H100 index was up ~60% over the year to Dec 2026. A clean 2x between January and June is not documented in public indices I found.",
+  "reasoning": "Direction and steepness are right, but the exact 2x over Jan-June looks somewhat overstated versus public indices.",
+  "sources": [
+   "https://www.spheron.network/blog/gpu-price-index-december-2026-h100-h200-b200-and-b300-rates/",
+   "https://intuitionlabs.ai/articles/h100-rental-prices-cloud-comparison"
+  ]
+ },
+ {
+  "id": "698",
+  "verdict": "wrong",
+  "outcome": "CME announced an Oct 5, 2026 launch (Aug 11) but the CFTC extended its review to Nov 9 and then, at its request, NYMEX agreed on Nov 4 to extend to Jan 8, 2027. No CME GPU futures traded in 2026.",
+  "reasoning": "The 'couple of months' timeline was hedged on CFTC approval, but the forecast of a launch did not happen within or anywhere near the window.",
+  "sources": [
+   "https://www.cmegroup.com/media-room/press-releases/2026/8/11/cme-group-and-silicondatatolaunchcomputefuturesonoctober5tounloc",
+   "https://startupfortune.com/cmes-nvidia-gpu-rental-futures-delayed-again-as-cftc-extends-review-to-january/",
+   "https://finance.biggo.com/news/3ec32743-4b9c-41a9-979d-e622c9c516f2"
+  ]
+ },
+ {
+  "id": "699",
+  "verdict": "mostly_right",
+  "outcome": "GPU rental prices bottomed in autumn 2025 and rose through 2026: SemiAnalysis H100 one-year index $1.70 (Oct 2025) to $2.82 (Apr 2026); Dec 2026 indices show H100 +60.5% since Dec 2025 and B200 +30% since Oct 9. I could not verify that B200 trades above its launch price.",
+  "reasoning": "The regime-reversal thesis is well supported; the specific 'above launch price' B200 comparison is unverified.",
+  "sources": [
+   "https://www.spheron.network/blog/gpu-price-index-december-2026-h100-h200-b200-and-b300-rates/",
+   "https://www.silicondata.com/products/silicon-index"
+  ]
+ },
+ {
+  "id": "700",
+  "verdict": "mostly_right",
+  "outcome": "Public resale data show H100s retaining value better than the 'worthless in two years' narrative, but roughly in a 60-90% range at 24-30 months (about 65-75% in several trackers; used units at $18-25K vs $25-40K new), not a firm 85%.",
+  "reasoning": "The thesis direction is right, though the 85-cent figure is at the upper end of independent estimates and comes from the speaker's own data business.",
+  "sources": [
+   "https://www.mercatus-ai.com/blog/h100-resale-value",
+   "https://intuitionlabs.ai/articles/used-ai-gpu-prices-resale-trends"
+  ]
+ },
+ {
+  "id": "702",
+  "verdict": "condition_not_met",
+  "outcome": "GPU capacity was not overbuilt in 2026 (shortage through year-end; H100 index up ~60%), so prices did not fall on oversupply; the early-December 20-40% rental drop came from an export-rule supply shock. The second point held: data center buildouts slipped on power and financing (Bloomberg Intelligence cut neocloud capex outlook ~40%; Nscale paused a build).",
+  "reasoning": "The 'if overbuilt' condition did not occur, though the observation that announced spend is slow to become supply was borne out.",
+  "sources": [
+   "https://www.bcg.com/publications/2026/ai-data-center-supply-demand-outlook",
+   "https://247wallst.com/investing/2026/12/11/coreweave-nebius-and-iren-which-ai-cloud-stock-is-most-vulnerable-to-the-financing-crunch/"
+  ]
+ },
+ {
+  "id": "704",
+  "verdict": "unverifiable",
+  "outcome": "Silicon Data and Ornn publish daily GPU rental indices, but I found no public statistic for 'daily volatility of 20-30' and the unit/normalization is unspecified. The CFTC cited manipulation risk and opaque pricing in delaying its CME contract.",
+  "reasoning": "The figure cannot be checked against public data, and 'healthy' is a judgment.",
+  "sources": [
+   "https://www.silicondata.com/products/silicon-index",
+   "https://startupfortune.com/cmes-nvidia-gpu-rental-futures-delayed-again-as-cftc-extends-review-to-january/"
+  ]
+ },
+ {
+  "id": "765",
+  "verdict": "unverifiable",
+  "outcome": "Estimates of inference's share vary: ~55% of AI infrastructure spend and ~67% of AI compute in 2026 per various trackers, while SemiAnalysis said inference share held steady and pre-training shifted to post-training. No credible public figure exists for the share of incremental token demand.",
+  "reasoning": "The '80% of incremental demand' figure is not publicly pinned down, though the direction (inference-heavy) is plausible.",
+  "sources": [
+   "https://officechai.com/ai/while-share-of-inference-has-held-steady-over-the-last-2-years-pre-training-compute-has-moved-to-post-training-semi-analysis/",
+   "https://nexi.fund/inference-economy-compute-2026/"
+  ]
+ },
+ {
+  "id": "1046",
+  "verdict": "right",
+  "outcome": "Compute remained scarce through late 2026: BCG estimates supply ~19% short at end-2026, IDC says AI is 'short of capacity, not demand', and rental indices rose through November.",
+  "reasoning": "Scarcity, and compute as the revenue constraint, is consistent with every available 2026 signal.",
+  "sources": [
+   "https://www.bcg.com/publications/2026/ai-data-center-supply-demand-outlook",
+   "https://www.idc.com/resource-center/blog/ai-is-short-of-capacity-not-demand/"
+  ]
+ },
+ {
+  "id": "1163",
+  "verdict": "condition_not_met",
+  "outcome": "The CFTC did not stand pat: on Nov 4 it asked CME's NYMEX to extend its review by 60 days to Jan 8, 2027, and CME agreed, so no futures were listed on Nov 9.",
+  "reasoning": "The conditional ('if they don't do anything') was not satisfied because the CFTC extended review again.",
+  "sources": [
+   "https://startupfortune.com/cmes-nvidia-gpu-rental-futures-delayed-again-as-cftc-extends-review-to-january/",
+   "https://finance.biggo.com/news/3ec32743-4b9c-41a9-979d-e622c9c516f2"
+  ]
+ },
+ {
+  "id": "1165",
+  "verdict": "too_early",
+  "outcome": "No exchange-listed GPU futures traded in 2026, so there is no futures curve to judge. Kalshi's implied forward curves exist, but I found no evidence on their shape relative to spot.",
+  "reasoning": "The forecast is conditional on futures trading, which has not started (earliest is January 2027 or later).",
+  "sources": [
+   "https://www.kineticalpha.com/research/compute-forward-curves",
+   "https://startupfortune.com/cmes-nvidia-gpu-rental-futures-delayed-again-as-cftc-extends-review-to-january/"
+  ]
+ },
+ {
+  "id": "1166",
+  "verdict": "too_early",
+  "outcome": "As of December 2026 Ornn publishes an AI token price index and commentators (TechCrunch, May) said token futures were coming, but I found no listed, trading token futures. Silicon Data published 'crunch spread' analysis on Nov 11.",
+  "reasoning": "The speaker's 'eventually, maybe getting close' hedge and open-ended 'near future' horizon leave this undecided.",
+  "sources": [
+   "https://techcrunch.com/2026/05/28/just-like-gold-and-oil-well-soon-be-able-to-trade-ai-token-futures/",
+   "https://www.silicondata.com/blog/crunch-spread-gpu-rents-token-prices"
+  ]
+ },
+ {
+  "id": "1203",
+  "verdict": "mostly_right",
+  "outcome": "Neocloud financing stress was real by Nov-Dec 2026: CoreWeave's 5-yr CDS ~1,208bp (Dec 4), Q3 interest expense $846M, Nvidia warned neocloud partners may keep facing capital-raising delays, a $3.1B Nvidia-backed chip loan stalled, and Nscale paused a data center. No neocloud has defaulted or gone bankrupt and the subprime/hyperscaler contagion has not materialized.",
+  "reasoning": "The 'financing problem' thesis was validated; the subprime analogy and contagion into hyperscaler debt remain unproven.",
+  "sources": [
+   "https://247wallst.com/investing/2026/12/11/coreweave-nebius-and-iren-which-ai-cloud-stock-is-most-vulnerable-to-the-financing-crunch/",
+   "https://finance.yahoo.com/markets/article/coreweave-nebius-and-iren-stocks-sink-as-analyst-cuts-neocloud-spending-forecast-155017936.html",
+   "https://www.bloomberg.com/news/articles/2026-12-03/ai-chip-loan-worth-3-1-billion-stalls-despite-nvidia-backstop"
+  ]
+ },
+ {
+  "id": "1260",
+  "verdict": "mostly_wrong",
+  "outcome": "After Nov 11 the selloff deepened: IREN fell from about $40.65 on Oct 1 to $13.27 on Dec 7 and was ~80%+ below its high by mid-December; CoreWeave stayed ~70% below its high, with Bloomberg Intelligence cutting neocloud capex outlook ~40%. Backlogs were strong (Nebius RPO $38.7B, revenue +571%) but financing worries dominated.",
+  "reasoning": "The horizon ('next few months') is not over, but five weeks of further sharp declines point against 'overdone and cleaned out'; fundamentals-backlog part was right.",
+  "sources": [
+   "https://247wallst.com/investing/2026/12/11/coreweave-nebius-and-iren-which-ai-cloud-stock-is-most-vulnerable-to-the-financing-crunch/",
+   "https://finance.yahoo.com/markets/article/coreweave-nebius-and-iren-stocks-sink-as-analyst-cuts-neocloud-spending-forecast-155017936.html",
+   "https://finance.yahoo.com/markets/stocks/articles/iren-down-64-2026-4-174317676.html"
+  ]
+ },
+ {
+  "id": "1303",
+  "verdict": "mostly_right",
+  "outcome": "Reporting in Nov-Dec 2026 describes a financing squeeze behind the rental spike (LTVs cut toward 50%, customers pushed to prepay), and a major buyer (Bernhardsson) says the same. But the December price drop came from an export-control supply shock, and the split between cost of capital and demand cannot be measured precisely.",
+  "reasoning": "Plausible and corroborated by multiple market participants, but the causal weighting is not directly measurable.",
+  "sources": [
+   "https://finance.biggo.com/news/a8ea7f7c-5463-43f2-88a9-d91b55c63d80",
+   "https://finance.yahoo.com/markets/stocks/articles/bad-news-coreweave-iren-gpu-160609776.html"
+  ]
+ },
+ {
+  "id": "1304",
+  "verdict": "too_early",
+  "outcome": "As of Dec 2026 no GPU-focused neocloud had filed for bankruptcy or publicly defaulted on a GPU loan, but stress is building (Nscale paused a build, Musk and others predict consolidation, 7-10 expected survivors, Meta/Amazon seen shopping for neoclouds in 2027).",
+  "reasoning": "The horizon runs to roughly late 2027; direction is supportive but no consolidation or failures have occurred yet.",
+  "sources": [
+   "https://www.amcompute.com/gpu-risk/defaults",
+   "https://fortune.com/2026/10/29/elon-musk-neoclouds-ai-bubble-coreweave-nebius-consolidation/"
+  ]
+ },
+ {
+  "id": "1305",
+  "verdict": "mostly_right",
+  "outcome": "Press reports in Nov-Dec 2026 repeat the pattern of 80% LTVs in summer, ~70% after Labor Day and 50-60% asks now, with 50% LTV loans priced in the mid-to-high teens; I could not find an independent lender-data source separate from the podcast guest's own account.",
+  "reasoning": "Consistent with widespread reporting, but the quantitative path rests largely on a single market participant's description.",
+  "sources": [
+   "https://finance.yahoo.com/markets/stocks/articles/bad-news-coreweave-iren-gpu-160609776.html",
+   "https://finance.biggo.com/news/a8ea7f7c-5463-43f2-88a9-d91b55c63d80"
+  ]
+ },
+ {
+  "id": "1306",
+  "verdict": "unverifiable",
+  "outcome": "Silicon Data/Ornn market the use of GPU rental indices for residual-value hedging, and Nvidia's backstop program (about 25% of residual value, $32B of agreements) was shrinking from $36B in July, but there is no public data on surging put demand on the B300 index. CME's index contracts were not trading.",
+  "reasoning": "A claim about private-credit order flow is not observable publicly; the Nvidia backstop context only partly supports it.",
+  "sources": [
+   "https://newsletter.semianalysis.com/p/nvidias-backstop-universe-heads-i",
+   "https://startupfortune.com/cmes-nvidia-gpu-rental-futures-delayed-again-as-cftc-extends-review-to-january/"
+  ]
+ },
+ {
+  "id": "1312",
+  "verdict": "mostly_right",
+  "outcome": "New US rules did make lending harder: the BIS remote-access chip rule (effective Nov 19) pushed banks to vet data center tenants for Chinese end users, stalling about $7.8B of Asian data center loans (Bloomberg), while AI infrastructure spreads widened (CoreWeave CDS ~1,208bp Dec 4). The mechanism was export-control tenant diligence rather than classic KYC rules, and secured neocloud loans still priced at ~225-550bp over SOFR.",
+  "reasoning": "Direction (harder, pricier, wider) matches; the specific KYC rule attribution is loose.",
+  "sources": [
+   "https://www.techtimes.com/articles/331661/20261127/asia-data-center-lenders-slow-78b-loans-after-us-chip-rule-targets-chinese-tenants.htm",
+   "https://247wallst.com/investing/2026/11/26/new-u-s-chip-rule-is-now-hitting-ai-data-center-loans-not-just-nvidia-chips/"
+  ]
+ },
+ {
+  "id": "1321",
+  "verdict": "right",
+  "outcome": "As of Nov 2026 rental indices were still climbing: GPU rental prices were up ~24% in a month per Silicon Data reporting, H100 index +60% y/y and B200 +13% since Nov 7. Prices then dropped 20-40% in some segments in early December after the Nov 19 export rule, but index levels at Dec 19 were still +2.9% over four weeks.",
+  "reasoning": "The claim was about the state of prices on Nov 20 and matched the data then; the later dip does not undo that.",
+  "sources": [
+   "https://www.spheron.network/blog/gpu-price-index-december-2026-h100-h200-b200-and-b300-rates/",
+   "https://www.silicondata.com/products/silicon-index",
+   "https://cryptobriefing.com/gpu-rental-prices-rise-silicon-data/"
+  ]
+ },
+ {
+  "id": "1415",
+  "verdict": "too_early",
+  "outcome": "Prices eased in early December as chips used by Chinese labs in Southeast Asia returned to the market after the Nov 19 export rule (some multi-year quotes down 30-40%), yet Silicon Data indices were up 2.9% over four weeks to Dec 19 and H100 index prices were ~$2.52. Only days have passed since the call.",
+  "reasoning": "The 'coming months' horizon has barely started; early data are mixed and the SEA supply surplus is expected to be temporary.",
+  "sources": [
+   "https://longbridge.com/en/news/307273162",
+   "https://www.silicondata.com/products/silicon-index",
+   "https://www.spheron.network/blog/gpu-price-index-december-2026-h100-h200-b200-and-b300-rates/"
+  ]
+ },
+ {
+  "id": "1417",
+  "verdict": "mostly_right",
+  "outcome": "Published GPU price levels differ widely across sources in Dec 2026 (H100 spot ~$1.86 at Spheron vs ~$2.52 Ornn vs ~$4.94 median on-demand elsewhere), consistent with no single spot market, and reports link the rental spike to financing-driven prepayment demand. Still, trackers and Kalshi/Polymarket now settle on Ornn/Silicon indices that many participants treat as benchmarks.",
+  "reasoning": "The no-real-spot-market thesis is supported by wide dispersion, though it is partly a matter of definition.",
+  "sources": [
+   "https://www.spheron.network/blog/gpu-price-index-december-2026-h100-h200-b200-and-b300-rates/",
+   "https://finance.biggo.com/news/a8ea7f7c-5463-43f2-88a9-d91b55c63d80"
+  ]
+ },
+ {
+  "id": "1418",
+  "verdict": "mostly_right",
+  "outcome": "Reports in Nov-Dec 2026 say lenders cutting LTVs pushed neoclouds to ask customers for larger prepayments, consistent with 40-50% up front on 3-5 year deals; I could not find independent survey data on the exact 30% to 40-50% shift.",
+  "reasoning": "Directionally corroborated by multiple sources, but the specific percentages rest on the speaker's own deal experience.",
+  "sources": [
+   "https://finance.biggo.com/news/a8ea7f7c-5463-43f2-88a9-d91b55c63d80",
+   "https://finance.yahoo.com/markets/stocks/articles/bad-news-coreweave-iren-gpu-160609776.html"
+  ]
+ },
+ {
+  "id": "154",
+  "verdict": "wrong",
+  "outcome": "The CLARITY Act passed the House 294-134 in July 2025 and cleared Senate Banking 15-9 in May 2026, but a Senate cloture vote on the motion to proceed failed 49-50 on Sept 15, 2026. No Senate action since; it dies when the 119th Congress ends Jan 3, 2027.",
+  "reasoning": "'Almost at the finish line' and 'should pass' in 2026 was an unhedged forecast that failed.",
+  "sources": [
+   "https://www.troutman.com/insights/in-the-wake-of-clarity-acts-failure-agencies-move-forward-without-congressional-action-or-certainty/",
+   "https://www.orrick.com/en/Insights/2026/10/The-CLARITY-Act-Stalls-in-the-Senate-Whats-Next-for-Digital-Asset-Regulation"
+  ]
+ },
+ {
+  "id": "155",
+  "verdict": "right",
+  "outcome": "The SEC and CFTC signed a joint Memorandum of Understanding on regulatory harmonization on March 11, 2026, covering joint interpretations, substituted compliance-style alternatives and coordination rather than a merger.",
+  "reasoning": "Signed about a month after the 'very soon' comment and in the coordination-not-consolidation form described.",
+  "sources": [
+   "https://www.cftc.gov/PressRoom/PressReleases/9192-26",
+   "https://www.sec.gov/newsroom/press-releases/2026-26-sec-cftc-announce-historic-memorandum-understanding-between-agencies"
+  ]
+ },
+ {
+  "id": "156",
+  "verdict": "mostly_right",
+  "outcome": "Tokenized stocks grew roughly 6x in 2026 to about $3.7-4.7B and 6.3M holders; DTCC's tokenization pilot went live in July 2026 under the Dec 2025 SEC no-action letter. The SEC-CFTC MOU launched harmonization, but I found no completed joint SEC-CFTC rule on tokenized stocks and crypto trading side by side.",
+  "reasoning": "Acceleration clearly happened; the joint-rulemaking prediction is only partly realized (an MOU and initiative, not rules).",
+  "sources": [
+   "https://cryptobriefing.com/tokenized-stock-holders-grow-market-cap/",
+   "https://www.dtcc.com/news/2026/july/15/dtcc-turns-tokenization-into-reality"
+  ]
+ },
+ {
+  "id": "242",
+  "verdict": "too_early",
+  "outcome": "The 'within the next year' window runs to March 2027. As of Dec 2026 tokenized stocks are $3.7-4.7B and growing, but commentary stresses trade-offs (no voting or dividend rights, thin liquidity), and 23/5 trading arrived on conventional rails without blockchain.",
+  "reasoning": "Horizon not over, though the 'superior in all practical ways' bar looks hard to meet.",
+  "sources": [
+   "https://arkm.com/research/tokenized-stocks-whats-the-point",
+   "https://www.nasdaq.com/press-release/us-stock-trading-now-runs-23-hours-day-five-days-week-2026-12-07"
+  ]
+ },
+ {
+  "id": "243",
+  "verdict": "mostly_wrong",
+  "outcome": "I found no evidence that Robinhood's OpenAI/SpaceX tokens became tradable in 2026: as of Oct 2026 neither appears in Robinhood's stock-token catalog, and Cointelegraph reported an EU investigation of the tokens in July 2026. Robinhood did say it plans thousands of private-company tokens.",
+  "reasoning": "A few weeks of 2026 remain, but available evidence points to the unlock not having happened; confidence is moderate because Robinhood product status is hard to verify.",
+  "sources": [
+   "https://eco.com/support/en/articles/15083160-robinhood-tokenized-stocks-what-s-live-and-how-it-works",
+   "https://cointelegraph.com/news/robinhood-openai-spacex-tokens-eu-investigation"
+  ]
+ },
+ {
+  "id": "1142",
+  "verdict": "mostly_right",
+  "outcome": "Hyperliquid has not launched in the US, but pathways follow the deployer model: Payward (Kraken) plans to be the first CFTC-regulated HIP-3* deployer with Bitnomial clearing and NinjaTrader as FCM, and CFTC chair Selig (Nov 19) said Hyperliquid must register or partner with a licensed venue.",
+  "reasoning": "Conditional forecast: the 'regulation at the deployer layer' structure is emerging, but Hyperliquid itself has not entered the US yet.",
+  "sources": [
+   "https://crypto.news/cftc-hyperliquid-us-market-regulatory-pathways/",
+   "https://www.theblock.co/news/markets/2026-11-05-hyperliquid-strategies-files-become-cftc-registered-fcm-posts-13-3-million-quaterly-revenue-435455"
+  ]
+ },
+ {
+  "id": "1144",
+  "verdict": "right",
+  "outcome": "US regulators and incumbents embraced perps in 2026: the CFTC approved Kalshi's BTC perpetual on May 29 (over $1B volume in the first week), approved equity perps Nov 3, and Coinbase listed 57 US stock/ETF perps on Dec 15. CME and others sued over the approvals.",
+  "reasoning": "Mainstream venues and the regulator accepted perps, though acceptance is contested in court.",
+  "sources": [
+   "https://www.cnbc.com/2026/12/15/coinbase-us-stock-perpetual-futures.html",
+   "https://www.coindesk.com/policy/2026/09/03/cftc-asks-judge-to-dismiss-cme-lawsuit-over-crypto-perpetual-futures"
+  ]
+ },
+ {
+  "id": "1145",
+  "verdict": "unverifiable",
+  "outcome": "Whether perp volume far exceeding spot is a structural problem is a market-design judgment. Evidence in 2026 is mixed: Coinbase and Kalshi perps grew rapidly, tokenized-stock trading volume hit $89.8B largely in memecoin pairs, and Cboe/Citadel-backed groups sued the CFTC over equity perps, but no clear price-discovery failure was documented.",
+  "reasoning": "No public test cleanly confirms or refutes the thesis.",
+  "sources": [
+   "https://www.cnbc.com/2026/12/15/coinbase-us-stock-perpetual-futures.html",
+   "https://cointelegraph.com/news/tokenized-stocks-find-unlikely-growth-engine-memecoins"
+  ]
+ },
+ {
+  "id": "1169",
+  "verdict": "unverifiable",
+  "outcome": "Normative claim. The CFTC did rapidly approve BTC perps (May 29) and equity perps (Nov 3) via policy statements, drawing suits from CME and the Capital Markets Alliance; whether a future administration reverses them is unknowable now.",
+  "reasoning": "Mostly an opinion about regulatory process, and the durability prediction cannot be tested yet.",
+  "sources": [
+   "https://www.coindesk.com/policy/2026/09/03/cftc-asks-judge-to-dismiss-cme-lawsuit-over-crypto-perpetual-futures",
+   "https://www.cnbc.com/2026/12/15/coinbase-us-stock-perpetual-futures.html"
+  ]
+ },
+ {
+  "id": "1171",
+  "verdict": "too_early",
+  "outcome": "CME's June 18 suit against the CFTC (over Kalshi's BTCPERP) is pending: the CFTC moved to dismiss for lack of standing in September, amicus briefs were filed in December, and Judge Kollar-Kotelly had not ruled as of December 2026.",
+  "reasoning": "The legal question of whether perps are swaps or futures is undecided.",
+  "sources": [
+   "https://www.coindesk.com/policy/2026/09/03/cftc-asks-judge-to-dismiss-cme-lawsuit-over-crypto-perpetual-futures",
+   "https://wisevoter.com/world/us/2026/12/04/hyperliquid-amicus-brief-cfc-cme-perpetual-futures"
+  ]
+ },
+ {
+  "id": "1174",
+  "verdict": "right",
+  "outcome": "Nasdaq and NYSE Arca began 23-hour, five-day-a-week trading at 9:00pm ET on Sunday, Dec 6, 2026, with the SIPs running 23/5 as well, ahead of year-end.",
+  "reasoning": "Exactly the forecast, delivered with weeks to spare; 24/7 trading has not arrived, consistent with the 'limited by banking hours' point.",
+  "sources": [
+   "https://www.nasdaq.com/press-release/us-stock-trading-now-runs-23-hours-day-five-days-week-2026-12-07",
+   "https://www.sidley.com/en/insights/newsupdates/2026/12/235-trading-begins-december-6-a-reminder-for-nasdaq-and-new-york-stock-exchangelisted-companies"
+  ]
+ }
+]

@@ -1,0 +1,84 @@
+{
+  "slug": "2026-03-27_5341e85d",
+  "date": "2026-03-27",
+  "title": "Now There's a Helium Shortage and It Affects More Than Balloons",
+  "guests": [{"name": "Nicholas Snyder", "affiliation": "North American Helium"}],
+  "summary": "Snyder argues Qatar's LNG complex supplies over 30% of world helium, the liquid-helium supply chain is perishable and container-limited, and the US sold off its strategic reserve, so the real physical shortage is still a month or so away. He says semiconductor lithography and chips are the most exposed end use and that opaque, long-term contract pricing and tiny market size have suppressed exploration.",
+  "themes": ["commodities_metals", "iran_war", "chips_compute"],
+  "claims": [
+    {
+      "speaker": "Nicholas Snyder",
+      "speaker_role": "guest",
+      "theme": "commodities_metals",
+      "subject": "helium supply and shortage",
+      "claim": "The real helium shortage has not yet hit: the last cargoes from Qatar are only now being delivered, so serious problems arrive within the next month.",
+      "quote": "the real problems are coming in the next month.",
+      "kind": "forecast",
+      "horizon": "April 2026",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Nicholas Snyder",
+      "speaker_role": "guest",
+      "theme": "commodities_metals",
+      "subject": "helium supply and shortage",
+      "claim": "Qatar's facilities produce over 30% of world helium, and with no federal reserve and liquid helium being perishable, the longer the outage lasts the worse the problem gets.",
+      "quote": "the Qatari facilities in total were producing north of 30% of world helium supply.",
+      "kind": "thesis",
+      "horizon": "while Qatar LNG offline",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Nicholas Snyder",
+      "speaker_role": "guest",
+      "theme": "commodities_metals",
+      "subject": "helium supply and shortage",
+      "claim": "Helium recovery will take longer than the three or four weeks needed to restart Qatari LNG because only about 3,000 liquid helium containers exist and they are stuck or warming.",
+      "quote": "The helium industry is going to take longer than that to recover from this, because there's only about 3000 of these liquid helium containers in the world.",
+      "kind": "forecast",
+      "horizon": "after Qatar restarts",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Nicholas Snyder",
+      "speaker_role": "guest",
+      "theme": "chips_compute",
+      "subject": "semiconductor helium demand",
+      "claim": "Leading-edge chips use about 10 times more helium per chip than older technology, so semiconductor helium demand grows at roughly double the rate of silicon volume, and chipmakers face shutdown if they cannot get it.",
+      "quote": "the new leading edge chips use 10 times more helium per chip than older technologies.",
+      "kind": "thesis",
+      "horizon": "ongoing",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Nicholas Snyder",
+      "speaker_role": "guest",
+      "theme": "commodities_metals",
+      "subject": "helium price",
+      "claim": "The helium market is only about $6 billion a year (about $1,000 per MCF) with confidential long-term contracts and no benchmark, so price signals and exploration are weak.",
+      "quote": "There's a confidentiality clause in every helium contract.",
+      "kind": "thesis",
+      "horizon": "structural",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Nicholas Snyder",
+      "speaker_role": "guest",
+      "theme": "commodities_metals",
+      "subject": "helium exploration and supply concentration",
+      "claim": "The forced-sale schedule of the US federal helium reserve at fixed prices suppressed private exploration, and high prices now will trigger a surge in desk-based exploration; his own company will add a plant lifting output 40% later this year.",
+      "quote": "we'll be bringing a new facility online that will increase our production by 40 percent later this year.",
+      "kind": "forecast",
+      "horizon": "later in 2026",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": true
+    }
+  ],
+  "best_analogy": {"speaker": "Nicholas Snyder", "quote": "it's like a tsunami where the water has already gone out, but we're all still on the beach and the wave hasn't hit yet."},
+  "funny_moment": {"quote": "I've got young kids and they had to exercise at school asking them what their parents did. And they said that I blow up balloons.", "context": "Snyder jokes about being typecast as a party-balloon guy despite running a helium exploration company."}
+}

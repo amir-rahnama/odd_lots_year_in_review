@@ -1,0 +1,132 @@
+{
+  "slug": "2026-05-16_ba6e5213",
+  "date": "2026-05-16",
+  "title": "Stripe's John Collison on How Agentic Commerce Will Reshape the Internet",
+  "guests": [{"name": "John Collison", "affiliation": "Stripe (co-founder and president)"}],
+  "summary": "Collison argues AI agents will first win on friction removal and better product research, with humans still deciding, so advertising and brands survive while keyword search and form-filling do not. He thinks microtransactions finally become viable because agents tolerate per-use pricing, and that AI is already driving a surge in business creation that signals more economic dynamism.",
+  "themes": ["ai_industry", "software_saas", "crypto_tokenization"],
+  "claims": [
+    {
+      "speaker": "John Collison",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "agentic commerce",
+      "claim": "Consumers will prefer the lower-friction option of letting an agent complete the purchase, as in the broader history of technology.",
+      "quote": "our bet is that people will want the lower friction option.",
+      "kind": "forecast",
+      "horizon": "next few years",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "John Collison",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "AI shopping search",
+      "claim": "Keyword search is a poor way to shop; AI-powered conversational research gives much higher quality product discovery.",
+      "quote": "the way I would frame that is just keyword search is ridiculous.",
+      "kind": "thesis",
+      "horizon": "current",
+      "specificity": "vague",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "John Collison",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "agentic commerce",
+      "claim": "Agentic discovery helps smaller merchants and niche brands get surfaced that would otherwise be stuck behind traditional aggregators.",
+      "quote": "I think it's actually quite good for smaller merchants, by the way, because you have the ability for them to be discovered that they mightn't have had otherwise.",
+      "kind": "thesis",
+      "horizon": "current and coming years",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "John Collison",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "digital advertising",
+      "claim": "Advertising and brand preference will persist in an agentic world because humans stay in the loop and undirected shopping on social apps continues.",
+      "quote": "So I wouldn't be short advertising in this world.",
+      "kind": "thesis",
+      "horizon": "coming years",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "John Collison",
+      "speaker_role": "guest",
+      "theme": "crypto_tokenization",
+      "subject": "AI microtransactions and stablecoins",
+      "claim": "Microtransactions, which never worked for humans because of mental load, become viable now because AI agents will happily scrutinize every small purchase, with stablecoins a possible rail.",
+      "quote": "The one that we think about a lot is microtransactions are probably going to be now possible.",
+      "kind": "forecast",
+      "horizon": "coming years",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "John Collison",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "agent computer use vs agent-friendly web",
+      "claim": "Whether AIs win via better unstructured computer use or via agent-friendly interfaces will be resolved within one to three years.",
+      "quote": "it feels like over the next year or two or maybe three, this question will be resolved.",
+      "kind": "forecast",
+      "horizon": "next 1 to 3 years",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "John Collison",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "agentic commerce",
+      "claim": "Businesses that support one-click agentic checkout sooner will outperform those that force users to click around a website, much like Amazon Prime sellers.",
+      "quote": "the businesses that support agentic commerce sooner outperform the ones that don't.",
+      "kind": "forecast",
+      "horizon": "coming years",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "John Collison",
+      "speaker_role": "guest",
+      "theme": "ai_jobs_economy",
+      "subject": "AI and business formation",
+      "claim": "AI will increase economic dynamism, with more startups and smaller firms, as already visible in Stripe data where new business creation was up 71% year over year in Q1.",
+      "quote": "And so our prediction is that you get more economic dynamism, which we're already seeing in our leading edge numbers.",
+      "kind": "forecast",
+      "horizon": "coming years",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "John Collison",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "AI and the open web",
+      "claim": "AI is not ending the free roaming internet because proprietary content and paywalls have long existed; the shift is toward licensing and opening data to agents.",
+      "quote": "I don't think AI is causing the end of the free roaming internet",
+      "kind": "thesis",
+      "horizon": "coming years",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Tracy Alloway",
+      "speaker_role": "host",
+      "theme": "chips_compute",
+      "subject": "AI beneficiaries",
+      "claim": "If bots negotiate with bots everywhere, the only winners will be Korean chip makers, San Francisco landlords and healthcare.",
+      "quote": "the only moneymakers are going to be chip companies in Korea",
+      "kind": "forecast",
+      "horizon": "unspecified",
+      "specificity": "vague",
+      "checkable_by_dec_2026": false
+    }
+  ],
+  "best_analogy": {"speaker": "John Collison", "quote": "having a little TSA pre for the bots that we work with"},
+  "funny_moment": {"quote": "how do you know if someone vibe codes? They tell you about it.", "context": "Collison riffs on the old vegan joke while Joe talks about vibe coding."}
+}

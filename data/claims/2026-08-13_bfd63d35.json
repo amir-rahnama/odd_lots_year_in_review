@@ -1,0 +1,96 @@
+{
+  "slug": "2026-08-13_bfd63d35",
+  "date": "2026-08-13",
+  "title": "Trucking Is Booming Again, And Drivers Aren't Happy About It",
+  "guests": [{"name": "Reid Lustalot", "affiliation": "Truck Parking Club"}],
+  "summary": "Trucking rates and stocks like Knight-Swift and J.B. Hunt have surged because supply has been structurally cut by the administration's English-proficiency and non-domiciled CDL crackdown and by a Supreme Court ruling exposing freight brokers to liability, not just by a demand rebound. The guest argues these changes raise barriers to entry for the next spike, could split the carrier market by safety rating, and that driver morale is low because of surveillance and chronic parking scarcity.",
+  "themes": ["real_economy_labor", "us_politics"],
+  "claims": [
+    {
+      "speaker": "Reid Lustalot",
+      "speaker_role": "guest",
+      "theme": "real_economy_labor",
+      "subject": "trucking capacity and freight rates",
+      "claim": "The trucking rate surge is driven mainly by supply being structurally removed, via the crackdown on English proficiency and non-domiciled CDLs, rather than only by demand returning.",
+      "quote": "a lot of capacity has kind of structurally been chopped out of the market.",
+      "kind": "thesis",
+      "horizon": "current",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Reid Lustalot",
+      "speaker_role": "guest",
+      "theme": "real_economy_labor",
+      "subject": "trucking capacity response to demand",
+      "claim": "In the next big demand spike the market could not add capacity as quickly as it did during COVID because barriers to entry have risen.",
+      "quote": "I'm not sure the market could bring on as much new capacity as it did like it did during COVID because there are, you know, fundamental changes to the barrier to entry.",
+      "kind": "forecast",
+      "horizon": "next demand spike",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Reid Lustalot",
+      "speaker_role": "guest",
+      "theme": "real_economy_labor",
+      "subject": "freight broker business model",
+      "claim": "If the Supreme Court's broker-liability ruling and large judgments like the one against CH Robinson hold, the freight brokerage model, and the small carriers who depend on brokers, will be in serious trouble.",
+      "quote": "if that holds true, like the freight broker business model is going to be in serious trouble",
+      "kind": "forecast",
+      "horizon": "if broker liability judgments are upheld",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Reid Lustalot",
+      "speaker_role": "guest",
+      "theme": "real_economy_labor",
+      "subject": "carrier safety rating premium",
+      "claim": "Brokers' new liability exposure could create tiers in a formerly commodity carrier market, with the best-rated, safest carriers fetching premium rates.",
+      "quote": "there might start to be a kind of strata of carriers where like they've got the best ratings, they're the safest operators, like they're able to fetch a premium",
+      "kind": "forecast",
+      "horizon": "coming quarters",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Reid Lustalot",
+      "speaker_role": "guest",
+      "theme": "real_economy_labor",
+      "subject": "non-domiciled CDL drivers",
+      "claim": "Because non-domiciled CDLs will be harder to renew, they will expire over time and the pool of such drivers will shrink.",
+      "quote": "And so naturally, they'll start to expire and there will be less of them over time.",
+      "kind": "forecast",
+      "horizon": "2026-2027",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Reid Lustalot",
+      "speaker_role": "guest",
+      "theme": "real_economy_labor",
+      "subject": "truck parking supply",
+      "claim": "Truck Parking Club's private-lot network, adding hundreds to 1,500 spaces a week, will soon exceed all public truck parking infrastructure combined.",
+      "quote": "And soon we'll have more than all of the public infrastructure combined.",
+      "kind": "forecast",
+      "horizon": "soon",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Tracy Alloway",
+      "speaker_role": "host",
+      "theme": "real_economy_labor",
+      "subject": "trucking cycle versus structural change",
+      "claim": "Some of the current trucking changes, such as broker liability, look structural rather than cyclical and will persist for years.",
+      "quote": "It does seem like some of the things we talked about are more structural than cyclical.",
+      "kind": "thesis",
+      "horizon": "next few years",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    }
+  ],
+  "best_analogy": {"speaker": "Reid Lustalot", "quote": "truck drivers, every single day is like being in New York City, in the Super Bowl, the World Series, the NBA finals, the NHL finals are all there on the same day"},
+  "funny_moment": {"quote": "please beat me up so that my own boss does not think that I stole it.", "context": "Joe recalls the Goodfellas truck-driver scene while discussing a more sophisticated wave of cargo theft."}
+}

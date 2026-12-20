@@ -1,0 +1,98 @@
+{
+  "slug": "2026-11-23_ef741101",
+  "date": "2026-11-23",
+  "title": "What a Town Full of Vibecoders Says About the Chinese Economy",
+  "guests": [
+    {"name": "Afra Wang", "affiliation": "Independent journalist (AI in China)"}
+  ],
+  "summary": "Afra Wang argues Chinese AI enthusiasm is driven by a diffusion-focused state plan (AI Plus), a history of visible gains from industrial upgrading, and a lack of alternatives, while beneath it sits a low-trust, Japanified economy with weak youth mobility. Local governments' rush to show AI activity has produced an 'industrial slop complex' of AI microdramas, most of which lose money, echoing China's recurring boom-bust overcapacity cycles.",
+  "themes": ["china", "ai_industry", "ai_jobs_economy"],
+  "claims": [
+    {
+      "speaker": "Afra Wang",
+      "speaker_role": "guest",
+      "theme": "china",
+      "subject": "China AI diffusion strategy",
+      "claim": "Beijing prioritizes diffusing AI through industry (AI Plus: factories, education, agriculture) as the next internet-style growth engine, rather than only racing to the frontier.",
+      "quote": "China sees AI as the next internet. So the AI plus plan is really similar to the previous internet plus plan, which is AI plus factory or AI plus education or AI plus agriculture.",
+      "kind": "thesis",
+      "horizon": "ongoing",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Afra Wang",
+      "speaker_role": "guest",
+      "theme": "china",
+      "subject": "Chinese public optimism about AI",
+      "claim": "Polling shows about 83% of Chinese people see AI as beneficial versus 38% in the US, driven by a lack of room to say no and by visible gains from past industrial upgrading.",
+      "quote": "there are 83% of Chinese people believe that AI would be beneficial to their life and work. In contrast, the number in the U.S. is 38",
+      "kind": "thesis",
+      "horizon": "current",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Afra Wang",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "AI-generated microdramas in China",
+      "claim": "China's AIGC short drama industry is a ghost-city of unwatched content: only about 0.16% of AI dramas are hits and roughly 90% of AIGC companies are losing money, despite a projection of five million AI drama shows next year.",
+      "quote": "The reality is only, I think, 0.16% of those AIGC content are considered as hits.",
+      "kind": "thesis",
+      "horizon": "2026-2027",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Afra Wang",
+      "speaker_role": "guest",
+      "theme": "china",
+      "subject": "Chinese economy Japanification",
+      "claim": "Today's China resembles Japan's stalled economy: stagnant incomes, weak consumption, distrust of stocks and property, and a youth sentiment like Japan's, with money-losing high-speed rail.",
+      "quote": "Today's China is much of a Japanified China. It resembles to Japan's stalled economy.",
+      "kind": "thesis",
+      "horizon": "ongoing",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Afra Wang",
+      "speaker_role": "guest",
+      "theme": "real_economy_labor",
+      "subject": "China youth unemployment",
+      "claim": "Official youth unemployment is 18.9%, a figure she casts doubt on as probably understated, while AI jobs are concentrated among elite-university graduates.",
+      "quote": "the official number is 18.9 percent. And it is usually this number is, I would cast some doubt.",
+      "kind": "thesis",
+      "horizon": "current",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Afra Wang",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "AI recursive self-improvement",
+      "claim": "Frontier US labs are on a reasonable, predictable exponential curve toward recursive self-improvement, and China has yet to wake up to AGI risk.",
+      "quote": "I do think China has not filled the AGI yet.",
+      "kind": "thesis",
+      "horizon": "near term",
+      "specificity": "vague",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Tracy Alloway",
+      "speaker_role": "host",
+      "theme": "china",
+      "subject": "Chinese boom-bust overcapacity cycles",
+      "claim": "Beijing's push to prioritize AI will likely repeat China's pattern of explosion in supply, price competition, and cleansing out, as with for-profit education and pork, here producing a bloated vibe-coding and slop sector.",
+      "quote": "then what happens is we have an explosion in supply and everyone starts competing on price to the death. And then the whole area gets sort of like cleansed out at one point.",
+      "kind": "forecast",
+      "horizon": "unspecified",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    }
+  ],
+  "best_analogy": {"speaker": "Afra Wang", "quote": "as a content creator or as an artist in China, it's like walking in a dark room where there are 10 pieces of furniture you cannot touch. If you touch it, then you will die."},
+  "funny_moment": {"quote": "Because in my baddest astrology, I process a lot of fire. and he's bad as Australia possesses a lot of water. So my presence in the office opening party can be seen as balance the room's energy", "context": "Afra explains she was invited to a fortune-telling startup's office opening party because her astrological chart balances the founder's."}
+}

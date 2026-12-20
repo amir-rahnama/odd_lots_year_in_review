@@ -1,0 +1,108 @@
+{
+  "slug": "2026-02-16_3220a86a",
+  "date": "2026-02-16",
+  "title": "Ray Wang on How AI Is Causing DRAM Prices to Surge",
+  "guests": [{"name": "Ray Wang", "affiliation": "SemiAnalysis"}],
+  "summary": "Wang argues AI, via HBM wafer intensity and server DRAM, has created a once-in-decades memory shortage that squeezes commodity DRAM and consumer electronics. New wafer capacity arrives meaningfully only in 2028, so he expects shortage through 2026 and 2027, a four-year cycle unusually long by DRAM standards, with PCs and phones hit by demand destruction.",
+  "themes": ["chips_compute", "ai_industry", "equities_valuation"],
+  "claims": [
+    {
+      "speaker": "Ray Wang",
+      "speaker_role": "guest",
+      "theme": "chips_compute",
+      "subject": "DRAM shortage",
+      "claim": "Even after factoring in node migration and capex, SemiAnalysis expects a quite significant DRAM and HBM shortage throughout 2026.",
+      "quote": "even we factor all those in, I think this year we're still going to see quite significant shortage.",
+      "kind": "forecast",
+      "horizon": "2026",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Ray Wang",
+      "speaker_role": "guest",
+      "theme": "chips_compute",
+      "subject": "DRAM shortage",
+      "claim": "The memory upcycle will last safely until the second half of 2027, a roughly four-year cycle versus the historical 15 to 18 months, with shortage persisting in 2027.",
+      "quote": "we are looking at this cycle to last until, let's say, safely to say like second half of 27",
+      "kind": "forecast",
+      "horizon": "through second half of 2027",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Ray Wang",
+      "speaker_role": "guest",
+      "theme": "chips_compute",
+      "subject": "DRAM shortage",
+      "claim": "The shortage should get worse before it improves because next-generation Nvidia servers triple DRAM content and HBM takes wafer capacity from commodity DRAM.",
+      "quote": "the demand is actually going higher and the shortage is actually going to worse.",
+      "kind": "forecast",
+      "horizon": "2027",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Ray Wang",
+      "speaker_role": "guest",
+      "theme": "chips_compute",
+      "subject": "memory fab capacity",
+      "claim": "Meaningful new DRAM wafer capacity from announced fabs and capex increases will not arrive until around 2028.",
+      "quote": "The capacity is really coming online, meaningfully, it's probably 2028.",
+      "kind": "forecast",
+      "horizon": "2028",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Ray Wang",
+      "speaker_role": "guest",
+      "theme": "equities_valuation",
+      "subject": "consumer electronics demand destruction",
+      "claim": "High memory prices will cause demand destruction in PCs and consumer electronics in 2026, along with price hikes and delayed product launches.",
+      "quote": "I think what you can expect this year will be two things. One is sort of demand destruction in PCs",
+      "kind": "forecast",
+      "horizon": "2026",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Ray Wang",
+      "speaker_role": "guest",
+      "theme": "equities_valuation",
+      "subject": "Apple margins",
+      "claim": "Apple says the real margin hit from memory costs will show up in the second half of 2026 rather than the first half.",
+      "quote": "they are saying the real sort of meaningful margin impact will actually show up in the second half, 2026.",
+      "kind": "forecast",
+      "horizon": "second half of 2026",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Ray Wang",
+      "speaker_role": "guest",
+      "theme": "china",
+      "subject": "Chinese memory makers vs Korean",
+      "claim": "Chinese DRAM makers like CXMT remain roughly three to four years behind Korean leaders, competing mainly in the China market and at the low and mid end.",
+      "quote": "I think there's definitely a gap. I think if you look at the memory in general, I think it's probably three years.",
+      "kind": "thesis",
+      "horizon": "current",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Joe Weisenthal",
+      "speaker_role": "host",
+      "theme": "ai_industry",
+      "subject": "AI crowding out resources",
+      "claim": "AI spending will increasingly crowd out consumers across memory, energy and other inputs, and people will feel it directly.",
+      "quote": "this crowding out effect is going to become more and more real to people directly.",
+      "kind": "forecast",
+      "horizon": "coming years",
+      "specificity": "vague",
+      "checkable_by_dec_2026": true
+    }
+  ],
+  "best_analogy": {"speaker": "Tracy Alloway", "quote": "it kind of reminds me of the Razor Wars where like, you know, Gillette would unveil a three-blade thing and then the next day someone has like 12 or whatever."},
+  "funny_moment": {"quote": "I'm using, you know, Anthropics computers wherever they are on the other side of the country to clean up my own computer's desktop. Why do I even have my own computer?", "context": "Joe on asking Claude Code to tidy his desktop, as a riff on whether devices need local memory."}
+}

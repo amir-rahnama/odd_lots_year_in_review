@@ -1,0 +1,96 @@
+{
+  "slug": "2026-02-28_2407d49c",
+  "date": "2026-02-28",
+  "title": "James van Geelen on His Viral AI Doom Scenario",
+  "guests": [{"name": "James van Geelen", "affiliation": "Citrini Research"}],
+  "summary": "Van Geelen explains that his viral 'Global Intelligence Crisis 2028' piece was a scenario (he puts it at maybe 10-15%) built on the idea that AI capability is compounding faster than adoption-based S-curve rebuttals assume. He argues white-collar displacement, agentic commerce eroding network-effect moats, and software pricing-power erosion are the risks to watch, while his base case on private credit is no contagion.",
+  "themes": ["ai_jobs_economy", "software_saas", "private_credit", "prediction_markets"],
+  "claims": [
+    {
+      "speaker": "James van Geelen",
+      "speaker_role": "guest",
+      "theme": "ai_jobs_economy",
+      "subject": "AI and white-collar jobs",
+      "claim": "He assigns the AI white-collar job-loss/financial-crisis scenario roughly a 10-15% probability, and thinks the real transition timeframe is closer to 5 to 15 years rather than 20-30.",
+      "quote": "It's a scenario which we would ascribe maybe 10, 15% towards.",
+      "kind": "forecast",
+      "horizon": "2028 scenario; 5-15 year transition",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "James van Geelen",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "AI agent capability curve",
+      "claim": "Agent autonomy on complex tasks has gone from two minutes to roughly eight to sixteen hours in two years, an exponential trend that could reach multi-day and multi-week tasks.",
+      "quote": "you go from two minutes, agents are capable of two minutes of autonomy on intellectually complex tasks. And now, depending on who you ask, it's eight to 16 hours. And that's happened in two years.",
+      "kind": "thesis",
+      "horizon": "next few years",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "James van Geelen",
+      "speaker_role": "guest",
+      "theme": "private_credit",
+      "subject": "Private credit contagion from AI disruption",
+      "claim": "His base case is that private credit is not like banking, has permanent capital, and any contagion from AI-driven software defaults would be minimal, absent a regulatory change on life insurer balance sheets.",
+      "quote": "I think that private credit isn't banking, right? The run on the bank dynamic doesn't necessarily play out. They are in possession of permanent capital to a certain degree.",
+      "kind": "forecast",
+      "horizon": "next few years",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "James van Geelen",
+      "speaker_role": "guest",
+      "theme": "software_saas",
+      "subject": "Software pricing power",
+      "claim": "Even without being ripped out, enterprise software vendors will lose pricing power because customers can credibly say OpenAI or Anthropic called them with an alternative.",
+      "quote": "there are going to be adjustments to pricing power because of it.",
+      "kind": "forecast",
+      "horizon": "2026-2027",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "James van Geelen",
+      "speaker_role": "guest",
+      "theme": "ai_jobs_economy",
+      "subject": "Agentic commerce and network-effect moats",
+      "claim": "AI shopping agents, which do not experience tedium, will compress intermediary margins in places like delivery and payments by always picking the cheapest option.",
+      "quote": "AI agents do not experience tedium, right? So the kind of way that there are a lot of layered intermediation and rent kind of extraction layer in the economy.",
+      "kind": "forecast",
+      "horizon": "next 5-10 years",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "James van Geelen",
+      "speaker_role": "guest",
+      "theme": "prediction_markets",
+      "subject": "Citrini scenario prediction market",
+      "claim": "A Kalshi market on the Citrini scenario priced it at 11.6%, with about $125,000 traded, which Joe notes is mostly a market-crash trigger rather than anything AI-specific.",
+      "quote": "Will the Cetrini scenario happen? It's at 11.6%.",
+      "kind": "forecast",
+      "horizon": "per Kalshi contract terms",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Tracy Alloway",
+      "speaker_role": "host",
+      "theme": "us_politics",
+      "subject": "Government policy response to AI",
+      "claim": "There is almost no substantive discussion in Washington about AI's real economic impacts, and the policy response is the wild card for outcomes.",
+      "quote": "There's virtually no discussion in D.C. about anything substantive related to like the actual impacts of A.I.",
+      "kind": "thesis",
+      "horizon": "current",
+      "specificity": "vague",
+      "checkable_by_dec_2026": true
+    }
+  ],
+  "best_analogy": {"speaker": "Tracy Alloway", "quote": "And it's very similar to like the paperclip problem. If you tell a machine to do something, it's just trying to get you the best price."},
+  "funny_moment": {"quote": "People calling up capital economics being like, I manage a portfolio of 100 billion and I am concerned about a substack.", "context": "Tracy on the absurdity of a Substack scenario piece moving markets and prompting sell-side notes."}
+}

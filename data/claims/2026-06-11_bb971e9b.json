@@ -1,0 +1,96 @@
+{
+  "slug": "2026-06-11_bb971e9b",
+  "date": "2026-06-11",
+  "title": "Why Tomatoes Are the Most Expensive They've Been in Four Decades",
+  "guests": [{"name": "Jacob Krempel", "affiliation": "Baldor Specialty Foods (SVP procurement and merchandising)"}],
+  "summary": "Krempel argues the record tomato price was mostly weather-driven (two Florida freezes wiped out about 80% of the crop) and worsened by a 17% anti-dumping tariff that cut Mexican output, with inelastic demand amplifying the spike. He says wholesale prices are already back near the five-year average, but retailers hold prices up longer, and fertilizer and trucking costs will keep pressure on food prices.",
+  "themes": ["food_agriculture", "tariffs_trade", "inflation"],
+  "claims": [
+    {
+      "speaker": "Jacob Krempel",
+      "speaker_role": "guest",
+      "theme": "food_agriculture",
+      "subject": "US tomato prices",
+      "claim": "The tomato price spike was mostly weather related, as Florida freezes removed about 26% of supply into inelastic demand, rather than input-cost driven.",
+      "quote": "At this point, I would say a majority of it was weather related.",
+      "kind": "thesis",
+      "horizon": "spring 2026 spike",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Jacob Krempel",
+      "speaker_role": "guest",
+      "theme": "tariffs_trade",
+      "subject": "tariff on Mexican tomatoes",
+      "claim": "The 17% anti-dumping tariff on Mexican tomatoes, imposed July 2025, caused Mexico to cut production by 3-4%, helping set up the supply shortfall.",
+      "quote": "Well, that was because of the anti-dumping tariff that was put in place of 17% and change that was implemented back in July of last year.",
+      "kind": "thesis",
+      "horizon": "2025-26 winter season",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Jacob Krempel",
+      "speaker_role": "guest",
+      "theme": "food_agriculture",
+      "subject": "grocery retail food prices",
+      "claim": "Retailers will keep retail produce prices high after wholesale spikes subside to pay for new delivery, tech and variety costs, creating a higher price floor.",
+      "quote": "retailers are tending to hold on to prices longer than they traditionally would",
+      "kind": "forecast",
+      "horizon": "coming months",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Jacob Krempel",
+      "speaker_role": "guest",
+      "theme": "inflation",
+      "subject": "fertilizer costs and food prices",
+      "claim": "Growers' pre-bought fertilizer lock-ins will expire over the next six months, so higher fertilizer costs will feed into produce contract prices for next year.",
+      "quote": "So I do expect it to affect that price, but then it comes down to how much are we willing to take versus how much does a retailer have to pass on to a consumer.",
+      "kind": "forecast",
+      "horizon": "next six months to next contracting season",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Jacob Krempel",
+      "speaker_role": "guest",
+      "theme": "inflation",
+      "subject": "US trucking and freight costs",
+      "claim": "Team-driver truck rates from California to the East Coast jumped from about $10-11k to $16-17k in eight months due to oil prices and a shrinking trucker supply, the highest of his career.",
+      "quote": "Eight months ago, it might have been $10,000, $11,000 for that. We saw prices a couple of weeks ago as high as $16,000, $17,000, which I have never seen in my whole career.",
+      "kind": "thesis",
+      "horizon": "as of June 2026",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Jacob Krempel",
+      "speaker_role": "guest",
+      "theme": "food_agriculture",
+      "subject": "US beef prices",
+      "claim": "The retail-to-wholesale beef spread is at a record in both dollar and percent terms, evidence that retailers exploit consumers' poor price knowledge.",
+      "quote": "But if you look at retail versus wholesale, the cutout, the difference between the retail price of beef and the wholesale price of beef is at the highest that it's ever been, both in a dollar perspective and a percent perspective.",
+      "kind": "thesis",
+      "horizon": "as of June 2026",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Jacob Krempel",
+      "speaker_role": "guest",
+      "theme": "food_agriculture",
+      "subject": "romaine and produce price spikes",
+      "claim": "Romaine, already near $100 a case on bad California weather, will be the next produce price headline this summer.",
+      "quote": "I guarantee this summer you're going to be hearing about romaine again because that's already almost one hundred dollars a case right now",
+      "kind": "forecast",
+      "horizon": "summer 2026",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": true
+    }
+  ],
+  "best_analogy": {"speaker": "Jacob Krempel", "quote": "they take their prices up like a rocket and down like a feather."},
+  "funny_moment": {"quote": "knowledge is knowing that tomato is a vegetable and wisdom is knowing not to put tomato in a fruit salad.", "context": "Joe opens the tomato episode with the classic joke and then insists he would put certain tomatoes in a fruit salad."}
+}

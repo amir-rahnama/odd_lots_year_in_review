@@ -1,0 +1,60 @@
+{
+  "slug": "2026-06-25_c2695185",
+  "date": "2026-06-25",
+  "title": "How the 1994 World Cup Transformed the Business of Football Forever",
+  "guests": [{"name": "Joey D'Urso", "affiliation": "Freelance football journalist, author of More Than a Shirt"}],
+  "summary": "D'Urso argues USA 94 was the start of an exponential commercialization of the World Cup (first global sponsors, Harvard case studies) after Italia 90 lost money, and that FIFA is a cash funnel to member associations that explains the ever-bigger tournament. He thinks FIFA can still extract more cash in the short term, while the English Premier League is becoming winner-take-all and fandom is shifting from clubs to superstars.",
+  "themes": ["other"],
+  "claims": [
+    {
+      "speaker": "Joey D'Urso",
+      "speaker_role": "guest",
+      "theme": "other",
+      "subject": "FIFA World Cup commercialization",
+      "claim": "FIFA can probably extract even more cash from the World Cup in the short term, though continued meddling would erode appeal for younger generations over time.",
+      "quote": "in the short term, like they can probably rinse even more cash out of it, to be honest, because it's just such a perfect event.",
+      "kind": "forecast",
+      "horizon": "short term",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Joey D'Urso",
+      "speaker_role": "guest",
+      "theme": "other",
+      "subject": "English Premier League dominance",
+      "claim": "The English league is becoming winner-take-all as TV revenue flows there, hurting Spain and Italy and giving small English clubs more money than giants like AC Milan.",
+      "quote": "the English league is currently like eating everyone else's lunch. It's just like becoming this sort of winner takes all.",
+      "kind": "thesis",
+      "horizon": "current",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Tracy Alloway",
+      "speaker_role": "host",
+      "theme": "other",
+      "subject": "football club valuations and relegation risk",
+      "claim": "Tottenham's near-relegation signaled a left-tail risk even for big clubs like Manchester United and Chelsea, which could weigh on their valuations.",
+      "quote": "even that Spurs came close to relegation is going to harm the valuation of Manchester United and Chelsea and these other teams because it feels possible in a way it didn't a year ago.",
+      "kind": "thesis",
+      "horizon": "",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Joey D'Urso",
+      "speaker_role": "guest",
+      "theme": "other",
+      "subject": "star players versus clubs",
+      "claim": "Globally, fandom is shifting from clubs to individual superstars like Messi and Ronaldo, a reversal of the European club-first tradition.",
+      "quote": "the individual is now more important globally than the club which is new",
+      "kind": "thesis",
+      "horizon": "",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    }
+  ],
+  "best_analogy": {"speaker": "Joey D'Urso", "quote": "And it's a bit kind of Turkey's vote for Christmas."},
+  "funny_moment": {"quote": "I still can't say VAR without thinking of value at risk.", "context": "Tracy's finance-brain tangent during the debate over VAR and expected-goals tiebreakers."}
+}

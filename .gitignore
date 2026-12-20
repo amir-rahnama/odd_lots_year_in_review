@@ -1,0 +1,8 @@
+.venv/
+data/audio/
+data/transcripts/
+data/text/
+data/transcribe.log
+.DS_Store
+__pycache__/
+scripts/com.oddlots.transcribe.plist

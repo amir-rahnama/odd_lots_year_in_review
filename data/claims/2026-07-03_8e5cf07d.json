@@ -1,0 +1,108 @@
+{
+  "slug": "2026-07-03_8e5cf07d",
+  "date": "2026-07-03",
+  "title": "How a Major Grocery Store Chain Can Dramatically Lower the Cost of Food",
+  "guests": [{"name": "Scott Patton", "affiliation": "Aldi US (Chief Commercial Officer)"}],
+  "summary": "Aldi's chief commercial officer argues that low prices come from operational discipline: about 2,000 SKUs, display-ready cases, multiple barcodes, private label and weekly (not dynamic) price changes. He also says beef is at multi-decade highs and shoppers are trading down to poultry, while GLP-1 pills are pushing a protein-and-fiber boom he expects to cool eventually.",
+  "themes": ["food_agriculture", "inflation"],
+  "claims": [
+    {
+      "speaker": "Scott Patton",
+      "speaker_role": "guest",
+      "theme": "food_agriculture",
+      "subject": "US beef prices",
+      "claim": "Patton says beef prices are at 70-year highs, with ground beef around $5.99-$6.99 a pound even at Aldi, pushing some shoppers to ground turkey and chicken.",
+      "quote": "Beef prices are at 70-year highs.",
+      "kind": "thesis",
+      "horizon": "current",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Scott Patton",
+      "speaker_role": "guest",
+      "theme": "food_agriculture",
+      "subject": "Consumer trade-down from beef to poultry",
+      "claim": "Patton says shoppers are switching from expensive beef to ground turkey and chicken that are roughly 30-40% cheaper, while still buying protein.",
+      "quote": "What we've seen is some consumers opting for ground turkey or ground chicken.",
+      "kind": "thesis",
+      "horizon": "current trend",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Scott Patton",
+      "speaker_role": "guest",
+      "theme": "food_agriculture",
+      "subject": "GLP-1 drugs and food demand",
+      "claim": "Patton expects GLP-1 adoption to rise as the drugs move to pill form, further boosting protein sales across the store.",
+      "quote": "when this goes to pill form, which is happening right now, we're going to see that adoption rate go up.",
+      "kind": "forecast",
+      "horizon": "coming years, as pill form rolls out",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Scott Patton",
+      "speaker_role": "guest",
+      "theme": "food_agriculture",
+      "subject": "Protein food trend",
+      "claim": "Patton says protein products are still accelerating but he expects a pullback at some point, with fiber (beans, chickpeas) coming on.",
+      "quote": "anything with protein right now is accelerating. I think there'll be a pullback at some point.",
+      "kind": "forecast",
+      "horizon": "unspecified, 'at some point'",
+      "specificity": "vague",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Scott Patton",
+      "speaker_role": "guest",
+      "theme": "food_agriculture",
+      "subject": "Grocery SKU count and efficiency",
+      "claim": "Patton argues that a tiny assortment (two ketchups versus 30-40, four olive oils versus 50-60) lets Aldi restock in a fraction of the time and pass labor savings to shoppers, and that shoppers feel more confident with fewer choices.",
+      "quote": "we can literally restock all of our olive oil in probably 2% of the time",
+      "kind": "thesis",
+      "horizon": "ongoing",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Scott Patton",
+      "speaker_role": "guest",
+      "theme": "food_agriculture",
+      "subject": "Electronic shelf labels and dynamic pricing",
+      "claim": "Patton says Aldi uses digital shelf labels to save labor but will not use dynamic pricing, and charges the same prices in every store including New York.",
+      "quote": "We do not do dynamic pricing. We would never do dynamic pricing.",
+      "kind": "forecast",
+      "horizon": "ongoing commitment",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Scott Patton",
+      "speaker_role": "guest",
+      "theme": "food_agriculture",
+      "subject": "Aldi private-label rebrand",
+      "claim": "Patton says Aldi is consolidating about 90 private-label brand names into about 23 and putting the Aldi name on the front of every package.",
+      "quote": "we're switching from 90 brands down to about 23.",
+      "kind": "forecast",
+      "horizon": "rollout under way, relabeling every product",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Tracy Alloway",
+      "speaker_role": "host",
+      "theme": "inflation",
+      "subject": "Technology and inflation dynamics",
+      "claim": "Alloway argues that technology changes in retail (barcodes, digital labels, RFID tags) are an understudied area of inflation dynamics.",
+      "quote": "it feels to me like technology changes are still an understudied area of inflation dynamics.",
+      "kind": "thesis",
+      "horizon": "n/a",
+      "specificity": "vague",
+      "checkable_by_dec_2026": false
+    }
+  ],
+  "best_analogy": {"speaker": "Scott Patton", "quote": "if we've watched people in self-checkout, it's kind of like standing in a fast food restaurant."},
+  "funny_moment": {"quote": "do you think that had an impact on the monetary policy transmission mechanism?", "context": "Tracy jokes that cashiers memorizing grocery prices before scanners may have affected how price increases filtered through the economy."}
+}

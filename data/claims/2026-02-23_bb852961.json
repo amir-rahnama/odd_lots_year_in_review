@@ -1,0 +1,48 @@
+{
+  "slug": "2026-02-23_bb852961",
+  "date": "2026-02-23",
+  "title": "Alison Roman's Plan to Conquer the Tomato Sauce Market",
+  "guests": [{"name": "Alison Roman", "affiliation": "Cookbook author, newsletter writer, founder of A Very Good Sauce"}],
+  "summary": "Roman explains how a celebrity recipe writer outsources tomato sauce to a small co-packer, why shipping heavy jars makes direct-to-consumer hard, and why scaling without a retail distribution deal is a chicken-and-egg problem. A built-in audience lets her skip paid social advertising, but she is craving an 'adult in the room' for the business side.",
+  "themes": ["food_agriculture", "other"],
+  "claims": [
+    {
+      "speaker": "Alison Roman",
+      "speaker_role": "guest",
+      "theme": "food_agriculture",
+      "subject": "Direct-to-consumer food shipping economics",
+      "claim": "Direct-to-consumer does not work well as a business model for tomato sauce because glass jars are heavy, so shipping costs dominate and push brands toward retail.",
+      "quote": "the reason why D2C doesn't quite work for a business model in this way with something like tomato sauce is because jars are heavy.",
+      "kind": "thesis",
+      "horizon": "current",
+      "specificity": "vague",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Alison Roman",
+      "speaker_role": "guest",
+      "theme": "food_agriculture",
+      "subject": "Boutique vs mass-market pantry pricing",
+      "claim": "A truly small-scale, responsibly sourced, well-paid tomato sauce would cost around $38 a jar and have a tiny market, versus mass brands like Rao's and Carbone on sale for $8.99 per 32-ounce jar.",
+      "quote": "it's going to be like a $38 jar of tomato sauce. And it's going to be a very limited market of people that are willing to pay for that.",
+      "kind": "thesis",
+      "horizon": "current",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Joe Weisenthal",
+      "speaker_role": "host",
+      "theme": "equities_valuation",
+      "subject": "Consumer staples as market haven",
+      "claim": "With tech stocks getting clobbered, consumer staples like pantry food are the only place investors feel comfortable hiding in the market.",
+      "quote": "it's like the only place to hide right now in the market. Like I look at my screen and everything is bright red.",
+      "kind": "thesis",
+      "horizon": "early February 2026",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    }
+  ],
+  "best_analogy": {"speaker": "Alison Roman", "quote": "It's sort of like pirates that took over a ship and you're like, oh, this is not the same Gourmet, but I think in a very fun and smart way."},
+  "funny_moment": {"quote": "Oh, I didn't even think about AI. Oh, shit. Did I just put...", "context": "Tracy praises the Paprika recipe-scraping app to a food writer, then realizes she has suggested a way to skip the writing the guest defends."}
+}

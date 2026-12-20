@@ -1,0 +1,48 @@
+{
+  "slug": "2026-11-09_15e58d4b",
+  "date": "2026-11-09",
+  "title": "This Is How New York City Takes Out Its Trash",
+  "guests": [{"name": "Joshua Goodman", "affiliation": "NYC Department of Sanitation"}],
+  "summary": "Goodman explains how NYC collects 24 million pounds of waste a day and argues that trash collection is not apolitical, since the city's black-bag system came from specific policy choices. He says the city's new on-street containerization, built from a 70,000-block volumetric study, will roll out citywide in about five years.",
+  "themes": ["housing_cities", "other"],
+  "claims": [
+    {
+      "speaker": "Joshua Goodman",
+      "speaker_role": "guest",
+      "theme": "housing_cities",
+      "subject": "NYC trash containerization rollout",
+      "claim": "After the first two districts, NYC will roll out on-street trash containerization to the remaining 57 community districts in about five years as new trucks come off the line.",
+      "quote": "we're going to do the remaining 57 in about five years as trucks start rolling off the line.",
+      "kind": "forecast",
+      "horizon": "roughly 2031",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Joshua Goodman",
+      "speaker_role": "guest",
+      "theme": "housing_cities",
+      "subject": "NYC curb parking and trash bins",
+      "claim": "Full containerization would take about 30,000 of the city's 3 million parking spaces, far below the original estimate of 150,000, and possibly fewer depending on opt-ins.",
+      "quote": "We found that it was more like 30,000 spaces at full rollout, and it could be fewer based on the opt-ins.",
+      "kind": "forecast",
+      "horizon": "at full rollout",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Joshua Goodman",
+      "speaker_role": "guest",
+      "theme": "other",
+      "subject": "Recycling effectiveness",
+      "claim": "Recycling is not a scam in New York: properly sorted cans and bottles become new products thanks to long-term contracts.",
+      "quote": "If you properly sort a can or bottle in New York City, it will become a new can or bottle or other reusable item.",
+      "kind": "thesis",
+      "horizon": "ongoing",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    }
+  ],
+  "best_analogy": {"speaker": "Joshua Goodman", "quote": "And we have the definitional Sisyphean task, just as Sisyphus faced the boulder again each day."},
+  "funny_moment": {"quote": "well, have you tried a bagel? We have much better pizza than you do.", "context": "Goodman describes how New York's usual answer to visitors asking why it lives with trash bags piled on the street was to change the subject to food."}
+}

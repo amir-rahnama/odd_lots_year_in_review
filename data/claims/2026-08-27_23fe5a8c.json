@@ -1,0 +1,108 @@
+{
+  "slug": "2026-08-27_23fe5a8c",
+  "date": "2026-08-27",
+  "title": "Kansas City Fed President Jeffrey Schmid on the First Jackson Hole of the Warsh Era",
+  "guests": [{"name": "Jeffrey Schmid", "affiliation": "Federal Reserve Bank of Kansas City"}],
+  "summary": "Schmid argues inflation, which has surged into the mid-3s, has not been beaten and must be addressed, that policy is already accommodative, and that the AI and data-center build is driving credit demand, commodity prices and long yields. He is optimistic about the expansion and backs Warsh's emphasis on open debate within the FOMC.",
+  "themes": ["fed_policy", "inflation", "rates_bonds_fiscal", "ai_jobs_economy"],
+  "claims": [
+    {
+      "speaker": "Jeffrey Schmid",
+      "speaker_role": "guest",
+      "theme": "inflation",
+      "subject": "US CPI inflation",
+      "claim": "The Fed has not finished its job on inflation, which has surged into the mid-3s and must be brought back to 2%.",
+      "quote": "We haven't done our job yet on inflation.",
+      "kind": "thesis",
+      "horizon": "",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Jeffrey Schmid",
+      "speaker_role": "guest",
+      "theme": "fed_policy",
+      "subject": "Fed funds rate",
+      "claim": "Schmid judges the current stance of policy rates to be fairly accommodative, consistent with a higher neutral rate than before 2008.",
+      "quote": "I think we're at a fairly accommodative place for rates right now.",
+      "kind": "thesis",
+      "horizon": "",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Jeffrey Schmid",
+      "speaker_role": "guest",
+      "theme": "fed_policy",
+      "subject": "Neutral interest rate (r-star)",
+      "claim": "R-star may be settling at a higher base level than before 2008.",
+      "quote": "we may be in a higher base level of R-Star than we were back even pre-08.",
+      "kind": "thesis",
+      "horizon": "",
+      "specificity": "vague",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Jeffrey Schmid",
+      "speaker_role": "guest",
+      "theme": "rates_bonds_fiscal",
+      "subject": "10-year Treasury yield",
+      "claim": "With the economy growing 2% to 3.5%, the yield curve looks fairly normalized, and long rates are being pushed up by competing commercial and public demand for credit, especially the AI and data-center build.",
+      "quote": "it seems to me like the demand or the yield curve is fairly normalized inside of an economy that's growing somewhere between 2% and 3.5%",
+      "kind": "thesis",
+      "horizon": "",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Jeffrey Schmid",
+      "speaker_role": "guest",
+      "theme": "ai_jobs_economy",
+      "subject": "AI capex",
+      "claim": "The data-center and AI build is crowding other industries for steel, copper, machinery and even grains, which complicates getting inflation back to 2%.",
+      "quote": "think about the machinery industry, steel, copper, right? So, I mean, lately, not that the AI influences commodities like grains, they've surged the futures market on that.",
+      "kind": "thesis",
+      "horizon": "",
+      "specificity": "vague",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Jeffrey Schmid",
+      "speaker_role": "guest",
+      "theme": "real_economy_labor",
+      "subject": "US labor force and baby boomer retirements",
+      "claim": "Baby boomer retirements of about 4 million per year will keep reshaping the labor force for roughly a decade, a net positive for the economy though a drain on institutional knowledge.",
+      "quote": "we're going to continue to go through this probably for the next decade as we kind of see the baby boom generation go out of the labor force and kind of the new entrants come in. But that's all going to be net positive for the economy.",
+      "kind": "forecast",
+      "horizon": "next decade",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Jeffrey Schmid",
+      "speaker_role": "guest",
+      "theme": "fed_policy",
+      "subject": "Fed chair / Fed independence",
+      "claim": "Schmid is aligned with Warsh on the mission and mandate and expects Warsh's task forces to bring more clarity on communications and data.",
+      "quote": "I think I'm in his camp as far as the mission and the mandate.",
+      "kind": "thesis",
+      "horizon": "",
+      "specificity": "vague",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Joe Weisenthal",
+      "speaker_role": "host",
+      "theme": "inflation",
+      "subject": "Fed reaction function under Warsh",
+      "claim": "Joe Weisenthal says the central open question is whether the Warsh Fed will actually raise rates with inflation above 3%.",
+      "quote": "in the here and now, I think the big question is like, yeah, okay, but inflation is higher. You're going to raise rates or not, right?",
+      "kind": "thesis",
+      "horizon": "",
+      "specificity": "vague",
+      "checkable_by_dec_2026": true
+    }
+  ],
+  "best_analogy": {"speaker": "Jeffrey Schmid", "quote": "I think about a flywheel. The more it spins, you've got to figure out who that's affecting, where the risks are."},
+  "funny_moment": {"quote": "I mean, I'm signing more retirement letters in the last three months than I have for the last three years.", "context": "Schmid on how many Fed staff are retiring as baby boomers leave the workforce."}
+}

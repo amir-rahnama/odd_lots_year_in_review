@@ -1,0 +1,87 @@
+{
+  "slug": "2026-09-18_3715cbfc",
+  "date": "2026-09-18",
+  "title": "There's a Mind-Boggling Number of Rich People in America",
+  "guests": [
+    {"name": "Owen Zidar", "affiliation": "Princeton University"},
+    {"name": "Eric Zwick", "affiliation": "University of Chicago Booth School of Business"}
+  ],
+  "summary": "Using linked IRS data, Zidar and Zwick argue that rising US income inequality is driven largely by millions of active, privately owned pass-through businesses (auto dealers, beer distributors, dentists) rather than passive capital or tech billionaires. They say regional franchise protections and pass-through tax breaks persist partly because many lawmakers own such businesses.",
+  "themes": ["real_economy_labor", "us_politics", "rates_bonds_fiscal"],
+  "claims": [
+    {
+      "speaker": "Eric Zwick",
+      "speaker_role": "guest",
+      "theme": "real_economy_labor",
+      "subject": "US income inequality and pass-through income",
+      "claim": "Pass-through business income is extremely concentrated, with about 70 percent of it going to the top 1 percent of earners.",
+      "quote": "pass-through business income, 70 percent of every dollar pass-through business income goes to the top 1 percent",
+      "kind": "thesis",
+      "horizon": "current data through 2021",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Owen Zidar",
+      "speaker_role": "guest",
+      "theme": "real_economy_labor",
+      "subject": "US income inequality and pass-through income",
+      "claim": "More than half of the rise in the top 1 percent income share since the 1980s comes from pass-through business income, so inequality is mostly an active-owner story rather than a passive-capital one.",
+      "quote": "more than half of the growth from that period of time to the 2021 is coming in the form of pass-through business income",
+      "kind": "thesis",
+      "horizon": "1980s to 2021",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Owen Zidar",
+      "speaker_role": "guest",
+      "theme": "real_economy_labor",
+      "subject": "Owners versus workers share of growth",
+      "claim": "Rising inequality is roughly half pie growth and half owners capturing a bigger slice, with owners getting $15K of the $18K per-worker value-added gain from 2001 to 2021.",
+      "quote": "It's a bigger pie and a bigger slice. And it's like 50-50 for the quantitative breakdown between those two.",
+      "kind": "thesis",
+      "horizon": "2001 to 2021",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Owen Zidar",
+      "speaker_role": "guest",
+      "theme": "rates_bonds_fiscal",
+      "subject": "Pass-through tax deduction and small business",
+      "claim": "Pass-through tax breaks are framed as helping small business, but only about 20 percent of pass-through income is actually small business; the rest goes to large private firms.",
+      "quote": "If you take all pass-through income, only 20% of it is actually small business, according to an old treasury study.",
+      "kind": "thesis",
+      "horizon": "current tax law",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Owen Zidar",
+      "speaker_role": "guest",
+      "theme": "us_politics",
+      "subject": "Pass-through tax loopholes and political persistence",
+      "claim": "Pass-through loopholes persist because roughly a quarter of federal elected officials are themselves pass-through business owners.",
+      "quote": "it turns out that like a quarter of federal elected officials are also passed through business owners.",
+      "kind": "thesis",
+      "horizon": "ongoing",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Eric Zwick",
+      "speaker_role": "guest",
+      "theme": "real_economy_labor",
+      "subject": "Auto dealer franchise protections",
+      "claim": "Some auto dealer wealth reflects regulatory rents from franchise protections that shield dealers from local competition and make little economic sense.",
+      "quote": "There are pretty sweet deals that were in the name of protecting the little guy that don't make a lot of economic sense.",
+      "kind": "thesis",
+      "horizon": "ongoing",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    }
+  ],
+  "best_analogy": {"speaker": "Owen Zidar", "quote": "I like to think of the tax code like a house that sort of depreciates over time. And you kind of need to like invest in it, like repair windows, replace the floor"},
+  "funny_moment": {"quote": "People like us who are like wage earners at companies who just get like a normal W-2 income. We are truly the most oppressed class in America.", "context": "Tracy and Joe mock-lament that W-2 workers are the only group with no obvious way to minimize taxes."}
+}

@@ -1,0 +1,120 @@
+{
+  "slug": "2026-10-01_cf3994af",
+  "date": "2026-10-01",
+  "title": "Everything in Markets Is Now Moving Incredibly Fast",
+  "guests": [{"name": "Luke Kawa", "affiliation": "Sherwood News (Robinhood)"}],
+  "summary": "Kawa argues that the 2026 market is one big, narrow bet on AI capex: index highs hide terrible breadth, half of earnings growth comes from hyperscaler spending, and yields are rising because global growth is strong. He says the defining feature of the year is speed, which structural changes like pod shops, zero-day options and agentic trading amplify, and that earnings revisions, not breadth, are the signal to watch for a turn.",
+  "themes": ["equities_valuation", "ai_industry", "rates_bonds_fiscal", "inflation"],
+  "claims": [
+    {
+      "speaker": "Luke Kawa",
+      "speaker_role": "guest",
+      "theme": "equities_valuation",
+      "subject": "AI trade concentration in equities",
+      "claim": "Despite terrible breadth, the market is pricing in a big bet that the AI impulse keeps driving growth, a single-factor bet that ends only when credit, capacity or regulation intervene.",
+      "quote": "there seems to be just this big bet that the AI impulse will continue to eat and swallow the world until who knows what puts a stop to it",
+      "kind": "thesis",
+      "horizon": "2026",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Luke Kawa",
+      "speaker_role": "guest",
+      "theme": "rates_bonds_fiscal",
+      "subject": "10-year Treasury yield",
+      "claim": "Global bond yields, including the US 10-year above 5%, are high because global growth is strong, pushing inflation up and prompting expected central bank responses.",
+      "quote": "why are bond yields high? Because growth is really strong. That's putting inflation up and central banks are expected to respond to that.",
+      "kind": "thesis",
+      "horizon": "autumn 2026",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Luke Kawa",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "AI capex",
+      "claim": "About half of 2026 S&P 500 earnings growth is expected to come from hyperscaler capex, so the earnings picture rests on one factor.",
+      "quote": "Goldman had a good note released a couple of days ago where they said about half of earnings growth this year is expected to be just driven by hyperscaler CapEx.",
+      "kind": "thesis",
+      "horizon": "2026",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Luke Kawa",
+      "speaker_role": "guest",
+      "theme": "equities_valuation",
+      "subject": "AI boom as the business cycle",
+      "claim": "AI-driven capex and stock wealth effects cannot last forever and are an anomaly of the present, though they currently replace housing as the engine of the cycle.",
+      "quote": "So do I think it lasts forever? No. Do I think it's kind of more of an anomaly around the now? Certainly.",
+      "kind": "forecast",
+      "horizon": "unspecified",
+      "specificity": "vague",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Luke Kawa",
+      "speaker_role": "guest",
+      "theme": "equities_valuation",
+      "subject": "S&P 500",
+      "claim": "Investors who are already in can afford to wait for index-level earnings revisions to crack before selling, rather than relying on breadth as a warning sign.",
+      "quote": "if you've been invested, you can probably afford to wait for earnings to start to crack at the index level and have some kind of warning signal you're getting out.",
+      "kind": "forecast",
+      "horizon": "next market turn",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Luke Kawa",
+      "speaker_role": "guest",
+      "theme": "rates_bonds_fiscal",
+      "subject": "Hyperscaler debt and fiscal deficit financing",
+      "claim": "Hyperscaler debt and government debt are the safest-seeming sources of corporate profits, but that is a classic Minsky setup that is safe until it is not.",
+      "quote": "can you think of more safe places to be sourcing your profits from than hyperscaler debt and fiscal debt? That's pretty darn safe until it isn't your classic kind of Minskyan formula there.",
+      "kind": "thesis",
+      "horizon": "unspecified",
+      "specificity": "vague",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Luke Kawa",
+      "speaker_role": "guest",
+      "theme": "equities_valuation",
+      "subject": "Agentic trading and market volatility",
+      "claim": "Agentic trading, pod shops and zero-day options all have the potential to exacerbate single-day volatility.",
+      "quote": "But I really think it also has the potential to, again, exacerbate volatility.",
+      "kind": "forecast",
+      "horizon": "ongoing",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Joe Weisenthal",
+      "speaker_role": "host",
+      "theme": "inflation",
+      "subject": "US CPI inflation",
+      "claim": "Wars, rearmament and reshoring, citing a Macquarie note, are a third inflationary driver alongside AI capex and entitlements that gets little market attention because traders focus on the oil price.",
+      "quote": "this is a third driver of inflationary impulse that doesn't get much attention",
+      "kind": "thesis",
+      "horizon": "coming years",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Joe Weisenthal",
+      "speaker_role": "host",
+      "theme": "ai_jobs_economy",
+      "subject": "AI boom wealth effect",
+      "claim": "AI has replaced housing as the business cycle driver, which is worrying because it reproduces a wealth-effect dynamic where people spend out of stock gains.",
+      "quote": "But now AI is the business cycle, which worries me because you get the same dynamic.",
+      "kind": "thesis",
+      "horizon": "ongoing",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    }
+  ],
+  "best_analogy": {"speaker": "Luke Kawa", "quote": "it's the classic duck with its feet underwater going crazy."},
+  "funny_moment": {"quote": "our portfolios will be on fire. And you'll feel stupid for not having gone out to eat. If AI doesn't kill us all, then our portfolios will also be on fire.", "context": "Kawa's recycled joke about why doom does not change investing behavior."}
+}

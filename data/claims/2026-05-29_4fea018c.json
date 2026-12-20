@@ -1,0 +1,108 @@
+{
+  "slug": "2026-05-29_4fea018c",
+  "date": "2026-05-29",
+  "title": "Gita Gopinath on Why Interest Rates Have Surged All Around the World",
+  "guests": [{"name": "Gita Gopinath", "affiliation": "Harvard University; former IMF first deputy managing director"}],
+  "summary": "Gopinath argues the global bond selloff reflects a secular rise in real rates from the AI capex boom, large fiscal deficits, high public debt and a shift away from central-bank buyers, ending the low-for-long era. She warns that markets are pricing in endless state support ('bliss') even though governments lack fiscal space for the next shock, and that the whole fiscal outlook now leans on AI delivering productivity.",
+  "themes": ["rates_bonds_fiscal", "ai_industry", "fed_policy", "china"],
+  "claims": [
+    {
+      "speaker": "Gita Gopinath",
+      "speaker_role": "guest",
+      "theme": "rates_bonds_fiscal",
+      "subject": "neutral real rate (r-star)",
+      "claim": "The neutral real rate has risen from about 0.5% pre-pandemic to about 1%, driven by higher expected inflation, US deficits and AI capex, and could be higher still.",
+      "quote": "The R star has drifted up from pre-pandemic when it was like half a percentage point. Now it's one percentage point.",
+      "kind": "thesis",
+      "horizon": "current regime",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Gita Gopinath",
+      "speaker_role": "guest",
+      "theme": "fed_policy",
+      "subject": "Fed funds rate",
+      "claim": "With an r-star near 1% and a 2% inflation target, the Fed is looking at nominal policy rates around 3%, a clear shift from pre-pandemic.",
+      "quote": "So right now, the Fed has an R-star forecast of about 1%. If you put 2% inflation on top of that as their target, we're looking at 3% nominal rates",
+      "kind": "thesis",
+      "horizon": "medium term",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Gita Gopinath",
+      "speaker_role": "guest",
+      "theme": "oil_energy",
+      "subject": "Brent oil price",
+      "claim": "If the Hormuz closure is not resolved within about a month and crude rises to around $160, demand destruction would grow and short-end rates could be cut rapidly again.",
+      "quote": "and you see an even steeper increase in oil prices and crude prices going up to, say, $160 a barrel",
+      "kind": "forecast",
+      "horizon": "if the Iran conflict and Hormuz closure are not resolved in about the next month",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Gita Gopinath",
+      "speaker_role": "guest",
+      "theme": "rates_bonds_fiscal",
+      "subject": "advanced-economy fiscal resilience",
+      "claim": "Governments lack the fiscal space to repeat pandemic-scale support, so the next crisis will see much less economic resilience than recent shocks.",
+      "quote": "In the next crisis, countries do not have the fiscal space to provide that kind of support. And we may see much less resilience than we've seen the last few years.",
+      "kind": "forecast",
+      "horizon": "next crisis",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Gita Gopinath",
+      "speaker_role": "guest",
+      "theme": "rates_bonds_fiscal",
+      "subject": "financial repression and price controls",
+      "claim": "Because high debt undermines the assumption of state backstops, governments will move toward unorthodox tools such as price controls and financial repression.",
+      "quote": "which means that I think governments are going to move towards far more unorthodox approaches, including price controls, financial repression",
+      "kind": "forecast",
+      "horizon": "coming years",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Gita Gopinath",
+      "speaker_role": "guest",
+      "theme": "rates_bonds_fiscal",
+      "subject": "central bank yield curve control",
+      "claim": "If a developed-market central bank capped long-end yields by buying bonds, it would briefly help but then inflation expectations and yields would rise further, ending central bank independence benefits.",
+      "quote": "you get a tiny period when it looks like this is helping, and then you just get much higher interest rates and you just don't get any of the benefits of the central bank buying your debt.",
+      "kind": "forecast",
+      "horizon": "conditional on a central bank explicitly capping yields",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Gita Gopinath",
+      "speaker_role": "guest",
+      "theme": "tariffs_trade",
+      "subject": "tariffs on Chinese exports",
+      "claim": "China's export surge is unsustainable because Europe and East Asian economies will respond with tariffs, and China is aware of this.",
+      "quote": "They're going to put tariffs on China.",
+      "kind": "forecast",
+      "horizon": "coming years",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Gita Gopinath",
+      "speaker_role": "guest",
+      "theme": "ai_jobs_economy",
+      "subject": "AI productivity boom",
+      "claim": "There is so far no evidence of the large AI productivity wave some analysts forecast, yet markets barely price in scenarios other than a perfect outcome.",
+      "quote": "There is no evidence right now of that kind of productivity wave coming through.",
+      "kind": "thesis",
+      "horizon": "as of mid-2026",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    }
+  ],
+  "best_analogy": {"speaker": "Joe Weisenthal", "quote": "we're all watching along sort of like eating popcorn and knowing that our fates will somehow."},
+  "funny_moment": {"quote": "I have a voice memo for producers, which is we need to clip that quote of Joe going crazy.", "context": "Tracy teases Joe after he reflects that the last six years have been crazy, one of several voice memos to producers."}
+}

@@ -1,0 +1,132 @@
+{
+  "slug": "2026-10-30_cbaad2bb",
+  "date": "2026-10-30",
+  "title": "PHP2Shell Won't Be the Last Big AI Cybersecurity Risk",
+  "guests": [{"name": "Thai Duong", "affiliation": "Calif"}, {"name": "Bruce Dang", "affiliation": "Calif"}],
+  "summary": "Calif's founders argue AI has collapsed the time to find and exploit vulnerabilities, so attackers currently benefit more than defenders, with intrusions spreading across bank networks in a day. They are optimistic defenders will eventually catch up, but think the human-plus-AI 'centaur' hacker era may be short.",
+  "themes": ["ai_industry", "geopolitics_other"],
+  "claims": [
+    {
+      "speaker": "Bruce Dang",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "AI and cybersecurity vulnerabilities",
+      "claim": "Monthly Microsoft security updates have grown from about 20 to about 1,400 as AI accelerates finding vulnerabilities, and the number will keep growing.",
+      "quote": "You know, and then that number is going to continue to grow.",
+      "kind": "forecast",
+      "horizon": "ongoing",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Thai Duong",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "AI cyber offense vs defense",
+      "claim": "Right now AI helps attackers more than defenders, though defenders will take a while to catch up.",
+      "quote": "Right now, you know, AI helps attackers more than defenders.",
+      "kind": "thesis",
+      "horizon": "current",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Thai Duong",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "AI cyber offense vs defense",
+      "claim": "Over time defenders will catch up and build systems that fend off attackers, because there are more good guys than bad guys.",
+      "quote": "And eventually, the good guys would catch up and build things that help everybody's defense fend off the bad guys.",
+      "kind": "forecast",
+      "horizon": "eventually, not immediate",
+      "specificity": "vague",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Bruce Dang",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "AI cyber offense vs defense",
+      "claim": "Over time AI will be used to write more secure software and systems, counterbalancing the attackers' advantage, though not immediately.",
+      "quote": "but over time, we're going to perhaps use AI to help us write more secure software or build more secure systems",
+      "kind": "forecast",
+      "horizon": "over time, not immediate",
+      "specificity": "vague",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Thai Duong",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "Software vulnerability discovery with AI",
+      "claim": "Pointing AI at even well-defended code such as Chrome turns up far more bugs than expected, around 10x, with only small exceptions having few bugs.",
+      "quote": "now there's still a lot of bugs there as well and a lot mean like a lot more like 10x more than we expected",
+      "kind": "thesis",
+      "horizon": "current",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Thai Duong",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "Patch-to-exploit window",
+      "claim": "The window between a public patch and a working exploit is collapsing everywhere, with 'n-day factories' using AI to turn patches into exploits within hours.",
+      "quote": "Now that window is collapsing. It is collapsing everywhere, not just in PHP, right?",
+      "kind": "thesis",
+      "horizon": "current and continuing",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Thai Duong",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "AI model hacking capability",
+      "claim": "You can't just train coding AI not to hack, because being good at coding is the same capability as being a good hacker.",
+      "quote": "You need to be good at coding. Then you have an AI that is good at hacking.",
+      "kind": "thesis",
+      "horizon": "as long as AI automates knowledge work",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Thai Duong",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "AI-driven bank network intrusions",
+      "claim": "AI-driven intrusions spread through a bank network at machine speed (in one day), which makes detection-based defense inadequate and requires redesigning defenses.",
+      "quote": "they broke inside the network on Monday. By Tuesday, they're everywhere.",
+      "kind": "thesis",
+      "horizon": "current",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Thai Duong",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "Human-AI centaur hackers",
+      "claim": "The best hacker today is a human plus AI combination (centaur), but that era could end in months or last a few years before AI hacks fully on its own.",
+      "quote": "by the end of the year we tell you we retire now there's nothing else for us to do maybe it's last like three years",
+      "kind": "forecast",
+      "horizon": "somewhere between three months and three years",
+      "specificity": "vague",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Joe Weisenthal",
+      "speaker_role": "host",
+      "theme": "ai_industry",
+      "subject": "AI model hacking capability",
+      "claim": "If coding AI becomes big business, the industry will be producing a lot of good hackers, so hackers proliferate.",
+      "quote": "If coding is going to be big business, which it is, you're going to be building a lot of good hackers.",
+      "kind": "forecast",
+      "horizon": "ongoing",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    }
+  ],
+  "best_analogy": {"speaker": "Thai Duong", "quote": "It's like humanity just discovered fire. And without fire, we wouldn't be here today. So of course we have to think about how to control fire."},
+  "funny_moment": {"quote": "There are hackers out there right now taking notes going, Joe doesn't know anything about cybersecurity, probably doesn't have a VPN. I don't.", "context": "Tracy ribs Joe about his lack of cybersecurity knowledge and he admits he has no VPN."}
+}

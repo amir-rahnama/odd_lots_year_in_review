@@ -1,0 +1,96 @@
+{
+  "slug": "2026-08-14_906e5071",
+  "date": "2026-08-14",
+  "title": "A Historic El Niño Is Coming That Could Cost the World Trillions",
+  "guests": [{"name": "Justin Mankin", "affiliation": "Dartmouth College"}],
+  "summary": "Mankin argues the El Nino now developing is on track to be a record event, and that his research shows El Ninos do not just cause one-off losses but permanently depress economic growth, as the 1997-98 event cost an estimated $5.7 trillion over five years. He estimates this one could cost about $10 trillion over five years and says there is little evidence that economies have adapted.",
+  "themes": ["commodities_metals", "food_agriculture", "real_economy_labor"],
+  "claims": [
+    {
+      "speaker": "Justin Mankin",
+      "speaker_role": "guest",
+      "theme": "food_agriculture",
+      "subject": "El Nino strength",
+      "claim": "Both statistical and physical forecast models converge on the current El Nino being a record event, stronger than the 2015-16 El Nino.",
+      "quote": "all of them, regardless of how it's being modeled, are kind of converging on a record El Nino, at least since 1950",
+      "kind": "forecast",
+      "horizon": "winter 2026-27 peak",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Justin Mankin",
+      "speaker_role": "guest",
+      "theme": "real_economy_labor",
+      "subject": "global cost of El Nino",
+      "claim": "The coming El Nino will cost roughly $10 trillion in global economic losses conservatively over five years, and up to $14 trillion in the tail.",
+      "quote": "I estimate somewhere around $10 trillion of global economic losses conservatively over the next five years, right?",
+      "kind": "forecast",
+      "horizon": "next five years",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Justin Mankin",
+      "speaker_role": "guest",
+      "theme": "other",
+      "subject": "global temperature record",
+      "claim": "The emerging El Nino gives 2026 a non-trivial chance of being the warmest year on record.",
+      "quote": "2026 has a non-trivial chance of being the warmest year on record",
+      "kind": "forecast",
+      "horizon": "calendar 2026",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Justin Mankin",
+      "speaker_role": "guest",
+      "theme": "other",
+      "subject": "global temperature record",
+      "claim": "Because of the El Nino, a record-warm 2027 is virtually locked in.",
+      "quote": "it's nearly locked in a virtually guaranteed record temperature for 2027, even though we haven't actually had that year unfold yet.",
+      "kind": "forecast",
+      "horizon": "calendar 2027",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Justin Mankin",
+      "speaker_role": "guest",
+      "theme": "real_economy_labor",
+      "subject": "El Nino effect on GDP growth",
+      "claim": "El Ninos systematically depress GDP growth rather than causing one-off losses; the 1997-98 event cost about $5.7 trillion by 2003, and permanent effects cannot be ruled out.",
+      "quote": "we cannot rule out the possibility that the economic impacts of El Nino at the global scale are permanent.",
+      "kind": "thesis",
+      "horizon": "long-run",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Justin Mankin",
+      "speaker_role": "guest",
+      "theme": "real_economy_labor",
+      "subject": "climate adaptation",
+      "claim": "Economies are not well adapted even to El Nino, a long-known climate phenomenon, so there is little reason to expect good adaptation to the coming one.",
+      "quote": "we are not optimally adapted to the climate we have.",
+      "kind": "thesis",
+      "horizon": "current",
+      "specificity": "vague",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Tracy Alloway",
+      "speaker_role": "host",
+      "theme": "food_agriculture",
+      "subject": "fertilizer supply and El Nino",
+      "claim": "A record El Nino arrives against a backdrop of high fertilizer prices and supply stuck behind the Strait of Hormuz, which compounds the agricultural risk.",
+      "quote": "all of this is happening against a backdrop of higher fertilizer prices and lower supply.",
+      "kind": "thesis",
+      "horizon": "2026-27 growing season",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    }
+  ],
+  "best_analogy": {"speaker": "Justin Mankin", "quote": "When you slosh all of that water back across the entire expanse of the tropical Pacific, it's akin to walking into a room that has wall-to-wall radiators instead."},
+  "funny_moment": {"quote": "I'm like a weather truther. So, for example, I don't believe that there's any accurate way, for example, to measure wind chill.", "context": "Joe riffs on being a weather skeptic as the hosts open an episode about El Nino."}
+}

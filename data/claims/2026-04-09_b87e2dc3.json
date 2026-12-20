@@ -1,0 +1,120 @@
+{
+  "slug": "2026-04-09_b87e2dc3",
+  "date": "2026-04-09",
+  "title": "Thomas Peterffy on Interactive Brokers' Plan to Professionalize Prediction Markets",
+  "guests": [{"name": "Thomas Peterffy", "affiliation": "Interactive Brokers (founder and chairman)"}],
+  "summary": "Peterffy argues prediction markets will become very large and be used by institutions to gather expert consensus on economically serious questions, and that Interactive Brokers can win by focusing on serious contracts rather than sports. He also argues for abolishing insider-trading rules and says AI is just a more powerful, probabilistic higher-level programming language.",
+  "themes": ["prediction_markets", "equities_valuation", "ai_industry"],
+  "claims": [
+    {
+      "speaker": "Thomas Peterffy",
+      "speaker_role": "guest",
+      "theme": "prediction_markets",
+      "subject": "prediction market volume and adoption",
+      "claim": "Prediction markets will become very big because they are extremely useful for decision-making and hedging, though he refuses to put a number on it.",
+      "quote": "all I know is that it's going to be very, very big because it's extremely useful.",
+      "kind": "forecast",
+      "horizon": "long-run, no date given",
+      "specificity": "vague",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Thomas Peterffy",
+      "speaker_role": "guest",
+      "theme": "prediction_markets",
+      "subject": "prediction market liquidity",
+      "claim": "Because prediction contracts are simpler than options, they will reach sufficient liquidity faster than the decades options took.",
+      "quote": "I think that it will not take equally long time to develop sufficient liquidity.",
+      "kind": "forecast",
+      "horizon": "years",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Thomas Peterffy",
+      "speaker_role": "guest",
+      "theme": "prediction_markets",
+      "subject": "prediction markets versus economists",
+      "claim": "Economists will begin trading in prediction markets instead of issuing forecasts, with good ones making money and bad ones losing.",
+      "quote": "I think that what will happen is that economists will begin to participate in the prediction markets.",
+      "kind": "forecast",
+      "horizon": "coming years",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Thomas Peterffy",
+      "speaker_role": "guest",
+      "theme": "prediction_markets",
+      "subject": "Interactive Brokers prediction market feed",
+      "claim": "Interactive Brokers will launch a consolidated best-price feed across prediction platforms at the end of May 2026, with identical contract specs where possible.",
+      "quote": "we are coming out at the end of May with a consolidated feed where contracts that exist on several platforms will have consolidated",
+      "kind": "forecast",
+      "horizon": "end of May 2026",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Thomas Peterffy",
+      "speaker_role": "guest",
+      "theme": "prediction_markets",
+      "subject": "prediction market leverage",
+      "claim": "Once leverage is offered on prediction markets, some firms will go bust on it, as brokers historically do.",
+      "quote": "I'm sure there will be some firms that will go bust on leverage in prediction markets.",
+      "kind": "forecast",
+      "horizon": "after leverage is introduced",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Thomas Peterffy",
+      "speaker_role": "guest",
+      "theme": "prediction_markets",
+      "subject": "Kalshi sports profitability",
+      "claim": "Kalshi would struggle to support its platform without sports, which is now its mainstay and makes it very profitable.",
+      "quote": "they are now very profitable due to sports.",
+      "kind": "thesis",
+      "horizon": "",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Thomas Peterffy",
+      "speaker_role": "guest",
+      "theme": "equities_valuation",
+      "subject": "insider trading rules",
+      "claim": "Society is better off abolishing insider trading rules across all markets so information gets out as fast as possible.",
+      "quote": "I'm in favor of not having any rules against insider trading.",
+      "kind": "thesis",
+      "horizon": "",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Thomas Peterffy",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "AI as programming language",
+      "claim": "AI is qualitatively just the next, far more powerful higher-level programming language, in the line from assembler to Fortran to C, rather than something fundamentally new.",
+      "quote": "I look at it basically as a new higher-level language that is much, much, much, much more powerful than anything that came before.",
+      "kind": "thesis",
+      "horizon": "",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Tracy Alloway",
+      "speaker_role": "host",
+      "theme": "prediction_markets",
+      "subject": "institutional adoption of prediction markets",
+      "claim": "Tracy doubts institutions will flock to platforms that mix recession contracts with pop-culture and sports contracts.",
+      "quote": "I have a hard time thinking that institutional investors are going to flock to a platform that contains questions that are both, is there going to be a recession and also some completely out there pop culture kind of contract.",
+      "kind": "forecast",
+      "horizon": "",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    }
+  ],
+  "best_analogy": {"speaker": "Tracy Alloway", "quote": "Sorry, penny stocks were the original prediction markets."},
+  "funny_moment": {"quote": "No hedge fund gets out of bed for less than $20,000.", "context": "Tracy and Joe on weather prediction markets where only about $20,000 is wagered."}
+}

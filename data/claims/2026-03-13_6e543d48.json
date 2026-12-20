@@ -1,0 +1,84 @@
+{
+  "slug": "2026-03-13_6e543d48",
+  "date": "2026-03-13",
+  "title": "What War in Iran Means for China's Teapot Oil Refineries",
+  "guests": [{"name": "Erica Downs", "affiliation": "Columbia University Center on Global Energy Policy"}],
+  "summary": "Downs argues China is well cushioned against the Hormuz closure by roughly 120 days of strategic and commercial oil stocks, so the pain falls on independent teapot refiners that depend on discounted sanctioned crude, and on LNG, where China has little strategic reserve. She argues the shock reinforces China's push for domestic energy and its role as a green-tech supplier.",
+  "themes": ["china", "oil_energy", "iran_war"],
+  "claims": [
+    {
+      "speaker": "Erica Downs",
+      "speaker_role": "guest",
+      "theme": "china",
+      "subject": "China oil stockpiles",
+      "claim": "China's strategic and commercial oil stockpiles provide about 120 days of net crude imports at 2025 levels, leaving it in a good position to ride out the Hormuz closure.",
+      "quote": "they are sitting on substantial strategic and commercial oil stockpiles that provide 120 days of China's net crude oil imports at the 2025 level.",
+      "kind": "thesis",
+      "horizon": "2026 Hormuz disruption",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Erica Downs",
+      "speaker_role": "guest",
+      "theme": "china",
+      "subject": "China teapot refineries",
+      "claim": "Teapot refiners are likely to import more Russian oil to offset lost Iranian supply, but they face a tough time given squeezed Venezuelan and Iranian barrels.",
+      "quote": "Yeah, I do think that is likely. And I will say this is actually a tough time for the teapots",
+      "kind": "forecast",
+      "horizon": "2026",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Erica Downs",
+      "speaker_role": "guest",
+      "theme": "oil_energy",
+      "subject": "China LNG imports and gas demand",
+      "claim": "With Qatari LNG cut off and no big strategic gas reserve, China will be pressured to cut gas use, and state companies are already avoiding spot purchases at sky-high prices.",
+      "quote": "China doesn't have a massive strategic gas reserve the way it does with oil. And so the longer pie of LNG from Qatar to China is disrupted, the more China is going to be under pressure to cobble together a response.",
+      "kind": "forecast",
+      "horizon": "while Qatar LNG is disrupted",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Erica Downs",
+      "speaker_role": "guest",
+      "theme": "china",
+      "subject": "China oil demand peak",
+      "claim": "China's gasoline and diesel demand has already peaked, and the IEA and some national oil companies have pulled the date for overall oil demand peaking forward to around 2027.",
+      "quote": "Before, I was seeing them, you know, years, dates closer to 2030. Now, 2027.",
+      "kind": "forecast",
+      "horizon": "2027",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Erica Downs",
+      "speaker_role": "guest",
+      "theme": "china",
+      "subject": "China green tech exports and energy security",
+      "claim": "Ukraine, Venezuela and Iran have taught China that relying on domestic energy sources is better, and it is emerging as a green-tech superpower that sells solar to energy importers like Pakistan.",
+      "quote": "I think one thing China has taken away from the war in Ukraine, from U.S. activities in Venezuela, the current war in Iran, is that it's better just to be able to rely on energy sources within your own borders.",
+      "kind": "thesis",
+      "horizon": "medium to long term",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Erica Downs",
+      "speaker_role": "guest",
+      "theme": "iran_war",
+      "subject": "China role in Iran war",
+      "claim": "China will not get bogged down militarily in the Middle East and will play mediator, having just sent a special envoy.",
+      "quote": "China has no interest in getting bogged down in a military conflict in the region. So we're not going to see China get involved in that.",
+      "kind": "forecast",
+      "horizon": "Iran war",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    }
+  ],
+  "best_analogy": {"speaker": "Joe Weisenthal", "quote": "It's like a parallel system that they've built outside of, I guess, the more regulated official energy industry."},
+  "funny_moment": {"quote": "Good food. Excellent surveillance. Excellent surveillance. Time for the food. Stay for the surveillance. Stay for the face recognition.", "context": "Tracy and Joe riff on a North Korean restaurant's good food and surveillance as a Yelp review."}
+}

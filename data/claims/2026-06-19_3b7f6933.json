@@ -1,0 +1,111 @@
+{
+  "slug": "2026-06-19_3b7f6933",
+  "date": "2026-06-19",
+  "title": "Anthropic's Co-Founder and Top Economist on Doing Research at the AI Frontier",
+  "guests": [
+    {"name": "Jack Clark", "affiliation": "Anthropic (co-founder, head of public benefit)"},
+    {"name": "Peter McCrory", "affiliation": "Anthropic (head of economics)"}
+  ],
+  "summary": "Anthropic's Clark and McCrory argue that AI is already compounding inside the lab (engineers write about 8x the code) while the macro economy and labor market show only modest effects because of diffusion bottlenecks. They expect sudden diffusion at some point, a barbell in hiring that favors senior experts and AI-natives, and a messy but eventual government regime for testing frontier models for national-security risks.",
+  "themes": ["ai_industry", "ai_jobs_economy", "us_politics"],
+  "claims": [
+    {
+      "speaker": "Peter McCrory",
+      "speaker_role": "guest",
+      "theme": "ai_jobs_economy",
+      "subject": "AI and US productivity growth",
+      "claim": "Aggregating Claude usage time savings and diffusing current capabilities would lift labor productivity growth by about 1.8 percentage points a year over a decade, roughly doubling recent run rates.",
+      "quote": "labor productivity growth increasing by 1.8 percentage points each year over the next decade.",
+      "kind": "forecast",
+      "horizon": "next decade, if current usage and capabilities diffuse",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Peter McCrory",
+      "speaker_role": "guest",
+      "theme": "ai_jobs_economy",
+      "subject": "AI and white-collar jobs",
+      "claim": "The labor market is healthy because AI has so far been a skill-biased, labor-augmenting technology rather than a full substitute for cognitive labor, though that may change.",
+      "quote": "it's primarily at so far a labor augmenting skill bias technology, not yet the full sort of general purpose substitute for all of cognitive labor.",
+      "kind": "thesis",
+      "horizon": "current",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Jack Clark",
+      "speaker_role": "guest",
+      "theme": "ai_jobs_economy",
+      "subject": "AI and entry-level hiring",
+      "claim": "Early-career hiring may already be affected by AI, with Anthropic itself hiring fewer junior and more senior people (a barbell).",
+      "quote": "I think one of the only areas where there is slightly suggestive data is that something might be going on with early career hiring.",
+      "kind": "thesis",
+      "horizon": "current",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Jack Clark",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "recursive self-improvement",
+      "claim": "Anthropic's internal AI-driven productivity gains mean the world cannot stay normal for long, but diffusion into the broader economy will take a while.",
+      "quote": "I can't reconcile that with the world staying normal for long, but it's going to take a while for that to diffuse into the world and change it.",
+      "kind": "forecast",
+      "horizon": "coming years",
+      "specificity": "vague",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Jack Clark",
+      "speaker_role": "guest",
+      "theme": "ai_jobs_economy",
+      "subject": "AI diffusion into the economy",
+      "claim": "Clark expects a phase change where AI diffusion suddenly accelerates in some sector, showing up as a steep part of the data within one or two years.",
+      "quote": "in a year or two years, I'm going up to some policymaker and I'm pointing them to the part of the graph that now gets very steep in some chunk of the economy.",
+      "kind": "forecast",
+      "horizon": "within one to two years of June 2026",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Jack Clark",
+      "speaker_role": "guest",
+      "theme": "us_politics",
+      "subject": "AI regulation and national security",
+      "claim": "Despite a messy start, the government and AI labs will end up with a system to assess and control frontier models' national security capabilities, such as KYC-style access.",
+      "quote": "It's initially going to be messy, but we're going to end up with a system on the other side.",
+      "kind": "forecast",
+      "horizon": "coming years",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Jack Clark",
+      "speaker_role": "guest",
+      "theme": "china",
+      "subject": "US-China AI gap",
+      "claim": "Chinese AI labs are roughly 6 to 12 months behind the US frontier (Clark leans toward 12), and losing that race would forfeit a huge part of the future economy.",
+      "quote": "China may be on the order of six to 12 months behind. I skew more 12 months, some people say six.",
+      "kind": "thesis",
+      "horizon": "current",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Jack Clark",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "AI safety versus capability",
+      "claim": "Safety is not a major trade-off with performance; labs prioritizing safety can win on reliability and trust, like fast and safe cars.",
+      "quote": "I don't think this is that big of a trade-off because, you know, say let's look at the automotive industry.",
+      "kind": "thesis",
+      "horizon": "",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    }
+  ],
+  "best_analogy": {"speaker": "Jack Clark", "quote": "electricity arrived and existing factories put light bulbs in and other things but it was a new generation of factories that were built around the assumption that electricity existed"},
+  "funny_moment": {"quote": "as an Englishman, it fills me with such joy to be asked about sex on podcast.", "context": "Clark's deadpan response after Joe asks about the unconventional values of San Francisco AI researchers."}
+}

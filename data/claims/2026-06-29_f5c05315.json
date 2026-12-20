@@ -1,0 +1,108 @@
+{
+  "slug": "2026-06-29_f5c05315",
+  "date": "2026-06-29",
+  "title": "Baidu's CFO on How It Became a Full-Stack AI Player",
+  "guests": [{"name": "Henry He", "affiliation": "Baidu (CFO)"}],
+  "summary": "Baidu's CFO argues AI demand is shifting from pre-training to inference and agents, making cloud the key layer, and that he is balancing an 'impossible triangle' of growth, cash flow and capex with long payback periods. He says token unit costs are falling extremely fast, robotaxi economics will eventually undercut car ownership, and Baidu will spin off its chip unit in Hong Kong.",
+  "themes": ["china", "ai_industry", "chips_compute"],
+  "claims": [
+    {
+      "speaker": "Henry He",
+      "speaker_role": "guest",
+      "theme": "chips_compute",
+      "subject": "Baidu chip unit spin-off",
+      "claim": "Baidu has filed confidentially to spin off its chip assets in Hong Kong and says the process is on track.",
+      "quote": "we already filed the confidential filing for spinoff of our trip assets in Hong Kong.",
+      "kind": "forecast",
+      "horizon": "2026",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Henry He",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "AI inference demand",
+      "claim": "Most incremental token demand now comes from inference rather than pre-training, so inference-focused chips and cloud are the key area.",
+      "quote": "80% of the incremental demand today on a token are inference related.",
+      "kind": "thesis",
+      "horizon": "current",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Henry He",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "AI token costs",
+      "claim": "Token unit costs are falling so fast that they can halve in a matter of weeks, making fixed token-budget policies obsolete.",
+      "quote": "Before you even think about getting a policy, maybe the unit cost is coming down half in like a few weeks.",
+      "kind": "thesis",
+      "horizon": "current",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Henry He",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "AI capex payback",
+      "claim": "Each dollar of AI capex takes roughly 20 to 40 months to earn back in cash, forcing a careful balance between growth, cash flow and shareholder returns.",
+      "quote": "every dollar we spend today we probably need to wait for another probably 20 30 40 months depends on the category to get full cash back",
+      "kind": "thesis",
+      "horizon": "20 to 40 months",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Henry He",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "AI agent monetization",
+      "claim": "Agent pricing will move toward results-based payments or profit-sharing, as the clients become CEO-level buyers.",
+      "quote": "the result driven payment is coming up in a near trend.",
+      "kind": "forecast",
+      "horizon": "near term",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Henry He",
+      "speaker_role": "guest",
+      "theme": "geopolitics_other",
+      "subject": "robotaxi economics",
+      "claim": "If robotaxi cost per mile falls from $1-2.50 to 60-80 cents within 5 to 10 years, many people would stop owning cars.",
+      "quote": "globally the robotics can deliver average price per mile coming down to let's say 60 to 80 cents US per mile",
+      "kind": "forecast",
+      "horizon": "5 to 10 years",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Henry He",
+      "speaker_role": "guest",
+      "theme": "geopolitics_other",
+      "subject": "Baidu Apollo Go London launch",
+      "claim": "Apollo Go, which shipped cars to London last quarter, should be visible there next year, in head-to-head competition with Waymo and via Uber and Lyft.",
+      "quote": "Hopefully next year you will see a car and you know we have good partner with both Uber and Lyft",
+      "kind": "forecast",
+      "horizon": "2027",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Joe Weisenthal",
+      "speaker_role": "host",
+      "theme": "china",
+      "subject": "vertical integration in AI",
+      "claim": "American tech companies are converging on the Chinese model of vertical integration, including designing their own chips.",
+      "quote": "American companies are kind of becoming more Chinese in the sense that they're doing more vertical integration.",
+      "kind": "thesis",
+      "horizon": "",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    }
+  ],
+  "best_analogy": {"speaker": "Henry He", "quote": "I call it impossible triangle."},
+  "funny_moment": {"quote": "given Joe is my girlfriend, I still owe him a little kind of gossip after this session", "context": "The Baidu CFO's garbled (Whisper-transcribed) promise to give Joe some Dario Amodei gossip off the record."}
+}

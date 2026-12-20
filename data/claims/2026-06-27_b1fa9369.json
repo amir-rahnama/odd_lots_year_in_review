@@ -1,0 +1,96 @@
+{
+  "slug": "2026-06-27_b1fa9369",
+  "date": "2026-06-27",
+  "title": "How Lenovo's CFO Is Allocating Capital During One of History's Biggest Booms",
+  "guests": [{"name": "Winston Cheng", "affiliation": "Lenovo (CFO)"}],
+  "summary": "Lenovo's CFO says enterprises are at day one of managing token spending, so he forces discipline by starving budgets to change behavior while still funding innovation, and sees AI infrastructure component shortages lasting two to three more years. He argues cutthroat Chinese involution produces much cheaper token costs and that Lenovo's global manufacturing and data-center build capability positions it as an end-to-end AI infrastructure partner.",
+  "themes": ["ai_industry", "chips_compute", "china", "equities_valuation"],
+  "claims": [
+    {
+      "speaker": "Winston Cheng",
+      "speaker_role": "guest",
+      "theme": "chips_compute",
+      "subject": "AI infrastructure component shortages",
+      "claim": "AI-driven component shortages and supply chain strain (memory, power, land) will persist at least two to three years, since new memory fabs take that long.",
+      "quote": "that component shortage or demand driven challenge on the supply chain will continue probably for at least two to three years.",
+      "kind": "forecast",
+      "horizon": "two to three years from mid-2026",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Winston Cheng",
+      "speaker_role": "guest",
+      "theme": "china",
+      "subject": "Chinese AI token costs",
+      "claim": "Chinese AI models like DeepSeek produce tokens at a tiny fraction of US cost, and surviving cutthroat involution under chip constraints makes Chinese firms very strong competitors.",
+      "quote": "I don't have official numbers. So this is just quoting what I've heard, like 150th of those in the US.",
+      "kind": "thesis",
+      "horizon": "current",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Winston Cheng",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "AI order backlog double-ordering",
+      "claim": "Signed backlogs are real multi-year commitments, but the broader AI pipeline likely contains duplicate orders.",
+      "quote": "really looking at the pipeline that is massive in the market, there is likely duplication there.",
+      "kind": "thesis",
+      "horizon": "current",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Winston Cheng",
+      "speaker_role": "guest",
+      "theme": "software_saas",
+      "subject": "SaaS and AI disruption",
+      "claim": "Enterprises cannot easily abandon core data layers, so wholesale SaaS replacement by AI-built apps is a long way off, though AI lowers the bar for in-house apps.",
+      "quote": "I believe there is certain data layers that are absolutely essential because enterprises almost cannot get away from this.",
+      "kind": "thesis",
+      "horizon": "",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Winston Cheng",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "corporate AI token budgets",
+      "claim": "CFOs should starve certain budgets to force employees to adopt AI, because continued allocation keeps old behavior.",
+      "quote": "I need to then force discipline or starve certain budgets to then allocate because that really changes behavior.",
+      "kind": "thesis",
+      "horizon": "",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Winston Cheng",
+      "speaker_role": "guest",
+      "theme": "equities_valuation",
+      "subject": "Lenovo growth and margins",
+      "claim": "Lenovo plans long-term growth with accelerating margin expansion, though some quarters may show growth and margins mismatched.",
+      "quote": "the long-term trend for Lenovo is a plan to drive growth with accelerated margin expansion.",
+      "kind": "forecast",
+      "horizon": "long term",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Joe Weisenthal",
+      "speaker_role": "host",
+      "theme": "ai_industry",
+      "subject": "corporate AI token budgets",
+      "claim": "Token budgets cannot be uniform across employees because AI users get very different value from the same models.",
+      "quote": "if two different people can get different value out of using AI models, then there is no way that it makes sense for them to have the same token budgets.",
+      "kind": "thesis",
+      "horizon": "",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    }
+  ],
+  "best_analogy": {"speaker": "Tracy Alloway", "quote": "I wish they had a prenup or something like that."},
+  "funny_moment": {"quote": "Don't give all your tokens to a Joe with AI psychosis.", "context": "Joe asks the Lenovo CFO how to avoid handing an uncapped token budget to employees who only imagine they are being productive."}
+}

@@ -1,0 +1,96 @@
+{
+  "slug": "2026-12-11_54c43503",
+  "date": "2026-12-11",
+  "title": "How Expropriation Is Creating a New Age of State Capitalism",
+  "guests": [{"name": "Nicholas Mulder", "affiliation": "Cornell University; author of The Age of Confiscation"}],
+  "summary": "Mulder argues that expropriation, not just property protection, runs through the history of state-building and growth, and that geopolitics, price shocks and affordability pressure are now driving a new age of nationalization and state capitalism, from Nexperia and US Steel's golden share to Intel and Berlin housing. He says most expropriation politics is really compensation politics and expects the trend to accelerate.",
+  "themes": ["geopolitics_other", "us_politics", "chips_compute", "dollar_fx"],
+  "claims": [
+    {
+      "speaker": "Nicholas Mulder",
+      "speaker_role": "guest",
+      "theme": "geopolitics_other",
+      "subject": "state capitalism and nationalization",
+      "claim": "The world is entering a new age of nationalization and state capitalism, including golden shares and minority stakes rather than only full state ownership.",
+      "quote": "I think we're entering a new age of nationalization. That's how I would put it. Or a new age of state capitalism.",
+      "kind": "thesis",
+      "horizon": "coming years",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Nicholas Mulder",
+      "speaker_role": "guest",
+      "theme": "geopolitics_other",
+      "subject": "expropriation trend",
+      "claim": "Pressure for expropriation will not end and will accelerate, driven by geopolitics, energy shocks, housing, water and climate, with Western seizures giving cover to resource nationalism in the Global South.",
+      "quote": "I don't think that we're going to see an end to people pushing for this. I think actually there will be an acceleration.",
+      "kind": "forecast",
+      "horizon": "coming years",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Nicholas Mulder",
+      "speaker_role": "guest",
+      "theme": "chips_compute",
+      "subject": "Nexperia seizure",
+      "claim": "The Nexperia dispute is heading toward a bifurcation, with a Dutch/European company and a separate Chinese packaging company building independent supply chains.",
+      "quote": "what they're steering towards is effectively letting this company bifurcate itself.",
+      "kind": "forecast",
+      "horizon": "coming months",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Nicholas Mulder",
+      "speaker_role": "guest",
+      "theme": "dollar_fx",
+      "subject": "dollar reserve status",
+      "claim": "Freezing central bank assets drives de-dollarization and a search for alternative payment networks, but will not dethrone the dollar.",
+      "quote": "it is a driver of de-dollarization is it going to dethrone the dollar no there's a lot of power in the dollar",
+      "kind": "forecast",
+      "horizon": "long run",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Nicholas Mulder",
+      "speaker_role": "guest",
+      "theme": "geopolitics_other",
+      "subject": "property rights and economic growth",
+      "claim": "Secure property rights are not the main driver of growth; China's rise refutes that story and functioning markets and profit outlook matter more to investors than perfect institutions.",
+      "quote": "Chinese growth is a kind of standing refutation of the idea that security of property rights is the thing that drives growth.",
+      "kind": "thesis",
+      "horizon": "",
+      "specificity": "vague",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Joe Weisenthal",
+      "speaker_role": "host",
+      "theme": "geopolitics_other",
+      "subject": "property rights resets",
+      "claim": "If the pace of change is speeding up, we should expect more frequent resets of who owns what, as in revolutions.",
+      "quote": "if time is speeding up, maybe we would expect to see more and more sort of like resets.",
+      "kind": "forecast",
+      "horizon": "coming years",
+      "specificity": "vague",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Nicholas Mulder",
+      "speaker_role": "guest",
+      "theme": "us_politics",
+      "subject": "US government equity stakes in companies",
+      "claim": "Trump's personalistic takeovers, such as the 10% Intel stake extracted by phone call and hints at a stake in Nvidia, show governments have enormous power to engineer takeovers, leaving executives like Jensen Huang unable to say no.",
+      "quote": "now very subtly has been suggesting, you know what, I might consider a stake in NVIDIA.",
+      "kind": "thesis",
+      "horizon": "",
+      "specificity": "vague",
+      "checkable_by_dec_2026": true
+    }
+  ],
+  "best_analogy": {"speaker": "Tracy Alloway", "quote": "Everyone has to collectively plug up the locks when there's a leak."},
+  "funny_moment": {"quote": "you just need to have a country with the right rules, but also rulers who only make good decisions about what to violate. It's really easy, actually, if you boil it down to that.", "context": "Joe's closing wisecrack resolving the tension between property rights and expropriation."}
+}

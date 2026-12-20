@@ -1,0 +1,135 @@
+{
+  "slug": "2026-12-18_de3959e2",
+  "date": "2026-12-18",
+  "title": "Goldman's Hatzius and Snider on What Stocks and the Economy Will Do in 2027",
+  "guests": [
+    {"name": "Jan Hatzius", "affiliation": "Goldman Sachs"},
+    {"name": "Ben Snider", "affiliation": "Goldman Sachs"}
+  ],
+  "summary": "Goldman's economist and equity strategist expect a boring 2027 at the macro level (growth near potential, much lower inflation as energy shocks anniversary) but a deceleration in AI-capex-driven earnings that leaves the S&P with continued but slower gains. They say AI productivity gains are still early and too small to offset the fade, equity supply and a possible fall in household demand are headwinds, and that scenario thinking, not point forecasts, matters in a shock-prone world.",
+  "themes": ["equities_valuation", "inflation", "ai_jobs_economy", "fed_policy"],
+  "claims": [
+    {
+      "speaker": "Jan Hatzius",
+      "speaker_role": "guest",
+      "theme": "real_economy_labor",
+      "subject": "US GDP growth",
+      "claim": "2027 US and global growth will be similar to 2026 (about 2.5% US, 2.7-2.8% global), a bit slower through the year as the AI impulse fades and financial conditions bite, partly offset by energy no longer being a drag.",
+      "quote": "We have growth a little bit slower, perhaps, as the year progresses, because we think the impulse from AI is going to be less positive, especially as you go into the second half of the year.",
+      "kind": "forecast",
+      "horizon": "2027",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Jan Hatzius",
+      "speaker_role": "guest",
+      "theme": "inflation",
+      "subject": "US CPI inflation",
+      "claim": "Inflation will be a lot lower in 2027 as the energy, tariff and AI-related one-off price-level shocks anniversary, assuming no new major shock.",
+      "quote": "I do think that inflation is going to be a lot lower in 2027.",
+      "kind": "forecast",
+      "horizon": "2027",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Ben Snider",
+      "speaker_role": "guest",
+      "theme": "equities_valuation",
+      "subject": "S&P 500",
+      "claim": "Goldman's base case for the S&P 500 in 2027 is continued earnings growth and market appreciation, but at a slower pace as AI capex decelerates.",
+      "quote": "the base case is continued growth in earnings, continued appreciation in market, but less steep rate of appreciation.",
+      "kind": "forecast",
+      "horizon": "2027",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Ben Snider",
+      "speaker_role": "guest",
+      "theme": "ai_jobs_economy",
+      "subject": "AI productivity gains and S&P earnings",
+      "claim": "Even optimistically, AI productivity will add only one or two percentage points to S&P 500 earnings growth over a couple of years, far less than the AI capex boom has contributed.",
+      "quote": "even optimistically, we're penciling in in a couple of years, just just one or two percentage points of earnings growth for the S&P from productivity.",
+      "kind": "forecast",
+      "horizon": "next couple of years",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Tracy Alloway",
+      "speaker_role": "host",
+      "theme": "real_economy_labor",
+      "subject": "US recession",
+      "claim": "Goldman puts the probability of a US recession next year at 20%.",
+      "quote": "you have a 20% chance of a recession next year.",
+      "kind": "forecast",
+      "horizon": "2027",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Ben Snider",
+      "speaker_role": "guest",
+      "theme": "equities_valuation",
+      "subject": "equity supply and demand",
+      "claim": "After a record-large year of equity issuance, corporate net supply and demand will roughly balance in 2027, meaning households must step up as the marginal buyer of equities.",
+      "quote": "On our projections in 2027, corporate supply and demand will roughly net out.",
+      "kind": "forecast",
+      "horizon": "2027",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Jan Hatzius",
+      "speaker_role": "guest",
+      "theme": "housing_cities",
+      "subject": "US housing market",
+      "claim": "US housing will continue to look weak even with further Fed tightening, but activity is low enough that downside is limited, so 2027 focus will be on AI and equities rather than housing.",
+      "quote": "Housing right now, I mean, it's been weak. I think it's going to continue to look pretty weak.",
+      "kind": "forecast",
+      "horizon": "2027",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Jan Hatzius",
+      "speaker_role": "guest",
+      "theme": "ai_jobs_economy",
+      "subject": "AI and white-collar jobs",
+      "claim": "Jobless-growth scenarios are constrained because a significant deterioration in the labor market would undermine consumer demand; AI adoption now shows a statistically significant link to productivity gains and weaker labor outcomes, but the effect is still small.",
+      "quote": "if we actually had significant deterioration in the labor market that would, in my view, undermine the ability of the economy, of the consumer to continue to grow.",
+      "kind": "thesis",
+      "horizon": "",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Jan Hatzius",
+      "speaker_role": "guest",
+      "theme": "ai_jobs_economy",
+      "subject": "AI adoption and productivity",
+      "claim": "A statistically significant relationship has now emerged across industries between AI adoption and stronger productivity growth and between AI adoption and worse labor market outcomes, which did not exist a year ago, though still too small for a macro effect.",
+      "quote": "there's now a statistically significant positive relationship between AI adoption and stronger productivity growth and a negative relationship with labor market outcomes.",
+      "kind": "thesis",
+      "horizon": "as of Dec 2026",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Jan Hatzius",
+      "speaker_role": "guest",
+      "theme": "fed_policy",
+      "subject": "Fed chair / Fed independence",
+      "claim": "Kevin Warsh's Fed working groups on communications and the balance sheet will have limited impact, with composition changes (fewer mortgages, more bills) more likely than changes in balance sheet size.",
+      "quote": "I think it's going to be probably relatively limited.",
+      "kind": "forecast",
+      "horizon": "2027",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    }
+  ],
+  "best_analogy": {"speaker": "Joe Weisenthal", "quote": "There is a call option on a model being good."},
+  "funny_moment": {"quote": "Someone needs to make an R star like Christmas tree topper.", "context": "Tracy riffing on Hatzius saying certain factors 'lift our star' (r-star), with Joe offering to 3D print it."}
+}

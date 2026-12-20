@@ -1,0 +1,108 @@
+{
+  "slug": "2026-04-15_0604c399",
+  "date": "2026-04-15",
+  "title": "War in Iran Is Already Reshaping East Asia's Energy Future",
+  "guests": [{"name": "Alex Turnbull", "affiliation": "Singapore-based investor; Australian National University energy researcher"}],
+  "summary": "Turnbull argues the Hormuz closure is a physical shock hitting import-dependent East Asia hardest, and that it is already accelerating nuclear restarts, EV buying (BYD dealer inventory down to single-digit days), solar plus batteries and, in the near term, coal. He thinks the shock undermines the US LNG-forever growth story and pushes Asia toward energy security that cuts against US fossil-export promotion.",
+  "themes": ["iran_war", "oil_energy", "china", "commodities_metals"],
+  "claims": [
+    {
+      "speaker": "Alex Turnbull",
+      "speaker_role": "guest",
+      "theme": "oil_energy",
+      "subject": "EV demand in Asia",
+      "claim": "BYD dealer inventory has fallen from 25-plus days to single-digit days, and anything China's EV sector can produce will sell this year.",
+      "quote": "anything China can produce out of the REV sector, I think will get solved this year.",
+      "kind": "forecast",
+      "horizon": "2026",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Alex Turnbull",
+      "speaker_role": "guest",
+      "theme": "oil_energy",
+      "subject": "coal demand in Asia",
+      "claim": "Because coal has no chokepoint exposure, it will see a modest comeback as a hedge against LNG and oil disruption.",
+      "quote": "I think coal is going to have a bit of a comeback for that reason a lot.",
+      "kind": "forecast",
+      "horizon": "near term",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Alex Turnbull",
+      "speaker_role": "guest",
+      "theme": "oil_energy",
+      "subject": "Japan and Korea nuclear restarts",
+      "claim": "The energy crisis, with strong public polling and a politically strong prime minister, will accelerate Japanese nuclear restarts, with Korea also pushing more.",
+      "quote": "So Japan will push very hard on nuclear restarts.",
+      "kind": "forecast",
+      "horizon": "coming years",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Alex Turnbull",
+      "speaker_role": "guest",
+      "theme": "oil_energy",
+      "subject": "US LNG export growth",
+      "claim": "Buyers will conclude that LNG is too volatile and costly (turbines now over $2,500/kW) to build a power grid on, undermining the endless US LNG growth story.",
+      "quote": "is this really what I want to build my power grid on? And the answer is probably not.",
+      "kind": "forecast",
+      "horizon": "medium term",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Alex Turnbull",
+      "speaker_role": "guest",
+      "theme": "oil_energy",
+      "subject": "European LNG storage and gas prices",
+      "claim": "Europe is not panicking yet because Asia is outbidding it for LNG, but if the disruption lasts to June or July, real panic will set in.",
+      "quote": "if this goes on until, say, June or July, then that's when the real panic will set in.",
+      "kind": "forecast",
+      "horizon": "if the disruption runs through June-July 2026",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Alex Turnbull",
+      "speaker_role": "guest",
+      "theme": "geopolitics_other",
+      "subject": "Asian energy security and US fossil exports",
+      "claim": "Asian countries will pursue much higher energy security and insulation from US volatility, which cuts against US fossil-export promotion.",
+      "quote": "a drive towards much higher energy security, which is not going to go well with U.S. efforts to promote fossil exports for sure.",
+      "kind": "forecast",
+      "horizon": "coming years",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Alex Turnbull",
+      "speaker_role": "guest",
+      "theme": "iran_war",
+      "subject": "Strait of Hormuz shipping",
+      "claim": "Iran's IRGC will likely collect a toll on Hormuz, and physical traders doubt a quick return to normal.",
+      "quote": "it looks like they're going to get a toll out of it.",
+      "kind": "forecast",
+      "horizon": "post-war",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Alex Turnbull",
+      "speaker_role": "guest",
+      "theme": "iran_war",
+      "subject": "Strait of Hormuz shipping",
+      "claim": "Physical oil traders in Singapore doubt that flows can return to normal quickly, even as equities look calm.",
+      "quote": "they have their doubts on whether we can get back to normal terribly quickly.",
+      "kind": "forecast",
+      "horizon": "as of April 9, 2026",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    }
+  ],
+  "best_analogy": {"speaker": "Alex Turnbull", "quote": "It's like asking someone, well, you know, what wine should I grow? What should I plant? I'm like, well, okay, where are you?"},
+  "funny_moment": {"quote": "Also, the pimps are bad, Joe. All pimps are bad. PSA. Pimps are bad.", "context": "Tracy's deadpan PSA after Turnbull's blunt metaphor that mid-sized powers shouldn't rely on a protector."}
+}

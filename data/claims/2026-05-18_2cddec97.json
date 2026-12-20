@@ -1,0 +1,135 @@
+{
+  "slug": "2026-05-18_2cddec97",
+  "date": "2026-05-18",
+  "title": "Why the Price of Oil, Beef, Electricity, and Everything Else Makes No Sense",
+  "guests": [
+    {"name": "Javier Blas", "affiliation": "Bloomberg Opinion"},
+    {"name": "Lorcan Roche Kelly", "affiliation": "Irish Farmers Journal"}
+  ],
+  "summary": "Recorded live in London on May 7, the guests argue the Hormuz-driven shock differs from 2022: oil is near $100 not $200 thanks to stockpile draws and about 5 million barrels a day of demand destruction, European electricity is cheap, but a delayed fertilizer and food squeeze is coming because farmers face a negative corn-to-fertilizer spread. They also expect the UAE's exit from OPEC to eventually trigger a market-share race, and a US cheese glut that makes aged cheese scarce.",
+  "themes": ["oil_energy", "food_agriculture", "iran_war", "commodities_metals"],
+  "claims": [
+    {
+      "speaker": "Javier Blas",
+      "speaker_role": "guest",
+      "theme": "iran_war",
+      "subject": "Strait of Hormuz shipping",
+      "claim": "A Hormuz reopening deal is not imminent because the pain is not yet high enough for either Iran or the US to compromise.",
+      "quote": "And it's not really painful for either side, or not painful enough for either side to make the compromises needed.",
+      "kind": "forecast",
+      "horizon": "until pain increases; as of May 7",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Javier Blas",
+      "speaker_role": "guest",
+      "theme": "oil_energy",
+      "subject": "Brent oil price",
+      "claim": "It would take oil at $150 or higher, with US politics hurting, to force both sides to agree on reopening the strait.",
+      "quote": "that the president was facing $150 or higher. And then everyone has to agree.",
+      "kind": "forecast",
+      "horizon": "conditional, no date",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Javier Blas",
+      "speaker_role": "guest",
+      "theme": "oil_energy",
+      "subject": "European jet fuel supply",
+      "claim": "Europe's jet fuel is fine until the end of June, after which the market gets significantly tighter as summer demand rises, though refiners are maximizing output.",
+      "quote": "Then it gets significantly tighter because demand goes up quite a lot during the summer.",
+      "kind": "forecast",
+      "horizon": "after end of June 2026",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Javier Blas",
+      "speaker_role": "guest",
+      "theme": "oil_energy",
+      "subject": "oil demand destruction",
+      "claim": "Oil stayed near $100 rather than $200 thanks to bypass pipelines, strategic reserve draws and roughly 5% demand destruction, but the stockpile-fed supply cannot last forever.",
+      "quote": "Somehow, we have managed to reduce demand by probably about 5 million barrels a day, about 5% of the market, without really creating a lot of economic pain.",
+      "kind": "thesis",
+      "horizon": "as of May 2026",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Javier Blas",
+      "speaker_role": "guest",
+      "theme": "oil_energy",
+      "subject": "OPEC and UAE",
+      "claim": "After Hormuz reopens and inventories are rebuilt, the UAE's exit from OPEC will trigger a race for market share and push oil prices down.",
+      "quote": "if we have a race for market share then everyone wants to produce more oil then the price of oil has to come down.",
+      "kind": "forecast",
+      "horizon": "after Hormuz reopens",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Javier Blas",
+      "speaker_role": "guest",
+      "theme": "oil_energy",
+      "subject": "US crude oil production",
+      "claim": "US output in 2026 will exceed prior expectations, but only by a couple of hundred thousand barrels a day against a 10 million barrel hole, so it will not move the needle.",
+      "quote": "I think that US production in 2026 will be higher than we have expected six, 12 months ago.",
+      "kind": "forecast",
+      "horizon": "end of 2026",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Lorcan Roche Kelly",
+      "speaker_role": "guest",
+      "theme": "food_agriculture",
+      "subject": "global food prices",
+      "claim": "Food supply is currently ample, but planting and breeding cuts decided now will produce a real food price squeeze in about 12 months, with burger buns costing as much as the meat.",
+      "quote": "there's a real squeeze on food not now but in 12 months",
+      "kind": "forecast",
+      "horizon": "roughly May 2027",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Lorcan Roche Kelly",
+      "speaker_role": "guest",
+      "theme": "food_agriculture",
+      "subject": "fertilizer prices",
+      "claim": "Europe's pre-CBAM fertilizer stockpiling has cushioned the shock, but the fertilizer crisis is only delayed and will bite when stocks run out and CBAM and Asian demand lift prices.",
+      "quote": "this is not a crisis that's going away, this is a crisis that's delayed.",
+      "kind": "forecast",
+      "horizon": "after stocks run out, mid-2026 onward",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Lorcan Roche Kelly",
+      "speaker_role": "guest",
+      "theme": "food_agriculture",
+      "subject": "beef prices",
+      "claim": "Record beef prices reflect too few US cattle (lowest in 75 years) and too much demand, not processor greed.",
+      "quote": "There are too few cattle and too much demand.",
+      "kind": "thesis",
+      "horizon": "current",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Lorcan Roche Kelly",
+      "speaker_role": "guest",
+      "theme": "food_agriculture",
+      "subject": "cheese and dairy prices",
+      "claim": "A protein-driven whey boom and new US cheese plants are producing a soft-cheese glut and collapsing cheese prices, making aged cheese scarce in two years.",
+      "quote": "if you want a nice aged one year two year old cheese buy them now because it's hard to get them in two years",
+      "kind": "forecast",
+      "horizon": "in about two years",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    }
+  ],
+  "best_analogy": null,
+  "funny_moment": {"quote": "That's because I stopped farming. At least my farmer is somebody else. I gave it up.", "context": "Lorcan explains why he seems less miserable than most farmers."}
+}

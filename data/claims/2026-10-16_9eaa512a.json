@@ -1,0 +1,120 @@
+{
+  "slug": "2026-10-16_9eaa512a",
+  "date": "2026-10-16",
+  "title": "The French Political Crisis That's Turning Into a Debt Crisis",
+  "guests": [{"name": "Shahin Vallee", "affiliation": "German Council on Foreign Relations"}],
+  "summary": "Vallee argues the French bond selloff is about political rather than fiscal news: centrist candidates have faded, a Le Pen vs Melenchon runoff plus a likely hung parliament means no credible fiscal adjustment before 2027. He says the ECB cannot ride in with a Draghi-style backstop without a credible French fiscal path, and that France will eventually need a wealth tax and pension reform.",
+  "themes": ["europe", "rates_bonds_fiscal"],
+  "claims": [
+    {
+      "speaker": "Shahin Vallee",
+      "speaker_role": "guest",
+      "theme": "europe",
+      "subject": "French 2027 election outcome",
+      "claim": "The most likely runoff is Le Pen versus Melenchon, and Le Pen could win the presidency yet struggle to get a majority in the follow-on general election.",
+      "quote": "she might well win the presidential election, but she could struggle to actually have a majority in the general election",
+      "kind": "forecast",
+      "horizon": "2027 presidential and legislative elections",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Shahin Vallee",
+      "speaker_role": "guest",
+      "theme": "europe",
+      "subject": "French political gridlock",
+      "claim": "Melenchon is likely to make the runoff and do very well in legislative elections, leaving a Le Pen presidency facing a left-dominated parliament and an ungovernable situation.",
+      "quote": "if Mélenchon, which I think is very likely too, does very well in the legislative election, we could end up in a situation where Le Pen has won the presidential election.",
+      "kind": "forecast",
+      "horizon": "2027 elections",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Shahin Vallee",
+      "speaker_role": "guest",
+      "theme": "europe",
+      "subject": "French OAT spread and political risk",
+      "claim": "Markets are slowly pricing out the scenario of a Meloni-like, euro-compliant far-right government in France, which is what drove the recent bond stress.",
+      "quote": "I think that scenario of a Meloni-like transition is slowly being depriced.",
+      "kind": "thesis",
+      "horizon": "ongoing",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Shahin Vallee",
+      "speaker_role": "guest",
+      "theme": "europe",
+      "subject": "ECB backstop for French debt",
+      "claim": "The ECB is very unlikely to step in to cap French spreads because France shows no sign of delivering a credible fiscal path, and Germany would pay a political cost for allowing it.",
+      "quote": "I think as a result of that, it's very unlikely that the ECB can step in.",
+      "kind": "forecast",
+      "horizon": "before French fiscal credibility is restored",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Shahin Vallee",
+      "speaker_role": "guest",
+      "theme": "europe",
+      "subject": "Sovereign-bank doom loop in France",
+      "claim": "French banks hold relatively little government debt and are not facing a dollar funding squeeze, so a sovereign-bank doom loop is less of a worry than in 2011.",
+      "quote": "I'm less worried about a sovereign bank doom loop now than I would have been, you know, 10, 15 years ago.",
+      "kind": "thesis",
+      "horizon": "current",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Shahin Vallee",
+      "speaker_role": "guest",
+      "theme": "europe",
+      "subject": "French fiscal consolidation",
+      "claim": "Consolidating French public finances will require restoring a wealth tax and reforming pensions.",
+      "quote": "I think the wealth tax is an inevitable part of the adjustment process, as well as I think pension reform is an inevitable part of the adjustment process on the spending side.",
+      "kind": "forecast",
+      "horizon": "coming years",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Shahin Vallee",
+      "speaker_role": "guest",
+      "theme": "europe",
+      "subject": "Le Pen fiscal credibility",
+      "claim": "Le Pen's ultra-strict constitutional fiscal rule, paired with no concrete pension or spending plans, is unsustainable, and she will have to disappoint either markets or voters.",
+      "quote": "I don't think that tension is going to be able to survive. At some point, she's going to have to disappoint someone.",
+      "kind": "forecast",
+      "horizon": "during the 2027 campaign",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Shahin Vallee",
+      "speaker_role": "guest",
+      "theme": "europe",
+      "subject": "French debt crisis resolution",
+      "claim": "The building blocks (a national fiscal consensus then ECB TPI/OMT) exist, but he cannot see them happening before the 2027 French elections, so there is no near-term catalyst.",
+      "quote": "I struggle to see how they happen on this side of the French elections.",
+      "kind": "forecast",
+      "horizon": "before the 2027 French elections",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Joe Weisenthal",
+      "speaker_role": "host",
+      "theme": "ai_jobs_economy",
+      "subject": "AI and taxation of capital",
+      "claim": "As AI does more of the work it will get harder to tax labor, so governments will have to tax capital more.",
+      "quote": "it's going to be harder for governments to get money out of taxing labor.",
+      "kind": "forecast",
+      "horizon": "AI-powered future",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    }
+  ],
+  "best_analogy": {"speaker": "Shahin Vallee", "quote": "Emmanuel Macron would sadly be our Renzi in Italy, kind of the last, you know, force of the center who's trying to hold the center together and who eventually fails to do so."},
+  "funny_moment": {"quote": "French bonds no longer the goat. Did you get that? Oh, come on. Goat. Like oats? G-O-A-T.", "context": "Joe's botched French-bond pun about 'greatest of all time' and Tracy mishearing it as oats."}
+}

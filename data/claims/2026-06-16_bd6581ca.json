@@ -1,0 +1,120 @@
+{
+  "slug": "2026-06-16_bd6581ca",
+  "date": "2026-06-16",
+  "title": "The Iran War's Lasting Scars Across Asia",
+  "guests": [{"name": "Oanh Ha", "affiliation": "Bloomberg (Big Take Asia)"}],
+  "summary": "Even with an interim US-Iran deal to reopen Hormuz, the hosts argue Asia faces lasting damage: demand destruction, strained fuel subsidies, and a food shock that has not yet hit as farmers skip planting. They also argue the war cemented a stockpile-and-redundancy mindset that is itself inflationary, while AI capex swamps usual macro signals like the dollar.",
+  "themes": ["iran_war", "food_agriculture", "inflation", "geopolitics_other"],
+  "claims": [
+    {
+      "speaker": "Joe Weisenthal",
+      "speaker_role": "host",
+      "theme": "food_agriculture",
+      "subject": "global food prices and fertilizer",
+      "claim": "Hormuz closure will cause food stress worldwide in the next planting season, led by Southeast Asia, which could even lead China to cut imports.",
+      "quote": "The closure of the Strait of Hormuz is going to create a food stress in much of the world during the next planting season.",
+      "kind": "forecast",
+      "horizon": "next planting season, 2026-27",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Tracy Alloway",
+      "speaker_role": "host",
+      "theme": "food_agriculture",
+      "subject": "Asia food crisis",
+      "claim": "A food crisis in Asia could be one of the shoes yet to drop as farmers skip planting because they cannot afford diesel.",
+      "quote": "perhaps one of the shoes that may be yet to drop is a food crisis in Asia.",
+      "kind": "forecast",
+      "horizon": "coming months",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Joe Weisenthal",
+      "speaker_role": "host",
+      "theme": "china",
+      "subject": "China imports",
+      "claim": "China may be deliberately reducing imports so that its manufacturing customers, hit by food stress, have more capacity to buy next year.",
+      "quote": "there may be an element where China is choosing to reduce its imports so that its customers of manufacturers have more capacity come next year.",
+      "kind": "thesis",
+      "horizon": "2026-27",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Tracy Alloway",
+      "speaker_role": "host",
+      "theme": "oil_energy",
+      "subject": "US Strategic Petroleum Reserve",
+      "claim": "The US is nearing its operational minimum for the SPR, so its ability to cushion high prices will run out soon.",
+      "quote": "the issue in the U.S. is like crunch time could come, right? Like they're going to lose that buffer pretty soon.",
+      "kind": "forecast",
+      "horizon": "near term",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Joe Weisenthal",
+      "speaker_role": "host",
+      "theme": "chips_compute",
+      "subject": "AI capex and memory chip demand",
+      "claim": "AI spending is so existential that it swamps traditional macro signals like rates and FX, so memory chip purchases from Korea continue regardless of the dollar.",
+      "quote": "People are going to spend a crazy amount of money on memory chips from Korea, period.",
+      "kind": "thesis",
+      "horizon": "",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Tracy Alloway",
+      "speaker_role": "host",
+      "theme": "chips_compute",
+      "subject": "helium supply and semiconductors",
+      "claim": "If helium truly runs out due to a persistent Hormuz closure, chip manufacturing would become much harder.",
+      "quote": "if there's going to be like one link where the persistent closure of the Strait of Hormuz might actually intersect with that, it would be if they truly run out of helium.",
+      "kind": "forecast",
+      "horizon": "if Hormuz stays closed",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Tracy Alloway",
+      "speaker_role": "host",
+      "theme": "inflation",
+      "subject": "stockpiling and inflation",
+      "claim": "Everyone building stockpiles and redundant capacity at once is itself inflationary, so resilience means structurally higher prices.",
+      "quote": "if you have everyone all at once trying to do this, that consumes resources, right? That is de facto inflationary.",
+      "kind": "thesis",
+      "horizon": "",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Joe Weisenthal",
+      "speaker_role": "host",
+      "theme": "geopolitics_other",
+      "subject": "economic sanctions effectiveness",
+      "claim": "The oil shock and the resilience of sanctioned economies like North Korea call into question how powerful a tool sanctions really are.",
+      "quote": "I just think like the degree to which sanctions are a powerful tool or that they can really be used to like crush any enemy, all of it's being called into question right now.",
+      "kind": "thesis",
+      "horizon": "",
+      "specificity": "vague",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Tracy Alloway",
+      "speaker_role": "host",
+      "theme": "tariffs_trade",
+      "subject": "deglobalization and trade barriers",
+      "claim": "Rising trade barriers and distrust between countries will weigh on productivity and prices.",
+      "quote": "Trade barriers are going up and countries don't trust each other. And that is going to have consequences for both productivity and prices.",
+      "kind": "forecast",
+      "horizon": "",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    }
+  ],
+  "best_analogy": {"speaker": "Oanh Ha", "quote": "War in Iran and the virtual closure of the Strait of Hormuz have effectively slapped a war tax on vital products, and it's impacted every corner of the global economy."},
+  "funny_moment": {"quote": "I will always keep an extra supply of toilet paper from now until forever, basically.", "context": "Hosts joke that pandemic-era Hong Kong taught them to hoard toilet paper, illustrating the stockpile mindset."}
+}

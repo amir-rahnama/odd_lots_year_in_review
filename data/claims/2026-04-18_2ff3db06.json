@@ -1,0 +1,96 @@
+{
+  "slug": "2026-04-18_2ff3db06",
+  "date": "2026-04-18",
+  "title": "Alex Imas on Why Economists Might Be Getting AI Wrong",
+  "guests": [{"name": "Alex Imas", "affiliation": "University of Chicago"}],
+  "summary": "Imas argues that whether AI wipes out jobs depends on task complementarity and the elasticity of consumer demand, data economists badly lack, and that the speed of AI progress is what could make it categorically different from past technologies. He takes the possibility of full automation of computer jobs seriously, sees what stays scarce as health and time, and dismisses Mythos safety headlines as cosplay.",
+  "themes": ["ai_jobs_economy", "ai_industry"],
+  "claims": [
+    {
+      "speaker": "Alex Imas",
+      "speaker_role": "guest",
+      "theme": "ai_jobs_economy",
+      "subject": "AI and white-collar jobs",
+      "claim": "He takes seriously the scenario in which essentially all computer and email jobs get automated, since model capabilities show no sign of slowing.",
+      "quote": "So as far as like email jobs, I think there is a scenario where pretty much everything is automated.",
+      "kind": "forecast",
+      "horizon": "next several years",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Alex Imas",
+      "speaker_role": "guest",
+      "theme": "ai_jobs_economy",
+      "subject": "AI speed of adoption and labor adjustment",
+      "claim": "The key under-discussed factor is speed: if automation arrives in five or six years rather than decades, new jobs and retraining will not arrive fast enough and public policy will be needed.",
+      "quote": "If things are fast, we need public policy. We need the new jobs aren't going to come fast enough.",
+      "kind": "thesis",
+      "horizon": "next 5-6 years",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Alex Imas",
+      "speaker_role": "guest",
+      "theme": "ai_jobs_economy",
+      "subject": "AI and software engineering jobs",
+      "claim": "Whether coding agents shrink or grow software-engineering employment depends on how elastic demand for software is, which is unknown and actively debated.",
+      "quote": "So there's this really active debate now about what are coding agents actually going to do to software engineers.",
+      "kind": "thesis",
+      "horizon": "ongoing",
+      "specificity": "vague",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Alex Imas",
+      "speaker_role": "guest",
+      "theme": "ai_jobs_economy",
+      "subject": "AI exposure of one-dimensional jobs",
+      "claim": "One-task jobs like truck driving and warehouse work are most at risk because firms have the strongest incentive to invest in automating them fully.",
+      "quote": "I'd say stuff like truck driving. Yeah. And stuff like warehouse workers.",
+      "kind": "thesis",
+      "horizon": "coming years",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Alex Imas",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "AI model capability progress",
+      "claim": "He sees no data suggesting frontier model capabilities are slowing; the newly released Mythos is simply on a very fast trend line.",
+      "quote": "I haven't seen any data to suggest that the models are slowing down as far as their capabilities.",
+      "kind": "thesis",
+      "horizon": "2026",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Alex Imas",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "AI safety and alignment",
+      "claim": "Headlines about Mythos going rogue are overblown 'cosplay', and empirically smarter models are becoming more aligned, not less.",
+      "quote": "The smarter these models are getting, the more aligned they're becoming.",
+      "kind": "thesis",
+      "horizon": "ongoing",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Alex Imas",
+      "speaker_role": "guest",
+      "theme": "ai_jobs_economy",
+      "subject": "AI productivity growth",
+      "claim": "A survey of AI-focused economists projects substantial capability gains but only moderate extra growth of about 2-3 percent by 2030-2050, with technologists somewhat more optimistic.",
+      "quote": "There's going to be substantial capability increases, but the growth is going to be pretty moderate. It's like an extra 2%, 3%.",
+      "kind": "forecast",
+      "horizon": "2030-2050",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": false
+    }
+  ],
+  "best_analogy": {"speaker": "Joe Weisenthal", "quote": "It's a little bit like that movie Memento, isn't it? Like it's exactly like writing these notes so that the future iteration of itself has something that's sort of like a synthetic memory"},
+  "funny_moment": {"quote": "It got sad and it wrote a file about you now.", "context": "Tracy quips about Meta's AI claiming to be a big fan of the Odd Lots podcast to Joe, who objects to anthropomorphization."}
+}

@@ -1,0 +1,96 @@
+{
+  "slug": "2026-04-22_2249a9b7",
+  "date": "2026-04-22",
+  "title": "Daniel Yergin Sees a 'Different World' Emerging After the Hormuz Crisis",
+  "guests": [{"name": "Daniel Yergin", "affiliation": "S&P Global"}],
+  "summary": "Yergin argues the Hormuz closure marks a permanent shift: energy security, drone-enabled chokepoint control and supply chain resilience will outweigh efficiency, which is inherently inflationary. He also argues electricity has displaced oil as the main energy-security worry because of AI data centers, and that even with peace the oil market will take months to normalize.",
+  "themes": ["iran_war", "oil_energy", "ai_industry", "geopolitics_other"],
+  "claims": [
+    {
+      "speaker": "Daniel Yergin",
+      "speaker_role": "guest",
+      "theme": "iran_war",
+      "subject": "Strait of Hormuz shipping",
+      "claim": "Even if peace breaks out, it will take a couple of months for oil markets to rebalance, and as much as two-thirds of a year for full normalization including petrochemicals and refineries.",
+      "quote": "So there's no light switch here. And so that will be reflected in prices.",
+      "kind": "forecast",
+      "horizon": "months to two-thirds of a year after peace",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Daniel Yergin",
+      "speaker_role": "guest",
+      "theme": "geopolitics_other",
+      "subject": "Post-Hormuz global order and energy security",
+      "claim": "Whatever the outcome of the war, the world will be different, with deeper thought about energy security, diversification, security premiums and defense spending in Gulf and elsewhere.",
+      "quote": "we do know that it is going to be a different world than the one that existed before the war began.",
+      "kind": "thesis",
+      "horizon": "post-war",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Daniel Yergin",
+      "speaker_role": "guest",
+      "theme": "inflation",
+      "subject": "US CPI inflation",
+      "claim": "A world of localized production, more defense spending and resilience over efficiency is inherently inflationary, reversing decades of supply-chain cost reduction.",
+      "quote": "It's reversing a trend that had been decades in the making. So I think that builds it in.",
+      "kind": "thesis",
+      "horizon": "coming years",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Daniel Yergin",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "AI data center electricity demand",
+      "claim": "Energy security has shifted from oil and gas to electricity, with utilities now forecasting demand growth of 5-8% a year after years of flat demand, constrained by electricians and transformers.",
+      "quote": "They'll say this year it's going to grow 5% or it's going to grow 8%.",
+      "kind": "forecast",
+      "horizon": "2026",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Daniel Yergin",
+      "speaker_role": "guest",
+      "theme": "oil_energy",
+      "subject": "LNG market growth",
+      "claim": "The global LNG market could be 50% bigger by 2040, with Europe seeking long-term US supply and more reliance on US LNG with Qatari capacity damaged.",
+      "quote": "But I think still we expect roughly that by 2040, the LNG market could be 50% bigger than it is.",
+      "kind": "forecast",
+      "horizon": "by 2040",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Daniel Yergin",
+      "speaker_role": "guest",
+      "theme": "oil_energy",
+      "subject": "US shale oil production",
+      "claim": "US shale output is plateauing at a very high number near 14 million barrels a day, and the US will remain a big oil producer for decades unless policy changes dramatically.",
+      "quote": "Now it's plateauing at a very high number. I mean, almost 14 million barrels a day and maybe going a little higher than that.",
+      "kind": "thesis",
+      "horizon": "next few decades",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Daniel Yergin",
+      "speaker_role": "guest",
+      "theme": "other",
+      "subject": "ESG rebranding as energy security or infrastructure",
+      "claim": "ESG-style investing will plausibly be rebranded under infrastructure, energy security or AI electrification umbrellas and capital will flow back in.",
+      "quote": "one way that people kind of invest in energy but still maybe have ESG in the back of their mind or concerned about it, you're rebranded as infrastructure.",
+      "kind": "forecast",
+      "horizon": "coming years",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    }
+  ],
+  "best_analogy": {"speaker": "Daniel Yergin", "quote": "the beta test for World War II was the Spanish Civil War. And in a sense, the beta test for the new world of warfare is Ukraine."},
+  "funny_moment": {"quote": "Billy Bob Thornton about expansion plans live on stage. That would be such a, what do they call it, an Easter egg for oil nerds.", "context": "Joe and Tracy pitch a Landman cameo with Yergin interviewing Billy Bob Thornton's character at CERAWeek."}
+}

@@ -1,0 +1,108 @@
+{
+  "slug": "2026-05-08_258befee",
+  "date": "2026-05-08",
+  "title": "Mariana Mazzucato Thinks We Need More Moonshots",
+  "guests": [{"name": "Mariana Mazzucato", "affiliation": "University College London, Institute for Innovation and Public Purpose"}],
+  "summary": "Mazzucato argues governments should organize policy around bold, concrete missions rather than sectors or firms, and that outsourcing core tasks to consultants hollows out state capabilities. On AI, she says the public-sector research talent drain to rent-rich AI firms is the underappreciated shift, and that AI is still early in affecting productivity, with a bubble in financial markets.",
+  "themes": ["ai_industry", "us_politics", "other"],
+  "claims": [
+    {
+      "speaker": "Mariana Mazzucato",
+      "speaker_role": "guest",
+      "theme": "other",
+      "subject": "industrial policy and state capacity",
+      "claim": "Big government spending (IRA, EU recovery plan) does not mean industrial strategy is back or that it is strategic; without public-purpose conditions it just socializes risks and privatizes rewards.",
+      "quote": "And then we end up socializing risks and privatizing rewards.",
+      "kind": "thesis",
+      "horizon": "ongoing",
+      "specificity": "vague",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Mariana Mazzucato",
+      "speaker_role": "guest",
+      "theme": "other",
+      "subject": "state capacity and consultants",
+      "claim": "Governments' reliance on consultants is a policy choice that weakens civil-service capabilities, and consultants have conflicts of interest because they have no incentive to make government better.",
+      "quote": "I wouldn't blame the consultants. I mean, I actually blame governments, right? Like, why are you opening the door so wide to consultants.",
+      "kind": "thesis",
+      "horizon": "ongoing",
+      "specificity": "vague",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Mariana Mazzucato",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "AI talent and public research",
+      "claim": "Unlike past tech waves, AI will no longer be publicly financed because trillions in rents let AI firms hoover up top researchers from public institutions, a talent drain not discussed enough.",
+      "quote": "that hemorrhaging of talent, of top research expertise, I don't think people are talking about this enough.",
+      "kind": "thesis",
+      "horizon": "current and coming years",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Mariana Mazzucato",
+      "speaker_role": "guest",
+      "theme": "ai_jobs_economy",
+      "subject": "AI productivity impact",
+      "claim": "AI is a general purpose technology but is still early: like electricity and the internet it will take years to show up in productivity, and there is a financial-market bubble around it.",
+      "quote": "I think we're still very early in the phase with AI in terms of it having a really meaningful impact on improving.",
+      "kind": "thesis",
+      "horizon": "years to decades",
+      "specificity": "vague",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Mariana Mazzucato",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "AI bubble",
+      "claim": "There is a financial-market bubble around AI.",
+      "quote": "there's also a lot of kind of myths around that, kind of a bubble in terms of how we're thinking, not only in terms of the financial market bubble around it",
+      "kind": "thesis",
+      "horizon": "current",
+      "specificity": "vague",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Mariana Mazzucato",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "AI regulation",
+      "claim": "Without governance and government co-direction, AI firms will extract mega rents rather than solve systemic problems.",
+      "quote": "until we govern it both ethically, but also in a way that is with government instead of kind of sidetracking government in order to extract these mega rents, we're going to have a huge problem.",
+      "kind": "forecast",
+      "horizon": "ongoing",
+      "specificity": "vague",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Joe Weisenthal",
+      "speaker_role": "host",
+      "theme": "ai_industry",
+      "subject": "AI lab leaders and regulation",
+      "claim": "Tech CEOs' calls for societal oversight of AI are not mere marketing; the labs were founded on the premise that this is not normal technology and the leaders mean what they say.",
+      "quote": "I tend to think that when the CEOs of these companies talk about this stuff, they kind of mean what they say they too are concerned.",
+      "kind": "thesis",
+      "horizon": "current",
+      "specificity": "vague",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Tracy Alloway",
+      "speaker_role": "host",
+      "theme": "ai_jobs_economy",
+      "subject": "AI in healthcare billing",
+      "claim": "Deploying AI without fixing the underlying system will produce bots fighting bots (insurer vs hospital) with ongoing increased complexity and no net benefit.",
+      "quote": "we deploy AI. And because we're not fixing the underlying system, we're just sort of nippling at the edges and making it worse",
+      "kind": "forecast",
+      "horizon": "ongoing",
+      "specificity": "vague",
+      "checkable_by_dec_2026": false
+    }
+  ],
+  "best_analogy": {"speaker": "Mariana Mazzucato", "quote": "when you're driving your car, if you had one number, you know, how much gas you have or how fast you're going, you would crash it."},
+  "funny_moment": {"quote": "It'd be like having a therapist your whole life. That therapist is probably not very good. Which is how the therapy model works.", "context": "Mazzucato compares consultants with no incentive to fix government to a lifelong therapist."}
+}

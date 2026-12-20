@@ -1,0 +1,377 @@
+[
+ {
+  "id": "62",
+  "verdict": "mostly_right",
+  "outcome": "In Jan 2026 the top Google, OpenAI and Anthropic models were broadly comparable, and through 2026 Claude Code stayed central to Anthropic's business (Max/Ultra plans, Enterprise at $20 seat plus API-rate usage). However, Anthropic's Mythos (April) was described as far ahead on cyber, and Epoch put the closed frontier led by Opus 5.5 and GPT-6 Astra.",
+  "reasoning": "Parity as of January is plausible and the lock-in logic held, but parity was not durable at the very top (Mythos), and 'harder to disrupt' is partly undercut by open-weight models reaching Mythos-class by December.",
+  "sources": [
+   "https://www.theregister.com/ai-and-ml/2026/12/04/chinese-open-weight-models-now-about-six-months-behind-the-leaders/5314471",
+   "https://www.theregister.com/ai-and-ml/2026/12/10/open-weight-models-have-caught-up-with-anthropic-mythos-which-was-supposed-to-be-the-end-of-cybersecurity/5315745",
+   "https://claude.com/pricing"
+  ]
+ },
+ {
+  "id": "64",
+  "verdict": "mixed",
+  "outcome": "Commoditization pressure was real: open-weight models carried 78% of OpenRouter tokens by late Nov 2026 and DeepSeek tokens priced at about $0.02 per million versus $0.71 for Anthropic on Ornn. But closed labs still captured roughly 70-75% of OpenRouter spend and Anthropic reportedly earns 50-60% blended gross margin on subscriptions.",
+  "reasoning": "Copyability and cheap substitutes eroded token pricing, but frontier labs still monetized strongly, so 'hard to monetize' held only for the commodity tier.",
+  "sources": [
+   "https://openrouter.ai/state-of-ai/2026",
+   "https://www.theregister.com/ai-and-ml/2026/12/09/open-weight-models-are-now-dominating-openrouter/5315656",
+   "https://finance.biggo.com/news/173039423dab79be"
+  ]
+ },
+ {
+  "id": "603",
+  "verdict": "mixed",
+  "outcome": "By late 2026 Chinese open-weight models were about 4-7 months behind closed frontier (Epoch, Mozilla), with a 15-25 point deficit on hard reasoning benchmarks, though AISI later found Kimi K3.1 Pro comparable to Mythos 5. Open-weight tokens cost about $0.057 per million versus about $0.50 for closed (roughly 9x cheaper on OpenRouter).",
+  "reasoning": "The 'vastly cheaper' half is right; the '3 to 5 percent worse' half is too generous on hard benchmarks in May 2026, and the 'no open model is as good' quote itself is inconsistent with the claim.",
+  "sources": [
+   "https://www.theregister.com/ai-and-ml/2026/12/04/chinese-open-weight-models-now-about-six-months-behind-the-leaders/5314471",
+   "https://openrouter.ai/state-of-ai/2026",
+   "https://www.theregister.com/ai-and-ml/2026/12/10/open-weight-models-have-caught-up-with-anthropic-mythos-which-was-supposed-to-be-the-end-of-cybersecurity/5315745"
+  ]
+ },
+ {
+  "id": "675",
+  "verdict": "mostly_right",
+  "outcome": "Routing drew heavy investment in 2026: OpenRouter raised $113M Series B at a $1.3B valuation (May), later reported in acquisition talks at up to $10B, Martian reportedly near $1.3B, and Fortune (Aug 9) wrote 'why every company wants an AI model router'. Routers reportedly cut costs 57-85%.",
+  "reasoning": "Directional call on heavy investment in routing played out within the year; the specific 100x per-query cost claim is the speaker's premise and was not tested.",
+  "sources": [
+   "https://fortune.com/2026/08/09/why-every-company-wants-an-ai-model-router-right-now/",
+   "https://techfastforward.com/articles/openrouter-raises-113m-and-doubles-to-1-3b-valuation"
+  ]
+ },
+ {
+  "id": "741",
+  "verdict": "mostly_right",
+  "outcome": "OpenRouter data show Chinese models accounted for 83% of open-weight traffic in 2026 and open-weight models handled 78% of tokens by late November, with agentic workloads driving cost-sensitive adoption. Specific claims about GLM/Kimi with Opus as judge were not independently verified.",
+  "reasoning": "Broad shift to Chinese open models by cost-sensitive builders is supported by usage data, but OpenRouter is not a pure sample of US AI-native enterprises.",
+  "sources": [
+   "https://openrouter.ai/state-of-ai/2026",
+   "https://www.theregister.com/ai-and-ml/2026/12/09/open-weight-models-are-now-dominating-openrouter/5315656"
+  ]
+ },
+ {
+  "id": "758",
+  "verdict": "mixed",
+  "outcome": "Chinese open models are far cheaper, but measured gaps were smaller than 150x: Ornn shows DeepSeek at $0.02 per million versus Anthropic $0.71 (about 35x) and OpenRouter shows open-weight about 9x cheaper than closed on average; the cheapest-to-priciest model spread peaked around 69x.",
+  "reasoning": "Directionally right that Chinese token cost is a tiny fraction of US cost and that firms are strong competitors, but the quoted 1/150th figure (explicitly hearsay) overstates the typical ratio.",
+  "sources": [
+   "https://data.ornn.com/markets/tokens",
+   "https://openrouter.ai/state-of-ai/2026"
+  ]
+ },
+ {
+  "id": "1031",
+  "verdict": "right",
+  "outcome": "On Dec 10, 2026 reporting said open-weight models had caught up with Mythos; the UK AISI found Kimi K3.1 Pro comparable to Claude Mythos 5 on every range tested, at about one fifth of the price. Anti-open-source regulatory bills were proposed in Dec but not passed.",
+  "reasoning": "The forecast of open models matching/surpassing Mythos within months came true in roughly 3 months; the regulation part is a policy preference, not a prediction, and was not enacted.",
+  "sources": [
+   "https://www.theregister.com/ai-and-ml/2026/12/10/open-weight-models-have-caught-up-with-anthropic-mythos-which-was-supposed-to-be-the-end-of-cybersecurity/5315745",
+   "https://www.theregister.com/ai-and-ml/2026/12/04/chinese-open-weight-models-now-about-six-months-behind-the-leaders/5314471"
+  ]
+ },
+ {
+  "id": "1209",
+  "verdict": "mostly_right",
+  "outcome": "OpenRouter reported open-weight models handled 78% of tokens in late Nov 2026, up from 31% in early Dec 2025, at about $0.057 per million versus about $0.50 for closed. Open-weight models still earned only about 29% of OpenRouter spend.",
+  "reasoning": "Roughly right on usage share and cost, but the starting share (31% not 20%) was higher, and this is usage on one marketplace, not the overall market.",
+  "sources": [
+   "https://openrouter.ai/state-of-ai/2026",
+   "https://www.theregister.com/ai-and-ml/2026/12/09/open-weight-models-are-now-dominating-openrouter/5315656"
+  ]
+ },
+ {
+  "id": "63",
+  "verdict": "mixed",
+  "outcome": "Analysis in Oct 2026 estimated the $200 plan delivers about $12,000 of tokens at API list prices (far above the stated $1,000-2,000), yet Anthropic still earns an estimated 50-60% blended gross margin because average utilization is only about 10%. Anthropic also restructured plans (Max $100, Ultra $200) and adjusted limits in 2026.",
+  "reasoning": "The plan is discounted versus list price, but 'heavy users cost Anthropic money' is true only at the tail; the magnitude and 'heavily subsidized' framing are disputed by margin estimates.",
+  "sources": [
+   "https://finance.biggo.com/news/173039423dab79be",
+   "https://claude.com/pricing"
+  ]
+ },
+ {
+  "id": "355",
+  "verdict": "mostly_right",
+  "outcome": "Token volumes exploded (paid open-weight tokens up 123x and closed up 15x on OpenRouter in 2026) and token spend became a CFO-level line item (Meta cited third-party AI token costs; Accenture saw one tool grow 113x in 10 weeks). Unit prices fell at the low end but frontier prices reversed upward in 2026, and the usage-weighted index nearly doubled Dec-May before falling.",
+  "reasoning": "Volume-up and total-spend-up are clearly right; 'per-unit price falls quite a bit' held for blended/open models but not for frontier models.",
+  "sources": [
+   "https://openrouter.ai/state-of-ai/2026",
+   "https://fortune.com/2026/07/29/cfo-hitting-cost-wall-ai-tokens-accenture/",
+   "https://cryptobriefing.com/silicon-data-llm-token-index-jumps-36/"
+  ]
+ },
+ {
+  "id": "356",
+  "verdict": "right",
+  "outcome": "Through 2026 CFOs reported token sticker shock: Axios (May 28) on AI sticker shock, a survey on unpredictable token bills (June), Fortune (July 29) on CFOs hitting a 'cost wall', and one report of a bill five times the contract value.",
+  "reasoning": "Multiple independent reports document bills far above expectations within 2026.",
+  "sources": [
+   "https://www.axios.com/2026/05/28/ai-spending-roi-enterprise-costs",
+   "https://fortune.com/2026/07/29/cfo-hitting-cost-wall-ai-tokens-accenture/"
+  ]
+ },
+ {
+  "id": "608",
+  "verdict": "mostly_right",
+  "outcome": "After May 2026, companies increasingly managed inference mix: model routers drew heavy funding, open-weight models carried 78% of tokens, and CFOs adopted spend controls (Fortune, CFO.com). Silicon Data noted in Dec that some buyers shifted back toward pricier frontier models.",
+  "reasoning": "Broadly consistent with growing selectivity; the valuation-dynamics part is unfalsifiable and the late-year shift back to premium models partly cuts the other way.",
+  "sources": [
+   "https://fortune.com/2026/07/29/cfo-hitting-cost-wall-ai-tokens-accenture/",
+   "https://fortune.com/2026/08/09/why-every-company-wants-an-ai-model-router-right-now/",
+   "https://cryptobriefing.com/silicon-data-llm-token-index-jumps-36/"
+  ]
+ },
+ {
+  "id": "703",
+  "verdict": "right",
+  "outcome": "Silicon Data's LLM Token Expenditure Index nearly doubled from December 2025 to May 2026 (it later fell about 20% by July and below $1 per million in October).",
+  "reasoning": "The stated Dec 2025 to Jun 2026 window matches the reported near-doubling.",
+  "sources": [
+   "https://cryptobriefing.com/silicon-data-llm-token-index-jumps-36/"
+  ]
+ },
+ {
+  "id": "766",
+  "verdict": "mostly_wrong",
+  "outcome": "Unit costs did not generally halve in weeks: the usage-weighted index nearly doubled Dec-May, frontier token prices rose in 2026 (new flagships roughly twice as pricey), and the median frontier blended price was about $8 in Dec. Only cheap Chinese models such as DeepSeek V4 Flash saw very low prices, and CFOs imposed budget controls rather than abandoning them.",
+  "reasoning": "Cheap-tier deflation is real but the 'halve in a few weeks' and 'budget policies obsolete' claims were contradicted by rising prices and spending controls.",
+  "sources": [
+   "https://cryptobriefing.com/silicon-data-llm-token-index-jumps-36/",
+   "https://benchlm.ai/token-price-index",
+   "https://fortune.com/2026/07/29/cfo-hitting-cost-wall-ai-tokens-accenture/"
+  ]
+ },
+ {
+  "id": "797",
+  "verdict": "mostly_right",
+  "outcome": "Token demand kept growing strongly (Accenture usage up 113x in 10 weeks; paid token volumes up 15-123x), and by late July CFOs were hitting a 'cost wall' with guidance on managing runaway spend, so some clamping began.",
+  "reasoning": "Bullish demand reading and eventual austerity both appear in the record, though no broad clampdown has stopped demand growth.",
+  "sources": [
+   "https://fortune.com/2026/07/29/cfo-hitting-cost-wall-ai-tokens-accenture/",
+   "https://openrouter.ai/state-of-ai/2026"
+  ]
+ },
+ {
+  "id": "815",
+  "verdict": "mostly_right",
+  "outcome": "Claude Enterprise moved to $20 per seat plus usage billed at API rates (no included allowance, older bundled seat types dropped on new contracts) by Sept 2026, and Fortune/Axios document vendors shifting to usage-based token pricing. 'All' vendors did not switch.",
+  "reasoning": "Claude did move to token-based billing first among major tools as predicted; 'they're all going to' is an overgeneralization not fully borne out.",
+  "sources": [
+   "https://claude.com/pricing",
+   "https://fortune.com/2026/07/29/cfo-hitting-cost-wall-ai-tokens-accenture/"
+  ]
+ },
+ {
+  "id": "172",
+  "verdict": "right",
+  "outcome": "DRAM contract prices rose about 300% across 2026 (index 100 to about 401), with a fourth straight quarterly increase in Q4 (Samsung about +20%, TrendForce 10-15% conventional, 15-20% with HBM); makers say the shortage runs through 2028.",
+  "reasoning": "The shortage persisted and worsened throughout 2026 exactly as forecast.",
+  "sources": [
+   "https://www.trendforce.com/presscenter/news/20260930-13258.html",
+   "https://www.techspot.com/news/114833-pc-shipments-headed-their-lowest-level-since-2005.html"
+  ]
+ },
+ {
+  "id": "176",
+  "verdict": "right",
+  "outcome": "Gartner/IDC forecast 2026 PC shipments down about 13.9% and smartphones down about 14.0% due to memory costs; Apple raised iPhone prices $100 across the line in Sept, and laptop makers reported 20-30% component cost increases.",
+  "reasoning": "Demand destruction, price hikes and launch pressures (e.g. iPhone 18 DRAM shortages) all materialized in 2026.",
+  "sources": [
+   "https://www.techspot.com/news/114833-pc-shipments-headed-their-lowest-level-since-2005.html",
+   "https://www.washingtonpost.com/business/2026/09/09/apple-increased-prices-its-new-iphone-18-line-older-models/"
+  ]
+ },
+ {
+  "id": "177",
+  "verdict": "right",
+  "outcome": "Apple guided Dec-quarter gross margin to 45-46% versus a 48.8% four-quarter average, citing 'unprecedented' memory pricing; the Sept quarter already showed about a one-point hit from memory.",
+  "reasoning": "Meaningful margin impact showed up in the second half of 2026 as Apple said it would.",
+  "sources": [
+   "https://9to5mac.com/2026/11/02/apple-says-memory-costs-and-siri-ai-will-weigh-on-holiday-quarter-profit-margins/"
+  ]
+ },
+ {
+  "id": "709",
+  "verdict": "mostly_right",
+  "outcome": "Memory demand stayed intense despite macro headwinds (Fed raised rates to 4.00-4.25% on Dec 9, 10-year yield near 5%): DRAM contract prices rose about 300% in 2026 and Q4 increases continued, though spot DRAM began falling in December.",
+  "reasoning": "AI-driven memory buying overrode rate pressure through 2026; I did not verify Korea-specific export figures or dollar sensitivity.",
+  "sources": [
+   "https://www.trendforce.com/presscenter/news/20260930-13258.html",
+   "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+  ]
+ },
+ {
+  "id": "731",
+  "verdict": "mixed",
+  "outcome": "The condition (DRAM prices rising meteorically) was met, and Apple tested CXMT memory, but through Dec contract prices were still rising and makers expect the shortage through 2028; only spot prices began falling in December. No clear evidence yet that Chinese capacity or workarounds widened supply or hurt the bottleneck trade.",
+  "reasoning": "Direction of incentives is plausible but the outcome is unproven; spot softness in December is an early signal only, so I graded mixed rather than wrong or right.",
+  "sources": [
+   "https://www.trendforce.com/presscenter/news/20260930-13258.html",
+   "https://finance.yahoo.com/technology/articles/apple-tests-cxmt-chinese-memory-132557659.html"
+  ]
+ },
+ {
+  "id": "850",
+  "verdict": "right",
+  "outcome": "Apple raised all iPhone 18 prices by $100 on Sept 9, 2026 (18 Pro to $1,199, Pro Max to $1,299) and also raised prices on older models, citing memory costs.",
+  "reasoning": "Apple did raise prices again on the September phones as Gurman predicted.",
+  "sources": [
+   "https://www.washingtonpost.com/business/2026/09/09/apple-increased-prices-its-new-iphone-18-line-older-models/"
+  ]
+ },
+ {
+  "id": "851",
+  "verdict": "too_early",
+  "outcome": "As of December 2026 Apple had tested CXMT memory and was 'continuing to evaluate' CXMT DRAM and YMTC NAND, but faced bipartisan Senate pushback (July) and CXMT refused price cuts; no confirmed use in China iPhone SKUs.",
+  "reasoning": "Reports of testing support the direction, but 'near term' is vague and adoption is unconfirmed, so no clear verdict yet.",
+  "sources": [
+   "https://9to5mac.com/2026/07/29/apple-faces-bipartisan-senate-pushback-over-plans-to-buy-chinese-memory-chips/",
+   "https://finance.yahoo.com/technology/articles/apple-tests-cxmt-chinese-memory-132557659.html"
+  ]
+ },
+ {
+  "id": "1398",
+  "verdict": "right",
+  "outcome": "Bloomberg Economics' Anna Wong's point was borne out: Black Friday/Cyber Monday discounts on video and audio products were smaller than in the prior two years, with memory costs passing through (laptop makers saw 20-30% higher component costs); Adobe had TV discounts peaking around 23% versus 24.2% in 2025.",
+  "reasoning": "Reported data support smaller electronics discounts tied to AI-driven memory prices.",
+  "sources": [
+   "https://finance.yahoo.com/technology/ai/articles/electronics-discounts-shrinking-because-ai-191616980.html",
+   "https://beebulletin.com/black-friday-tech-deals/"
+  ]
+ },
+ {
+  "id": "41",
+  "verdict": "right",
+  "outcome": "The Case-Shiller national index rose only 2.1% year over year in Sept 2026 and real prices fell for 16 straight months; existing-home sales hit 3.49M in Nov, the lowest since 2010.",
+  "reasoning": "Prices were roughly flat to down in real terms, consistent with poor forward real-estate returns.",
+  "sources": [
+   "https://calculatedrisk.substack.com/p/case-shiller-national-house-price-3e2",
+   "https://www.nar.realtor/newsroom/existing-home-sales-decreased-6-2-percent-in-november"
+  ]
+ },
+ {
+  "id": "69",
+  "verdict": "mostly_wrong",
+  "outcome": "Despite the Jan order for Fannie/Freddie to buy $200B of MBS, mortgage rates rose to 7.5% in October and were 7.15% on Dec 17; the Bloomberg US MBS index returned -1.42% in July and -3.38% in September (excess returns -0.44% and -0.96%) after a marginal Q1.",
+  "reasoning": "The 12-24 month horizon extends into 2028, but the first 11 months went against the call as rates rose and the Fed hiked.",
+  "sources": [
+   "https://insuranceaum.com/agency-mortgage-backed-securities-mbs-market-5",
+   "https://fred.stlouisfed.org/series/MORTGAGE30US",
+   "https://www.bloomberg.com/news/articles/2026-03-22/fannie-freddie-place-large-bids-for-mortgage-backed-securities"
+  ]
+ },
+ {
+  "id": "201",
+  "verdict": "mostly_right",
+  "outcome": "Advocacy and industry studies cite NYC insurance at roughly 8-10% of development costs versus 2-4% in comparative-negligence states, and a report claiming premiums up to 500% higher; independent confirmation of an exact 10% versus 2% is limited.",
+  "reasoning": "Figure matches the commonly cited industry estimates, but they come from advocacy sources (BTEA/HR&A) and 2% versus 2-4% is an approximation.",
+  "sources": [
+   "https://www.nj.com/news/2026/05/inside-the-fight-to-undo-a-centuryold-law-blamed-for-soaring-infrastructure-costs.html",
+   "https://www.bteany.com/new-study-quantifies-the-true-cost-of-nycs-scaffold-law/"
+  ]
+ },
+ {
+  "id": "202",
+  "verdict": "wrong",
+  "outcome": "No scaffold law reform passed in 2026: the FY2027 budget (enacted May 26) left Labor Law 240 untouched, and the legislature instead passed a Remedial Construction Act (Senate 53-7 on June 1) pushing the other way; I found no federal reauthorization change either.",
+  "reasoning": "Neither the Albany reform nor a federal-first route happened in the stated 2026 horizon.",
+  "sources": [
+   "https://jtnylaw.com/scaffold-law-reform-new-york-2026/",
+   "https://www.nj.com/news/2026/05/inside-the-fight-to-undo-a-centuryold-law-blamed-for-soaring-infrastructure-costs.html"
+  ]
+ },
+ {
+  "id": "203",
+  "verdict": "too_early",
+  "outcome": "Mamdani's expedited ELURP cut review of small affordable-housing/resiliency projects from about 7 months to 90 days (first use Feb-Mar 2026), and an Affordable Housing Fast Track starts Jan 1, 2027, but the full citywide process has not been cut to under six months.",
+  "reasoning": "The aim is a multi-year administration goal; partial progress for limited project types does not yet confirm or refute the full target.",
+  "sources": [
+   "https://www.nyc.gov/mayors-office/news/2026/02/mamdani-administration-begins-first-ever-expedited-review-of-aff"
+  ]
+ },
+ {
+  "id": "454",
+  "verdict": "condition_not_met",
+  "outcome": "The Iran war did not end in 2026: the April-July ceasefire collapsed July 8, the June MoU lapsed in mid-August, and attacks resumed in September; the Fed raised rates to 4.00-4.25% on Dec 9 and mortgage rates stayed about 7.2% (peak 7.5% in October).",
+  "reasoning": "Both preconditions (war ending and rates falling) did not occur, so the conditional is untested.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2026_Iran_war_ceasefire",
+   "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+   "https://fred.stlouisfed.org/series/MORTGAGE30US"
+  ]
+ },
+ {
+  "id": "455",
+  "verdict": "right",
+  "outcome": "Building-products demand was weak throughout 2026: Builders FirstSource sales fell 7% over nine months with net income down 97.7%, housing starts fell to a 1.22M annual rate in September, and existing-home sales hit 3.49M in November, tied to 7%+ mortgage rates.",
+  "reasoning": "Weak demand and the mortgage-rate driver both match the evidence.",
+  "sources": [
+   "https://www.building-products.com/quarterly-outlook-q4-2026/",
+   "https://www.nar.realtor/newsroom/existing-home-sales-decreased-6-2-percent-in-november",
+   "https://fred.stlouisfed.org/series/MORTGAGE30US"
+  ]
+ },
+ {
+  "id": "1117",
+  "verdict": "mostly_right",
+  "outcome": "In Dec 2026 Mistral launched Mistral 5 Nano/Flash, open models matching Chinese open-weight models, with its CEO saying it aims to set the pace of the frontier 'by 2027'; Epoch/Mozilla put even the best open-weight models 4-7 months behind closed frontier labs. Europe had not produced a frontier-leading model.",
+  "reasoning": "No European frontier model as of Dec, though Mistral is closing in; the 'should not try' part is a normative opinion.",
+  "sources": [
+   "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+   "https://www.theregister.com/ai-and-ml/2026/12/04/chinese-open-weight-models-now-about-six-months-behind-the-leaders/5314471"
+  ]
+ },
+ {
+  "id": "1119",
+  "verdict": "mostly_wrong",
+  "outcome": "A Oct 2026 study put German industry job losses at nearly 500,000 over 7 years (since about 2019), and other estimates are about 250,000 since the pandemic and about 15,000 per month in 2026, well short of 'over a million' since 2021. The labor-hoarding point was not tested.",
+  "reasoning": "The headline number is off by roughly 2-4x, with the right direction of a sizeable manufacturing job decline.",
+  "sources": [
+   "https://www.aa.com.tr/en/economy/german-industry-lost-nearly-500-000-jobs-in-7-years-study/4093588"
+  ]
+ },
+ {
+  "id": "1152",
+  "verdict": "mixed",
+  "outcome": "After the Oct 16 comment, the OAT-Bund spread widened to about 178bp on Oct 22, the widest since 2011, then fell to about 130bp by mid-December as the 2027 budget passed; but polls still show RN's Bardella/Le Pen leading the 2027 race at 35%+ in round one.",
+  "reasoning": "Spreads did retreat, but because of the budget outcome rather than the RN scenario being priced out, and the widening right after the claim contradicts 'slowly depriced'.",
+  "sources": [
+   "https://newsletter.crossvolresearch.com/p/france-bond-crisis-oat-bund-spread-october-2026",
+   "https://www.ideal-investisseur.fr/en/markets/oat-bund-spread.html",
+   "https://en.wikipedia.org/wiki/Opinion_polling_for_the_2027_French_presidential_election"
+  ]
+ },
+ {
+  "id": "1153",
+  "verdict": "right",
+  "outcome": "The ECB did not activate TPI; analysts said France does not qualify because it is under an excessive deficit procedure and its deficit (5.4% in 2026, 5% in 2027) lacks a credible path, and Lagarde said the solution 'lies at home in France'.",
+  "reasoning": "No ECB backstop occurred and the reasons given match the speaker's.",
+  "sources": [
+   "https://live.euronext.com/en/financial-news/explainer-why-ecb-unlikely-step-france",
+   "https://think.ing.com/articles/frances-2027-budget-looks-set-to-pass-but-offers-no-fiscal-turnaround/"
+  ]
+ },
+ {
+  "id": "1154",
+  "verdict": "mostly_right",
+  "outcome": "Despite the spread hitting its widest since 2011 in October, no French bank funding or doom-loop episode emerged by December, and the spread retraced to about 130bp. I found no direct data on bank sovereign holdings.",
+  "reasoning": "Outcome consistent with the thesis (no doom loop), though the comparison to 2011 is partly untested.",
+  "sources": [
+   "https://newsletter.crossvolresearch.com/p/france-bond-crisis-oat-bund-spread-october-2026",
+   "https://www.ideal-investisseur.fr/en/markets/oat-bund-spread.html"
+  ]
+ },
+ {
+  "id": "1157",
+  "verdict": "too_early",
+  "outcome": "As of Dec 19, 2026 France's 2027 budget passed after 14 no-confidence motions failed (with RN backing), offering no fiscal turnaround per ING; the 2027 presidential election is in April 2027, so the horizon has not passed.",
+  "reasoning": "No national fiscal consensus or ECB backstop so far, consistent with the call, but the horizon runs to spring 2027.",
+  "sources": [
+   "https://www.euronews.com/2026/12/19/frances-2027-budget-adopted-after-14-no-confidence-motions-rejected",
+   "https://think.ing.com/articles/frances-2027-budget-looks-set-to-pass-but-offers-no-fiscal-turnaround/"
+  ]
+ }
+]

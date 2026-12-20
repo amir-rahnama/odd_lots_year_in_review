@@ -1,0 +1,72 @@
+{
+  "slug": "2026-04-02_bd5bdaa1",
+  "date": "2026-04-02",
+  "title": "This Is How to Tell if Writing Was Made by AI",
+  "guests": [{"name": "Max Spero", "affiliation": "Pangram Labs"}],
+  "summary": "Pangram's CEO argues AI text can be detected reliably (about 1-in-10,000 false positives) by training a deep model on millions of human-versus-AI contrasts, and that roughly 40% of the internet is already AI-generated. The hosts add that fluent prose no longer signals a serious author, so heuristics for judging credibility have broken, and Spero fears an internet of bots where authentic talk retreats to walled gardens.",
+  "themes": ["ai_industry", "other"],
+  "claims": [
+    {
+      "speaker": "Max Spero",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "share of internet content that is AI-generated",
+      "claim": "About 40% of internet pages are AI-generated, driven largely by SEO content farms that switched from paid writers to AI.",
+      "quote": "It's about 40% from like a internet page perspective.",
+      "kind": "thesis",
+      "horizon": "",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Max Spero",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "share of internet content that is AI-generated",
+      "claim": "Within a year the AI-generated share of the internet will be a majority.",
+      "quote": "It'll be over a majority, for sure.",
+      "kind": "forecast",
+      "horizon": "by about April 2027",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Max Spero",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "AI text detection accuracy",
+      "claim": "Pangram's false positive rate on human writing is about one in 10,000 and its false negative rate on non-adversarial AI text is around 1%.",
+      "quote": "our number right now is about one in 10,000.",
+      "kind": "thesis",
+      "horizon": "",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Max Spero",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "dead internet theory",
+      "claim": "In the bad case the open internet is flooded with bots and authentic conversation retreats to closed spaces like Discord servers.",
+      "quote": "I would say the bad case is the internet goes the way of dead internet theory.",
+      "kind": "forecast",
+      "horizon": "coming years",
+      "specificity": "vague",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Joe Weisenthal",
+      "speaker_role": "host",
+      "theme": "ai_industry",
+      "subject": "AI-generated writing and credibility",
+      "claim": "Good grammar no longer signals a serious author, so AI has created an unlimited supply of cranks who write fluently and old heuristics for credibility are dead.",
+      "quote": "We've created an unlimited stream of basically cranks with really good grammar.",
+      "kind": "thesis",
+      "horizon": "",
+      "specificity": "vague",
+      "checkable_by_dec_2026": false
+    }
+  ],
+  "best_analogy": {"speaker": "Max Spero", "quote": "there's the space of all human writing. And then AI writing is really just like a small point within this space."},
+  "funny_moment": {"quote": "Starving vibe coders that need the tokens.", "context": "Tracy's riff after Joe jokes that unused Claude Max tokens are like leaving food on the plate while kids elsewhere are starving."}
+}

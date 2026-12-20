@@ -1,0 +1,108 @@
+{
+  "slug": "2026-07-02_6f683bb0",
+  "date": "2026-07-02",
+  "title": "What Dan Wang Saw on His Last Trip to China",
+  "guests": [{"name": "Dan Wang", "affiliation": "Hoover Institution, Stanford; author of Breakneck"}],
+  "summary": "Dan Wang argues that China pairs world-class products and cheap energy with a 'serene discontent': weak property, near-20% youth unemployment and collapsing fertility. He thinks Xi is comfortable with the trade-off because the chips-and-batteries push is working, and that cultural exports stay stunted under censorship. Hosts and guest also note a global convergence in phone culture and low birth rates.",
+  "themes": ["china", "real_economy_labor"],
+  "claims": [
+    {
+      "speaker": "Dan Wang",
+      "speaker_role": "guest",
+      "theme": "china",
+      "subject": "Xi Jinping economic priorities",
+      "claim": "Wang argues the top leadership is comfortable with the property collapse and high youth unemployment because its priorities (chips, batteries, hardening the country for great-power competition) are succeeding.",
+      "quote": "the top levels of the Communist Party is pretty comfortable with where things are in spite of the collapse in property, in spite of youth unemployment being almost 20%",
+      "kind": "thesis",
+      "horizon": "ongoing",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Dan Wang",
+      "speaker_role": "guest",
+      "theme": "china",
+      "subject": "China youth unemployment",
+      "claim": "Wang says official youth unemployment is above 15% and trending toward 20%, and that this is part of a mood of quiet discontent among Chinese workers.",
+      "quote": "Youth unemployment, according to the official data, is north of 15%, trending close to 20%.",
+      "kind": "thesis",
+      "horizon": "current trend",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Dan Wang",
+      "speaker_role": "guest",
+      "theme": "china",
+      "subject": "China property prices",
+      "claim": "Wang says property, which holds about three quarters of household wealth, has fallen 25-30% in big cities, which weighs on domestic demand and sentiment.",
+      "quote": "Property has fallen by 25% to 30% across all these big cities.",
+      "kind": "thesis",
+      "horizon": "already occurred; ongoing drag",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Dan Wang",
+      "speaker_role": "guest",
+      "theme": "china",
+      "subject": "China demographics and fertility",
+      "claim": "Wang says Shanghai's fertility rate is about 0.6 and national TFR about 1.0, and he is now much less sanguine that China can avoid a demographic cliff.",
+      "quote": "So the national TFR rate in China, and this is the official data, is 1.0. And Shanghai is 0.6, which is on par with Taipei and Seoul.",
+      "kind": "thesis",
+      "horizon": "next 15-20 years",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Joe Weisenthal",
+      "speaker_role": "host",
+      "theme": "china",
+      "subject": "Pronatalist policy and birth rates",
+      "claim": "Weisenthal says China's collapsing fertility despite cheap, easy living makes him more skeptical that material measures like free child care would raise birth rates in the US.",
+      "quote": "it definitely makes me more skeptical of a lot of the claims that like, oh, if only we had like free child care in the U.S. or whatever, that that would like make people more inclined to have families",
+      "kind": "thesis",
+      "horizon": "long run",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Dan Wang",
+      "speaker_role": "guest",
+      "theme": "china",
+      "subject": "Chinese brands and cultural exports",
+      "claim": "Wang expects Chinese brands' weak global image to improve as product quality rises, though bottom-up cultural exports remain stunted relative to Korea's.",
+      "quote": "We don't really have amazing associations with Chinese brands as such. But I think that will change because the quality is going to improve.",
+      "kind": "forecast",
+      "horizon": "unspecified, coming years",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Dan Wang",
+      "speaker_role": "guest",
+      "theme": "china",
+      "subject": "Chinese consumption and phone culture",
+      "claim": "Wang suggests photo-centric phone culture substitutes for real spending (cafes, travel), which cuts against Xi's push to raise consumption.",
+      "quote": "overwhelmingly, people are substituting away real experiences to, let's say, have a super nice travel experience when they could just photograph themselves.",
+      "kind": "thesis",
+      "horizon": "ongoing",
+      "specificity": "vague",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Dan Wang",
+      "speaker_role": "guest",
+      "theme": "china",
+      "subject": "China censorship and cultural creativity",
+      "claim": "Wang argues censorship (comedians must submit scripts, clubs were shut after a pun on a military slogan) keeps Chinese culture an underperformer relative to its size and growth.",
+      "quote": "by any measure, it is an underperformer relative to its population and its economic growth.",
+      "kind": "thesis",
+      "horizon": "near term",
+      "specificity": "vague",
+      "checkable_by_dec_2026": false
+    }
+  ],
+  "best_analogy": {"speaker": "Dan Wang", "quote": "I really feel like Shenzhen is America's answer to San Jose."},
+  "funny_moment": {"quote": "Someone said Joe Shandau would be a good signification of my name, which I thought was decent.", "context": "Joe riffs on the China-expert pipeline and a Chinese nickname after his 24-hour Shenzhen trip."}
+}

@@ -1,0 +1,122 @@
+{
+  "slug": "2026-11-24_e1cd0e3e",
+  "date": "2026-11-24",
+  "title": "What Jensen Huang's Stunning Return Means for the AI Trade",
+  "guests": [
+    {"name": "Alexander Altmann", "affiliation": "Barclays"}
+  ],
+  "summary": "Barclays' Altmann argues the post-Jensen rally is driven by a violent volatility regime and positioning washout (levered ETF selling, negative dealer gamma, short CTAs) rather than any resolution of AI financing or revenue questions, which will persist for months or years. His tactical model flipped from bearish in August to buy now, but he warns a Fed that hikes and over-tightens in a 2018-style error is the main risk that could make this a dead cat bounce.",
+  "themes": ["equities_valuation", "ai_industry", "fed_policy", "chips_compute"],
+  "claims": [
+    {
+      "speaker": "Alexander Altmann",
+      "speaker_role": "guest",
+      "theme": "equities_valuation",
+      "subject": "S&P 500",
+      "claim": "With the VIX at 30-40 the market is in a different vol regime, so near-term daily moves of 2-3% in both directions are to be expected, and the rally is not simply a dead cat bounce.",
+      "quote": "it's less about necessarily a dead camp balance it's just that we are in a different vol regime right now",
+      "kind": "forecast",
+      "horizon": "near term",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Alexander Altmann",
+      "speaker_role": "guest",
+      "theme": "equities_valuation",
+      "subject": "AI trade tactical positioning",
+      "claim": "Barclays' quantitative framework has flipped from bearish in August to a tactical buy, based on bombed-out positioning (low vol-control exposure, short CTAs, negative dealer gamma), so investors should lean into a more bullish view and expect some AI relief.",
+      "quote": "Actually, right now, I would sort of say, lean into a more bullish view. And actually, you know what? We've had a bit of an AI winter.",
+      "kind": "forecast",
+      "horizon": "tactical, weeks",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Alexander Altmann",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "AI financing and revenue trajectory",
+      "claim": "Jensen's return does not resolve the structural questions about how AI capex gets financed or where the revenue comes from; those will play out over months and probably years.",
+      "quote": "the problems that were present yesterday are still going to be the problems that are present tomorrow.",
+      "kind": "thesis",
+      "horizon": "coming months to years",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Alexander Altmann",
+      "speaker_role": "guest",
+      "theme": "rates_bonds_fiscal",
+      "subject": "10-year Treasury yield",
+      "claim": "Bond yields will peak when the AI trade cracks, because heavy AI-related bond issuance competes for capital and keeps financing conditions tight.",
+      "quote": "bond yields are going to peak when the AI trade cracks.",
+      "kind": "forecast",
+      "horizon": "AI trade crack",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Alexander Altmann",
+      "speaker_role": "guest",
+      "theme": "fed_policy",
+      "subject": "Fed funds rate",
+      "claim": "A December Fed hike is essentially priced as a foregone conclusion and the market is pricing about three and a half hikes over the next year, so the risk is the Fed's messaging; a 2018-style over-tightening would turn the bounce into a dead cat bounce.",
+      "quote": "If the Fed are completely out of tune with the market, internals and dynamics, then that would probably be an illustration that will be a dead cat bounce.",
+      "kind": "forecast",
+      "horizon": "December 2026 FOMC and the following year",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Alexander Altmann",
+      "speaker_role": "guest",
+      "theme": "chips_compute",
+      "subject": "semiconductor valuations",
+      "claim": "Semis dropped 30-40%, resetting capex expectations and compressing forward PEs (SK Hynix at 2.2x); price leads earnings revisions, so the washout and leverage flush is a constructive sign, though the ultimate low could still be lower.",
+      "quote": "price has been kind of your lead indicator here. And so I take some comfort in the sense that we've clearly had a massive knock to sentiment and a reset",
+      "kind": "thesis",
+      "horizon": "near to medium term",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Alexander Altmann",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "AI consumer application layer",
+      "claim": "The next leg of the AI story will likely coalesce around something other than semis, and a consumer application-layer breakthrough would be the real money spinner, more so than enterprise.",
+      "quote": "I still get very excited about the prospect of the consumer application layer breakthrough. If you really tap into the consumer, then that's probably going to be your real money spinner.",
+      "kind": "forecast",
+      "horizon": "medium term",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Tracy Alloway",
+      "speaker_role": "host",
+      "theme": "us_politics",
+      "subject": "Trump administration and AI trade support",
+      "claim": "The Trump administration appears all in on propping up the AI trade, which creates a new political risk because a lame-duck president meddling in a major corporation's governance invites Democratic investigations.",
+      "quote": "the administration is basically all in on propping up the AI trade at this point.",
+      "kind": "thesis",
+      "horizon": "through 2028",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Joe Weisenthal",
+      "speaker_role": "host",
+      "theme": "ai_industry",
+      "subject": "AI financing and revenue trajectory",
+      "claim": "Nobody can talk about the AI trade anymore without discussing financing alongside it, which may cap future valuations.",
+      "quote": "I don't think anyone can talk about the AI trade anymore without also talking about the financing alongside it.",
+      "kind": "thesis",
+      "horizon": "ongoing",
+      "specificity": "vague",
+      "checkable_by_dec_2026": true
+    }
+  ],
+  "best_analogy": {"speaker": "Alexander Altmann", "quote": "even in the dot com bust, the Nasdaq had multiple 20% rallies, 15, 20% rallies before the ultimate low."},
+  "funny_moment": {"quote": "I am wearing a leather jacket in the studio. That's just because it's cold. But yeah, I'm cold. This is not a political statement.", "context": "Tracy jokes after hearing that attendees at a summit wore leather jackets in solidarity with the reinstated Jensen Huang."}
+}

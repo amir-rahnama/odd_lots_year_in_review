@@ -1,0 +1,99 @@
+{
+  "slug": "2026-07-31_f004446b",
+  "date": "2026-07-31",
+  "title": "Why Private Credit Got Entangled With Insurance",
+  "guests": [
+    {"name": "Andrew Granato", "affiliation": "UT Austin School of Law"},
+    {"name": "Pranjal Drall", "affiliation": "Yale (JD-PhD, Financial Economics)"}
+  ],
+  "summary": "Private equity firms buy or partner with life insurers to get permanent capital for private credit, but state-based guarantee funds act as a stealth, post-insolvency taxpayer backstop that encourages risk-taking. The guests argue opaque private letter ratings inflate asset values, insurer regulation is fragmented and untested at scale, and reforms such as pre-funding or a source-of-strength rule are needed.",
+  "themes": ["private_credit", "rates_bonds_fiscal"],
+  "claims": [
+    {
+      "speaker": "Andrew Granato",
+      "speaker_role": "guest",
+      "theme": "private_credit",
+      "subject": "insurer guarantee funds as taxpayer backstop",
+      "claim": "State life-insurance guarantee funds, with near-full tax credits for assessed insurers, amount to a stealth taxpayer bailout of policyholders that nobody votes on.",
+      "quote": "this is economically equivalent to a taxpayer bailout of the insurance policyholders. But nobody ever votes on this.",
+      "kind": "thesis",
+      "horizon": "if a large life insurer fails",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "unclear",
+      "speaker_role": "guest",
+      "theme": "private_credit",
+      "subject": "private credit valuations",
+      "claim": "Private credit assets held by insurers, rated via opaque private letter ratings, are systematically overvalued, per a stream of new empirical studies.",
+      "quote": "they'll just continually find overvaluation in a lot of these assets.",
+      "kind": "thesis",
+      "horizon": "current",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "unclear",
+      "speaker_role": "guest",
+      "theme": "private_credit",
+      "subject": "insurance sector failure risk",
+      "claim": "No large national insurer with hundreds of billions in assets has ever been resolved through the guarantee-fund system, so the regime is completely untested at scale.",
+      "quote": "it's completely untested to have a large national insurer with assets and something like, you know, the hundreds of billions of dollars range go and solve it",
+      "kind": "thesis",
+      "horizon": "if a large insurer fails",
+      "specificity": "vague",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "unclear",
+      "speaker_role": "guest",
+      "theme": "private_credit",
+      "subject": "private credit exposure to software",
+      "claim": "Insurers could face correlated losses because roughly 10-15% of their assets are in private credit and about a third of private credit is software.",
+      "quote": "the idea that a third of private credit is software, it's not a stretch.",
+      "kind": "thesis",
+      "horizon": "current",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "unclear",
+      "speaker_role": "guest",
+      "theme": "private_credit",
+      "subject": "insurer moral hazard",
+      "claim": "Because guarantee funds assess only after insolvency and are not risk-weighted, distressed insurers are incentivized to take on more risk and offer rich terms.",
+      "quote": "One more thing that the regime encourages is as you head into distress, you want to take on more risk.",
+      "kind": "thesis",
+      "horizon": "ongoing",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Andrew Granato",
+      "speaker_role": "guest",
+      "theme": "us_politics",
+      "subject": "insurance policyholder bailout",
+      "claim": "If a large insurer failed, politicians would almost certainly make policyholders whole beyond the statutory cap.",
+      "quote": "it's almost hard to imagine them not getting some protection in the future.",
+      "kind": "forecast",
+      "horizon": "if a large insurer fails",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Tracy Alloway",
+      "speaker_role": "host",
+      "theme": "private_credit",
+      "subject": "private credit migration into insurers",
+      "claim": "Moving risk out of banks into private credit only to have it land in regulated insurers undermines the post-2008 policy goal.",
+      "quote": "It doesn't seem great if it's just landing in another different kind of regulated financial industry.",
+      "kind": "thesis",
+      "horizon": "ongoing",
+      "specificity": "vague",
+      "checkable_by_dec_2026": false
+    }
+  ],
+  "best_analogy": {"speaker": "Joe Weisenthal", "quote": "How just sort of like held together by scotch tape."},
+  "funny_moment": {"quote": "It has a sort of like Chinese governmental ring to it. The intention is stated up front.", "context": "Joe and Tracy riff on the 'source of strength doctrine' name from banking regulation."}
+}

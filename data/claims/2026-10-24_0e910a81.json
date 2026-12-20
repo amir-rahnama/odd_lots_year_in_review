@@ -1,0 +1,60 @@
+{
+  "slug": "2026-10-24_0e910a81",
+  "date": "2026-10-24",
+  "title": "How a Chicago Restaurant Has Stayed Open For Nearly Three Decades",
+  "guests": [{"name": "Richard Mott", "affiliation": "North Pond; Spark Shared Kitchen"}],
+  "summary": "Mott argues that independent fine dining is structurally one of the worst businesses (no moat, rivals who aren't in it for profit, a cost disadvantage for law-abiding operators), and that post-pandemic margins are seriously negative. His own wine share of sales has fallen from about 34 percent to 24 percent in 18 months as diners drink less, while labor and food costs have risen sharply. Shared kitchens, in contrast, have compelling economics for small food entrepreneurs.",
+  "themes": ["real_economy_labor", "inflation"],
+  "claims": [
+    {
+      "speaker": "Richard Mott",
+      "speaker_role": "guest",
+      "theme": "real_economy_labor",
+      "subject": "Restaurant industry profitability",
+      "claim": "Restaurant profit margins post-pandemic are probably seriously negative, and independent fine dining as a whole has a negative return.",
+      "quote": "the profit margin for restaurants post-pandemic is probably seriously negative.",
+      "kind": "thesis",
+      "horizon": "2026",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Richard Mott",
+      "speaker_role": "guest",
+      "theme": "real_economy_labor",
+      "subject": "Alcohol consumption decline",
+      "claim": "Wine sales at his restaurant have fallen from about 33-34 percent of sales to 24 percent in 18 months as younger guests drink less, hitting the most profitable part of the business.",
+      "quote": "in the last 18 months, that has dropped to 24%.",
+      "kind": "thesis",
+      "horizon": "last 18 months",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Richard Mott",
+      "speaker_role": "guest",
+      "theme": "inflation",
+      "subject": "Restaurant food and labor inflation",
+      "claim": "Food costs are running around 7 percent inflation versus 3 to 3.5 percent overall, and starting cook pay is up roughly 30 percent in three or four years, forcing price hikes every six months.",
+      "quote": "when you have a 3%, 3.5% inflation, and then 7% inflation in the food business, you really had to stay on top of that.",
+      "kind": "thesis",
+      "horizon": "2026",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Richard Mott",
+      "speaker_role": "guest",
+      "theme": "real_economy_labor",
+      "subject": "Restaurant failure rates and moats",
+      "claim": "Restaurants have no barriers to entry, no moat, and operators who obey labor laws run at a 5-10 percent cost disadvantage, which explains the abysmal failure rate.",
+      "quote": "if you were intent on obeying the law, you're going to operate at a 5%, 10% deficit to all your competitors.",
+      "kind": "thesis",
+      "horizon": "ongoing",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": true
+    }
+  ],
+  "best_analogy": {"speaker": "Richard Mott", "quote": "in restaurants, you measure restaurant lifespans and dog years, not people years."},
+  "funny_moment": {"quote": "It's like everyone thinks they could do a podcast because they have opinions.", "context": "Tracy compares why everyone thinks they can run a restaurant to why everyone thinks they can host a podcast."}
+}

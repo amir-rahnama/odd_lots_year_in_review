@@ -1,0 +1,414 @@
+[
+ {
+  "id": "58",
+  "verdict": "too_early",
+  "outcome": "IGV fell about 30% in Q1 2026 (about 36% peak-to-trough by the Apr 10 low) on AI-disruption fears, rebounded to near its Sept 2025 high by late May, and was roughly -7.5% YTD (about $97-105) in mid-December 2026. Large software vendors still grew (Salesforce +13% in Q3, ServiceNow +21.8% TTM) while small-vendor customer adds fell sharply.",
+  "reasoning": "Horizon is 'coming years'; 2026 shows sentiment damage, layoffs and weaker new-logo growth but no clear fundamental collapse yet.",
+  "sources": [
+   "https://articles.stockcharts.com/article/the-claude-crash-how-ai-triggered-a-historic-selloff-in-software-stocks/",
+   "https://www.carsongroup.com/insights/blog/softwares-selloff-turned-surge/",
+   "https://chartmogul.com/reports/saaspocalypse-by-the-numbers/"
+  ]
+ },
+ {
+  "id": "59",
+  "verdict": "mostly_right",
+  "outcome": "Goldman's CIO said in March that the firm had already terminated some third-party software contracts as AI made small in-house builds cheap, and Bun's AI-driven rewrite (Sept) showed build economics shifting; large-scale enterprise defection from SaaS is not evidenced, since big vendors kept growing.",
+  "reasoning": "Direction confirmed by named cases, but evidence is concentrated in sophisticated firms and narrow tools, which is what the claim said.",
+  "sources": [
+   "https://www.ai-street.co/p/goldman-builds-what-it-used-to-buy",
+   "https://bun.com/blog/bun-in-rust",
+   "https://www.infoq.com/news/2026/09/bun-AI-rewrite-zig-rust-4-months/"
+  ]
+ },
+ {
+  "id": "141",
+  "verdict": "mostly_right",
+  "outcome": "The Feb 3-5 2026 selloff (IGV worst quarter since Q4 2008, about $285B erased in one day) was widely attributed to Anthropic's Claude agent tools and compounded by hedge-fund shorting and forced deleveraging; it was not a debasement trade.",
+  "reasoning": "AI-disruption narrative plus positioning/liquidity effects matches the explanation; 'liquidity crunch' is one contributor rather than the whole story.",
+  "sources": [
+   "https://articles.stockcharts.com/article/the-claude-crash-how-ai-triggered-a-historic-selloff-in-software-stocks/",
+   "https://www.carsongroup.com/insights/blog/softwares-selloff-turned-surge/",
+   "https://www.cnbc.com/2026/02/04/hedge-funds-made-24-billion-shorting-software-stocks-so-far-in-2026-and-they-are-increasing-the-bet.html"
+  ]
+ },
+ {
+  "id": "147",
+  "verdict": "mixed",
+  "outcome": "Software stocks did suffer an existential-crisis drawdown, and monday.com, Atlassian and others cut staff citing AI, but reported results held up: Salesforce +13%, ServiceNow +21.8%, with the stronger 2026 pressure showing in small-company new-customer additions (down about 50% Q1 to Q3 in ChartMogul data).",
+  "reasoning": "The sentiment crisis happened, but 'hitting bottom lines so fast' is only visible in the small-vendor segment, not across the industry.",
+  "sources": [
+   "https://articles.stockcharts.com/article/the-claude-crash-how-ai-triggered-a-historic-selloff-in-software-stocks/",
+   "https://www.carsongroup.com/insights/blog/softwares-selloff-turned-surge/",
+   "https://chartmogul.com/reports/saaspocalypse-by-the-numbers/"
+  ]
+ },
+ {
+  "id": "180",
+  "verdict": "mostly_right",
+  "outcome": "Large-cap results held through 2026 (Salesforce +13%, ServiceNow +21.8%, median tracked NRR about 118-120% in Q1-Q2 in one SaaS tracker), and the stocks rebounded strongly from the April low; but a ChartMogul sample showed NRR around 101% and new-customer adds halving by Q3, so cracks appeared in small caps late in the year.",
+  "reasoning": "Core claim that fundamentals had not yet deteriorated held for most of 2026; the exact 18%/110% medians were not independently confirmed and depend on the universe.",
+  "sources": [
+   "https://articles.stockcharts.com/article/the-claude-crash-how-ai-triggered-a-historic-selloff-in-software-stocks/",
+   "https://www.carsongroup.com/insights/blog/softwares-selloff-turned-surge/",
+   "https://chartmogul.com/reports/saaspocalypse-by-the-numbers/"
+  ]
+ },
+ {
+  "id": "181",
+  "verdict": "right",
+  "outcome": "Large software layoffs followed: Autodesk ~1,000 (7%) in Jan, Atlassian 1,600 (10%) in March, Workday ~8.5%, monday.com ~20% (July), SAP and Salesforce reportedly thousands more, many citing AI.",
+  "reasoning": "Prediction of big public-software layoffs in 2026 was borne out repeatedly.",
+  "sources": [
+   "https://techcrunch.com/2026/07/25/the-running-list-major-tech-layoffs-in-2026-where-employers-cited-ai/"
+  ]
+ },
+ {
+  "id": "182",
+  "verdict": "unverifiable",
+  "outcome": "I could not confirm the 5% median non-GAAP net margin figure from a primary source; the sector did find a floor in April (IGV down about 36% from peak) and then rebounded sharply.",
+  "reasoning": "The statistic is universe-dependent and unconfirmed; the 'no valuation floor' conclusion is not clearly refuted or confirmed by later price action.",
+  "sources": [
+   "https://articles.stockcharts.com/article/the-claude-crash-how-ai-triggered-a-historic-selloff-in-software-stocks/",
+   "https://www.carsongroup.com/insights/blog/softwares-selloff-turned-surge/"
+  ]
+ },
+ {
+  "id": "184",
+  "verdict": "mostly_right",
+  "outcome": "2026 showed wide dispersion: large platforms such as Salesforce, ServiceNow, Workday rallied 7-10% in single days in July on the AI rotation while others (monday.com, small SaaS) cut staff and lost new customers; leaders like Palantir, Snowflake and Datadog kept NRR above 120%.",
+  "reasoning": "Dispersion/stock-picker call fits, though I did not verify the DocuSign or customization-specific examples.",
+  "sources": [
+   "https://247wallst.com/investing/2026/07/27/salesforce-surges-7-servicenow-jumps-8-workday-jumps-10-as-software-rebounds-on-ai-rotation/",
+   "https://sergeycyw.substack.com/p/q2-2026-saas-performance"
+  ]
+ },
+ {
+  "id": "185",
+  "verdict": "mixed",
+  "outcome": "Per-seat pricing was widely reported giving way to usage and outcome pricing in 2026, and ServiceNow reported about $1.7B of AI revenue, but I found no solid evidence of 'orders of magnitude' higher total pricing or of Intercom Fin's re-acceleration.",
+  "reasoning": "Direction (move to outcome pricing) supported; the magnitude claim is unconfirmed and likely overstated.",
+  "sources": [
+   "https://www.thesaascfo.com/saas-per-seat-pricing/",
+   "https://fourweekmba.com/ai-servicenow-1-7b-monday-36m-how-saas-now-reports-ai/"
+  ]
+ },
+ {
+  "id": "186",
+  "verdict": "mixed",
+  "outcome": "Software companies did cut costs (layoffs at Atlassian, Autodesk, Workday, Salesforce) and several rebounded sharply on the 'AI rotation', yet IGV was still about -7.5% YTD in December, so cheaper code has not clearly been net-positive for valuations.",
+  "reasoning": "Reasonable theoretical point; the market outcome is split between cost benefits and disruption fears.",
+  "sources": [
+   "https://articles.stockcharts.com/article/the-claude-crash-how-ai-triggered-a-historic-selloff-in-software-stocks/",
+   "https://www.carsongroup.com/insights/blog/softwares-selloff-turned-surge/",
+   "https://techcrunch.com/2026/07/25/the-running-list-major-tech-layoffs-in-2026-where-employers-cited-ai/"
+  ]
+ },
+ {
+  "id": "188",
+  "verdict": "mostly_right",
+  "outcome": "By December Anthropic's reported run-rate was about $93B and OpenAI's about $50B annualized, up from roughly $9-10B and $20B a year earlier, i.e. well over $100B added run-rate, versus tens of billions added by SAP/Salesforce/ServiceNow/Workday (Salesforce about +$5B on $41.5B FY26); Gartner's broad software spending growth was about $180-200B, but that includes GenAI model spend.",
+  "reasoning": "Holds against the named incumbents; measured against all software spend (Gartner) it is closer, and run-rate figures come from secondary reports rather than recognized revenue.",
+  "sources": [
+   "https://www.nasdaq.com/articles/openais-annualized-revenue-just-went-flat-heres-what-it-means-anthropics-15-trillion",
+   "https://www.saastr.com/gartner-business-software-spend-will-grow-a-stunning-14-7-in-2026-to-1-4-trillion-up-from-11-5-in-2025-are-you-grabbing-it/"
+  ]
+ },
+ {
+  "id": "216",
+  "verdict": "too_early",
+  "outcome": "Evidence so far is mixed: per-seat models under pressure and weaker small-vendor retention, but Salesforce and ServiceNow still grew 13-22%; no clear measure of lost pricing power yet.",
+  "reasoning": "Horizon runs through 2027, so a verdict on pricing power is premature.",
+  "sources": [
+   "https://chartmogul.com/reports/saaspocalypse-by-the-numbers/",
+   "https://www.thesaascfo.com/saas-per-seat-pricing/"
+  ]
+ },
+ {
+  "id": "236",
+  "verdict": "mostly_right",
+  "outcome": "Software stocks rebounded to within about 6.5% of their Sept 2025 high by late May, large vendors kept growing, and no mass enterprise rebuild of core systems occurred, though Goldman and others replaced some narrow tools and IGV was -7.5% YTD in December.",
+  "reasoning": "The 'hysteria' call fit the rebound and fundamentals so far, with a continuing mild-to-moderate sector discount.",
+  "sources": [
+   "https://articles.stockcharts.com/article/the-claude-crash-how-ai-triggered-a-historic-selloff-in-software-stocks/",
+   "https://www.carsongroup.com/insights/blog/softwares-selloff-turned-surge/"
+  ]
+ },
+ {
+  "id": "267",
+  "verdict": "mostly_right",
+  "outcome": "By late 2026 disruption was visible: AI-cited layoffs at Atlassian/Workday/Salesforce/monday.com, per-seat pricing being rebuilt, IGV down about 7.5% YTD and new-customer additions at small SaaS vendors down roughly half; large vendors' revenues still grew.",
+  "reasoning": "Directional call that SaaS would 'have a hard time' and that this would be visible by year-end is largely supported, though not an industry-wide collapse.",
+  "sources": [
+   "https://articles.stockcharts.com/article/the-claude-crash-how-ai-triggered-a-historic-selloff-in-software-stocks/",
+   "https://www.carsongroup.com/insights/blog/softwares-selloff-turned-surge/",
+   "https://techcrunch.com/2026/07/25/the-running-list-major-tech-layoffs-in-2026-where-employers-cited-ai/",
+   "https://chartmogul.com/reports/saaspocalypse-by-the-numbers/"
+  ]
+ },
+ {
+  "id": "358",
+  "verdict": "right",
+  "outcome": "Goldman's CIO said the firm had terminated some third-party software contracts after building small tools in-house with AI; later coverage (Apr 2026) confirmed vendor cuts.",
+  "reasoning": "The factual part is confirmed; the 'pendulum swinging back' for small apps is consistent with Bun and other cases.",
+  "sources": [
+   "https://www.ai-street.co/p/goldman-builds-what-it-used-to-buy"
+  ]
+ },
+ {
+  "id": "494",
+  "verdict": "too_early",
+  "outcome": "10-year horizon; so far large regulated-workflow platforms (ServiceNow, Salesforce, SAP) kept growing while small and convenience SaaS lost new customers and cut staff.",
+  "reasoning": "Early evidence is consistent but the horizon is a decade.",
+  "sources": [
+   "https://chartmogul.com/reports/saaspocalypse-by-the-numbers/"
+  ]
+ },
+ {
+  "id": "846",
+  "verdict": "mostly_right",
+  "outcome": "Bun's Zig-to-Rust port (about 535K lines, 64 Claude agents) was reported at 11 days and about $150-165K in credits, versus a 1-2 year estimate, with the full release after about four months; Anthropic said COBOL modernization could move from years to quarters, while Thoughtworks and Ensono cautioned that mainframe migration complexity remains.",
+  "reasoning": "Core numbers match; the wider COBOL 'impossible to affordable' claim is plausible but not yet proven at banks.",
+  "sources": [
+   "https://bun.com/blog/bun-in-rust",
+   "https://www.infoq.com/news/2026/09/bun-AI-rewrite-zig-rust-4-months/",
+   "https://claude.com/resources/articles/how-ai-helps-break-cost-barrier-cobol-modernization"
+  ]
+ },
+ {
+  "id": "158",
+  "verdict": "mixed",
+  "outcome": "On Mar 12 the CFTC began rulemaking and on Jun 10 proposed bans on terrorism and assassination contracts, but the Dec 4 final rule made the public-interest test contract-specific ('may determine') rather than categorical, and the Senate unanimously passed the DEATH BETS Act to ban death/war contracts, implying the CFTC itself had not done so.",
+  "reasoning": "CFTC asserted the authority and moved toward restrictions, but the final rule kept it discretionary and Congress stepped in; 24 states also sued claiming the rule oversteps on sports.",
+  "sources": [
+   "https://www.cnbc.com/2026/12/04/cftc-prediction-market-event-contract-rule.html",
+   "https://www.cnbc.com/2026/06/10/regulators-proposed-prediction-markets-rules-ban-trading-on-terrorism-assassinations.html"
+  ]
+ },
+ {
+  "id": "159",
+  "verdict": "right",
+  "outcome": "On Apr 23 the CFTC filed its first insider-trading complaint on event contracts (an Army service member who allegedly made over $404K on Polymarket using classified information on the Maduro operation), and Kalshi disciplined candidates betting on their own races.",
+  "reasoning": "The CFTC did assert and use anti-fraud/anti-manipulation authority against insider trading in prediction markets.",
+  "sources": [
+   "https://www.lowenstein.com/news-insights/publications/client-alerts/cftc-and-kalshi-announce-enforcement-actions-targeting-prediction-markets-fctm",
+   "https://fortune.com/2026/04/01/cftc-insider-trading-polymarket-kalshi-david-miller/"
+  ]
+ },
+ {
+  "id": "218",
+  "verdict": "too_early",
+  "outcome": "The Kalshi 'Citrini scenario' market opened near 10%, rose above 30% by March 30, and resolves YES only if 3 of 5 macro stress conditions trigger before July 2028, so it cannot be settled yet; the 11.6% quote is consistent with the early price.",
+  "reasoning": "Quoted price is a market snapshot with a 2028 resolution date.",
+  "sources": [
+   "https://news.kalshi.com/p/citrini-scenario-ai-economic-shock-odds-30-percent",
+   "https://gamingamerica.com/news/1061292/the-citrini-scenario-has-become-one-of-kalshis-hottest-non-sports-markets-but-what-is-it"
+  ]
+ },
+ {
+  "id": "244",
+  "verdict": "mostly_right",
+  "outcome": "Within months Kalshi asked the CFTC (Sep 22) to allow margin trading for institutions, Robinhood and Cboe launched earnings (EPS/revenue) contracts (Sep 30), and Cantor/Susquehanna opened block trading to institutions (Aug); retail leverage and CFTC approval are not yet in place.",
+  "reasoning": "Direction and several specific products (earnings contracts, leverage requests, institutional access) arrived quickly; leverage approval is still pending.",
+  "sources": [
+   "https://www.cnbc.com/2026/08/19/hedge-funds-are-about-to-jump-in-big-to-prediction-markets.html",
+   "https://www.cnbc.com/2026/09/22/kalshi-asks-cftc-to-allow-margin-trading-on-its-platform-letting-users-buy-with-borrowed-funds.html",
+   "https://thecryptobasic.com/2026/09/30/robinhood-stock-rises-2-3-after-broker-unveils-earnings-contracts-for-20-stocks/"
+  ]
+ },
+ {
+  "id": "245",
+  "verdict": "mostly_right",
+  "outcome": "Interactive Brokers launched a unified interface on May 14 routing to Kalshi, CME and ForecastEx at the best net price, which is smart routing across venues; true contract fungibility and a risk-offload layer between books have not been reported.",
+  "reasoning": "Routing prong is verified early; fungibility remains partial within a multi-year horizon.",
+  "sources": [
+   "https://www.businesswire.com/news/home/20260514242527/en/Interactive-Brokers-Expands-Prediction-Markets-Unifying-Access-to-Kalshi-CME-Group-and-ForecastEx"
+  ]
+ },
+ {
+  "id": "399",
+  "verdict": "right",
+  "outcome": "Interactive Brokers announced on May 14, 2026, a unified prediction markets platform with cross-exchange best-net-price routing across Kalshi, CME and ForecastEx, ahead of the end-May target.",
+  "reasoning": "Launched on time (early); it is a unified trading interface rather than strictly a data 'feed', a minor difference.",
+  "sources": [
+   "https://www.businesswire.com/news/home/20260514242527/en/Interactive-Brokers-Expands-Prediction-Markets-Unifying-Access-to-Kalshi-CME-Group-and-ForecastEx"
+  ]
+ },
+ {
+  "id": "401",
+  "verdict": "mostly_right",
+  "outcome": "Sports accounted for about 80% of Kalshi fee volume in June and 58-61% of taker volume in Oct-Nov (91% at the start of the year); PitchBook projects roughly $1.2B adjusted EBITDA for 2026, though Kalshi says non-sports markets alone bring over $1B annualized revenue.",
+  "reasoning": "Sports clearly drove profitability, but non-sports growth means the 'struggle without sports' claim is weaker by year-end.",
+  "sources": [
+   "https://www.ingame.com/kalshi-adjusted-earnings-pitchbook/",
+   "https://www.casino.org/news/jefferies-prediction-market-volume-jumps-55-hits-new-record-in-october/"
+  ]
+ },
+ {
+  "id": "662",
+  "verdict": "mostly_right",
+  "outcome": "Sports remained 58-78% of volume in H2 (78% in October; 58% of Kalshi taker volume in November, down from 91% in January), non-sports ADV grew as fast as sports in October (+55% each) and is forecast to triple in 2027, though Pew says the May-July doubling was mostly sports-driven.",
+  "reasoning": "Sports share did fall and non-sports grew faster over the year overall, but during the World Cup summer sports led growth.",
+  "sources": [
+   "https://www.casino.org/news/jefferies-prediction-market-volume-jumps-55-hits-new-record-in-october/",
+   "https://www.pewresearch.org/short-reads/2026/09/23/prediction-markets-trading-volume-doubled-between-may-and-july-largely-driven-by-sports/"
+  ]
+ },
+ {
+  "id": "663",
+  "verdict": "unverifiable",
+  "outcome": "No public data on market-maker quote sizes versus per-contract volume; the Brazil runoff (Polymarket priced Bolsonaro about 79% hours before Lula won, with $249M traded) shows a deep market can still be wrong, but one outcome does not test price accuracy.",
+  "reasoning": "Claim concerns private market-making practice and calibration that cannot be pinned down publicly.",
+  "sources": [
+   "https://www.npr.org/2026/10/25/nx-s1-6016299/brazil-lula-bolsonaro-election",
+   "https://finance.yahoo.com/markets/options/articles/brazil-election-results-spark-debate-101538051.html"
+  ]
+ },
+ {
+  "id": "664",
+  "verdict": "mostly_right",
+  "outcome": "Susquehanna launched OTC/block access for institutions via BitGo (Mar) and Cantor (Aug, roughly 3,000 clients in a day), hedge funds moved in, and Kalshi sought margin for institutions; Traders Magazine still described institutional adoption as early and limited by compliance and liquidity.",
+  "reasoning": "Slow-institutions-then-block-trade pathway matches events so far; swaps not confirmed.",
+  "sources": [
+   "https://www.cnbc.com/2026/08/19/hedge-funds-are-about-to-jump-in-big-to-prediction-markets.html",
+   "https://www.cnbc.com/2026/09/22/kalshi-asks-cftc-to-allow-margin-trading-on-its-platform-letting-users-buy-with-borrowed-funds.html"
+  ]
+ },
+ {
+  "id": "665",
+  "verdict": "mixed",
+  "outcome": "The CFTC's first insider-trading case involved Polymarket (Maduro operation), consistent with the claim, but Kalshi, which is KYC-regulated, also announced three disciplinary matters in April for candidates trading on their own races, so regulated venues were not free of cases.",
+  "reasoning": "Offshore/DeFi venues featured prominently, but the 'vast majority' framing overstates it given Kalshi's cases.",
+  "sources": [
+   "https://www.lowenstein.com/news-insights/publications/client-alerts/cftc-and-kalshi-announce-enforcement-actions-targeting-prediction-markets-fctm",
+   "https://fortune.com/2026/04/01/cftc-insider-trading-polymarket-kalshi-david-miller/"
+  ]
+ },
+ {
+  "id": "666",
+  "verdict": "unverifiable",
+  "outcome": "No prominent whale manipulation of 'serious' markets was identified, but Polymarket's UMA oracle was gamed or disputed in several cases (a whale vote flipped one outcome; 27.4% of disputed proposals reversed), which is resolution rather than price manipulation.",
+  "reasoning": "Claim about absence of concern and Susquehanna's market selection can't be tested directly with public data.",
+  "sources": [
+   "https://www.cryptotimes.io/2026/12/07/polymarkets-clarification-habit-faces-its-biggest-test-yet-in-the-20m-satoshi-market/",
+   "https://predictionnews.com/story/polymarket-rules-against-strategy-btc-sale-rumor-c641bff0"
+  ]
+ },
+ {
+  "id": "788",
+  "verdict": "unverifiable",
+  "outcome": "No independent comparison of his bottom-up CPI model's mean absolute error with the Bloomberg consensus over 2024-2026 is publicly available.",
+  "reasoning": "Self-reported track record with no public audit.",
+  "sources": []
+ },
+ {
+  "id": "792",
+  "verdict": "mostly_right",
+  "outcome": "After April's CFTC action (a first-ever insider-trading complaint, $404K profits) and Kalshi's disciplinary actions (fines, bans, candidates sanctioned), the CFTC enforcement chief said ending insider trading is a priority; platforms added curbs, while small ambiguous cases remain unpoliced.",
+  "reasoning": "Direction of raising costs for serious insider trading is supported; the 'small cases can't be policed' half is plausible but unmeasured.",
+  "sources": [
+   "https://www.lowenstein.com/news-insights/publications/client-alerts/cftc-and-kalshi-announce-enforcement-actions-targeting-prediction-markets-fctm",
+   "https://fortune.com/2026/04/01/cftc-insider-trading-polymarket-kalshi-david-miller/"
+  ]
+ },
+ {
+  "id": "793",
+  "verdict": "mostly_right",
+  "outcome": "Polymarket's clarification practice drew repeated criticism in 2026 (the Strategy BTC sale market in June and a $20M Satoshi market in December), and UMA reversed 27.4% of disputed proposals; Kalshi was not clean (a Khamenei-market wording dispute and a January NFL win-total misgrading it later paid out on).",
+  "reasoning": "Critique of Polymarket matches reporting; 'Kalshi's resolutions have been fine' is overstated.",
+  "sources": [
+   "https://www.cryptotimes.io/2026/12/07/polymarkets-clarification-habit-faces-its-biggest-test-yet-in-the-20m-satoshi-market/",
+   "https://predictionnews.com/story/polymarket-rules-against-strategy-btc-sale-rumor-c641bff0"
+  ]
+ },
+ {
+  "id": "1170",
+  "verdict": "too_early",
+  "outcome": "The legal question is unresolved: the CFTC's Dec 4 rule favors exclusive federal jurisdiction, 24 states sued, three of four appeals courts with opinions sided with states in 2026, and the Supreme Court is expected to take up Kalshi litigation.",
+  "reasoning": "A normative/legal thesis whose resolution is still pending before the courts.",
+  "sources": [
+   "https://www.scotusblog.com/2026/12/a-collision-between-markets-the-kalshi-litigation-before-the-court/",
+   "https://www.cnbc.com/2026/12/14/24-states-challenge-cftcs-prediction-market-rule.html"
+  ]
+ },
+ {
+  "id": "1245",
+  "verdict": "mixed",
+  "outcome": "Prediction markets priced Flavio Bolsonaro about 79% (peaking near 87%) before the Oct 25 runoff and Lula won 51.79% to 48.21%, a close race; commentators debated whether this was a miss or a 20% tail event.",
+  "reasoning": "The market clearly called the wrong side, but a single close result cannot distinguish genuine overconfidence from a 1-in-5 outcome.",
+  "sources": [
+   "https://www.npr.org/2026/10/25/nx-s1-6016299/brazil-lula-bolsonaro-election",
+   "https://finance.yahoo.com/markets/options/articles/brazil-election-results-spark-debate-101538051.html"
+  ]
+ },
+ {
+  "id": "496",
+  "verdict": "mixed",
+  "outcome": "Q3 productivity jumped 4.9% and Goldman reported AI adoption effects spreading beyond tech by October, while ServiceNow reported about $1.7B of AI revenue; but economists still attributed only 0.1-0.2 pp of productivity to AI and enterprise redesign remained early.",
+  "reasoning": "'Not the first inning' was too strong given spending and measurable effects, though broad organizational redesign is still early.",
+  "sources": [
+   "https://www.tradingview.com/news/seekingalpha:50e129105094b:0-ai-s-labor-market-impact-is-spreading-beyond-tech-goldman-sachs-says/",
+   "https://pwm.gs.com/nam/en-us/insights/markets-and-investing/investment-strategy/ai-impact-gdp-productivity-jobs",
+   "https://www.bls.gov/news.release/prod2.nr0.htm",
+   "https://www.bloomberg.com/news/articles/2026-12-08/us-labor-productivity-increases-at-fastest-pace-since-2020"
+  ]
+ },
+ {
+  "id": "638",
+  "verdict": "right",
+  "outcome": "BLS data: productivity rose 1.4% in Q1 and 2.1% in Q2 2026 (2.2% y/y in Q2), unremarkable versus trend, and Goldman estimated AI adds only 0.1-0.2 pp to productivity; Q3 later jumped to 4.9% but with limited AI attribution. The market-pricing half is not verifiable.",
+  "reasoning": "As of mid-2026 no large AI productivity wave was visible, and later data did not clearly overturn that.",
+  "sources": [
+   "https://www.bls.gov/news.release/prod2.nr0.htm",
+   "https://www.bloomberg.com/news/articles/2026-12-08/us-labor-productivity-increases-at-fastest-pace-since-2020",
+   "https://www.tradingview.com/news/seekingalpha:50e129105094b:0-ai-s-labor-market-impact-is-spreading-beyond-tech-goldman-sachs-says/",
+   "https://pwm.gs.com/nam/en-us/insights/markets-and-investing/investment-strategy/ai-impact-gdp-productivity-jobs"
+  ]
+ },
+ {
+  "id": "968",
+  "verdict": "mixed",
+  "outcome": "Q1 productivity was 1.4% and Q2 2.1% annualized (modest, not clearly 'crummy'), then Q3 jumped to 4.9%, the fastest since 2020, with hours flat; whether that reflects AI is disputed (Goldman: 0.1-0.2 pp).",
+  "reasoning": "Caution against concluding a 'change of era' was reasonable, but the 'six months of crummy growth' premise was followed by a strong Q3.",
+  "sources": [
+   "https://www.bls.gov/news.release/prod2.nr0.htm",
+   "https://www.bloomberg.com/news/articles/2026-12-08/us-labor-productivity-increases-at-fastest-pace-since-2020",
+   "https://www.tradingview.com/news/seekingalpha:50e129105094b:0-ai-s-labor-market-impact-is-spreading-beyond-tech-goldman-sachs-says/",
+   "https://pwm.gs.com/nam/en-us/insights/markets-and-investing/investment-strategy/ai-impact-gdp-productivity-jobs"
+  ]
+ },
+ {
+  "id": "976",
+  "verdict": "mostly_right",
+  "outcome": "Productivity surged to 4.9% in Q3 with flat hours and a record-low 52.7% labor share, but Goldman's Hatzius estimates AI explains only about 0.1-0.2 pp of trend productivity, while Barkin's pointed exceptions (call centers, programming) are the areas showing agent substitution.",
+  "reasoning": "Attribution to non-AI automation and capital deepening is consistent with Goldman's estimate, though the exact 2022-labor-shortage mechanism is not tested.",
+  "sources": [
+   "https://www.bls.gov/news.release/prod2.nr0.htm",
+   "https://www.bloomberg.com/news/articles/2026-12-08/us-labor-productivity-increases-at-fastest-pace-since-2020",
+   "https://www.tradingview.com/news/seekingalpha:50e129105094b:0-ai-s-labor-market-impact-is-spreading-beyond-tech-goldman-sachs-says/",
+   "https://pwm.gs.com/nam/en-us/insights/markets-and-investing/investment-strategy/ai-impact-gdp-productivity-jobs"
+  ]
+ },
+ {
+  "id": "1309",
+  "verdict": "mixed",
+  "outcome": "Coding remains the largest AI use case, but Goldman's October research found AI's labor-market effects spreading beyond tech across industries and Anthropic's run-rate reached about $93B, suggesting revenue is broader than coding; evidence on 'exploding errors' in recursive loops is anecdotal.",
+  "reasoning": "Part of the thesis (coding leads) holds, but there is evidence of generalization outside software and the mechanism claim is untested.",
+  "sources": [
+   "https://www.tradingview.com/news/seekingalpha:50e129105094b:0-ai-s-labor-market-impact-is-spreading-beyond-tech-goldman-sachs-says/",
+   "https://pwm.gs.com/nam/en-us/insights/markets-and-investing/investment-strategy/ai-impact-gdp-productivity-jobs",
+   "https://www.nasdaq.com/articles/openais-annualized-revenue-just-went-flat-heres-what-it-means-anthropics-15-trillion",
+   "https://www.saastr.com/gartner-business-software-spend-will-grow-a-stunning-14-7-in-2026-to-1-4-trillion-up-from-11-5-in-2025-are-you-grabbing-it/"
+  ]
+ },
+ {
+  "id": "1432",
+  "verdict": "mostly_right",
+  "outcome": "Goldman's Oct 2026 report found each 10-point rise in industry AI adoption associated with about 0.9 pp weaker employment growth, a statistically significant relationship; I could not locate the corresponding productivity result, and Goldman still puts AI's current contribution to productivity and GDP growth at roughly 0.1-0.2 pp.",
+  "reasoning": "Labor-market half confirmed; productivity half not independently confirmed but he was reporting GS analysis and the 'too small for a macro effect' caveat matches.",
+  "sources": [
+   "https://www.tradingview.com/news/seekingalpha:50e129105094b:0-ai-s-labor-market-impact-is-spreading-beyond-tech-goldman-sachs-says/",
+   "https://pwm.gs.com/nam/en-us/insights/markets-and-investing/investment-strategy/ai-impact-gdp-productivity-jobs"
+  ]
+ }
+]

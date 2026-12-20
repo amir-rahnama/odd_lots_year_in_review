@@ -1,0 +1,120 @@
+{
+  "slug": "2026-05-15_17364f35",
+  "date": "2026-05-15",
+  "title": "Why SocGen's Albert Edwards Sees Double-Digit Inflation Coming Back",
+  "guests": [{"name": "Albert Edwards", "affiliation": "Societe Generale (global strategist)"}],
+  "summary": "Edwards argues the post-2000 'Ice Age' of disinflation and falling yields has ended, and that fiscal incontinence and political weakness will force central banks to monetize debt, bringing double-digit inflation back everywhere. He sees AI as resembling the late-1990s telecom capex bubble, with US consumers tapped out, and thinks the UK gilt market is the weakest kid in the bond-vigilante playground.",
+  "themes": ["inflation", "rates_bonds_fiscal", "equities_valuation", "ai_industry"],
+  "claims": [
+    {
+      "speaker": "Albert Edwards",
+      "speaker_role": "guest",
+      "theme": "inflation",
+      "subject": "US CPI inflation",
+      "claim": "Fiscal dominance will eventually push inflation back to double digits across the developed world.",
+      "quote": "I certainly think we go back everywhere to double-digit inflation.",
+      "kind": "forecast",
+      "horizon": "the 'end game', multi-year, no date given",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Albert Edwards",
+      "speaker_role": "guest",
+      "theme": "rates_bonds_fiscal",
+      "subject": "fiscal dominance and debt monetization",
+      "claim": "Central banks will have no option but to monetize away government debts, even if they describe it differently.",
+      "quote": "I think fiscal dominance, which is there, the central bankers will have no other option.",
+      "kind": "forecast",
+      "horizon": "multi-year",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Albert Edwards",
+      "speaker_role": "guest",
+      "theme": "rates_bonds_fiscal",
+      "subject": "UK gilt yields",
+      "claim": "Bond vigilantes are looking to punish someone and the UK gilt market, the weakest sovereign market, will get badly beaten up at some point.",
+      "quote": "It's the weakest kid in the playground. And it's going to get badly beaten up at some points.",
+      "kind": "forecast",
+      "horizon": "unspecified, 'at some points'",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Albert Edwards",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "AI capex",
+      "claim": "AI resembles the telecom capex boom of the late 1990s: free money being blown on capex, with US IT mega caps' free cash flow heading to zero by 2027.",
+      "quote": "when you look at the US IT mega caps, they've gone from being hugely free cash flow generative to zero.",
+      "kind": "thesis",
+      "horizon": "through 2027",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Albert Edwards",
+      "speaker_role": "guest",
+      "theme": "equities_valuation",
+      "subject": "S&P 500",
+      "claim": "AI may be genuinely transformational yet still be followed by a stock market collapse, as in 2000 when Greenspan praised a once-in-a-century innovation boom just before the Nasdaq fell.",
+      "quote": "It probably will be transformational. Doesn't mean you can't have a stock market collapse.",
+      "kind": "forecast",
+      "horizon": "unspecified",
+      "specificity": "vague",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Albert Edwards",
+      "speaker_role": "guest",
+      "theme": "equities_valuation",
+      "subject": "S&P 500",
+      "claim": "Tech profit growth is still healthy, but its second derivative is turning over as the momentum of the momentum slows.",
+      "quote": "The momentum of the momentum is starting to slow.",
+      "kind": "thesis",
+      "horizon": "current",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Albert Edwards",
+      "speaker_role": "guest",
+      "theme": "real_economy_labor",
+      "subject": "US recession",
+      "claim": "A surprise risk is that the US economy outside AI investment is far weaker than thought, with a tapped-out consumer, and an oil-driven cost push squeezing margins could tip it into recession and take the AI sector down too.",
+      "quote": "So could the one surprise we get is actually the economy outside of AI investment is far weaker than we think and actually could tip over into recession.",
+      "kind": "forecast",
+      "horizon": "2026",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Albert Edwards",
+      "speaker_role": "guest",
+      "theme": "real_economy_labor",
+      "subject": "US consumer",
+      "claim": "The US consumer is stretched, with the savings rate down from over 5% to 3.5% and real incomes up only half a percent.",
+      "quote": "The consumer is totally tapped out.",
+      "kind": "thesis",
+      "horizon": "current",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Albert Edwards",
+      "speaker_role": "guest",
+      "theme": "iran_war",
+      "subject": "Strait of Hormuz shipping",
+      "claim": "Asia will be hit hardest by the Gulf disruption, with commodity analysts expecting inflation in fertilizers and food.",
+      "quote": "80% of India's ammonia comes from the Gulf. Now, Asia is in real, real trouble.",
+      "kind": "forecast",
+      "horizon": "duration of the war",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    }
+  ],
+  "best_analogy": {"speaker": "Albert Edwards", "quote": "I'm a bit like Caesar always used to have a slave right behind him, whose job it was to say to Caesar, you are mortal."},
+  "funny_moment": {"quote": "When bears have a book party, is it a picnic?", "context": "Joe's bear joke after Edwards mentions attending Jeremy Grantham's book launch."}
+}

@@ -1,0 +1,108 @@
+{
+  "slug": "2026-03-12_59308efc",
+  "date": "2026-03-12",
+  "title": "Legendary Hacker Matt Suiche on Cyberwar in the Age of AI",
+  "guests": [{"name": "Matt Suiche", "affiliation": "OnDB"}],
+  "summary": "Suiche argues cyber has played a minor, intelligence-and-confusion role in the Iran war while cheap kinetic drones on cloud data centers did far more damage. He also argues AI is driving the cost of software toward zero, making data the durable asset, hurting SaaS, and creating agent-security problems because people hand agents all permissions.",
+  "themes": ["iran_war", "ai_industry", "software_saas", "geopolitics_other"],
+  "claims": [
+    {
+      "speaker": "Matt Suiche",
+      "speaker_role": "guest",
+      "theme": "iran_war",
+      "subject": "cyber vs kinetic warfare",
+      "claim": "In the Iran war so far cyber has been used for reconnaissance and confusion with nothing significantly destructive, whereas cheap drones created far more chaos than exploits.",
+      "quote": "in terms of destruction, we didn't see anything significant.",
+      "kind": "thesis",
+      "horizon": "Iran war to date",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Matt Suiche",
+      "speaker_role": "guest",
+      "theme": "geopolitics_other",
+      "subject": "data center attacks and cloud concentration",
+      "claim": "A roughly $20,000 drone knocking out two Amazon zones shows concentrated cloud dependence is an easy asymmetric target, and data centers are not in most threat models.",
+      "quote": "most of governments, AI companies, cloud companies, do not really have $20,000 drones in their threat models, which is like something that's pretty new",
+      "kind": "thesis",
+      "horizon": "ongoing",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Matt Suiche",
+      "speaker_role": "guest",
+      "theme": "software_saas",
+      "subject": "SaaS disruption from AI coding",
+      "claim": "Software businesses will have a hard time as AI drives the cost of building software toward zero, with disruption becoming very visible by the end of 2026.",
+      "quote": "SaaS business are going to have a hard time because if anyone, including the Shopify CEO, can just rewrite an MRI software in one afternoon just to look at his back MRIs, you can imagine how disruptive it's going to be by the end of this year.",
+      "kind": "forecast",
+      "horizon": "by end of 2026",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Matt Suiche",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "data as the durable asset in AI",
+      "claim": "As software cost goes to zero, proprietary data becomes the only durable asset in the AI economy, and agents will pay for high-quality data.",
+      "quote": "data is the only durable asset in the AI economy.",
+      "kind": "thesis",
+      "horizon": "long run",
+      "specificity": "vague",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Matt Suiche",
+      "speaker_role": "guest",
+      "theme": "ai_jobs_economy",
+      "subject": "enterprise AI agents replacing employees",
+      "claim": "Enterprise AI agents have not yet appeared; there is no evidence of agents replacing entire departments, with disruption so far mostly in software engineering efficiency.",
+      "quote": "we haven't seen actual AI agents replacing entire departments or full-on employees.",
+      "kind": "thesis",
+      "horizon": "as of March 2026",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Matt Suiche",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "AI agent security and data leaks",
+      "claim": "Because enterprises give agents all permissions with no safety by design, there will be more data leaks, followed by enterprise pushback driven by compliance.",
+      "quote": "So you're going to see more data leaks for sure because there is no safety by design in those architectures or those agents",
+      "kind": "forecast",
+      "horizon": "next year or two",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Matt Suiche",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "AI for security auditing",
+      "claim": "AI tools cannot yet be relied on for security review, but maybe in a year they will be, shifting the market for code auditing.",
+      "quote": "You cannot just rely on AI tools, at least not at the moment. Maybe in a year from now, it's going to be possible.",
+      "kind": "forecast",
+      "horizon": "within about a year (March 2027)",
+      "specificity": "vague",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Matt Suiche",
+      "speaker_role": "guest",
+      "theme": "chips_compute",
+      "subject": "AI inference cost and memory prices",
+      "claim": "Falling token and inference costs could be offset by rising memory and data-center costs if the Gulf conflict persists, opening a new form of asymmetric warfare over compute cost.",
+      "quote": "we're going towards like the cost of tokens and inference going down but that may also like bring the cost up you know",
+      "kind": "forecast",
+      "horizon": "depends on duration of Hormuz disruption",
+      "specificity": "vague",
+      "checkable_by_dec_2026": true
+    }
+  ],
+  "best_analogy": {"speaker": "Matt Suiche", "quote": "If you think of like SaaS platform as just like some fancy UI where you can like browse the database, but the data that's valuable is just in the database directly."},
+  "funny_moment": {"quote": "I like how you're introduced as a legendary hacker. And then you're like, oh, I've been 20 years in enterprise software.", "context": "Joe teases Matt for undercutting his legendary-hacker intro with a mundane enterprise-software résumé."}
+}

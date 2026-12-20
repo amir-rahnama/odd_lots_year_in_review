@@ -1,0 +1,108 @@
+{
+  "slug": "2026-03-20_ad26f6f7",
+  "date": "2026-03-20",
+  "title": "Greg Brew on Surging Energy and the 'Strategic Trap' of the War in Iran",
+  "guests": [{"name": "Gregory Brew", "affiliation": "Eurasia Group"}],
+  "summary": "Brew argues the market and both sides wrongly assumed a short war: Trump cannot easily declare victory because the Venezuela-style decapitation failed and backing down would validate Iran's deterrence strategy, leaving the US in a strategic trap. He expects oil to stay high all year, thinks seizing Kharg Island would not force Iranian capitulation, and expects Gulf states to lean closer to the US short term while hedging regionally.",
+  "themes": ["iran_war", "oil_energy", "geopolitics_other"],
+  "claims": [
+    {
+      "speaker": "Gregory Brew",
+      "speaker_role": "guest",
+      "theme": "oil_energy",
+      "subject": "Brent oil price",
+      "claim": "Even if the conflict wraps up very quickly, oil falling below $75 by the end of 2026 is pretty unlikely, as the supply effect keeps prices high for the rest of the year.",
+      "quote": "I think seeing oil prices fall below $75 a barrel by the end of the year is pretty unlikely, even if this conflict wraps up very quickly.",
+      "kind": "forecast",
+      "horizon": "end of 2026",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Gregory Brew",
+      "speaker_role": "guest",
+      "theme": "iran_war",
+      "subject": "Trump exit from Iran war",
+      "claim": "Trump is in a strategic trap: with the Venezuela-style leadership change gone, weakening Iran militarily is insufficient to claim victory and backing down hands Iran a win, and there are no good options for an off-ramp.",
+      "quote": "The problem I think they're dealing with right now is that there are no good options to pursue that outcome.",
+      "kind": "thesis",
+      "horizon": "March 2026 onward",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Gregory Brew",
+      "speaker_role": "guest",
+      "theme": "iran_war",
+      "subject": "Kharg Island and Iranian oil exports",
+      "claim": "Seizing or destroying Kharg Island would not force Iranian capitulation, since Iran has other terminals, rail and smuggling routes, and would prefer financial pressure to surrender to an invasion; it would also strengthen the IRGC.",
+      "quote": "they would rather live under greater financial pressure and an inability to export oil in volume than to capitulate to a U.S. pressure campaign that involves the invasion of Iranian territory.",
+      "kind": "thesis",
+      "horizon": "if US takes Kharg",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Gregory Brew",
+      "speaker_role": "guest",
+      "theme": "iran_war",
+      "subject": "Iran regime survival",
+      "claim": "The Islamic Republic is not going to collapse; the war will likely end with the regime in place and Iran, weakened but with some drones and missiles left, rebuilding as it did within six months after last year's war.",
+      "quote": "if the war ends now, Iran will likely rebuild. They rebuilt the damage that was done to them following last year's war. They rebuilt most of that damage within six months.",
+      "kind": "forecast",
+      "horizon": "after the war",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Gregory Brew",
+      "speaker_role": "guest",
+      "theme": "geopolitics_other",
+      "subject": "Gulf states and US security relationship",
+      "claim": "In the short term Gulf states will pursue closer ties with the US for air defense and interceptors, while also seeking closer regional security links with each other to hedge a problematic long-term partner.",
+      "quote": "I think counterintuitively in the short term, most of them are going to pursue closer relationships with the United States because they have no other choice.",
+      "kind": "forecast",
+      "horizon": "short term, 2026",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Gregory Brew",
+      "speaker_role": "guest",
+      "theme": "oil_energy",
+      "subject": "Strategic Petroleum Reserve releases",
+      "claim": "US SPR releases are more of a signal than a fix, as real flow is perhaps 1 million barrels a day against a supply loss of about 10 million barrels a day, and they eat into commercial export capacity.",
+      "quote": "The SPR releases are more a signal.",
+      "kind": "thesis",
+      "horizon": "next three to four months",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Gregory Brew",
+      "speaker_role": "guest",
+      "theme": "oil_energy",
+      "subject": "Qatar LNG capacity damage",
+      "claim": "One missile got through and damaged Ras Laffan so badly that LNG output is cut for years; he notes the Iranians could do more if they wanted and are holding back on tankers.",
+      "quote": "That was, I believe, one missile that got through and caused enough damage that they'll have to keep the facility off for a long time and has now cut production for years to some extent.",
+      "kind": "thesis",
+      "horizon": "multi-year",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Gregory Brew",
+      "speaker_role": "guest",
+      "theme": "oil_energy",
+      "subject": "Brent oil price",
+      "claim": "If the war worsens, with Iran going after tankers more aggressively and hitting vulnerable Saudi and UAE pipelines, prices could go higher; Omani physical crude already trades above $150.",
+      "quote": "if things were to get worse, which they very well could, prices could go higher.",
+      "kind": "forecast",
+      "horizon": "if escalation",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    }
+  ],
+  "best_analogy": {"speaker": "Joe Weisenthal", "quote": "I just think like there was a guy one day who invented the ship and he was like, you know what, we're not going to call it like a brig or a schooner or something. We're just going to call it what it is, a very large crude carrier."},
+  "funny_moment": {"quote": "not many people know that there is, in fact, a deleted scene from Home Alone 2 in which he stops to talk to Macaulay Culkin about high prices at the pump.", "context": "Tracy jokes about Trump's long record of talking about gasoline prices."}
+}

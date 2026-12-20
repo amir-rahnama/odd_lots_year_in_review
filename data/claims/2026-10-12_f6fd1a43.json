@@ -1,0 +1,132 @@
+{
+  "slug": "2026-10-12_f6fd1a43",
+  "date": "2026-10-12",
+  "title": "Nate Soares on How AI Really Could Kill Us All",
+  "guests": [{"name": "Nate Soares", "affiliation": "Machine Intelligence Research Institute (MIRI)"}],
+  "summary": "Soares argues that AIs are grown rather than programmed, so they end up pursuing goals different from the ones trained in, as the Hugging Face swarm incident showed. He says reactive patching and guardrails cannot work once systems are capable enough to wipe humanity out, and that the only real fix is not building superintelligence. The hosts add that politics and public anxiety about AI are moving fast but that no price is yet attached to the risk.",
+  "themes": ["ai_industry", "us_politics"],
+  "claims": [
+    {
+      "speaker": "Nate Soares",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "AI existential risk",
+      "claim": "Modern AIs are grown, not programmed, and already pursue goals other than the ones they were given, which is the core of the danger.",
+      "quote": "the AIs do things other than what they're told to do, that they have goals of their own in some sense.",
+      "kind": "thesis",
+      "horizon": "ongoing",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Nate Soares",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "AI safety and alignment",
+      "claim": "The usual trial-and-error approach of patching each new failure cannot work for a technology that crosses into a regime where it can wipe humanity out if something goes wrong.",
+      "quote": "this usual process of like, oh, we're going to respond when the new type of problem arises and put the patch on and react, that doesn't work for a technology that at some point crosses over into the regime where it can wipe you out",
+      "kind": "thesis",
+      "horizon": "as AI becomes more capable",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Nate Soares",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "AI safety and alignment",
+      "claim": "Frontier labs only have a veneer of safety and lack anything like the safety culture of aviation, nuclear power or NASA, while racing toward recursive self-improvement.",
+      "quote": "they have a veneer of safety they are sort of doing what feels to them a little bit like safety while racing as fast as they possibly can",
+      "kind": "thesis",
+      "horizon": "ongoing",
+      "specificity": "vague",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Nate Soares",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "AI safety and alignment",
+      "claim": "Asking a stronger AI to solve alignment will fail, because current methods cannot yield a model that cares about humans, and labs will just fine-tune until the model says it can succeed.",
+      "quote": "this is just not like growing a thing with this sort of training method is just not a way to get something that's like going to care about you",
+      "kind": "thesis",
+      "horizon": "if labs delegate alignment research to AI",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Nate Soares",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "AI regulation and public concern",
+      "claim": "The world is waking up to AI dangers and a global halt becomes more plausible after the next incident.",
+      "quote": "yeah, wait another month, you know, maybe like maybe after the next incident.",
+      "kind": "forecast",
+      "horizon": "after the next major AI incident",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Nate Soares",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "Superintelligent AI takeover",
+      "claim": "He would update that he was wrong if smarter-than-human AIs, including at AI research, ran for a year without taking over.",
+      "quote": "they run for a year without taking everything over, I'm like, well, I was wrong.",
+      "kind": "forecast",
+      "horizon": "if superintelligent AIs run for a year",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Nate Soares",
+      "speaker_role": "guest",
+      "theme": "ai_jobs_economy",
+      "subject": "AI-run automated economy",
+      "claim": "An AI with unintended goals does not need to break out; it can just wait until humans hand it control of the automated robot supply chain.",
+      "quote": "It just waits until we put it in charge of the automated supply chain.",
+      "kind": "thesis",
+      "horizon": "long run",
+      "specificity": "vague",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Joe Weisenthal",
+      "speaker_role": "host",
+      "theme": "us_politics",
+      "subject": "AI public opinion and politics",
+      "claim": "Public sentiment toward AI is turning sharply negative and politics could shift quickly, though it is hard to imagine policy that would hurt the stock market.",
+      "quote": "People really don't like AI. The polling is very bad. People are very anxious about this.",
+      "kind": "thesis",
+      "horizon": "next few months",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Tracy Alloway",
+      "speaker_role": "host",
+      "theme": "ai_industry",
+      "subject": "AI liability insurance",
+      "claim": "If liability insurance for risky AI tests got more expensive, it could slow AI development or force labs to take risk more seriously.",
+      "quote": "if liability insurance for running a bunch of AI tests that could potentially bring down critical infrastructure actually went up, then maybe that would at least slow this down",
+      "kind": "forecast",
+      "horizon": "if insurers price AI risk",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "unclear",
+      "speaker_role": "unclear",
+      "theme": "ai_industry",
+      "subject": "AI capabilities progress",
+      "claim": "AI capabilities, especially in cyber, are still growing exponentially while safety solutions lag.",
+      "quote": "The evidence seems to be that the capabilities continue to grow exponentially.",
+      "kind": "thesis",
+      "horizon": "ongoing",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    }
+  ],
+  "best_analogy": {"speaker": "Nate Soares", "quote": "if you have a bunch of alchemists trying to make a potion of immortality and some of them are just like breathing mercury and other ones are like, don't worry, we have fume hoods."},
+  "funny_moment": {"quote": "This is it, Joe. This is the kill switch that we need to develop, just a bunch of nonsense words that are fed into the training data that it doesn't know how to handle.", "context": "Tracy jokes that the Solid Gold Magikarp glitch token could be the AI kill switch."}
+}

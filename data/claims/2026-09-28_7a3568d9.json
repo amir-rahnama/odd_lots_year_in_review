@@ -1,0 +1,75 @@
+{
+  "slug": "2026-09-28_7a3568d9",
+  "date": "2026-09-28",
+  "title": "Why Building a Crosswalk in LA Is Kafkaesque",
+  "guests": [
+    {"name": "Bill McBride", "affiliation": "Calculated Risk"},
+    {"name": "Zach Lasry", "affiliation": "The Western Company"}
+  ],
+  "summary": "Lasry argues that the era of financially engineered commercial real estate returns is over, so developers now have to make genuinely good, community-scale products, while city bureaucracy (a million-dollar crosswalk) and 95 percent residential zoning get in the way. McBride says zoning is homebuilders' top concern and expects self-driving cars to make parking far less important.",
+  "themes": ["housing_cities", "rates_bonds_fiscal"],
+  "claims": [
+    {
+      "speaker": "Zach Lasry",
+      "speaker_role": "guest",
+      "theme": "housing_cities",
+      "subject": "Commercial real estate returns",
+      "claim": "Commercial real estate can no longer make money by financial engineering of cap rates versus interest rates, so developers must actually build a better product.",
+      "quote": "You can't get a cap rate and an interest rate arbitrage and make money.",
+      "kind": "thesis",
+      "horizon": "current high-rate environment",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Zach Lasry",
+      "speaker_role": "guest",
+      "theme": "housing_cities",
+      "subject": "Melrose Hill rents and new apartment product",
+      "claim": "Rents are rising at his Western and Melrose development because investing in talent and design makes a better product than generic new LA apartment buildings.",
+      "quote": "we're seeing rents increase where we are because I think we've made a really exciting product by investing in talent.",
+      "kind": "thesis",
+      "horizon": "current",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Zach Lasry",
+      "speaker_role": "guest",
+      "theme": "housing_cities",
+      "subject": "Self-driving cars and urban parking",
+      "claim": "Self-driving cars will make parking much less important, which would reshape LA's parking-heavy development and street layout.",
+      "quote": "But I do think with self-driving cars, parking will become less important.",
+      "kind": "forecast",
+      "horizon": "once self-driving is widespread",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Bill McBride",
+      "speaker_role": "guest",
+      "theme": "housing_cities",
+      "subject": "Homebuilders and zoning regulation",
+      "claim": "Zoning and regulation are consistently homebuilders' number one concern, in good times and bad, and build-to-rent is under pressure.",
+      "quote": "policy and zoning and regulatory issues are the number one thing I hear from home builders.",
+      "kind": "thesis",
+      "horizon": "ongoing",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Zach Lasry",
+      "speaker_role": "guest",
+      "theme": "housing_cities",
+      "subject": "Los Angeles long-run outlook",
+      "claim": "Los Angeles has the highest long-run ceiling of any city in the world, with housing cost and water as its two main problems.",
+      "quote": "I think Los Angeles has the highest ceiling of any city in the world.",
+      "kind": "thesis",
+      "horizon": "long run",
+      "specificity": "vague",
+      "checkable_by_dec_2026": false
+    }
+  ],
+  "best_analogy": {"speaker": "Zach Lasry", "quote": "we like to think of it like almost like how A24 tries to find filmmakers."},
+  "funny_moment": {"quote": "Oh, we got a great email. We got approved for a crosswalk on Clinton and Western, and it said it'll be built in a few years or more.", "context": "Lasry on the Kafkaesque, million-dollar process of getting a crosswalk approved in LA."}
+}

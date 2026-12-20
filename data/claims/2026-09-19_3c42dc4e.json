@@ -1,0 +1,96 @@
+{
+  "slug": "2026-09-19_3c42dc4e",
+  "date": "2026-09-19",
+  "title": "A Goldman M&A Banker Helped Bring the Olympics to Los Angeles",
+  "guests": [{"name": "Gene Sykes", "affiliation": "Goldman Sachs (co-head of global M&A); chair of the US Olympic and Paralympic Committee; IOC member"}],
+  "summary": "Sykes argues that 2026 is the biggest M&A year ever, driven by AI-related infrastructure and technology demand, and that the appetite for deals is a window that will not last. He says the AI build-out differs from the 2000 TMT bubble because hyperscaler free cash flow funds it, while insisting the true size of AI demand is unknowable. He also sells LA 2028 as a privately funded, low-build Games.",
+  "themes": ["equities_valuation", "ai_industry", "geopolitics_other"],
+  "claims": [
+    {
+      "speaker": "Gene Sykes",
+      "speaker_role": "guest",
+      "theme": "equities_valuation",
+      "subject": "Global M&A volume",
+      "claim": "2026 is the biggest M&A year ever, and the market will be much bigger than the 2021 peak, driven by AI-related infrastructure and semiconductor demand.",
+      "quote": "We expect the M&A market to be much bigger than it was at the peak.",
+      "kind": "forecast",
+      "horizon": "calendar 2026 versus the 2021 peak",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Gene Sykes",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "OpenAI and Anthropic independence",
+      "claim": "OpenAI and Anthropic will remain independent companies because they are almost too big for anyone to acquire.",
+      "quote": "I think we'll see, obviously, Anthropic and OpenAI be independent companies. They're almost too big for anybody to buy.",
+      "kind": "forecast",
+      "horizon": "foreseeable future",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Gene Sykes",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "AI capex",
+      "claim": "Unlike the 2000 TMT build-out funded by venture capital, today's AI build-out is financed by big tech platforms with enormous free cash flow, though nobody knows whether infrastructure is being overbuilt relative to demand.",
+      "quote": "Now the investors in this build-out are the most successful big technology platforms anywhere in the world who had hundreds of billions of dollars of free cash flow until this year.",
+      "kind": "thesis",
+      "horizon": "next five to six years",
+      "specificity": "vague",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Gene Sykes",
+      "speaker_role": "guest",
+      "theme": "equities_valuation",
+      "subject": "M&A cycle durability",
+      "claim": "The current corporate appetite for deals is a window that will not last forever, as financial markets and regulation become less accommodating.",
+      "quote": "But I don't think we see it as something that lasts forever.",
+      "kind": "forecast",
+      "horizon": "unspecified",
+      "specificity": "vague",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Gene Sykes",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "AI and media content catalogs",
+      "claim": "Existing content catalogs will keep getting more valuable because AI will find more uses for existing content.",
+      "quote": "I actually think it will get more valuable. And I think AI is likely to make existing contents in catalogs more valuable because it will find more uses for existing content.",
+      "kind": "forecast",
+      "horizon": "coming years",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Gene Sykes",
+      "speaker_role": "guest",
+      "theme": "ai_jobs_economy",
+      "subject": "AI and white-collar jobs",
+      "claim": "AI will not replace M&A bankers; those who synthesize variables well will simply be faster and have better judgment using it.",
+      "quote": "If they're good at this, they will be better at it if they use AI. They'll be faster at getting to conclusions.",
+      "kind": "thesis",
+      "horizon": "ongoing",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Gene Sykes",
+      "speaker_role": "guest",
+      "theme": "other",
+      "subject": "LA 2028 Olympics",
+      "claim": "The 2028 LA Olympics will be a smooth, privately funded Games that corporate sponsors will want to join and that will be the biggest event in history.",
+      "quote": "they know this is going to be the biggest event in the history of the world.",
+      "kind": "forecast",
+      "horizon": "summer 2028",
+      "specificity": "vague",
+      "checkable_by_dec_2026": false
+    }
+  ],
+  "best_analogy": {"speaker": "Joe Weisenthal", "quote": "Maybe Tom Cruise will license nine versions of Tom Cruise and Tom Cruise could be in 10 movies."},
+  "funny_moment": {"quote": "Certainly, I would have been careful about calling the president for a red card violation. That probably wasn't the best thing for the World Cup's image.", "context": "Sykes jokes about what he would have done differently at the World Cup."}
+}

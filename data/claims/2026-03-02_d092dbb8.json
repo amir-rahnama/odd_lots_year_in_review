@@ -1,0 +1,60 @@
+{
+  "slug": "2026-03-02_d092dbb8",
+  "date": "2026-03-02",
+  "title": "How the Speed of a Trade Got Down to Nearly the Speed of Light",
+  "guests": [{"name": "Donald MacKenzie", "affiliation": "University of Edinburgh"}],
+  "summary": "MacKenzie traces high-frequency trading from the Island ECN's two-millisecond matching engine to nanosecond races over fiber and microwave links, arguing the speed race continues but is no longer accelerating because the exploitable profit pool is only single-digit billions. He draws a parallel to AI scaling, where logarithmic returns raise the question of how far the industry will go along a diminishing-returns curve.",
+  "themes": ["equities_valuation", "ai_industry"],
+  "claims": [
+    {
+      "speaker": "Donald MacKenzie",
+      "speaker_role": "guest",
+      "theme": "equities_valuation",
+      "subject": "High-frequency trading speed race",
+      "claim": "The HFT speed race will continue toward ever-smaller time intervals (possibly picoseconds), but its pace is slowing because the profit pool from exploiting market structure is only single-digit billions of dollars.",
+      "quote": "the speed race is still there, but it's, you know, things are getting faster, but the rate at which they're getting faster. is certainly not accelerating.",
+      "kind": "forecast",
+      "horizon": "coming years",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Donald MacKenzie",
+      "speaker_role": "guest",
+      "theme": "equities_valuation",
+      "subject": "HFT market structure and profit pool",
+      "claim": "The money to be made by exploiting structural features like futures-to-equity lead-lag is non-trivial but only single-digit billions, which caps how much firms can rationally invest in speed.",
+      "quote": "It's not trivial, but it's perhaps single digit billions of dollars. So suddenly deciding you're going to invest $50 billion in the technology of speed would be a dumb thing to do",
+      "kind": "thesis",
+      "horizon": "current",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Donald MacKenzie",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "AI scaling laws and diminishing returns",
+      "claim": "If intelligence scales with the logarithm of resources, as Altman said, AI spending is on a diminishing-returns curve measured in trillions of dollars, raising the question of how far the industry will go.",
+      "quote": "a logarithmic function at least of the kind that altman is referring to is a diminishing returns function",
+      "kind": "thesis",
+      "horizon": "ongoing",
+      "specificity": "vague",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Donald MacKenzie",
+      "speaker_role": "guest",
+      "theme": "equities_valuation",
+      "subject": "Cost of financial intermediation",
+      "claim": "The unit cost of financial intermediation has not declined from the 1880s to 2015 despite technology, because efficiency gains were captured as high pay in finance and migration to higher-fee products.",
+      "quote": "the capture of those efficiency gains in the form of high pay in the financial sector, typically through the form of fees.",
+      "kind": "thesis",
+      "horizon": "historical",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    }
+  ],
+  "best_analogy": {"speaker": "Donald MacKenzie", "quote": "At the speed of light in a vacuum, it takes a nanosecond to get from one finger to the other finger."},
+  "funny_moment": {"quote": "Joe, I just want to state for the record, if you give me more money, I get more intelligent. There's no diminishing returns, just for the record.", "context": "Tracy jokes about the logarithmic returns to AI spending."}
+}

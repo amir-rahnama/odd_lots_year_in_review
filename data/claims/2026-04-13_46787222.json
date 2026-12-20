@@ -1,0 +1,108 @@
+{
+  "slug": "2026-04-13_46787222",
+  "date": "2026-04-13",
+  "title": "Ziad Daoud Explains How War with Iran Will Reshape the Gulf",
+  "guests": [{"name": "Ziad Daoud", "affiliation": "Bloomberg Economics (chief emerging markets economist)"}],
+  "summary": "Daoud argues the Iran war has hit all three things the Gulf supplies the world (energy, capital, trade routes) and will push Gulf states toward higher defense spending, lower capital exports, and diverging US and regional strategies. He thinks Gulf states with routes bypassing Hormuz are better off, Dubai's residents will prove sticky, and that Iran has shown it can punch above its weight with clear goals.",
+  "themes": ["iran_war", "oil_energy", "geopolitics_other"],
+  "claims": [
+    {
+      "speaker": "Ziad Daoud",
+      "speaker_role": "guest",
+      "theme": "iran_war",
+      "subject": "Gulf petrodollar capital outflows",
+      "claim": "Capital exports from the Gulf will fall because oil export income is interrupted and defense spending rises, which also reduces support for US Treasuries.",
+      "quote": "I think the answer for me is fairly clear. The direction is going to go down.",
+      "kind": "forecast",
+      "horizon": "after the war, coming years",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Ziad Daoud",
+      "speaker_role": "guest",
+      "theme": "iran_war",
+      "subject": "Gulf defense spending",
+      "claim": "Gulf states will raise defense spending to replenish systems used and because the region is more dangerous, including new non-state groups.",
+      "quote": "the defense spending will go up.",
+      "kind": "forecast",
+      "horizon": "after the war",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Ziad Daoud",
+      "speaker_role": "guest",
+      "theme": "oil_energy",
+      "subject": "Saudi oil export revenue",
+      "claim": "Saudi Arabia, thanks to its pipeline to the Red Sea, is likely earning more from oil exports than before the war despite exporting about 30% less.",
+      "quote": "Saudi Arabia exports 30% less now, but oil prices are up by a lot more.",
+      "kind": "thesis",
+      "horizon": "as of April 2026",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Ziad Daoud",
+      "speaker_role": "guest",
+      "theme": "oil_energy",
+      "subject": "Qatar bypass pipeline to Hormuz",
+      "claim": "Whether Qatar builds a land pipeline (likely through Saudi Arabia) to bypass Hormuz is roughly a coin flip.",
+      "quote": "I'm 50-50 on that.",
+      "kind": "forecast",
+      "horizon": "undated",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Ziad Daoud",
+      "speaker_role": "guest",
+      "theme": "geopolitics_other",
+      "subject": "Dubai residents and migration",
+      "claim": "Existing Dubai residents will prove stickier than expected, while new inflows slow only modestly.",
+      "quote": "I think people who live there are probably going to prove stickier than we think.",
+      "kind": "forecast",
+      "horizon": "depends on war duration",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Ziad Daoud",
+      "speaker_role": "guest",
+      "theme": "geopolitics_other",
+      "subject": "Gulf alignment with the US",
+      "claim": "After the war, Gulf states will diverge, with the UAE doubling down on the US and Israel, Qatar sticking with the US while courting Turkey, and Saudi Arabia needing to choose.",
+      "quote": "I think some countries like the UAE would double down on its relationship with the US and possibly Israel.",
+      "kind": "forecast",
+      "horizon": "post-war",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Ziad Daoud",
+      "speaker_role": "guest",
+      "theme": "iran_war",
+      "subject": "Iran regional power",
+      "claim": "Iran has shown that a cornered state with clear, achievable goals can punch above its weight by imposing costs on the global economy via the Gulf, a lesson any successor regime would also learn.",
+      "quote": "if you have clear and achievable goals, you can punch above your weight.",
+      "kind": "thesis",
+      "horizon": "",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Tracy Alloway",
+      "speaker_role": "host",
+      "theme": "iran_war",
+      "subject": "global liquidity from Gulf petrodollars",
+      "claim": "Rebuilding, new bypass infrastructure and domestic stimulus mean significantly less Gulf money will circulate in the global economy.",
+      "quote": "it just feels like there's going to be potentially a lot less money circulating in the global economy.",
+      "kind": "forecast",
+      "horizon": "coming years",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    }
+  ],
+  "best_analogy": {"speaker": "Ziad Daoud", "quote": "So he's like a patron saint of the country, basically."},
+  "funny_moment": {"quote": "Their first LNG carrier is the ship, the Rex Tillerson, because he got involved to end that blockade you talked about, the 2017 one.", "context": "Joe's trivia question about the name of Qatar's first LNG tanker."}
+}

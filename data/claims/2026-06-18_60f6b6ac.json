@@ -1,0 +1,108 @@
+{
+  "slug": "2026-06-18_60f6b6ac",
+  "date": "2026-06-18",
+  "title": "Jeremy Grantham on How to Tell If a Bubble Is About to Burst",
+  "guests": [{"name": "Jeremy Grantham", "affiliation": "GMO"}],
+  "summary": "Grantham argues the AI and SpaceX boom checks every box of a historic bubble (a world-changing idea, easy money, good times), comparable only to the railroads, and that such bubbles end badly even when the underlying idea is real. He says the Mag 7 shift from capital-light monopolies to a capital-heavy fight in one market is a watershed, and that speculative leaders falling while the index still rises has historically flagged the top.",
+  "themes": ["equities_valuation", "ai_industry", "rates_bonds_fiscal"],
+  "claims": [
+    {
+      "speaker": "Jeremy Grantham",
+      "speaker_role": "guest",
+      "theme": "equities_valuation",
+      "subject": "AI bubble",
+      "claim": "The AI boom is a classic great bubble that will end in disappointment for those who deny it, even though AI itself is a world-changing idea.",
+      "quote": "If you think this is not a bubble, you are going to be in for a bitter disappointment.",
+      "kind": "forecast",
+      "horizon": "unspecified",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Jeremy Grantham",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "Mag 7 AI competition",
+      "claim": "The Mag 7 have shifted from capital-light near-monopolies in separate niches to a capital-heavy brawl in a single AI market, which could be messy and destroy returns.",
+      "quote": "It could be a very messy, blood-curdling game.",
+      "kind": "forecast",
+      "horizon": "coming years",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Jeremy Grantham",
+      "speaker_role": "guest",
+      "theme": "equities_valuation",
+      "subject": "bubble timing signal",
+      "claim": "A historical warning sign of a top is the previous year's speculative leaders declining while the broader market still rises (1929, 1972, 2000, 2021).",
+      "quote": "The previous year's leaders, the spectacular movers, start to decline.",
+      "kind": "thesis",
+      "horizon": "",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Jeremy Grantham",
+      "speaker_role": "guest",
+      "theme": "chips_compute",
+      "subject": "Nvidia stock",
+      "claim": "Nvidia's lead is only a head start, not a moat; competitors like Google and even alternative chip technologies will challenge it in the next decade.",
+      "quote": "In the next decade, of course, there will be plenty of competition, maybe even technologies that end run the current type of chip.",
+      "kind": "forecast",
+      "horizon": "next decade",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Joe Weisenthal",
+      "speaker_role": "host",
+      "theme": "equities_valuation",
+      "subject": "SpaceX valuation",
+      "claim": "At about $2.7 trillion on roughly $20 billion of revenue, SpaceX investors must be betting on extremely rapid near-term growth to earn good returns.",
+      "quote": "you have to be banking on very rapid growth in the very short term in the coming years to expect good returns here.",
+      "kind": "thesis",
+      "horizon": "coming years",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Jeremy Grantham",
+      "speaker_role": "guest",
+      "theme": "equities_valuation",
+      "subject": "SpaceX valuation",
+      "claim": "Historians in 50 years will treat SpaceX's prospectus as a novel or joke akin to the South Sea bubble.",
+      "quote": "I think in 50 years, market historians will look back and talk in awe of SpaceX and read as a kind of novel slash joke its prospectus",
+      "kind": "forecast",
+      "horizon": "50 years",
+      "specificity": "vague",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Jeremy Grantham",
+      "speaker_role": "guest",
+      "theme": "rates_bonds_fiscal",
+      "subject": "debt-to-GDP and interest rates",
+      "claim": "Rising debt-to-GDP has repeatedly been predicted to cause collapse but never has, and interest rate predictions are overrated as drivers of growth.",
+      "quote": "overwhelming interest rate and interest rate predictions has left me totally cold for the last 50 years.",
+      "kind": "thesis",
+      "horizon": "",
+      "specificity": "vague",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Jeremy Grantham",
+      "speaker_role": "guest",
+      "theme": "other",
+      "subject": "global population decline",
+      "claim": "Developed-world fertility below replacement will cause a dramatic sustained fall in global population.",
+      "quote": "we are going to have a dramatic sustained drop in our population by sheer luck.",
+      "kind": "forecast",
+      "horizon": "multi-decade",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    }
+  ],
+  "best_analogy": {"speaker": "Jeremy Grantham", "quote": "And out of the ashes, the tracks were still there. The locomotives were still there. The demand was still there."},
+  "funny_moment": {"quote": "Well, that's definitely worth 2.7 trillion.", "context": "Tracy quips after Joe notes SpaceX's corporate headquarters on its DES page is the self-named town of Starbase, Texas."}
+}

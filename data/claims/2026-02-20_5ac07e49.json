@@ -1,0 +1,96 @@
+{
+  "slug": "2026-02-20_5ac07e49",
+  "date": "2026-02-20",
+  "title": "A16Z's David George on How Private and Public Markets Fused Into One",
+  "guests": [{"name": "David George", "affiliation": "Andreessen Horowitz (a16z growth fund)"}],
+  "summary": "Deeper, more liquid private markets (tender offers, abundant capital) let top companies stay private; about $5 trillion of tech value now sits there, and most hyper-growth is private. George is bullish on AI demand and argues the GPU build-out has no dark capacity, while incumbent public software faces slower growth as new budget goes to AI and pricing shifts to outcomes.",
+  "themes": ["equities_valuation", "ai_industry", "software_saas"],
+  "claims": [
+    {
+      "speaker": "David George",
+      "speaker_role": "guest",
+      "theme": "equities_valuation",
+      "subject": "Private vs public market valuations",
+      "claim": "Highly valued private tech companies are worth about $5 trillion, roughly a quarter of the S&P 500, and the best companies are choosing to stay private, with the private sector up 10x in 10 years.",
+      "quote": "highly valued technology companies represent about $5 trillion of market cap in the private markets. That's almost a quarter of the S&P 500.",
+      "kind": "thesis",
+      "horizon": "current",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "David George",
+      "speaker_role": "guest",
+      "theme": "software_saas",
+      "subject": "OpenAI and Anthropic revenue vs software industry",
+      "claim": "In 2026 the revenue added by OpenAI and Anthropic alone will exceed the total revenue added by the entire incumbent software market (SAP, Salesforce, Workday, ServiceNow and others).",
+      "quote": "in 2026, the amount of revenue that OpenAI and Anthropic alone will add is going to be greater than the amount of the total revenue added by all of the software market.",
+      "kind": "forecast",
+      "horizon": "calendar 2026",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "David George",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "AI capex",
+      "claim": "The AI infrastructure build-out (about $5 trillion over five to seven years) is not a bubble like fiber because every GPU or TPU comes online and is immediately used, and the industry can adjust capex on roughly 12-month cycles.",
+      "quote": "So there are no dark GPUs. No one is building data centers that aren't being fully utilized right out of the gate.",
+      "kind": "thesis",
+      "horizon": "2026",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "David George",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "AI model capabilities",
+      "claim": "Models can roughly double their ability to complete long-form tasks every six to seven months, so even frozen models would support 10-20 years of application building.",
+      "quote": "They can basically double their ability to complete long-form tasks over six to seven months.",
+      "kind": "thesis",
+      "horizon": "ongoing",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "David George",
+      "speaker_role": "guest",
+      "theme": "software_saas",
+      "subject": "Incumbent software growth and AI pricing models",
+      "claim": "Incumbent public software will not get ripped out but will struggle to grow as new budgets go to AI, and the shift to outcome-based pricing will favor newcomers over incumbents.",
+      "quote": "to the extent that we actually get to the point where the predominant way that enterprises want to buy is via outcomes and they can measure those results. I think it's going to be really tough for the incumbent.",
+      "kind": "forecast",
+      "horizon": "next few years",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "David George",
+      "speaker_role": "guest",
+      "theme": "equities_valuation",
+      "subject": "AI mega IPOs and private capital",
+      "claim": "Given the scale of capital AI companies need and how fast they are growing, the largest AI firms may belong in public markets sooner; private companies needing $50-200 billion will likely end up public.",
+      "quote": "if you need to raise $50, $100, $200 billion, like some of the big companies may want to do to pursue some of their goals, chances are they'll end up in the public markets.",
+      "kind": "forecast",
+      "horizon": "coming years",
+      "specificity": "vague",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "David George",
+      "speaker_role": "guest",
+      "theme": "equities_valuation",
+      "subject": "Large-cap growth acceleration",
+      "claim": "The best mega-cap companies defy size expectations: Meta accelerated revenue growth to 30% and Google grew over 20%, which public investors tend to underappreciate in high-growth names.",
+      "quote": "a company that's worth almost $2 trillion can accelerate to 30% growth. Same with Google, north of 20% growth.",
+      "kind": "thesis",
+      "horizon": "current",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": true
+    }
+  ],
+  "best_analogy": {"speaker": "David George", "quote": "You also need a throat to choke, right? I think that's going to be increasingly important for customers."},
+  "funny_moment": {"quote": "You don't believe in the singularity? You don't believe that we're on the path to AGI?", "context": "Joe riffs on the awkwardness of an AI-lab employee selling shares in a tender offer and the founder no longer playing ping pong with you."}
+}

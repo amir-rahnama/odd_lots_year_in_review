@@ -1,0 +1,120 @@
+{
+  "slug": "2026-11-11_d50c15fb",
+  "date": "2026-11-11",
+  "title": "The Perfect Storm That Clobbered Hedge Funds",
+  "guests": [{"name": "Nishant Kumar", "affiliation": "Bloomberg News"}, {"name": "Michael Ball", "affiliation": "Bloomberg News"}],
+  "summary": "October was historically bad for hedge funds, including the multi-strat pods that were supposed to be uncorrelated, because the industry had implicitly piled into crowded, levered AI trades that unwound together. Ball argues the post-election selloff was mechanically amplified by negative gamma, leveraged ETFs and CTAs, and that the AI story looks overdone but now hinges on 2028 projects, financing, and the Anthropic IPO.",
+  "themes": ["equities_valuation", "ai_industry", "fed_policy", "oil_energy"],
+  "claims": [
+    {
+      "speaker": "Nishant Kumar",
+      "speaker_role": "guest",
+      "theme": "equities_valuation",
+      "subject": "Multi-strategy hedge fund crowding",
+      "claim": "Nearly the whole hedge fund industry has piled into the AI theme, directly or via credit and macro exposures, so multi-strats were not diversified.",
+      "quote": "It looks like the entire industry has piled into this AI theme",
+      "kind": "thesis",
+      "horizon": "current",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Nishant Kumar",
+      "speaker_role": "guest",
+      "theme": "equities_valuation",
+      "subject": "Hedge fund performance",
+      "claim": "With many portfolio managers fired or sidelined and funds still bleeding, hedge funds will find the final two months of the year very hard.",
+      "quote": "So next two months is going to be very, very, very difficult.",
+      "kind": "forecast",
+      "horizon": "November-December 2026",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Michael Ball",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "Neocloud stocks",
+      "claim": "The AI neocloud selloff, with 70% drawdowns in names like IREN, looks overdone given strong backlogs and prepayments, and positioning is now cleaned out.",
+      "quote": "But overall, I still feel like the story was overdone when you see these 70% drawdowns.",
+      "kind": "thesis",
+      "horizon": "next few months",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Michael Ball",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "AI data center buildout",
+      "claim": "After the blue wave, the risk to the AI buildout is not current projects but new ones, which would hit 2028 earnings, as state-level politics turns against data centers.",
+      "quote": "The worry is new projects. And that means 28 earnings.",
+      "kind": "thesis",
+      "horizon": "2028 earnings",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Michael Ball",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "Anthropic IPO",
+      "claim": "The market can absorb the roughly $80 billion Anthropic IPO at the $1.4 trillion valuation, though a $2 trillion price would have worried him.",
+      "quote": "the market's pretty big and it can absorb this as long as the story behind it is compelling, which I think it is.",
+      "kind": "forecast",
+      "horizon": "around the IPO",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Michael Ball",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "Hyperscaler cloud growth",
+      "claim": "As long as cloud compute demand keeps growing, hyperscalers can power through the capex, financing, and nimby headwinds.",
+      "quote": "as long as computes growing, they can probably power their way through this.",
+      "kind": "forecast",
+      "horizon": "next several quarters",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Michael Ball",
+      "speaker_role": "guest",
+      "theme": "oil_energy",
+      "subject": "Brent oil price",
+      "claim": "Oil's backdrop is positive if the geopolitical risk premium from the Iran conflict ends, with surpluses and falling crack spreads, though the path will be bumpy after a $10-15 drop.",
+      "quote": "the backdrop's actually positive if we can sort of end this kind of overhang of geopolitical risk premium.",
+      "kind": "forecast",
+      "horizon": "if the Iran conflict ends",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "unclear",
+      "speaker_role": "host",
+      "theme": "fed_policy",
+      "subject": "Fed funds rate",
+      "claim": "A host notes that Fed governor Waller is floating the possibility of a 50 basis point rate hike in December.",
+      "quote": "talking about maybe even a 50 basis point rate hike in December.",
+      "kind": "forecast",
+      "horizon": "December 2026 FOMC",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Tracy Alloway",
+      "speaker_role": "host",
+      "theme": "equities_valuation",
+      "subject": "Multi-strategy hedge fund business model",
+      "claim": "The October losses put a big question mark over the multi-strat business model and its focus on short-term returns, since trend-chasing adds to market selling.",
+      "quote": "this puts a pretty big question mark around a lot of the business model",
+      "kind": "thesis",
+      "horizon": "ongoing",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    }
+  ],
+  "best_analogy": {"speaker": "Nishant Kumar", "quote": "The way I think about multistrat is they are like a hedge fund supermarket."},
+  "funny_moment": {"quote": "we need to do one that's like mean reversion. You light a candle and pray to the God of mean reversion to come save you.", "context": "Tracy pitches Odd Lots merch of a devotional candle for traders praying for a rebound."}
+}

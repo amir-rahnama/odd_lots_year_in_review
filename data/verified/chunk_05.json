@@ -1,0 +1,413 @@
+[
+ {
+  "id": "137",
+  "verdict": "mostly_right",
+  "outcome": "AI capex reached roughly 0.8-2.5% of GDP (Q3 GDP revised to 4.3% with ~0.9pt from AI), and the Fed hiked twice (Sep and Dec 2026) to 4.00-4.25% as inflation ran 3.7% headline and 3.3% core PCE.",
+  "reasoning": "The near-term demand-plus-price-pressure half of the thesis held up, but the five-year disinflation half cannot be tested yet and AI was only one of several drivers (energy, tariffs).",
+  "sources": [
+   "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+   "https://www.cnbc.com/2026/09/16/fed-rate-decision-september-2026.html",
+   "https://betafinch.com/blog/us-gdp-q1-2026-ai-spending-impact"
+  ]
+ },
+ {
+  "id": "161",
+  "verdict": "mostly_right",
+  "outcome": "Headline CPI ran 2.4% y/y in January, peaked at 4.2% in May, eased to 3.4% in Jul/Aug, and was 3.7% in Sep and Nov (Nov m/m -0.1%; core 2.9% y/y). December CPI is not out until January.",
+  "reasoning": "Headline got to 4.2% in May and sat at 3.7% in Nov, so 'about 4%' and 'direction up' were close but the year-end reading looks below 4%; graded on headline CPI y/y.",
+  "sources": [
+   "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
+   "https://www.bls.gov/news.release/cpi.nr0.htm"
+  ]
+ },
+ {
+  "id": "163",
+  "verdict": "condition_not_met",
+  "outcome": "ICE reported a record ~483,000 removals in FY2026, well short of a million, and tariffs plus energy and tech prices, not a migration shock, were the identified drivers of excess inflation.",
+  "reasoning": "Posen himself said he was unsure mass removals had happened; the 'million driven out' condition was not clearly met and no inflation shock 4-6x tariffs showed up.",
+  "sources": [
+   "https://www.dhs.gov/news/2026/11/12/ice-breaks-records-fiscal-year-2026-most-arrests-and-deportations-agencys-history",
+   "https://www.stlouisfed.org/on-the-economy/2026/aug/tariff-effects-inflation-stabilize-recent-months"
+  ]
+ },
+ {
+  "id": "336",
+  "verdict": "mixed",
+  "outcome": "Hormuz stayed effectively closed (brief June partial reopening), Brent peaked ~$138 spot on 7 Apr, US headline CPI hit 4.2% and the Fed hiked twice; but US growth stayed strong (Q3 GDP 4.3%) and 10y breakevens ended 2026 at a low ~2.07%.",
+  "reasoning": "The condition was met and inflation surged, but the stagflation label and the inflation-expectations leg fail in the US, and I did not verify the Asia/Europe growth hit.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2026_Strait_of_Hormuz_crisis",
+   "https://www.cnbc.com/2026/12/15/gas-diesel-oil-price-iran-strait-hormuz-ukraine-war.html",
+   "https://www.leadlagreport.com/10-year-inflation-expectations-just-hit-a-2026-low-real-yields-are-up-84-basis-points/"
+  ]
+ },
+ {
+  "id": "711",
+  "verdict": "unverifiable",
+  "outcome": "No clean measure exists of stockpiling's price effect; indirect evidence (AI-driven memory/chip shortages, energy security buying) coincided with higher prices in 2026.",
+  "reasoning": "A structural thesis with no stated horizon or metric, and confounded by the oil shock and tariffs.",
+  "sources": [
+   "https://www.federalreserve.gov/econres/notes/feds-notes/measurement-of-computer-software-and-accessories-inflation-20260522.html"
+  ]
+ },
+ {
+  "id": "956",
+  "verdict": "right",
+  "outcome": "Headline CPI was 3.4% in Aug and 3.7% in Nov, core PCE 3.3%, and the Fed hiked in Sept and Dec 2026 with more hikes projected for 2027.",
+  "reasoning": "Inflation did stay in the mid-3s-plus and the Fed acted because the job was not done; graded on headline CPI.",
+  "sources": [
+   "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
+   "https://www.bls.gov/news.release/cpi.nr0.htm",
+   "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+   "https://www.cnbc.com/2026/09/16/fed-rate-decision-september-2026.html"
+  ]
+ },
+ {
+  "id": "965",
+  "verdict": "right",
+  "outcome": "Services/supercore inflation stayed elevated (core services spiked in the Oct/Nov CPI) and the Fed raised rates in Sept and Dec 2026.",
+  "reasoning": "Goolsbee's 'get nervous and act' conditional played out as hikes within the next few meetings.",
+  "sources": [
+   "https://wolfstreet.com/2026/11/10/10-year-treasury-yield-spikes-as-inflation-spreads-across-economy-driven-by-ugly-core-services-cpi/",
+   "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+   "https://www.cnbc.com/2026/09/16/fed-rate-decision-september-2026.html"
+  ]
+ },
+ {
+  "id": "966",
+  "verdict": "mostly_right",
+  "outcome": "With AI capex contributing ~0.9pt to Q3 GDP growth of 4.3% and inflation rising (core PCE 3.3%), the Fed concluded policy was too loose and hiked in Sep and Dec 2026.",
+  "reasoning": "The overheating condition was roughly met and the policy conclusion followed, though attributing inflation specifically to investment-driven wage/price spillover is not cleanly shown.",
+  "sources": [
+   "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+   "https://www.cnbc.com/2026/09/16/fed-rate-decision-september-2026.html",
+   "https://betafinch.com/blog/us-gdp-q1-2026-ai-spending-impact"
+  ]
+ },
+ {
+  "id": "971",
+  "verdict": "mostly_right",
+  "outcome": "Tariff effects on inflation stabilized by mid-year and gasoline fell to $3.36 (lowest since March) with Nov headline CPI -0.1%, while core CPI rose to 2.9% in Nov and core services spiked.",
+  "reasoning": "Shock fade plus services persistence matched his split, though the Hormuz oil shock was not fully over and headline remained 3.7%.",
+  "sources": [
+   "https://www.stlouisfed.org/on-the-economy/2026/aug/tariff-effects-inflation-stabilize-recent-months",
+   "https://www.cnbc.com/2026/12/15/gas-diesel-oil-price-iran-strait-hormuz-ukraine-war.html",
+   "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html"
+  ]
+ },
+ {
+  "id": "981",
+  "verdict": "mostly_right",
+  "outcome": "AI-related investment was ~2.5% of GDP by Q3 2026 and drove most of GDP growth in H1; inflation was 3.7% vs the 2% target, which the Fed was hiking to address.",
+  "reasoning": "Momentum and above-target inflation held; the 'nearly double' investment figure is loosely framed and I could not pin the exact comparison.",
+  "sources": [
+   "https://www.edwardconard.com/macro-roundup/the-changing-shape-of-the-u-s-ai-capex-boom/",
+   "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+  ]
+ },
+ {
+  "id": "984",
+  "verdict": "right",
+  "outcome": "Headline CPI was 3.7% in Sep and Nov and peaked 4.2% in May; core PCE ran 3.3%, so inflation stayed within a ~3.5-4.5% band through the autumn despite hikes in Sep and Dec.",
+  "reasoning": "The band held through the next several months (October y/y was not published due to the 2025 shutdown, but Sep and Nov fit); graded on headline CPI.",
+  "sources": [
+   "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
+   "https://www.bls.gov/news.release/cpi.nr0.htm",
+   "https://www.cnbc.com/2026/11/10/cpi-inflation-report-october-2026.html"
+  ]
+ },
+ {
+  "id": "999",
+  "verdict": "right",
+  "outcome": "The 10y breakeven peaked at 2.50% on 4 May and fell to 2.07% on 15 Dec, the 2026 low, with 5y5y near 2.09%, even as CPI ran 3.7%.",
+  "reasoning": "Market-implied long-run inflation never signaled alarm.",
+  "sources": [
+   "https://www.leadlagreport.com/10-year-inflation-expectations-just-hit-a-2026-low-real-yields-are-up-84-basis-points/",
+   "https://fred.stlouisfed.org/series/T10YIE"
+  ]
+ },
+ {
+  "id": "1104",
+  "verdict": "too_early",
+  "outcome": "Rearmament and reshoring are multi-year drivers; so far 2026 inflation was attributed mainly to energy, tariffs and AI-linked prices, with no measurable defense-driven impulse yet.",
+  "reasoning": "The horizon is 'coming years' and nothing definitive can be observed yet.",
+  "sources": [
+   "https://www.stlouisfed.org/on-the-economy/2026/aug/tariff-effects-inflation-stabilize-recent-months"
+  ]
+ },
+ {
+  "id": "1201",
+  "verdict": "unverifiable",
+  "outcome": "Inflation persisted in 2026 (3.7% headline in Nov), but I found no evidence isolating affluent consumers' unchanged behavior as the cause.",
+  "reasoning": "A behavioral explanation that cannot be separated from energy, tariff and AI-price drivers with public data.",
+  "sources": [
+   "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html"
+  ]
+ },
+ {
+  "id": "1247",
+  "verdict": "mostly_right",
+  "outcome": "Headline CPI peaked at 4.2% in May and was 3.7% in Nov, with core at 2.9% and core PCE at 3.3%; the Fed projected more hikes in 2027.",
+  "reasoning": "Inflation did not reach 4% after he spoke and stayed well above 3%, which fits 'stuck at three plus' even if the level is a bit higher than ~3%.",
+  "sources": [
+   "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
+   "https://www.bls.gov/news.release/cpi.nr0.htm",
+   "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+  ]
+ },
+ {
+  "id": "1248",
+  "verdict": "mostly_wrong",
+  "outcome": "After 6 Nov, gasoline fell from $4.12 to $3.36 by 17 Dec and Brent dropped to ~$83-90, pulling Nov headline CPI to -0.1% m/m, even though Hormuz remained shut.",
+  "reasoning": "The energy impulse faded sharply within weeks, the opposite of 'just as aggressive', though only ~6 weeks of the 'next several months' have elapsed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2026_Strait_of_Hormuz_crisis",
+   "https://www.cnbc.com/2026/12/15/gas-diesel-oil-price-iran-strait-hormuz-ukraine-war.html"
+  ]
+ },
+ {
+  "id": "1350",
+  "verdict": "mostly_right",
+  "outcome": "AI-linked demand pushed memory/computer prices up 28% y/y by Sept, electricity ran ~6%, and the Fed hiked twice amid ~3.3% core PCE.",
+  "reasoning": "AI was visibly inflationary near term, though its direct weight in CPI is small and energy was the bigger headline driver.",
+  "sources": [
+   "https://www.federalreserve.gov/econres/notes/feds-notes/measurement-of-computer-software-and-accessories-inflation-20260522.html",
+   "https://www.cnbc.com/2026/12/07/fed-rate-hike-december-2026-outlook.html",
+   "https://www.dallasfed.org/research/economics/2026/0305"
+  ]
+ },
+ {
+  "id": "1351",
+  "verdict": "too_early",
+  "outcome": "There was no major recession in 2026 (Q3 GDP 4.3%), prices are at record levels with inflation at 3.7%, and gasoline fell back but groceries and cars did not reverse.",
+  "reasoning": "With no timeframe and no recession occurring, the claim is consistent but untested.",
+  "sources": [
+   "https://betafinch.com/blog/us-gdp-q1-2026-ai-spending-impact",
+   "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html"
+  ]
+ },
+ {
+  "id": "1355",
+  "verdict": "mostly_right",
+  "outcome": "Electricity ran ~6% y/y on data-center demand, memory/software prices rose ~28%, and rate hikes raised borrowing costs; data-center backlash intensified, but core CPI was only 2.6-2.9%.",
+  "reasoning": "Direction and political backlash fit, but 'massively inflationary' overstates AI's measured contribution (AI-linked items are tiny in CPI; electricity added ~0.1pt to PCE).",
+  "sources": [
+   "https://www.cnbc.com/2026/02/12/electricity-price-data-center-ai-inflation-goldman.html",
+   "https://www.dallasfed.org/research/economics/2026/0305"
+  ]
+ },
+ {
+  "id": "1392",
+  "verdict": "mostly_right",
+  "outcome": "November CPI came in at -0.1% m/m headline and +0.2% core (core 2.9% y/y), released 10 Dec 2026.",
+  "reasoning": "Right that headline was negative and the print soft, but both were off by about 0.1pt and core ran hotter than forecast.",
+  "sources": [
+   "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
+   "https://www.bls.gov/news.release/cpi.nr0.htm"
+  ]
+ },
+ {
+  "id": "1395",
+  "verdict": "mostly_right",
+  "outcome": "Core PCE ran 3.3% vs core CPI 2.6% (core CPI rose to 2.9% in Nov); a Fed note attributes a big share to computer software and accessories (weight ~1.2% in core PCE vs ~0.035% in CPI), memory-price driven.",
+  "reasoning": "The anomaly and software mechanism are confirmed, but portfolio management fees and legal services explain roughly as much, so it was not one line item alone.",
+  "sources": [
+   "https://www.federalreserve.gov/econres/notes/feds-notes/measurement-of-computer-software-and-accessories-inflation-20260522.html",
+   "https://www.cnbc.com/2026/12/07/fed-rate-hike-december-2026-outlook.html"
+  ]
+ },
+ {
+  "id": "1399",
+  "verdict": "too_early",
+  "outcome": "As of December 2026 BLS has only said it is continuing to plan a revised item structure (first since 1998) with no published implementation date, and no AI item exists.",
+  "reasoning": "'Imminent' has not materialized yet but the update could still be announced soon; the AI-item part is untestable.",
+  "sources": [
+   "https://www.dol.gov/sites/dolgov/files/general/budget/2027/CBJ-2027-V3-01.pdf",
+   "https://www.bls.gov/cpi/additional-resources/revision-1998-item-structure.htm"
+  ]
+ },
+ {
+  "id": "73",
+  "verdict": "mixed",
+  "outcome": "Blue Owl AUM hit $330B and fundraising set records, but US private credit defaults hit record highs (Fitch 6.1% trailing 12m through July) and ~$15.6B of Q2 redemption requests met gates.",
+  "reasoning": "Growth held but 'strong performance' was undercut by defaults, redemptions and softer returns.",
+  "sources": [
+   "https://www.privatemarketsinsights.com/post/2026-private-credit-year-in-review-tighter-spreads-thinner-cushion",
+   "https://www.investmentnews.com/alternatives/private-credit-defaults-hit-5-year-highs-even-as-fundraising-surges/267747",
+   "https://www.investing.com/analysis/private-credit-in-2026-record-defaults-softer-returns-and-new-regulatory-focus-200686600"
+  ]
+ },
+ {
+  "id": "74",
+  "verdict": "mostly_right",
+  "outcome": "Manager outcomes diverged sharply: Blue Owl's flagship hit 2.8% defaulted loans, ten of 16 Fitch-tracked BDCs could not meet redemptions, and megafunds took ~79% of direct lending capital, while Goldman put the overall default rate at 1.3%.",
+  "reasoning": "Dispersion clearly emerged, although the stress was broader than isolated managers.",
+  "sources": [
+   "https://www.privatemarketsinsights.com/post/2026-private-credit-year-in-review-tighter-spreads-thinner-cushion",
+   "https://www.investmentnews.com/alternatives/private-credit-defaults-hit-5-year-highs-even-as-fundraising-surges/267747"
+  ]
+ },
+ {
+  "id": "76",
+  "verdict": "mixed",
+  "outcome": "J.P. Morgan said direct lending pricing was at least 50bp wider than a year earlier in late 2026 and the software selloff reopened pricing; defaults rose while PE dry powder and M&A stayed supportive.",
+  "reasoning": "Spreads were not 'pretty stable' across the year, but the excess spread over liquid markets did not collapse.",
+  "sources": [
+   "https://www.privatemarketsinsights.com/post/2026-private-credit-year-in-review-tighter-spreads-thinner-cushion",
+   "https://www.investmentnews.com/alternatives/private-credit-defaults-hit-5-year-highs-even-as-fundraising-surges/267747"
+  ]
+ },
+ {
+  "id": "86",
+  "verdict": "mostly_right",
+  "outcome": "Defaults hit 5-year highs, Fitch's private credit default rate reached a record 6.1%, returns softened and gates opened, though fundraising stayed strong.",
+  "reasoning": "A real credit cycle did dent the story, but 'much less exciting' is only partly borne out given record fundraising.",
+  "sources": [
+   "https://www.privatemarketsinsights.com/post/2026-private-credit-year-in-review-tighter-spreads-thinner-cushion",
+   "https://www.investmentnews.com/alternatives/private-credit-defaults-hit-5-year-highs-even-as-fundraising-surges/267747",
+   "https://www.investing.com/analysis/private-credit-in-2026-record-defaults-softer-returns-and-new-regulatory-focus-200686600"
+  ]
+ },
+ {
+  "id": "87",
+  "verdict": "mostly_right",
+  "outcome": "Stress concentrated in over-levered 2020-21 software LBOs while the US economy stayed strong (Q3 GDP 4.3%, no recession) even as defaults rose to record highs.",
+  "reasoning": "His mix of overlevered-but-decent businesses and no macro collapse fit, though defaults rose more than 'credit is strong' implied.",
+  "sources": [
+   "https://www.privatemarketsinsights.com/post/2026-private-credit-year-in-review-tighter-spreads-thinner-cushion",
+   "https://www.investmentnews.com/alternatives/private-credit-defaults-hit-5-year-highs-even-as-fundraising-surges/267747",
+   "https://betafinch.com/blog/us-gdp-q1-2026-ai-spending-impact"
+  ]
+ },
+ {
+  "id": "145",
+  "verdict": "right",
+  "outcome": "Software loans sold off (41% of 111 tracked software facilities collapsed in price), BDCs and private credit funds saw heavy redemptions, and CNBC reported private credit worries resurfacing in February as AI pressured software.",
+  "reasoning": "The software selloff did become a private credit story as he said.",
+  "sources": [
+   "https://www.cnbc.com/2026/02/09/private-credit-software-firms-fall-ai-fears.html",
+   "https://pitchbook.com/news/articles/saaspocalypse-reckoning-weakest-software-loans-face-near-term-maturity-wall"
+  ]
+ },
+ {
+  "id": "215",
+  "verdict": "mostly_right",
+  "outcome": "No systemic contagion occurred through December 2026 and no insurer balance-sheet rule change happened, though semi-liquid BDCs did see run-like redemptions and gates.",
+  "reasoning": "The permanent-capital argument held for institutional vehicles but retail evergreen funds showed run dynamics.",
+  "sources": [
+   "https://www.privatemarketsinsights.com/post/2026-private-credit-year-in-review-tighter-spreads-thinner-cushion",
+   "https://www.investmentnews.com/alternatives/private-credit-defaults-hit-5-year-highs-even-as-fundraising-surges/267747"
+  ]
+ },
+ {
+  "id": "225",
+  "verdict": "mostly_right",
+  "outcome": "Retail redemption requests hit $20.8B in Q1 and $15.6B in Q2 across non-traded BDCs and interval funds, with gates, and regulators sharpened their focus on retail/insurer exposure.",
+  "reasoning": "Retail access was indeed where pain surfaced; no systemic rescue or crisis has happened yet.",
+  "sources": [
+   "https://www.investing.com/analysis/private-credit-in-2026-record-defaults-softer-returns-and-new-regulatory-focus-200686600",
+   "https://www.privatemarketsinsights.com/post/2026-private-credit-year-in-review-tighter-spreads-thinner-cushion"
+  ]
+ },
+ {
+  "id": "335",
+  "verdict": "mostly_wrong",
+  "outcome": "Defaults reached record 5-year highs (Fitch 6.1%) and gates spread across BDCs, but Goldman put the default rate near 1.3%, and there was no spread into banks, equities or a systemic episode; Blue Owl stock rose after Q3.",
+  "reasoning": "The hedge 'if redemptions get gated' was met but 2001-2008 severity and broad contagion did not happen.",
+  "sources": [
+   "https://www.privatemarketsinsights.com/post/2026-private-credit-year-in-review-tighter-spreads-thinner-cushion",
+   "https://www.investmentnews.com/alternatives/private-credit-defaults-hit-5-year-highs-even-as-fundraising-surges/267747",
+   "https://www.investing.com/analysis/private-credit-in-2026-record-defaults-softer-returns-and-new-regulatory-focus-200686600"
+  ]
+ },
+ {
+  "id": "487",
+  "verdict": "mostly_right",
+  "outcome": "Reported default rates peaked in the single digits (Fitch 6.1% trailing, size-weighted 1.5% in Q3), with software default forecasts of up to 15% from UBS/Marathon disputed by Ares.",
+  "reasoning": "15% did not materialize in 2026, matching 'seems high', though more defaults are expected in 2027.",
+  "sources": [
+   "https://www.privatemarketsinsights.com/post/2026-private-credit-year-in-review-tighter-spreads-thinner-cushion",
+   "https://www.investmentnews.com/alternatives/private-credit-defaults-hit-5-year-highs-even-as-fundraising-surges/267747"
+  ]
+ },
+ {
+  "id": "488",
+  "verdict": "right",
+  "outcome": "Blue Owl's flagship hit 2.8% defaulted loans while others stayed lower, ten of 16 Fitch-tracked BDCs could not meet redemptions, and capital concentrated in megafunds.",
+  "reasoning": "Manager-level dispersion appeared within quarters of his call.",
+  "sources": [
+   "https://www.privatemarketsinsights.com/post/2026-private-credit-year-in-review-tighter-spreads-thinner-cushion",
+   "https://www.investmentnews.com/alternatives/private-credit-defaults-hit-5-year-highs-even-as-fundraising-surges/267747"
+  ]
+ },
+ {
+  "id": "489",
+  "verdict": "mostly_right",
+  "outcome": "Blue Owl sold $600M of loans in March to fund redemptions and ended quarterly redemptions on OBDC II; Q1 saw first-ever outflows from non-traded BDCs and public BDCs maxed leverage.",
+  "reasoning": "The mechanism played out at specific funds, but the contagion 'thorny' stage did not broaden.",
+  "sources": [
+   "https://www.investing.com/analysis/private-credit-in-2026-record-defaults-softer-returns-and-new-regulatory-focus-200686600",
+   "https://www.investing.com/analysis/private-credit-in-2026-record-defaults-softer-returns-and-new-regulatory-focus-200686600"
+  ]
+ },
+ {
+  "id": "490",
+  "verdict": "mostly_right",
+  "outcome": "PIK loan share rose from 5.4% (Q1 2022) to 9.8% (Q1 2026) and non-accruals hit five-year highs, consistent with weaker underwriting after large retail inflows.",
+  "reasoning": "Evidence is consistent but causation from retail inflows specifically is not established.",
+  "sources": [
+   "https://www.privatemarketsinsights.com/post/2026-private-credit-year-in-review-tighter-spreads-thinner-cushion",
+   "https://www.investmentnews.com/alternatives/private-credit-defaults-hit-5-year-highs-even-as-fundraising-surges/267747"
+  ]
+ },
+ {
+  "id": "491",
+  "verdict": "mostly_right",
+  "outcome": "Through December 2026 losses have been realized gradually with no systemic collapse; Fitch placed the main stress around 2028 maturities.",
+  "reasoning": "Correct so far, but the test is not complete.",
+  "sources": [
+   "https://www.privatemarketsinsights.com/post/2026-private-credit-year-in-review-tighter-spreads-thinner-cushion",
+   "https://www.investmentnews.com/alternatives/private-credit-defaults-hit-5-year-highs-even-as-fundraising-surges/267747"
+  ]
+ },
+ {
+  "id": "492",
+  "verdict": "too_early",
+  "outcome": "41% of 111 tracked software loans fell sharply and many trade below 80 cents, but SaaStr and PitchBook say the big software defaults and recovery tests have not started, with maturity wall in 2027-2032.",
+  "reasoning": "Recoveries in bankruptcy are the next test and not yet observable.",
+  "sources": [
+   "https://www.investing.com/analysis/private-credit-in-2026-record-defaults-softer-returns-and-new-regulatory-focus-200686600",
+   "https://www.saastr.com/the-300-billion-software-debt-wall-the-big-b2b-defaults-unfortunately-havent-even-started-yet/"
+  ]
+ },
+ {
+  "id": "493",
+  "verdict": "mostly_right",
+  "outcome": "KKR cites a record ~57% BB share of US high yield in mid-2026 (other sources 55-60%) with CCCs at ~7-8%, versus his 'approaching 60%' and ~9%.",
+  "reasoning": "Composition claims are close; CCC share is slightly lower than he stated.",
+  "sources": [
+   "https://www.kkr.com/insights/high-yield-second-act"
+  ]
+ },
+ {
+  "id": "880",
+  "verdict": "unverifiable",
+  "outcome": "Regulators (NAIC) increased scrutiny of private letter ratings and a hedge fund publicly shorted life insurers' private credit, but I could not confirm a consistent stream of studies finding systematic overvaluation.",
+  "reasoning": "Direction of scrutiny fits but realized overvaluation is not demonstrable with public data.",
+  "sources": [
+   "https://www.cnbc.com/2026/12/14/private-credit-life-insurance-hedge-fund.html",
+   "https://content.naic.org/insurance-topics/private-credit"
+  ]
+ },
+ {
+  "id": "882",
+  "verdict": "mixed",
+  "outcome": "Software is ~19-25% of private credit portfolios (23% of direct lending per Marathon), below 'a third', and no correlated insurer losses had materialized by December 2026.",
+  "reasoning": "The correlated-software-risk concern is real but the one-third figure is overstated and exposure percentages weren't confirmed.",
+  "sources": [
+   "https://www.privatemarketsinsights.com/post/2026-private-credit-year-in-review-tighter-spreads-thinner-cushion",
+   "https://www.investmentnews.com/alternatives/private-credit-defaults-hit-5-year-highs-even-as-fundraising-surges/267747",
+   "https://www.insurancebusinessmag.com/us/news/breaking-news/rising-private-credit-defaults-draw-focus-to-insurers-growing-exposure-576534.aspx"
+  ]
+ }
+]

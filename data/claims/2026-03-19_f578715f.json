@@ -1,0 +1,111 @@
+{
+  "slug": "2026-03-19_f578715f",
+  "date": "2026-03-19",
+  "title": "How War in Iran Will Squeeze America's Farmers Even Further",
+  "guests": [
+    {"name": "Jeff Kazin", "affiliation": "Agris Academy"},
+    {"name": "Mike Rohlfsen", "affiliation": "Agris Academy"}
+  ],
+  "summary": "The guests argue US grain farmers were already squeezed by flat crop prices since 2016, land rents bid to zero margin by subsidized crop insurance, and trade disruption that pushes capital into Brazil and Argentina. The fertilizer spike hurts at the margin, but most 2026 nitrogen is already bought, so they see no wave of Chapter 12 bankruptcies in grain, and advise farmers to hedge new-crop on crude-driven rallies.",
+  "themes": ["food_agriculture", "iran_war", "tariffs_trade", "real_economy_labor"],
+  "claims": [
+    {
+      "speaker": "unclear",
+      "speaker_role": "guest",
+      "theme": "food_agriculture",
+      "subject": "US farm fertilizer exposure",
+      "claim": "Most of the nitrogen needed for the 2026 US crop is already in warehouses or on its way, so full replacement pricing of urea is not yet reflected in US values.",
+      "quote": "I would say the vast majority of what it needs to be used in the U.S. crop is already either here in warehouses or on its way",
+      "kind": "thesis",
+      "horizon": "2026 planting season",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "unclear",
+      "speaker_role": "guest",
+      "theme": "food_agriculture",
+      "subject": "US farm margins and land rents",
+      "claim": "Subsidized crop insurance acts like a call option that has bid land rents up to zero margin, so a fertilizer shock can turn a break-even acre to roughly $100 per acre negative.",
+      "quote": "now your theoretical margin that was basically you bid to zero to gain scale and now you're a hundred dollars an acre negative.",
+      "kind": "thesis",
+      "horizon": "2026 crop year",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "unclear",
+      "speaker_role": "guest",
+      "theme": "housing_cities",
+      "subject": "US farmland values",
+      "claim": "Farmland trades like gold at roughly 2% net cap rates, only making sense if 6% annual appreciation continues forever, which is running up against the law of big numbers; prices are stable at very high values.",
+      "quote": "you're really banking that you're going to continue to get appreciation at 6% forever. And that is actually running it, in my opinion, the law of big numbers.",
+      "kind": "thesis",
+      "horizon": "next few years",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "unclear",
+      "speaker_role": "guest",
+      "theme": "food_agriculture",
+      "subject": "US farm bankruptcies and credit",
+      "claim": "Chapter 12 filings are concentrated in dairy and not in grain; the farm credit system is not pulling back on operating loans, and balance sheets are far stronger than in the 1980s.",
+      "quote": "We don't see it in the grain side.",
+      "kind": "thesis",
+      "horizon": "2026",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "unclear",
+      "speaker_role": "guest",
+      "theme": "tariffs_trade",
+      "subject": "US-China soybean trade and Brazil expansion",
+      "claim": "US trade disputes are sending a signal to Brazil and Argentina to expand and drawing foreign capital into alternative supply, a long-term loss of US market share; China buys just enough US beans to keep Brazil honest.",
+      "quote": "Foreign capital is pouring into alternative markets. So it's a long-term challenge in what this trade dispute has done.",
+      "kind": "thesis",
+      "horizon": "multi-year",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "unclear",
+      "speaker_role": "guest",
+      "theme": "oil_energy",
+      "subject": "corn and crude correlation",
+      "claim": "Crude and corn are very tightly correlated (R-squared above 95), so farmers should hedge more new-crop grain when crude spikes on weekend war news.",
+      "quote": "crude and corn are incredibly correlated. I think they have an R squared north of 95.",
+      "kind": "thesis",
+      "horizon": "2026",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "unclear",
+      "speaker_role": "guest",
+      "theme": "food_agriculture",
+      "subject": "real commodity prices",
+      "claim": "Inflation-adjusted prices of commodities with elastic supply fall over time, which shows as a stunning chart when plotted against gold.",
+      "quote": "the real rate of the inflation adjusted real rate of commodities over time will fall.",
+      "kind": "thesis",
+      "horizon": "long run",
+      "specificity": "vague",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Joe Weisenthal",
+      "speaker_role": "host",
+      "theme": "ai_jobs_economy",
+      "subject": "AI and white-collar jobs",
+      "claim": "The farming-to-other-jobs historical analogy offers little comfort for AI, since AI replicates the whole knowledge economy rather than one sector.",
+      "quote": "we're talking about the whole knowledge economy. We're talking about like the entire the human brain being replicated.",
+      "kind": "thesis",
+      "horizon": "long run",
+      "specificity": "vague",
+      "checkable_by_dec_2026": false
+    }
+  ],
+  "best_analogy": {"speaker": "unclear", "quote": "think of it as a call option where all of a sudden you've been able to hedge off the downside, but you continue to run the upside for yourself."},
+  "funny_moment": {"quote": "And yet you came back from your trip without having bought a palm oil farm.", "context": "Tracy teases Joe after his story of a Kuala Lumpur nightclub palm oil magnate's hard sell."}
+}

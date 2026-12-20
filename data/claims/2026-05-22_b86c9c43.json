@@ -1,0 +1,108 @@
+{
+  "slug": "2026-05-22_b86c9c43",
+  "date": "2026-05-22",
+  "title": "'The Assassin' Fahmi Quadir on How to Survive as a Short-Seller",
+  "guests": [{"name": "Fahmi Quadir", "affiliation": "Safkhet Capital"}],
+  "summary": "Quadir argues that short selling has become harder in a 'golden age of fraud' because informational alpha no longer moves prices and regulators are not enforcing, so shorts must be timed around fundamental catalysts. She sees a stressed, bifurcated consumer and circular AI financing as key vulnerabilities, and is going long for the first time in Korea, betting governance reform will unlock discounted value.",
+  "themes": ["equities_valuation", "ai_industry", "real_economy_labor", "geopolitics_other"],
+  "claims": [
+    {
+      "speaker": "Fahmi Quadir",
+      "speaker_role": "guest",
+      "theme": "real_economy_labor",
+      "subject": "US household debt burden",
+      "claim": "The US consumer is stressed and bifurcating, with debt servicing at 11% of income and worse for student-loan borrowers, which will change durable consumer cycles.",
+      "quote": "But the more important figure that's growing is debt servicing, which is at 11% of income.",
+      "kind": "thesis",
+      "horizon": "ongoing",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Fahmi Quadir",
+      "speaker_role": "guest",
+      "theme": "equities_valuation",
+      "subject": "consumer credit losses",
+      "claim": "Consumer finance stocks have done well, but the underlying securitized assets look worse and loss recognition is lagging.",
+      "quote": "And loss recognition is really lagging.",
+      "kind": "thesis",
+      "horizon": "near term",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Fahmi Quadir",
+      "speaker_role": "guest",
+      "theme": "equities_valuation",
+      "subject": "US healthcare services stocks",
+      "claim": "Healthcare services will be an important short theme over the mid-to-long term because of populist pressure on reimbursement and cost of care ahead of the midterms and next presidential election.",
+      "quote": "I think for the mid-long term, healthcare is going to be an important theme on the short side",
+      "kind": "forecast",
+      "horizon": "mid-to-long term, into the midterms and next presidential election",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Fahmi Quadir",
+      "speaker_role": "guest",
+      "theme": "us_politics",
+      "subject": "US deregulation trade",
+      "claim": "Businesses that look robust under deregulation by price gouging and exploiting consumers will not be able to sustain that in a more populist political atmosphere.",
+      "quote": "these are behaviors where, you know, you won't be able to continue and sustain those in a more populist political atmosphere.",
+      "kind": "forecast",
+      "horizon": "as politics turns more populist (midterms and beyond)",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Fahmi Quadir",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "AI circular financing",
+      "claim": "Circular deals in AI are opaque and effectively manufacture demand through capital flows rather than end-customer demand.",
+      "quote": "it's manufacturing, to some extent, demand. That demand is driven by capital flows.",
+      "kind": "thesis",
+      "horizon": "ongoing",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Fahmi Quadir",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "OpenAI IPO",
+      "claim": "An OpenAI IPO prospectus would lay bare the financial narratives and could force a market-wide repricing of AI demand, possibly marking the top.",
+      "quote": "Maybe, you know, a theoretical open AI IPO could be the top.",
+      "kind": "forecast",
+      "horizon": "whenever the OpenAI IPO happens",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Fahmi Quadir",
+      "speaker_role": "guest",
+      "theme": "us_politics",
+      "subject": "SEC enforcement",
+      "claim": "Regulatory enforcement is weak because of pro-cyclicality: no regulator wants to stand in the way of the AI boom, and the problems are only recognized in the aftermath.",
+      "quote": "no regulator wants to stand in the way of something as big as the AI boom.",
+      "kind": "thesis",
+      "horizon": "ongoing",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Fahmi Quadir",
+      "speaker_role": "guest",
+      "theme": "equities_valuation",
+      "subject": "Korean equities governance reform",
+      "claim": "Korean governance reform and shareholder-rights changes will unlock a discount in mid-cap Korean companies, and value-oriented retail investors are starting to return to Korean equities.",
+      "quote": "I can actually unlock that discount, that value from these businesses.",
+      "kind": "forecast",
+      "horizon": "next few years",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    }
+  ],
+  "best_analogy": {"speaker": "Fahmi Quadir", "quote": "there were layers of financing at each level and there was cash flows being recycled between each of these layers."},
+  "funny_moment": {"quote": "He was chugging bottles of vodka, rolling around on the floor, not sure what to do with himself. Bad sign. Bad sign.", "context": "Quadir describes Wirecard co-founder Jan Marsalek's psychological collapse at his birthday party after his friend's arrest."}
+}

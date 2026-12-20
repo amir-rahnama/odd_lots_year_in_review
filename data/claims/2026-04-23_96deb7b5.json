@@ -1,0 +1,84 @@
+{
+  "slug": "2026-04-23_96deb7b5",
+  "date": "2026-04-23",
+  "title": "Google's Liz Reid on Who Will Own Search in a World of AI",
+  "guests": [{"name": "Liz Reid", "affiliation": "Google (VP of Search)"}],
+  "summary": "Reid argues that AI Overviews and AI Mode are expansionary rather than cannibalizing for Google search: people want AI and the web together, the answer does not replace buying the shoes, and lowering the cost of asking questions generates more (and more commercial) queries. She also argues there will not be a single converged interface and that AI slop is just the latest iteration of a spam problem Google has always fought.",
+  "themes": ["ai_industry", "software_saas", "equities_valuation"],
+  "claims": [
+    {
+      "speaker": "Liz Reid",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "Google search ad revenue and AI Overviews",
+      "claim": "AI Overviews do not undermine search ads because only a minority of queries show ads, shopping still requires picking a merchant, and AI expands the number of queries, including commercial ones.",
+      "quote": "Search only shows ads on a subset of queries, right? You're like less than a quarter of queries, right?",
+      "kind": "thesis",
+      "horizon": "ongoing",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Liz Reid",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "Google search query volume and AI",
+      "claim": "AI overviews and AI mode are expansionary: people ask more and longer questions because AI lowers the barrier to curiosity, and come back to search more often.",
+      "quote": "And AI lowers that barrier.",
+      "kind": "thesis",
+      "horizon": "ongoing",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Liz Reid",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "Search versus chatbot user interfaces",
+      "claim": "Search will not converge on a single interface or entry point; form factors and apps will multiply rather than collapse into one box.",
+      "quote": "So I don't think it necessarily converges on a single thing.",
+      "kind": "forecast",
+      "horizon": "next 5-10 years",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Liz Reid",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "AI slop and web search quality",
+      "claim": "AI slop is not a new category of problem; Google has long fought human-generated spam and keeps the spam rate very low through ranking and indexing choices.",
+      "quote": "So there has always been slop on the web.",
+      "kind": "thesis",
+      "horizon": "ongoing",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Joe Weisenthal",
+      "speaker_role": "host",
+      "theme": "ai_industry",
+      "subject": "AI agents and the web interface",
+      "claim": "Joe suspects that agent interfaces like Claude Code make graphical browser-based web interaction feel clunky and that talking in English to a terminal might replace it.",
+      "quote": "I would like to just be in my terminal. It'd be so much easier to say, here, send an email to Tracy saying this.",
+      "kind": "forecast",
+      "horizon": "coming years",
+      "specificity": "vague",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Liz Reid",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "AI token usage as a productivity metric",
+      "claim": "Token consumption is a noisy signal that should not be used blindly as a measure of productivity, though some experimentation is required.",
+      "quote": "I think the thing with all of these proxy metrics is if you use them blindly, you're going to run yourself into trouble.",
+      "kind": "thesis",
+      "horizon": "ongoing",
+      "specificity": "vague",
+      "checkable_by_dec_2026": false
+    }
+  ],
+  "best_analogy": {"speaker": "Liz Reid", "quote": "Well, like the answer doesn't buy the pair of shoes. You actually have to buy the shoes, right?"},
+  "funny_moment": {"quote": "It was step one. Decide if you want to play a xylophone. Well, that's an important step. Step two, get a xylophone.", "context": "Joe and Tracy cackle over Mahalo's famously useless human-written 'how to play the xylophone' article as an example of pre-AI slop."}
+}

@@ -1,0 +1,84 @@
+{
+  "slug": "2026-01-30_0d8e4d7e",
+  "date": "2026-01-30",
+  "title": "Lots More With Skanda Amarnath on the Risks of Kevin Warsh",
+  "guests": [{"name": "Skanda Amarnath", "affiliation": "Employ America"}],
+  "summary": "Amarnath argues Kevin Warsh has a record of big misses around the financial crisis and of tailoring his monetary views to the party in the White House, which will hurt his credibility on the FOMC and the Fed's ability to act as a crisis broker. He expects Warsh's hostility to the Fed balance sheet to collide with money-market reality.",
+  "themes": ["fed_policy"],
+  "claims": [
+    {
+      "speaker": "Skanda Amarnath",
+      "speaker_role": "guest",
+      "theme": "fed_policy",
+      "subject": "Fed chair / Fed independence",
+      "claim": "Warsh's partisan-correlated views and weak reliance on data will make it harder for him to persuade the FOMC and will draw suspicion about his intentions.",
+      "quote": "he may find it harder to persuade his fellow colleagues",
+      "kind": "forecast",
+      "horizon": "Warsh's tenure as chair",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Skanda Amarnath",
+      "speaker_role": "guest",
+      "theme": "fed_policy",
+      "subject": "Fed balance sheet",
+      "claim": "Warsh will probably have to swallow his pride and support gradual balance sheet expansion because money-market conditions show reserves are getting tight.",
+      "quote": "I suspect he's probably going to have to swallow this pride a bit and be more supportive of gradual balance sheet expansion during this period",
+      "kind": "forecast",
+      "horizon": "early in his tenure",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Skanda Amarnath",
+      "speaker_role": "guest",
+      "theme": "fed_policy",
+      "subject": "repo market stress",
+      "claim": "If the Fed runs down its balance sheet too abruptly, repo rates could spike and markets malfunction as in September 2019.",
+      "quote": "you might get more dysfunction, kind of similar to what we saw in like September 2019.",
+      "kind": "forecast",
+      "horizon": "conditional on abrupt balance sheet runoff",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Skanda Amarnath",
+      "speaker_role": "guest",
+      "theme": "fed_policy",
+      "subject": "Fed funds rate",
+      "claim": "Warsh will likely favor lower rates simply because Trump gave him the job, with little independent macro reasoning offered.",
+      "quote": "this person's probably going to be for lowering rates because he got the job from Trump.",
+      "kind": "forecast",
+      "horizon": "Warsh's tenure as chair",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Skanda Amarnath",
+      "speaker_role": "guest",
+      "theme": "fed_policy",
+      "subject": "Fed crisis response",
+      "claim": "In the next crisis, the Fed will find it much harder than in 2008 or 2020 to act as a trusted broker across a divided government, given Warsh's partisan track record.",
+      "quote": "I think that's going to be a lot harder this time around",
+      "kind": "thesis",
+      "horizon": "next financial crisis",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Skanda Amarnath",
+      "speaker_role": "guest",
+      "theme": "fed_policy",
+      "subject": "Fed chair / Fed independence",
+      "claim": "The Supreme Court appears set to prevent Trump from firing Fed officials at will, forcing Warsh to work with existing FOMC members through persuasion.",
+      "quote": "We're kind of seeing from the Supreme Court that Trump can't just fire everyone on the Fed that he wants.",
+      "kind": "thesis",
+      "horizon": "pending Supreme Court ruling",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    }
+  ],
+  "best_analogy": null,
+  "funny_moment": {"quote": "So I imagine the first FOMC meeting might be a little awkward. He's got to come in and the first thing he says, he's like, guys, I didn't mean that literally.", "context": "Tracy joking about Warsh's earlier call for regime change at the Fed that involves breaking some heads."}
+}

@@ -1,0 +1,96 @@
+{
+  "slug": "2026-05-01_f7904791",
+  "date": "2026-05-01",
+  "title": "How Taiwan Became the World's Most Perilous Geopolitical Chokepoint",
+  "guests": [{"name": "Eyck Freymann", "affiliation": "Hoover Institution, Stanford University"}],
+  "summary": "Freymann argues that China's interest in Taiwan is about Communist Party legitimacy rather than chips, that Xi is steadily building invasion capabilities though an invasion today could end in catastrophic defeat, and that China's tolerance for economic pain and shock absorbers are higher than assumed. His central argument is that the US must build economic resilience and ally-wide decoupling mechanisms, because the US is militarily strong but strategically vulnerable to economic pressure.",
+  "themes": ["china", "geopolitics_other", "chips_compute", "tariffs_trade"],
+  "claims": [
+    {
+      "speaker": "Eyck Freymann",
+      "speaker_role": "guest",
+      "theme": "china",
+      "subject": "China invasion of Taiwan",
+      "claim": "An invasion today could result in a catastrophic defeat for China, which is one reason for Xi's patience, but as preparations proceed he is growing more confident.",
+      "quote": "if he rolled the dice on an invasion today, I think at least if you look at the public war games, it is possible that he would suffer a pretty catastrophic defeat.",
+      "kind": "thesis",
+      "horizon": "present, trending worse over time",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Eyck Freymann",
+      "speaker_role": "guest",
+      "theme": "china",
+      "subject": "China economic resilience to sanctions",
+      "claim": "China has built shock absorbers, has 10-20x the FX that Russia had, and could last many months cut off, so Western economic pain is unlikely to deter it as many assume.",
+      "quote": "China, if you count their shadow reserves, has between 10 and 20 times the FX that was available to Russia.",
+      "kind": "thesis",
+      "horizon": "crisis scenario",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Eyck Freymann",
+      "speaker_role": "guest",
+      "theme": "china",
+      "subject": "China oil supply in a Taiwan conflict",
+      "claim": "China could cope with an oil cutoff via overland imports, stockpiles of about 2 billion barrels, rationing and coal-to-liquids, while Japan, Korea and Taiwan would feel the squeeze much faster.",
+      "quote": "our allies, Japan, South Korea, Taiwan, would feel the squeeze much faster.",
+      "kind": "thesis",
+      "horizon": "crisis scenario",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Eyck Freymann",
+      "speaker_role": "guest",
+      "theme": "geopolitics_other",
+      "subject": "US-China military balance",
+      "claim": "The US probably still has the upper hand in a high-end conventional naval war with China, because war at sea is decided quickly by seeing and communicating, where US cyber and counterspace help.",
+      "quote": "we probably could defeat China in a high-end conventional war",
+      "kind": "thesis",
+      "horizon": "as of April 2026",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Eyck Freymann",
+      "speaker_role": "guest",
+      "theme": "chips_compute",
+      "subject": "Taiwan Kuomintang and chip reshoring",
+      "claim": "If the KMT returns to power in Taiwan, it will likely be much less interested in helping America reshore chip production or in military cooperation that inflames China.",
+      "quote": "I think the KMT, if they come back to power, will be much less interested in helping America reshore chip production.",
+      "kind": "forecast",
+      "horizon": "after the next Taiwanese presidential election",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Eyck Freymann",
+      "speaker_role": "guest",
+      "theme": "equities_valuation",
+      "subject": "AI trade concentration and Taiwan chip supply",
+      "claim": "A cut in chip supply would drop AI-priced tech stocks, which make up about 40% of the S&P, and tip the US into recession given about $600 billion of hyperscaler capex.",
+      "quote": "And if you take away the supply of chips, they fall to earth.",
+      "kind": "forecast",
+      "horizon": "if Taiwan chip supply is disrupted",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Eyck Freymann",
+      "speaker_role": "guest",
+      "theme": "tariffs_trade",
+      "subject": "US-China decoupling and transshipment",
+      "claim": "Decoupling from China even slightly in a crisis would fail without solving transshipment via rules of origin, a years-long project that requires allies.",
+      "quote": "if you don't develop a solution to this transshipment problem, there is no way that you can decouple from China, even a little bit, even in a crisis.",
+      "kind": "thesis",
+      "horizon": "years",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    }
+  ],
+  "best_analogy": {"speaker": "Eyck Freymann", "quote": "the whole policy is sort of strange because it was never put forward by one person. It emerged through accretion. So it's like seeing 100 bottles of beer on the wall."},
+  "funny_moment": {"quote": "I think I could go back. The question is whether I could leave. I'm joking.", "context": "Freymann responds to Tracy asking whether he can still travel to China after researching his Taiwan book."}
+}

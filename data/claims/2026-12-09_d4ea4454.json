@@ -1,0 +1,120 @@
+{
+  "slug": "2026-12-09_d4ea4454",
+  "date": "2026-12-09",
+  "title": "The 'Humongous' Ramifications of the Jensen Huang Hearings in DC",
+  "guests": [{"name": "Jake Sherman", "affiliation": "Punchbowl News"}],
+  "summary": "Sherman argues the Jensen Huang hearing was a humongous moment because Trump's power is waning after a historic midterm loss and Republicans still hold China hawkishness as a principle, and he expects Democrats in January to bring more Nvidia hearings, subpoenas and corporate scrutiny. He also expects a December shutdown to be avoided, a bumpy 2027 over Iran, tariffs and funding, and sees a non-zero chance Trump cuts deals with Democrats.",
+  "themes": ["us_politics", "chips_compute", "tariffs_trade", "iran_war"],
+  "claims": [
+    {
+      "speaker": "Jake Sherman",
+      "speaker_role": "guest",
+      "theme": "us_politics",
+      "subject": "US government shutdown",
+      "claim": "A shutdown over the December 11 funding deadline is unlikely because Congress will find a way to pass funding before the following Monday; funding would then run through March 2027.",
+      "quote": "I could see a shutdown, but I don't, I'm less confident of a shutdown today. I think they find a way to pull this out of the hat before next Monday",
+      "kind": "forecast",
+      "horizon": "by Dec 14, 2026",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Jake Sherman",
+      "speaker_role": "guest",
+      "theme": "chips_compute",
+      "subject": "Nvidia congressional scrutiny",
+      "claim": "Nvidia and Jensen Huang will face more congressional hearings and probably board subpoenas under the new Democratic majority, with the Jensen story having legs for two years.",
+      "quote": "I think there will be hearings with more hearings with Jensen.",
+      "kind": "forecast",
+      "horizon": "2027 Congress",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Jake Sherman",
+      "speaker_role": "guest",
+      "theme": "chips_compute",
+      "subject": "Nvidia export controls",
+      "claim": "Legislative momentum may build to put Nvidia under Department of Defense oversight if its chips end up in Iranian, Russian or Chinese weapons.",
+      "quote": "I would not be surprised if an issue like that picks up legislative steam.",
+      "kind": "forecast",
+      "horizon": "2027 Congress",
+      "specificity": "vague",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Jake Sherman",
+      "speaker_role": "guest",
+      "theme": "us_politics",
+      "subject": "Democratic investigations of corporate donors",
+      "claim": "Democrats will subpoena every company that donated to Trump's White House ballroom and drag CEOs before Congress, alongside probes of Trump's crypto empire.",
+      "quote": "I think they're going to subpoena every entity that donated to the ballroom and drag CEOs in front of Congress and ask, what did you do that for?",
+      "kind": "forecast",
+      "horizon": "2027 Congress",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Jake Sherman",
+      "speaker_role": "guest",
+      "theme": "tariffs_trade",
+      "subject": "Trump tariff authority",
+      "claim": "If the Democratic Congress blocks Trump's tariff authority and he vetoes it, there is a chance of a veto-proof majority in both chambers as Republicans look to save themselves.",
+      "quote": "there's a chance that it could have a veto-proof majority in both chambers.",
+      "kind": "forecast",
+      "horizon": "2027",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Jake Sherman",
+      "speaker_role": "guest",
+      "theme": "us_politics",
+      "subject": "Trump and Democrats",
+      "claim": "There is a non-zero chance Trump abandons the Republican Party and cuts popular deals with congressional Democrats on infrastructure, health care and the safety net.",
+      "quote": "I think that there is a non-zero chance that Trump just decides, forget the Republican party. I'm going to do stuff with Democrats that I know is widely popular.",
+      "kind": "forecast",
+      "horizon": "next two years",
+      "specificity": "vague",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Jake Sherman",
+      "speaker_role": "guest",
+      "theme": "iran_war",
+      "subject": "Democrats and the Iran war",
+      "claim": "Democratic leaders have set expectations on ending the Iran war far higher than they can deliver, but the party historically complains and then falls in line behind its leaders.",
+      "quote": "the Democratic Party just tends to cry a lot and then get in line.",
+      "kind": "forecast",
+      "horizon": "March 2027 funding fight",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Jake Sherman",
+      "speaker_role": "guest",
+      "theme": "us_politics",
+      "subject": "Trump political power",
+      "claim": "Trump's power is on the decline after a historic midterm loss, and Republicans will increasingly put distance between themselves and him.",
+      "quote": "Trump's power is on the decline. I mean, like, let's just be clear.",
+      "kind": "thesis",
+      "horizon": "",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Jake Sherman",
+      "speaker_role": "guest",
+      "theme": "us_politics",
+      "subject": "Democratic congressional strategy",
+      "claim": "Democrats risk overreach by focusing too squarely on investigations and oversight in the new Congress, though they will do it anyway.",
+      "quote": "I think there is a risk for Democrats focusing too squarely on investigations and oversight in the new Congress.",
+      "kind": "thesis",
+      "horizon": "2027",
+      "specificity": "vague",
+      "checkable_by_dec_2026": false
+    }
+  ],
+  "best_analogy": {"speaker": "Tracy Alloway", "quote": "Maybe the 2026 equivalent of the white Bronco from 1994. Everyone seemed to be watching it."},
+  "funny_moment": {"quote": "LFG three exclamation marks is a very classic. Like my I have nothing to hide. T-shirt.", "context": "Joe on Howard Lutnick's tweet promising to testify at a public hearing on December 17."}
+}

@@ -1,0 +1,132 @@
+{
+  "slug": "2026-05-21_4945a340",
+  "date": "2026-05-21",
+  "title": "Why Cerebras CEO Andrew Feldman Built The World's Largest Computer Chip",
+  "guests": [{"name": "Andrew Feldman", "affiliation": "Cerebras (co-founder and CEO)"}],
+  "summary": "Feldman, speaking the week of Cerebras's IPO, argues that wafer-scale chips with on-chip fast memory deliver inference about 15x faster than the best GPUs, and that speed is a productivity edge in both chat and agentic work. He says inference demand will keep exploding, CUDA is no longer a moat, the industry is gated by powered data centers rather than chips, and open-source models are only a few percent behind closed ones at far lower cost.",
+  "themes": ["chips_compute", "ai_industry", "equities_valuation"],
+  "claims": [
+    {
+      "speaker": "Andrew Feldman",
+      "speaker_role": "guest",
+      "theme": "chips_compute",
+      "subject": "AI inference chips vs GPUs",
+      "claim": "Cerebras's wafer-scale chip stuffed with fast on-chip memory is 15 times faster than the fastest GPU, and 50x to 1,000x faster on some problems.",
+      "quote": "that's why we're 15 times faster than the fastest GPU.",
+      "kind": "thesis",
+      "horizon": "current",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Andrew Feldman",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "AI inference demand",
+      "claim": "The tidal wave of demand for inference that began in 2025 as models became useful has continued in 2026 and will keep growing for years.",
+      "quote": "that has continued in 2026 and we think it will continue for years and years to come.",
+      "kind": "forecast",
+      "horizon": "years",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Andrew Feldman",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "AI inference speed value",
+      "claim": "Speed matters as much in agentic AI work as in chat, because the competitor who gets 3x to 10x more done in the same time wins.",
+      "quote": "this notion somehow that Ben proposed that speed isn't very important in agentic flows is dead wrong.",
+      "kind": "thesis",
+      "horizon": "ongoing",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Andrew Feldman",
+      "speaker_role": "guest",
+      "theme": "chips_compute",
+      "subject": "AI data center constraints",
+      "claim": "AI compute is gated by powered data center buildings rather than chips, and this will stay true for at least the next 15 to 18 months.",
+      "quote": "and that will not change for the next 15 or 18 months for sure.",
+      "kind": "forecast",
+      "horizon": "next 15 to 18 months from May 2026",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Andrew Feldman",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "open-source vs closed-source AI models",
+      "claim": "Open-source models are only about 3 to 5 percent worse than closed models but vastly cheaper per unit of intelligence, since users do not pay for training.",
+      "quote": "there are no open source models that are as good as the closed source models.",
+      "kind": "thesis",
+      "horizon": "current",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Andrew Feldman",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "AI model market structure",
+      "claim": "No single AI model or vendor will win; like SaaS and semiconductors, there will be big players plus many specialists, closed and open source.",
+      "quote": "I don't think there's going to be one, right? There's not one SaaS software, right?",
+      "kind": "forecast",
+      "horizon": "long-run",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Andrew Feldman",
+      "speaker_role": "guest",
+      "theme": "chips_compute",
+      "subject": "Nvidia CUDA moat",
+      "claim": "CUDA is no longer a moat: it plays no role in inference, and two of the three leading frontier models (Gemini, Claude) now train without it.",
+      "quote": "But it's not important now. And it has no role whatsoever in inference.",
+      "kind": "thesis",
+      "horizon": "current",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Andrew Feldman",
+      "speaker_role": "guest",
+      "theme": "ai_jobs_economy",
+      "subject": "AI and white-collar jobs",
+      "claim": "The jobs most directly threatened by AI are white-collar knowledge professions like lawyers and accountants, whereas companies with proprietary data (pharma, Mayo Clinic) are more protected.",
+      "quote": "there is a type of professional, a type of job that is most directly under threat from AI. And they're almost always white collar.",
+      "kind": "thesis",
+      "horizon": "ongoing",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Andrew Feldman",
+      "speaker_role": "guest",
+      "theme": "chips_compute",
+      "subject": "compute financial markets",
+      "claim": "As the data center and compute market matures, financial instruments to bet on and hedge compute prices will be created.",
+      "quote": "that as this market for data centers and compute matures, there'll be people making bets on either side and financial instruments will be created to do it.",
+      "kind": "forecast",
+      "horizon": "coming years",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Joe Weisenthal",
+      "speaker_role": "host",
+      "theme": "ai_industry",
+      "subject": "AI token spending",
+      "claim": "After today's 'token shock', companies will get more selective about using ultra-premium fast models only where speed is needed, which could change AI valuation dynamics.",
+      "quote": "companies are probably going to get a lot more skilled at allocating from, you know, different forms of inference depending on the need.",
+      "kind": "forecast",
+      "horizon": "coming quarters",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    }
+  ],
+  "best_analogy": {"speaker": "Andrew Feldman", "quote": "Sort of like as you go faster in your car, your miles per gallon decrease, right?"},
+  "funny_moment": {"quote": "I would wait five minutes for the chat bot to tell you you're wrong, Joe.", "context": "Tracy's jab after Joe jokes his pterodactyl-not-a-dinosaur question does not need fast inference."}
+}

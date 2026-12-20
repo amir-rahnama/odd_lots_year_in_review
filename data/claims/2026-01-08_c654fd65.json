@@ -1,0 +1,84 @@
+{
+  "slug": "2026-01-08_c654fd65",
+  "date": "2026-01-08",
+  "title": "Here's What Could Happen to Venezuela's Messy $170 Billion of Debt",
+  "guests": [{"name": "Lee Buchheit", "affiliation": "Retired sovereign debt lawyer"}],
+  "summary": "Buchheit argues that a Venezuelan debt restructuring is blocked by US sanctions, remains in Trump's hands, and will be unusually messy because of non-bond creditors and an expected US government and oil-company priority. Legacy bondholders should expect long deferrals and likely an oil-linked value recovery instrument rather than quick cash.",
+  "themes": ["latam", "rates_bonds_fiscal", "oil_energy"],
+  "claims": [
+    {
+      "speaker": "Lee Buchheit",
+      "speaker_role": "guest",
+      "theme": "latam",
+      "subject": "Venezuela sanctions relief and debt restructuring",
+      "claim": "Maduro's removal alone is probably not enough for Trump to relax sanctions, and without that no restructuring talks can begin; he will want a compliant regime first.",
+      "quote": "he may or may not decide that the removal of Maduro is a sufficient basis on which to begin relaxing sanctions, but I don't think so.",
+      "kind": "forecast",
+      "horizon": "near term, 2026",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Lee Buchheit",
+      "speaker_role": "guest",
+      "theme": "latam",
+      "subject": "Venezuela sovereign default",
+      "claim": "Venezuela cannot remain in default indefinitely, even though there is no formal starting gun for a restructuring.",
+      "quote": "I don't think they can stay in default indefinitely, but there is no starting gun.",
+      "kind": "thesis",
+      "horizon": "medium term",
+      "specificity": "vague",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Lee Buchheit",
+      "speaker_role": "guest",
+      "theme": "rates_bonds_fiscal",
+      "subject": "Venezuela bondholder recovery terms",
+      "claim": "Bondholders will likely receive an oil-linked value recovery instrument, with most cash payments deferred for a long time because oil companies, citizens and possibly the US government come first.",
+      "quote": "an oil instrument is likely to be part of the mix.",
+      "kind": "forecast",
+      "horizon": "when a restructuring eventually happens",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Lee Buchheit",
+      "speaker_role": "guest",
+      "theme": "rates_bonds_fiscal",
+      "subject": "Venezuela creditor priority waterfall",
+      "claim": "Trump will likely claim the US government is entitled to be repaid the cost of the Caribbean naval deployment, putting the US near the top of the creditor waterfall.",
+      "quote": "I expect he will say this time that Uncle Sam is entitled to be recompensed for the cost of keeping that naval armada in the Caribbean.",
+      "kind": "forecast",
+      "horizon": "during any restructuring",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Lee Buchheit",
+      "speaker_role": "guest",
+      "theme": "oil_energy",
+      "subject": "Venezuela oil production",
+      "claim": "Rebuilding Venezuela's degraded oil infrastructure to prior output levels will take two to five years of significant investment, so no sudden revenue windfall.",
+      "quote": "it's going to take two to five years, I think, of significant investment to bring that infrastructure up to the point where Venezuela is pumping what it was pumping, say, back in 2016",
+      "kind": "forecast",
+      "horizon": "2 to 5 years",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Lee Buchheit",
+      "speaker_role": "guest",
+      "theme": "rates_bonds_fiscal",
+      "subject": "Sovereign bankruptcy framework",
+      "claim": "Efforts to create a Chapter 11-style sovereign debt restructuring regime, including a New York law version, will not gain traction.",
+      "quote": "It hasn't gotten much traction. I don't think that that will.",
+      "kind": "forecast",
+      "horizon": "medium term",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    }
+  ],
+  "best_analogy": {"speaker": "Tracy Alloway", "quote": "we're used to thinking of bonds as contracts. Yeah. But I always like to think of them more as stories."},
+  "funny_moment": {"quote": "Yeah, I'm in favor of a negative recovery.", "context": "Joe, on whether creditors who lent to Maduro's regime should be punished rather than repaid."}
+}

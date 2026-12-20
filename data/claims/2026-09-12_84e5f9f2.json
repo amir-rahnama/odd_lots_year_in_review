@@ -1,0 +1,120 @@
+{
+  "slug": "2026-09-12_84e5f9f2",
+  "date": "2026-09-12",
+  "title": "Robert Friedland on the World's Monumental Shortage of Copper",
+  "guests": [{"name": "Robert Friedland", "affiliation": "Ivanhoe Mines (founder and executive co-chairman)"}],
+  "summary": "Friedland argues copper is the new oil: falling ore grades, permitting that takes decades, equipment backlogs and a China-controlled critical-metals chain mean the world cannot mine the roughly 10,000 years of historical copper needed over the next 18 years, even as global production falls despite record prices. He ties the shortage to AI data centers, drones and a balkanized just-in-case economy and argues tariffs could re-industrialize US mining at the price of inflation.",
+  "themes": ["commodities_metals", "ai_industry", "china", "tariffs_trade"],
+  "claims": [
+    {
+      "speaker": "Robert Friedland",
+      "speaker_role": "guest",
+      "theme": "commodities_metals",
+      "subject": "copper price",
+      "claim": "The world faces a monumental structural copper shortage: mining as much copper in the next 18 years as in the last 10,000 is not feasible, even without data centers and electrification.",
+      "quote": "We need to mine that same amount of copper that we mined in the last 10,000 years, in the next 18 years.",
+      "kind": "thesis",
+      "horizon": "next 18 years",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Robert Friedland",
+      "speaker_role": "guest",
+      "theme": "commodities_metals",
+      "subject": "global copper mine production",
+      "claim": "Global copper production is falling this year even though prices are rising, because falling grades, water and energy constraints are offsetting investment.",
+      "quote": "Our global production of copper this year is down, even though prices are up.",
+      "kind": "thesis",
+      "horizon": "2026",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Robert Friedland",
+      "speaker_role": "guest",
+      "theme": "commodities_metals",
+      "subject": "copper ore grades",
+      "claim": "The grade at Escondida, the world's largest copper mine, will fall from 0.8% to 0.4% within two years, requiring far more rock to be crushed per ton of metal.",
+      "quote": "within two years, the grade is going to drop to 0.4 of 1%",
+      "kind": "forecast",
+      "horizon": "within two years",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Robert Friedland",
+      "speaker_role": "guest",
+      "theme": "tariffs_trade",
+      "subject": "US refined copper tariffs",
+      "claim": "A 30% US tariff on copper at $6 a pound would lift domestic copper to about $7.80 and make US mining viable, but would add domestic inflation ahead of the midterms.",
+      "quote": "if copper is $6, you put on a 30% tariff, 30% of $6 is $1.80. You'd have $7.80 copper.",
+      "kind": "forecast",
+      "horizon": "if tariffs imposed",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Robert Friedland",
+      "speaker_role": "guest",
+      "theme": "food_agriculture",
+      "subject": "Sulfuric acid shortage and food prices",
+      "claim": "The Hormuz closure and Russian and Chinese export bans have caused a global sulfuric acid shortage, which will push food prices up and raise copper leaching costs.",
+      "quote": "if we don't have more of it, food prices are going to rise globally.",
+      "kind": "forecast",
+      "horizon": "near term",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Robert Friedland",
+      "speaker_role": "guest",
+      "theme": "commodities_metals",
+      "subject": "Government stockpiling of copper",
+      "claim": "Governments are quietly hoarding copper as a proxy for money, so nobody can calculate the true supply-demand balance and the age of hoarding is beginning.",
+      "quote": "governments are buying copper metal as a proxy on money, and they're not reporting it.",
+      "kind": "thesis",
+      "horizon": "",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Robert Friedland",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "AI capex",
+      "claim": "Hyperscalers are borrowing heavily to pour concrete and steel but are constrained by electricity and critical raw materials, while Chinese open-source AI that is nearly as good as US models will be given away for free.",
+      "quote": "Their heads are in the clouds, but their feet are of clay.",
+      "kind": "thesis",
+      "horizon": "",
+      "specificity": "vague",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Robert Friedland",
+      "speaker_role": "guest",
+      "theme": "chips_compute",
+      "subject": "Mining equipment and gas turbine backlogs",
+      "claim": "Lead times for mining equipment and power turbines have exploded: a grinding-mill ring gear once took four and a half years and would now take eight to ten years, and gas turbines take six to eight years.",
+      "quote": "Today, it'd be an eight or 10-year wait, if ever.",
+      "kind": "thesis",
+      "horizon": "",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Robert Friedland",
+      "speaker_role": "guest",
+      "theme": "iran_war",
+      "subject": "Strait of Hormuz shipping",
+      "claim": "The Strait of Hormuz remains largely closed with global hydrocarbon supply down at least 10%, with terrifying second-order effects on diesel, sulfuric acid and fertilizer.",
+      "quote": "The straight-door moots remains closed largely today. global hydrocarbon coming to the market is down at least 10 percent and the tertiary implications are terrifying",
+      "kind": "thesis",
+      "horizon": "",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": true
+    }
+  ],
+  "best_analogy": {"speaker": "Robert Friedland", "quote": "If you think about Indiana Jones and the Temple of Doom, and the walls are coming in to squeeze you, and there's this giant ball coming down a ramp to crush you"},
+  "funny_moment": {"quote": "what is 50,000 lawyers at the bottom of the sea? And the answer is a good start.", "context": "Friedland's repeated joke about how legal and permitting obstacles keep anyone from building mines in the US."}
+}

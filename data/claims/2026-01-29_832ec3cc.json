@@ -1,0 +1,87 @@
+{
+  "slug": "2026-01-29_832ec3cc",
+  "date": "2026-01-29",
+  "title": "What It's Like to Do Big Ag Business in Venezuela and Ukraine",
+  "guests": [
+    {"name": "Jeff Kazin", "affiliation": "AgrisAcademy (former Cargill)"},
+    {"name": "Mike Rohlfsen", "affiliation": "AgrisAcademy (former Cargill)"}
+  ],
+  "summary": "Two former Cargill executives argue that natural resources mean little without security, a functioning currency and rule of law, and that multinationals will be slow to return to Venezuela despite US backing. Ukraine's grain sector is resilient but has simplified to wheat and barley amid labor shortages and damaged export infrastructure.",
+  "themes": ["latam", "food_agriculture", "geopolitics_other", "crypto_tokenization"],
+  "claims": [
+    {
+      "speaker": "Jeff Kazin",
+      "speaker_role": "guest",
+      "theme": "latam",
+      "subject": "Venezuela foreign investment",
+      "claim": "Getting multinationals to commit hundreds of millions to Venezuela will be hard without security and stability guarantees, since earlier investments there were lost.",
+      "quote": "I don't think that's going to be an easy sell to the multinational world.",
+      "kind": "forecast",
+      "horizon": "post-Maduro reopening, 2026",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Jeff Kazin",
+      "speaker_role": "guest",
+      "theme": "latam",
+      "subject": "Venezuela food processing recovery",
+      "claim": "Basic staple food plants such as flour mills and oil refineries in Venezuela could be revived relatively easily if the world put its mind to it, but security comes first.",
+      "quote": "I think it can be done in the basic staples. Those plants are not that hard.",
+      "kind": "thesis",
+      "horizon": "if security and stability are provided",
+      "specificity": "vague",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Jeff Kazin",
+      "speaker_role": "guest",
+      "theme": "latam",
+      "subject": "Argentina economic reform",
+      "claim": "Argentina appears to be shedding the burdens of hyperinflation-era distortions.",
+      "quote": "it feels like the country is starting to lose some of those shackles.",
+      "kind": "thesis",
+      "horizon": "current trajectory",
+      "specificity": "vague",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Mike Rohlfsen",
+      "speaker_role": "guest",
+      "theme": "crypto_tokenization",
+      "subject": "stablecoins in emerging markets",
+      "claim": "Stablecoins like Tether will fundamentally change access to dollars and capital for producers in countries with currency problems.",
+      "quote": "absolutely the tethers of the world and things like that are going to fundamentally change the access to that sort of thing when you compare it to the way it was before, for sure.",
+      "kind": "forecast",
+      "horizon": "ongoing",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Mike Rohlfsen",
+      "speaker_role": "guest",
+      "theme": "food_agriculture",
+      "subject": "Ukraine grain production",
+      "claim": "Ukrainian farmers have simplified toward cheaper wheat and barley rather than corn and sunflowers, while labor shortages and damaged export hubs persist but output has held up better than expected.",
+      "quote": "they're pivoting more back to the basics of wheat and barley and things like that",
+      "kind": "thesis",
+      "horizon": "during the war",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Joe Weisenthal",
+      "speaker_role": "host",
+      "theme": "geopolitics_other",
+      "subject": "supply chain self-sufficiency",
+      "claim": "True economic self-sufficiency barely exists anywhere because one missing imported part can halt an industry, which is why China wants full in-house supply chains.",
+      "quote": "true self-sufficiency is very rare. It almost doesn't exist anywhere in the world so long as any one component.",
+      "kind": "thesis",
+      "horizon": "structural",
+      "specificity": "vague",
+      "checkable_by_dec_2026": false
+    }
+  ],
+  "best_analogy": {"speaker": "Jeff Kazin", "quote": "it's the frog in the boiling pot. Right. It starts small and then it starts to, you know, and then you get all these unintended consequences."},
+  "funny_moment": {"quote": "the BTU value is worth more than it could buy. You could burn it. So you literally burn them for fuel.", "context": "Kazin on Venezuelan bolivar banknotes being worth more as fuel than as currency during hyperinflation."}
+}

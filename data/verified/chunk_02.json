@@ -1,0 +1,398 @@
+[
+ {
+  "id": "258",
+  "verdict": "mostly_right",
+  "outcome": "NCGA put the urea-to-corn ratio at about 145 bushels per ton on March 19 (May contracts), above the prior 143 high cited. It climbed to roughly 185-200 by April, a clear record versus 2022's 124-150.",
+  "reasoning": "Ratio did exceed the prior record within days and went far higher, but the specific 'week of March 13' timing and 'record' label are not confirmed by a weekly series (NCGA did not call 145 a record).",
+  "sources": [
+   "https://ncga.com/stay-informed/media/the-corn-economy/article/2026/03/developing-situation-futures-spike-retail-catch-up-and-farmer-fallout-from-middle-east-fertilizer-supply-squeeze",
+   "https://www.dtnpf.com/agriculture/web/ag/crops/article/2026/04/08/5-fertilizers-significantly-urea-34"
+  ]
+ },
+ {
+  "id": "259",
+  "verdict": "mostly_right",
+  "outcome": "USDA's Nov 10 forecast puts the 2026 corn yield at 179.6 bu/ac vs 186.5 in 2025 (final 2026 number due Jan 2027).",
+  "reasoning": "Direction right and a decline of ~7 bu came in larger than the 4 bu predicted; hedged 'could' with weather caveat, so magnitude slightly off.",
+  "sources": [
+   "https://esmis.nal.usda.gov/sites/default/release-files/796144/crop1126.pdf"
+  ]
+ },
+ {
+  "id": "260",
+  "verdict": "right",
+  "outcome": "Urea fell about 36% from mid-April to $453.50/short ton at NOLA by early June, back to pre-war levels, as buyers balked at $780-850/t and Hormuz partially reopened on June 17-18; urea averaged about $390/t in August.",
+  "reasoning": "Prices did snap back to or below pre-war levels with demand destruction cited, and the strait's partial reopening matched the condition.",
+  "sources": [
+   "https://farmpolicynews.illinois.edu/2026/06/urea-prices-return-to-pre-iran-war-levels-in-the-u-s/",
+   "https://en.wikipedia.org/wiki/2026_Strait_of_Hormuz_crisis"
+  ]
+ },
+ {
+  "id": "261",
+  "verdict": "unverifiable",
+  "outcome": "Hormuz reopened only partially from June 17-18 before the ceasefire collapsed July 8, and WTO/Fertilizer Daily reported trade easing by July 10-24, but no public data isolates the lag until Gulf fertilizer cargoes resumed.",
+  "reasoning": "The reopening was brief and incomplete, so a clean 2-3 week restart lag cannot be tested.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2026_Strait_of_Hormuz_crisis",
+   "https://www.fertilizerdaily.com/20260724-strait-of-hormuz-fertilizer-trade-wto-urea-prices-recovery/"
+  ]
+ },
+ {
+  "id": "263",
+  "verdict": "mixed",
+  "outcome": "The shock was supply-driven, but urea peaked at about $857/t in April and fell back to $390-450/t by June-December, below the pre-war level; sulfur and phosphate stayed at record highs and US retail urea was still about $674/ton in November.",
+  "reasoning": "The supply-side framing was right, but the claim that prices would stay elevated far longer than expected failed for urea and held only for sulfur, phosphate and retail prices.",
+  "sources": [
+   "https://tradingeconomics.com/commodity/urea",
+   "https://farmpolicynews.illinois.edu/2026/06/urea-prices-return-to-pre-iran-war-levels-in-the-u-s/"
+  ]
+ },
+ {
+  "id": "264",
+  "verdict": "mostly_right",
+  "outcome": "USDA June 30 Acreage showed corn planted down 3% to 95.3M acres and soybeans up 5% to 85.4M, with farmers also trimming nitrogen rates; farm bankruptcies still rose 19% through Q3.",
+  "reasoning": "The response behaviors predicted (acre switching, rate cuts) happened; the relative-resilience claim versus EU or India is plausible but not directly measured.",
+  "sources": [
+   "https://www.nass.usda.gov/Newsroom/2026/06-30-2026.php",
+   "https://farmpolicynews.illinois.edu/2026/10/us-farm-bankruptcies-up-19-through-three-quarters-of-2026/"
+  ]
+ },
+ {
+  "id": "294",
+  "verdict": "mostly_right",
+  "outcome": "farmdoc daily argued US growers were less exposed than Brazil because most nitrogen was pre-bought; retail urea still rose 34% in the month to April 8, and the price fell back by June.",
+  "reasoning": "The thesis that US replacement cost was not fully reflected in spring matched farmdoc's framing, though retail prices did catch up partly in April.",
+  "sources": [
+   "https://farmdocdaily.illinois.edu/2026/04/the-iran-conflict-and-fertilizer-markets-why-brazil-faces-greater-near-term-risk-than-the-u-s.html",
+   "https://www.dtnpf.com/agriculture/web/ag/crops/article/2026/04/08/5-fertilizers-significantly-urea-34"
+  ]
+ },
+ {
+  "id": "295",
+  "verdict": "mostly_right",
+  "outcome": "2026 was the third straight year of negative corn and soybean margins; USDA put corn cost at a record $957/acre with fertilizer costs up 16.3%, and farm income fell despite a record $47.4B in government payments.",
+  "reasoning": "Negative margins with the shock layered on matches; the specific -$100/acre figure and the crop-insurance call-option mechanism are not directly verified.",
+  "sources": [
+   "https://www.fb.org/intel/markets/persistent-losses-leave-farmers-needing-economic-support",
+   "https://www.agbull.com/u-s-2026-farm-income-falls-despite-record-47-4-billion-in-government-payments/"
+  ]
+ },
+ {
+  "id": "296",
+  "verdict": "right",
+  "outcome": "USDA's 2026 land values report showed US farmland at a record $4,500/acre, up 3.4% nominal and just 0.4% real; cropland $6,020 (+0.3% real).",
+  "reasoning": "Appreciation slowed sharply from about 6% while prices held at record highs, consistent with the 'stable at very high values' call.",
+  "sources": [
+   "https://esmis.nal.usda.gov/sites/default/release-files/795999/land0726.pdf",
+   "https://www.fb.org/intel/markets/farmland-values-climb-to-new-highs-as-cash-rents-hold-near-records"
+  ]
+ },
+ {
+  "id": "297",
+  "verdict": "mixed",
+  "outcome": "Chapter 12 filings were 292 through Q3 2026 (+19%), April was the highest month since 2020, and Midwest filings jumped in Iowa, Nebraska, Missouri, Wisconsin and Minnesota with row-crop losses cited alongside dairy and hogs.",
+  "reasoning": "The 'not in grain' point eroded as 2026 progressed, but there was no sign of farm credit pulling back sharply or a 1980s-style crisis, so only partly right.",
+  "sources": [
+   "https://farmpolicynews.illinois.edu/2026/10/us-farm-bankruptcies-up-19-through-three-quarters-of-2026/",
+   "https://farmpolicynews.illinois.edu/2026/05/farm-bankruptcies-hit-six-year-high-in-april/"
+  ]
+ },
+ {
+  "id": "299",
+  "verdict": "mostly_wrong",
+  "outcome": "Brent futures roughly doubled into spring while corn stayed near $4.70 in March and about $4.39 (Dec futures) in November; corn and ag spot indices fell in June with urea, not in lockstep with crude.",
+  "reasoning": "An R-squared above 95 is implausible given corn barely moved while crude spiked; I did not run a regression, but the price paths are far from tightly correlated.",
+  "sources": [
+   "https://farmpolicynews.illinois.edu/2026/06/urea-prices-return-to-pre-iran-war-levels-in-the-u-s/",
+   "https://ncga.com/stay-informed/media/the-corn-economy/article/2026/03/developing-situation-futures-spike-retail-catch-up-and-farmer-fallout-from-middle-east-fertilizer-supply-squeeze"
+  ]
+ },
+ {
+  "id": "371",
+  "verdict": "mostly_right",
+  "outcome": "The war ran past nine months and India's monsoon ended 12.6% deficient (weakest since 2015), yet the FAO Food Price Index peaked at 135.3-136.0 in September (highest since late 2022, about +8% from February) and eased to 132.0 in November, with no 2022-scale crisis.",
+  "reasoning": "Base case of no major food crisis largely held even though both of his flagged risks materialised, though Asian rice stress and a three-year-high index show the tail partly arrived.",
+  "sources": [
+   "https://www.fao.org/worldfoodsituation/foodpricesindex/en/",
+   "https://www.business-standard.com/industry/agriculture/2026-monsoon-ends-with-nearly-13-rain-deficit-worst-since-2015-imd-126093001389_1.html"
+  ]
+ },
+ {
+  "id": "589",
+  "verdict": "mostly_wrong",
+  "outcome": "EU nitrogen prices spiked about 71% vs 2024 in spring, but world urea fell to less than half its April peak and no second-leg surge came in autumn; European buying ran 15-20% behind normal, and Sandbag estimated CBAM added only about EUR 1.4/t to urea.",
+  "reasoning": "The delayed-crisis scenario with CBAM and Asian demand lifting prices did not occur; only the elevated European delivered prices and weak autumn purchasing support it.",
+  "sources": [
+   "https://sandbag.be/2026/02/10/cbam-and-fertiliser-inflation-in-2026-the-facts-behind-the-numbers/",
+   "https://epignosisinsights.com/press-release/europe-fertilizer-price-tracker"
+  ]
+ },
+ {
+  "id": "590",
+  "verdict": "mostly_right",
+  "outcome": "US cattle inventory was 86.2M head on Jan 1, 2026, the lowest since 1951, and BLS ground beef hit a record $6.92/lb in August; however retail margins widened later as wholesale fell.",
+  "reasoning": "Supply-demand fundamentals were the main driver as claimed, though later spread data suggests some retailer margin expansion too.",
+  "sources": [
+   "https://www.npr.org/2026/05/29/nx-s1-5719511/beef-cattle-herd-food-prices",
+   "https://fred.stlouisfed.org/series/APU0000703112"
+  ]
+ },
+ {
+  "id": "676",
+  "verdict": "mostly_right",
+  "outcome": "Tomato prices hit an 8-year high in March (CPI +15.3% m/m, record $2.69/lb in April) after Florida freezes and wet Mexican weather; reports also cite input costs and the duty.",
+  "reasoning": "Weather was the dominant driver per most coverage, but the '26% of supply' figure was not confirmed and costs and tariffs also contributed.",
+  "sources": [
+   "https://www.cnn.com/2026/04/17/business/tomato-prices-grocery-store",
+   "https://www.thepacker.com/news/red-alert-whats-behind-surge-tomato-prices"
+  ]
+ },
+ {
+  "id": "677",
+  "verdict": "mixed",
+  "outcome": "Commerce imposed a 17.09% antidumping duty on Mexican tomatoes in July 2025 and the ITC kept it in July 2026, but reports tie Mexico's smaller crop to wet weather as well as the duty; the 3-4% production cut was not independently confirmed.",
+  "reasoning": "Duty facts are right, but attributing the supply shortfall mainly to the duty is contested.",
+  "sources": [
+   "https://www.federalregister.gov/documents/2025/07/17/2025-13453/fresh-tomatoes-from-mexico-termination-of-suspension-agreement-rescission-of-administrative-reviews",
+   "https://www.freshplaza.com/north-america/article/9852603/reaction-on-u-s-international-trade-commission-affirming-antidumping-order-on-mexican-tomatoes/"
+  ]
+ },
+ {
+  "id": "678",
+  "verdict": "mostly_right",
+  "outcome": "Retail beef spread widened to about $4.91/lb in July from $3.97 as wholesale fell, and food-at-home CPI stayed at 3.1% y/y in November with fruit and vegetables +1.5% m/m; USDA saw fresh vegetables +5.7% in 2026.",
+  "reasoning": "Retail stickiness after wholesale relief showed up clearly in beef and partly in produce, though produce-specific evidence is thinner.",
+  "sources": [
+   "https://www.rfdtv.com/retail-beef-margins-widen-as-consumer-prices-climb",
+   "https://www.bls.gov/news.release/cpi.nr0.htm"
+  ]
+ },
+ {
+  "id": "679",
+  "verdict": "too_early",
+  "outcome": "Urea fell from $857/t in April to about $396/t in December, so pass-through into 2027 produce contracts is not yet observable.",
+  "reasoning": "The stated horizon runs into next contracting season, and lower urea since June makes the sign of the effect uncertain.",
+  "sources": [
+   "https://tradingeconomics.com/commodity/urea"
+  ]
+ },
+ {
+  "id": "681",
+  "verdict": "mostly_right",
+  "outcome": "USDA/RFD data showed the Choice retail-wholesale spread at about $4.91/lb in July, up about 24% year over year, with retailers taking 42% of the beef dollar; coverage described margins as record-wide.",
+  "reasoning": "Spread data support a record or near-record gap, but I could not confirm 'highest ever in both dollar and percent' for June specifically.",
+  "sources": [
+   "https://www.rfdtv.com/retail-beef-margins-widen-as-consumer-prices-climb",
+   "https://halfacowclub.com/guides/beef-dollar-shares"
+  ]
+ },
+ {
+  "id": "682",
+  "verdict": "mixed",
+  "outcome": "Retail romaine hit $4.02/lb in June 2026, highest since 2006, and wholesale peaked at about $75/case on June 9 before falling to about $24 by August 7; I could not confirm a $100/case level.",
+  "reasoning": "A romaine spike did make news in June, but it peaked before summer proper and faded quickly, and the $100 figure was overstated.",
+  "sources": [
+   "https://fred.stlouisfed.org/series/APU0000FL2101",
+   "https://tradingeconomics.com/united-states/lettuce-romaine-per-lb-4536-gm-in-us-city-average-fed-data.html"
+  ]
+ },
+ {
+  "id": "683",
+  "verdict": "right",
+  "outcome": "The national all-hay price rose every month from $149 in January to $190 in August and was $190 in October, up 17% y/y; alfalfa was $208 in September vs $172.",
+  "reasoning": "Hay got tighter and pricier through summer as predicted; a modest ease to about $179 in December came after the summer horizon.",
+  "sources": [
+   "https://esmis.nal.usda.gov/sites/default/release-files/796040/agpr0826.pdf",
+   "https://haywireag.com/prices.html"
+  ]
+ },
+ {
+  "id": "684",
+  "verdict": "mostly_right",
+  "outcome": "Drought covered 57% of hay acres in spring, Colorado hay rose from $220 to $483/ton by May, Missouri saw a $113/ton weekly jump, and alfalfa was up 22% y/y; Midwest auctions were mixed by November.",
+  "reasoning": "Westward demand shifting and higher eastern prices appeared in summer, but Midwest auction strength was not uniform later.",
+  "sources": [
+   "https://haywireag.com/briefs/drought-china-hay-market-2026",
+   "https://www.indexbox.io/blog/usda-hay-auction-report-midwest-market-activity-for-june-2026/"
+  ]
+ },
+ {
+  "id": "705",
+  "verdict": "mostly_right",
+  "outcome": "FAO's index hit a three-year high in September, Asia food insecurity was projected up 24%, and Asia rice supply strain fed inflation into December; however China's grain imports rose 9.7% in Jan-Sep and rice imports rose 35% rather than falling.",
+  "reasoning": "Food stress led by Southeast Asia materialised, but the hedged China import cut went the other way.",
+  "sources": [
+   "https://www.fao.org/worldfoodsituation/foodpricesindex/en/",
+   "https://bworldonline.com/bloomberg/2026/12/09/799708/asia-rice-supply-crunch-fuels-inflation-as-el-nino-persists/"
+  ]
+ },
+ {
+  "id": "706",
+  "verdict": "mostly_right",
+  "outcome": "Philippine paddy output was projected down at least 10% and Thai output down up to 6 Mt, and by December Asian rice supply was tight and fuelling inflation, though October commentary said food-security worries were easing and no outright crisis was declared.",
+  "reasoning": "A hedged 'could be a shoe to drop' call; supply stress and inflation arrived, but a full food crisis in Asia is not established.",
+  "sources": [
+   "https://www.japantimes.co.jp/business/2026/04/11/economy/fuel-shortages-iran-asia-rice/",
+   "https://fulcrum.sg/article/commentaries/southeast-asias-food-security-worries-are-falling-but-not-the-risks"
+  ]
+ },
+ {
+  "id": "780",
+  "verdict": "right",
+  "outcome": "BLS ground beef reached a record $6.92/lb in August and $6.76 in November (+3.4% y/y), with the cattle herd at its lowest since 1951.",
+  "reasoning": "Prices were at multi-decade nominal highs and the $5.99-6.99 range matches BLS levels.",
+  "sources": [
+   "https://fred.stlouisfed.org/series/APU0000703112",
+   "https://gofarmivore.com/homesteading/beef-prices/"
+  ]
+ },
+ {
+  "id": "781",
+  "verdict": "unverifiable",
+  "outcome": "No national data I found quantified a shift to turkey or chicken at a 30-40% discount; industry commentary suggested beef demand stayed resilient.",
+  "reasoning": "The anecdotal trade-down is plausible but aggregate evidence is not publicly pinned down.",
+  "sources": [
+   "https://www.profarmer.com/news/agriculture-news/beefs-unbreakable-demand-streak-faces-2027-reality-check"
+  ]
+ },
+ {
+  "id": "926",
+  "verdict": "mostly_right",
+  "outcome": "NOAA gave about a 69% chance of the strongest El Nino on record and the strait remained effectively closed through December; sulfur hit record highs, but urea itself fell to about $390/t in August, below pre-war levels.",
+  "reasoning": "El Nino and supply stuck behind Hormuz held; 'higher fertilizer prices' held for sulfur and phosphates and retail, not for urea.",
+  "sources": [
+   "https://www.pbs.org/newshour/science/worsening-el-nino-threatens-asia-with-severe-drought-potentially-threatening-global-food-security",
+   "https://www.thenationalnews.com/business/energy/2026/11/18/adnoc-sees-sulphur-output-doubling-as-hormuz-disruption-sends-prices-to-record-highs/"
+  ]
+ },
+ {
+  "id": "1037",
+  "verdict": "mixed",
+  "outcome": "A sulfuric acid shortage did emerge from Hormuz disruption plus Chinese (May 1) and Russian export bans, hit copper leaching in Chile and the DRC, and sulfur reached record highs in November; the FAO index rose to 136 in September then fell to 132 in November, with no clear attribution to acid.",
+  "reasoning": "Shortage and copper effects were right, but food price effects were modest and not demonstrably caused by sulfuric acid.",
+  "sources": [
+   "https://www.mining.com/web/china-moves-to-ban-sulfuric-acid-exports-as-iran-war-hits-supply/",
+   "https://cen.acs.org/business/economy/sulfuric-acid-sulfur-fertilizer-iran-war/104/web/2026/05"
+  ]
+ },
+ {
+  "id": "1193",
+  "verdict": "mixed",
+  "outcome": "US CPI was about 3.5% y/y in June, but food-at-home was 3.1% and food away from home 3.9% in November; a 7% food-cost rise could fit an operator's beef-heavy basket but does not match national food CPI.",
+  "reasoning": "Overall inflation figure is right, while the 7% and 30% wage figures are one operator's experience and not verifiable nationally.",
+  "sources": [
+   "https://www.bls.gov/news.release/cpi.nr0.htm",
+   "https://www.bls.gov/opub/ted/2026/consumer-prices-up-3-5-percent-over-the-year-ended-june-2026.htm"
+  ]
+ },
+ {
+  "id": "46",
+  "verdict": "too_early",
+  "outcome": "EIA estimates US electricity use grew about 1-2% in 2026 and projects about 2-3% in 2027, short of 2.5% a year so far.",
+  "reasoning": "The horizon is 'coming years', and the 2027 forecast is near the target, so a verdict is premature.",
+  "sources": [
+   "https://www.eia.gov/pressroom/releases/press592.php",
+   "https://boereport.com/2026/12/08/us-power-demand-to-beat-record-highs-in-2026-and-2027-as-ai-use-surges-eia-says-2/"
+  ]
+ },
+ {
+  "id": "116",
+  "verdict": "mixed",
+  "outcome": "Hyperscaler 2026 capex guidance rose to roughly $720-745B, so the build-out proceeded, but Texas paused new data center grid connections in August and Hochul and other governors paused permits over utility bills.",
+  "reasoning": "Power was not the main hard limit in 2026, but grid and ratepayer concerns drove restrictions, so the claim is only partly borne out and the horizon is multi-year.",
+  "sources": [
+   "https://www.datacentres.com/news/ai-demand-surge-hyperscaler-capex-2026",
+   "https://www.electricchoice.com/datacenters/moratoriums/"
+  ]
+ },
+ {
+  "id": "463",
+  "verdict": "mostly_wrong",
+  "outcome": "EIA estimates 2026 US power demand grew about 1-2% (4,195 to about 4,288 BkWh at most), not 5-8%, though some utilities do forecast 5-6% average annual growth over five years.",
+  "reasoning": "The 2026 horizon is stated explicitly and national growth was a fraction of the 5-8% quoted.",
+  "sources": [
+   "https://www.eia.gov/pressroom/releases/press592.php",
+   "https://www.eia.gov/pressroom/releases/press582.php"
+  ]
+ },
+ {
+  "id": "527",
+  "verdict": "mostly_right",
+  "outcome": "Residential electricity prices are projected up 5.4% in 2026, and polling and tracking show utility bills as a leading driver of data center opposition alongside water and noise.",
+  "reasoning": "Bills are a major driver, though 'mainly' is not established and land use and water also feature.",
+  "sources": [
+   "https://www.pewresearch.org/short-reads/2026/09/22/americans-views-of-data-centers-have-turned-more-negative/",
+   "https://www.datacenterwatch.org/report"
+  ]
+ },
+ {
+  "id": "822",
+  "verdict": "right",
+  "outcome": "New York's July 14 executive order was followed by Texas (grid and permit pauses), Oregon, Arizona (3-year tax break moratorium) and governors in about a dozen states; Ballotpedia counted six states with active moratoriums by December.",
+  "reasoning": "Many states followed within months.",
+  "sources": [
+   "https://news.ballotpedia.org/2026/12/03/six-states-have-active-moratoriums-on-data-center-permitting-or-tax-incentives/",
+   "https://www.electricchoice.com/datacenters/moratoriums/"
+  ]
+ },
+ {
+  "id": "941",
+  "verdict": "mixed",
+  "outcome": "Local opposition blocked about $68B of projects in Q2 and states paused permits, yet hyperscaler capex kept climbing; I found no clear evidence of a shift to Canada, Australia or Europe.",
+  "reasoning": "The constraint prediction is supported, but the offshoring part is unconfirmed and the horizon is a few years.",
+  "sources": [
+   "https://www.tomshardware.com/tech-industry/data-centers/local-opposition-blocked-usd68-billion-worth-of-data-center-projects-in-the-second-quarter-of-2026-data-center-investments-reportedly-still-on-track-to-hit-usd32-trillion-by-2050",
+   "https://fortune.com/2026/05/18/communities-are-blocking-billions-in-data-centers-big-tech-has-wagered-1-trillion-otherwise/"
+  ]
+ },
+ {
+  "id": "942",
+  "verdict": "mostly_right",
+  "outcome": "Arizona imposed a 3-year moratorium on new sales tax breaks and six states paused permitting or incentives, consistent with tax breaks falling out of favor; direct evidence of developers offering more to communities is anecdotal.",
+  "reasoning": "Incentive retreat is documented while the community-benefits flip is only partly evidenced.",
+  "sources": [
+   "https://news.ballotpedia.org/2026/12/03/six-states-have-active-moratoriums-on-data-center-permitting-or-tax-incentives/",
+   "https://datacenterwatch.substack.com/p/blurred-lines-how-data-center-developers"
+  ]
+ },
+ {
+  "id": "943",
+  "verdict": "too_early",
+  "outcome": "State actions so far (NY 50 MW permit pause, Texas pauses) restrict development, and local restrictions still number over 1,300 including Michigan 217; NY's moratorium bill remained unsigned in December and uniform standards are not yet in place.",
+  "reasoning": "Uniform rules helping developers is a 1-2 year thesis with early signals pointing the other way.",
+  "sources": [
+   "https://www.governor.ny.gov/executive-order/no-62-establishing-temporary-moratorium-data-centers-new-york-while-state-develops",
+   "https://spectrumlocalnews.com/nys/central-ny/politics/2026/12/14/new-york-s-data-center-moratorium-bill-remains-unsigned"
+  ]
+ },
+ {
+  "id": "945",
+  "verdict": "mixed",
+  "outcome": "Gallup (March) found 7 in 10 oppose a local data center and Heatmap (August) 75%, with majorities of Democrats 69%, Republicans 54% and independents 53%; but an NBC exit poll found 56% said AI and data centers were a major factor in their vote for Congress.",
+  "reasoning": "The opposition split is right, but the claim that the issue is not a top electoral issue outside host areas was contradicted by the midterms.",
+  "sources": [
+   "https://news.gallup.com/poll/709772/americans-oppose-data-centers-area.aspx",
+   "https://www.cnbc.com/2026/11/04/data-center-ballot-measures-2026-midterm.html"
+  ]
+ },
+ {
+  "id": "1078",
+  "verdict": "too_early",
+  "outcome": "Data centers were a major 2026 midterm issue, with voters rejecting restrictions-free proposals in nearly every ballot measure, but whether the issue fades by 2028 cannot be judged yet.",
+  "reasoning": "The midterm half is confirmed; the 2028 half has not happened.",
+  "sources": [
+   "https://www.cnbc.com/2026/11/04/data-center-ballot-measures-2026-midterm.html",
+   "https://time.com/article/2026/11/04/midterm-elections-results-ai-industry-data-centers/"
+  ]
+ },
+ {
+  "id": "1251",
+  "verdict": "too_early",
+  "outcome": "Only six weeks have passed since the Nov 6 call; hyperscaler capex exceeded operating cash flow around Q3 2026 while Democrats' midterm wins were tied to data center anger.",
+  "reasoning": "The 12-month horizon has barely started.",
+  "sources": [
+   "https://www.hbcapitalre.com/data-centers-q3-2026-hyperscaler-capex-crossover/"
+  ]
+ }
+]

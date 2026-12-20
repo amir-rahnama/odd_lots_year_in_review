@@ -1,0 +1,120 @@
+{
+  "slug": "2026-10-15_b143850e",
+  "date": "2026-10-15",
+  "title": "Jeff Yan's Plan to Bring the Entire Financial Industry Onto Hyperliquid",
+  "guests": [{"name": "Jeff Yan", "affiliation": "Hyperliquid Labs"}],
+  "summary": "Yan explains Hyperliquid as a neutral on-chain protocol where permissionless 'deployers' stake HYPE and list perpetual markets (Nvidia, SK Hynix, Brent), and argues it can house much of global finance without displacing incumbents. He expects regulation to land on deployers rather than the protocol and says the CFTC is slowly coming around. The hosts frame the episode as part of a broader trend of instruments stacked on instruments, with perps and 24/7 trading looking inevitable.",
+  "themes": ["crypto_tokenization", "equities_valuation"],
+  "claims": [
+    {
+      "speaker": "Jeff Yan",
+      "speaker_role": "guest",
+      "theme": "crypto_tokenization",
+      "subject": "Hyperliquid market share of global finance",
+      "claim": "Hyperliquid aims to house all of finance but Yan admits even 90 percent would be a big success and the protocol is a long way from it.",
+      "quote": "even 90 of all of finance would be a huge success and we're a long ways away.",
+      "kind": "thesis",
+      "horizon": "long run",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Jeff Yan",
+      "speaker_role": "guest",
+      "theme": "crypto_tokenization",
+      "subject": "Crypto regulation of on-chain exchanges",
+      "claim": "Regulation of on-chain venues will sit with the deployers who run markets, not with the underlying protocol, which is how a US-compliant Hyperliquid could work.",
+      "quote": "The regulation sits at the layer where there are controls. And indeed, the deployers are the ones that have these, exercise these controls.",
+      "kind": "forecast",
+      "horizon": "if Hyperliquid comes to the US",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Jeff Yan",
+      "speaker_role": "guest",
+      "theme": "crypto_tokenization",
+      "subject": "CFTC and US access to Hyperliquid",
+      "claim": "The CFTC is conservative and still working out whether on-chain derivatives fit its core principles, but regulators are beginning to see the benefits.",
+      "quote": "I think regulators, you know, more conservative, slower to see it, but beginning to see it",
+      "kind": "thesis",
+      "horizon": "near term",
+      "specificity": "vague",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Jeff Yan",
+      "speaker_role": "guest",
+      "theme": "crypto_tokenization",
+      "subject": "Perpetual futures adoption",
+      "claim": "Perpetual futures have crossed the threshold of acceptance even in traditional finance.",
+      "quote": "I think perps have kind of like crossed that threshold of acceptance",
+      "kind": "thesis",
+      "horizon": "already",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Jeff Yan",
+      "speaker_role": "guest",
+      "theme": "crypto_tokenization",
+      "subject": "Perpetuals volume versus underlying liquidity",
+      "claim": "Perp volume far exceeding underlying trading is not a structural problem because market makers will lean against mispricings, so price discovery can happen on derivatives.",
+      "quote": "the price discovery can happen on a derivative and the underlying can still be a reflection of some real value in the world.",
+      "kind": "thesis",
+      "horizon": "ongoing",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Jeff Yan",
+      "speaker_role": "guest",
+      "theme": "equities_valuation",
+      "subject": "IPO wealth creation and retail access",
+      "claim": "With trillion-dollar companies now IPO-ing, most wealth creation happens before the public can participate, which on-chain markets could fix.",
+      "quote": "if you have trillion dollar, two trillion, three trillion dollar companies IPO-ing, you can pretty confidently say that most of the wealth creation has happened at that point.",
+      "kind": "thesis",
+      "horizon": "ongoing",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Jeff Yan",
+      "speaker_role": "guest",
+      "theme": "crypto_tokenization",
+      "subject": "Traditional asset managers on-chain",
+      "claim": "Incumbent institutions are not being displaced and it is in their interest to adopt on-chain technology, so firms like VanEck could become deployers.",
+      "quote": "It's in their interest to adopt new technology that improves their offering.",
+      "kind": "forecast",
+      "horizon": "next five years",
+      "specificity": "vague",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Joe Weisenthal",
+      "speaker_role": "host",
+      "theme": "crypto_tokenization",
+      "subject": "24/7 trading and perpetual futures",
+      "claim": "Perps and 24/7 trading look inevitable and will be around for a long time as a popular instrument.",
+      "quote": "they're going to be with us for a long time as a popular trading instrument. It feels very inevitable, as does 24-7 trading at this point.",
+      "kind": "forecast",
+      "horizon": "long run",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Tracy Alloway",
+      "speaker_role": "host",
+      "theme": "equities_valuation",
+      "subject": "Derivatives versus underlying markets",
+      "claim": "The underlying has become the smallest part of the market, with derivatives, prediction markets and other instruments stacked on top of it.",
+      "quote": "the underlying is kind of the smallest part of the market now and there's so many new instruments built on top of it",
+      "kind": "thesis",
+      "horizon": "ongoing",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    }
+  ],
+  "best_analogy": {"speaker": "Tracy Alloway", "quote": "nowadays the pyramid is completely inverse where the smallest layer is the original reporting and there's so much content built on top of that"},
+  "funny_moment": {"quote": "That sounds like my bio, which got deleted because I was a journalist of little notability.", "context": "Joe riffs on Hyperliquid's Wikipedia page being deleted as 'typical crypto spam'."}
+}

@@ -1,0 +1,84 @@
+{
+  "slug": "2026-06-06_ba11bcd6",
+  "date": "2026-06-06",
+  "title": "Why Susquehanna Is Building a Prediction Markets Business",
+  "guests": [{"name": "Jeremy Maletz", "affiliation": "Susquehanna International Group (head of macro trading and prediction markets)"}],
+  "summary": "Maletz argues Susquehanna is using its large balance sheet to bootstrap institutional liquidity in prediction markets, betting that thin volume still yields fair prices and that hedging use will eventually become a much larger share of activity than sports. He says insider trading and manipulation concerns are manageable in regulated venues, and that prediction markets' speed to market makes them a natural venue for new contracts like compute or DRAM.",
+  "themes": ["prediction_markets", "chips_compute"],
+  "claims": [
+    {
+      "speaker": "Jeremy Maletz",
+      "speaker_role": "guest",
+      "theme": "prediction_markets",
+      "subject": "prediction market volumes beyond sports",
+      "claim": "Sports is over half of prediction market volume, but non-sports 'real' markets are growing faster from a lower base, and sports is pulling awareness up for everything else.",
+      "quote": "And by the way, a lot of that other stuff, the real market, they're growing at a faster rate than sports just from a lower starting point.",
+      "kind": "thesis",
+      "horizon": "ongoing",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Jeremy Maletz",
+      "speaker_role": "guest",
+      "theme": "prediction_markets",
+      "subject": "prediction market price discovery and liquidity",
+      "claim": "Prediction markets reach fair prices with little volume thanks to super forecasters, so a market maker can safely quote tens of millions in risk on contracts that trade only around $100,000.",
+      "quote": "And it doesn't take as much volume as you would think to get to a fair price.",
+      "kind": "thesis",
+      "horizon": "ongoing",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Jeremy Maletz",
+      "speaker_role": "guest",
+      "theme": "prediction_markets",
+      "subject": "institutional adoption of prediction markets",
+      "claim": "Institutions are slower than retail because of awareness, compliance and legal hurdles, but market makers like Susquehanna will help them onto the platforms through block trades and swaps.",
+      "quote": "I think institutions were always going to be the slower moving player relative to retail.",
+      "kind": "forecast",
+      "horizon": "coming years",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Jeremy Maletz",
+      "speaker_role": "guest",
+      "theme": "prediction_markets",
+      "subject": "prediction market insider trading",
+      "claim": "Most insider trading cases occur on KYC-free DeFi platforms rather than regulated exchanges, and it is easier to spot in prediction markets.",
+      "quote": "I think most of what you've seen, the vast, vast majority where people find something that's insider trading based is on the DeFi platforms because there is KYC on the regulated space.",
+      "kind": "thesis",
+      "horizon": "ongoing",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Jeremy Maletz",
+      "speaker_role": "guest",
+      "theme": "prediction_markets",
+      "subject": "prediction market manipulation",
+      "claim": "Whale manipulation is not a serious concern for real markets because the marketplace will take the other side, and Susquehanna avoids manipulable markets like mention markets.",
+      "quote": "But for more serious markets, I don't have that much concern.",
+      "kind": "thesis",
+      "horizon": "ongoing",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Jeremy Maletz",
+      "speaker_role": "guest",
+      "theme": "chips_compute",
+      "subject": "compute and DRAM prediction market contracts",
+      "claim": "Prediction markets' speed to market means they can list compute and DRAM-price contracts quickly and could play a role in financializing compute.",
+      "quote": "I absolutely think it's something we're thinking about, and I think they can totally have a role in that ecosystem.",
+      "kind": "forecast",
+      "horizon": "coming years",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    }
+  ],
+  "best_analogy": {"speaker": "Jeremy Maletz", "quote": "So we're basically a function that matches the buyers to the sellers across time and also across size."},
+  "funny_moment": {"quote": "Sorry, I can't say head of macro without cracking up nowadays.", "context": "Tracy cracks up while introducing Maletz as head of macro trading."}
+}

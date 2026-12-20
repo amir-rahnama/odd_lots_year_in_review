@@ -1,0 +1,120 @@
+{
+  "slug": "2026-11-30_3300c717",
+  "date": "2026-11-30",
+  "title": "Louis-Vincent Gave on the New State of US-China Relations",
+  "guests": [{"name": "Louis-Vincent Gave", "affiliation": "Gavekal"}],
+  "summary": "Gave argues that the Jensen Huang firing and reinstatement shows the US becoming more like China, with the stock market now so central that policymakers will not tolerate a bear market and will soften chip restrictions to protect it. He says US chip controls backfired by pushing China up the industrial chain, that cheap Chinese AI is a BYD to the West's Ferrari, and that Western welfare states face a choice between protecting industry and cheap funding.",
+  "themes": ["china", "chips_compute", "ai_industry", "equities_valuation"],
+  "claims": [
+    {
+      "speaker": "Louis-Vincent Gave",
+      "speaker_role": "guest",
+      "theme": "equities_valuation",
+      "subject": "S&P 500",
+      "claim": "US policymakers will not tolerate a bear market and will do what they can to prevent one, because the economy and tax receipts depend on equity prices more than ever.",
+      "quote": "when push comes to shove, US policymakers will not accept a bear market and they'll do what they can.",
+      "kind": "forecast",
+      "horizon": "ongoing",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Louis-Vincent Gave",
+      "speaker_role": "guest",
+      "theme": "china",
+      "subject": "China trade surplus",
+      "claim": "China's annual trade surplus will reach about $1.3 trillion this year, up from roughly $250 billion when the 2018 restrictions began.",
+      "quote": "Now, when this was passed, China had a trade surplus of roughly 250 billion U.S. a year. This year, it's going to be 1.3 trillion.",
+      "kind": "forecast",
+      "horizon": "full year 2026",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Louis-Vincent Gave",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "AI model commoditization",
+      "claim": "Good-enough, nearly free Chinese LLMs and chips threaten the premium AI business model, since most users do not need the top-end product.",
+      "quote": "when you look at AI and the way most people use it is that actually most people don't need the Ferrari. For most people, a BYD is good enough.",
+      "kind": "thesis",
+      "horizon": "",
+      "specificity": "vague",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Louis-Vincent Gave",
+      "speaker_role": "guest",
+      "theme": "ai_jobs_economy",
+      "subject": "AI and inflation",
+      "claim": "So far AI has been massively inflationary, raising capital, electricity, construction, water and government funding costs, which is driving a political backlash against it.",
+      "quote": "Turns out that the AI thing, at least so far, maybe down the road, it'll be deflationary, but so far AI has been massively inflationary.",
+      "kind": "thesis",
+      "horizon": "so far",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Louis-Vincent Gave",
+      "speaker_role": "guest",
+      "theme": "china",
+      "subject": "China chip export controls",
+      "claim": "US chip restrictions backfired: they failed to stifle China's AI industry or isolate it economically, and instead galvanized China's rapid industrial upgrading and export surge.",
+      "quote": "The chip restrictions galvanized China into moving really, really quickly up the industrial value chain.",
+      "kind": "thesis",
+      "horizon": "",
+      "specificity": "vague",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Louis-Vincent Gave",
+      "speaker_role": "guest",
+      "theme": "china",
+      "subject": "China consumer stimulus",
+      "claim": "Ahead of the party Congress in October 2027, Beijing will pivot from squeezing the economy this year to handing out stimulus carrots roughly six months before the Congress.",
+      "quote": "six months before the party Congress, you start distributing the carrots.",
+      "kind": "forecast",
+      "horizon": "about April 2027 onward",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Louis-Vincent Gave",
+      "speaker_role": "guest",
+      "theme": "rates_bonds_fiscal",
+      "subject": "welfare states and funding costs",
+      "claim": "Western welfare states must choose between protecting domestic industry with higher inflation and funding costs, or embracing cheap Chinese goods to lower rates, because China is the last deflationary force.",
+      "quote": "the only way I can reduce my interest rates is by embracing China. because China is the only deflationary force left in the world.",
+      "kind": "thesis",
+      "horizon": "",
+      "specificity": "vague",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Louis-Vincent Gave",
+      "speaker_role": "guest",
+      "theme": "equities_valuation",
+      "subject": "state capitalism and equity returns",
+      "claim": "If the US embraces state-directed industrial policy, investors should not expect good returns, because more government involvement almost always means falling multiples and earnings.",
+      "quote": "by and large, higher government involvement almost always de facto guarantees falling multiples and falling earnings.",
+      "kind": "thesis",
+      "horizon": "",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Louis-Vincent Gave",
+      "speaker_role": "guest",
+      "theme": "china",
+      "subject": "Chinese car prices",
+      "claim": "Chinese cars will become as commoditized as flat screen TVs within about a decade, with prices collapsing and margins disappearing.",
+      "quote": "this will be cars in 10 years.",
+      "kind": "forecast",
+      "horizon": "10 years",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    }
+  ],
+  "best_analogy": {"speaker": "Louis-Vincent Gave", "quote": "when you look at AI and the way most people use it is that actually most people don't need the Ferrari. For most people, a BYD is good enough."},
+  "funny_moment": {"quote": "They just have to be better at their jobs, Joe. They just have to be more indispensable to the company, and then they can have as many affairs as they want.", "context": "Tracy's quip on why CEOs lose jobs over affairs, in the Jensen Huang discussion."}
+}

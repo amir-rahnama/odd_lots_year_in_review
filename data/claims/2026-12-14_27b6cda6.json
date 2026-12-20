@@ -1,0 +1,96 @@
+{
+  "slug": "2026-12-14_27b6cda6",
+  "date": "2026-12-14",
+  "title": "Lina Khan on the Right Way to Regulate AI",
+  "guests": [{"name": "Lina Khan", "affiliation": "Chair, NYC Economic Development Corporation; former FTC chair"}],
+  "summary": "Khan argues that AI labs do not need an antitrust exemption to discuss safety, that national-champion policies historically hurt innovation, and that Google and legacy monopolies are using incumbency and investments to co-opt AI. She says enforcement under Trump has become pay-to-play, and that regulators should assess AI layer by layer using competition or public-utility-style toolkits, with a bubble burst risking more consolidation unless policy is deliberate.",
+  "themes": ["ai_industry", "us_politics", "chips_compute"],
+  "claims": [
+    {
+      "speaker": "Lina Khan",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "AI antitrust and safety coordination",
+      "claim": "AI labs do not need a significant antitrust exemption to coordinate on safety, since prior FTC/DOJ guidance treats safety and cybersecurity discussions as ordinarily lawful; the demand is suspicious.",
+      "quote": "I think the idea that you need some type of significant antitrust exemption to be able to engage in safety discussions is just way overstated.",
+      "kind": "thesis",
+      "horizon": "",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Lina Khan",
+      "speaker_role": "guest",
+      "theme": "chips_compute",
+      "subject": "national champions industrial policy",
+      "claim": "Coddling monopolies as national champions makes the US fall behind on innovation, as shown by Japan's national champion approach and by Nvidia allegedly sidestepping export controls.",
+      "quote": "when you switch gears to start coddling your monopolies, that's when you start falling behind on innovation grounds.",
+      "kind": "thesis",
+      "horizon": "",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Lina Khan",
+      "speaker_role": "guest",
+      "theme": "us_politics",
+      "subject": "Trump administration antitrust enforcement",
+      "claim": "The libertarian, oligarchic wing won inside the Trump administration, so antitrust enforcement has become pay-to-play and corrupt, beyond questions of antitrust theory.",
+      "quote": "we're kind of way past the point of antitrust theory.",
+      "kind": "thesis",
+      "horizon": "",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Lina Khan",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "Google search monopoly and AI",
+      "claim": "Google is using its search monopoly coercively to bootstrap its AI position, for example by tying publishers' AI-training opt-outs to search listing.",
+      "quote": "Google in a whole bunch of ways has been using its search monopoly to try to bootstrap its position in AI.",
+      "kind": "thesis",
+      "horizon": "",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Lina Khan",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "AI bubble and market concentration",
+      "claim": "If the AI bubble bursts and policymakers allow big firms to buy up distressed small ones, the market could consolidate further, so the policy response will determine the outcome.",
+      "quote": "if you're allowing kind of the big guys to come in and rescue all of the small guys by kind of buying them up, that could create a more consolidated market.",
+      "kind": "forecast",
+      "horizon": "if the AI bubble bursts",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Joe Weisenthal",
+      "speaker_role": "host",
+      "theme": "ai_industry",
+      "subject": "AI industry concentration",
+      "claim": "If AI is not a bubble, the industry is on a path to a single remaining company, so a bubble might be the good scenario.",
+      "quote": "I hope it is a bubble because if it's not, we're on a path where there's just one company left.",
+      "kind": "thesis",
+      "horizon": "",
+      "specificity": "vague",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Lina Khan",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "AI incumbent investments in startups",
+      "claim": "Legacy monopolies' investments and partnerships with new AI firms create real risks that incumbents co-opt the new technologies and undermine competition.",
+      "quote": "the way that this market has evolved is creating real risks that the incumbents are also similarly going to be able to co-opt some of these new technologies in ways that can undermine competition.",
+      "kind": "thesis",
+      "horizon": "",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    }
+  ],
+  "best_analogy": {"speaker": "Lina Khan", "quote": "the railroads, you know, over 100 years ago started buying up commodity firms, and then they would transport their own coal and leave behind the coal of the independent producers."},
+  "funny_moment": {"quote": "Thankfully, under 10. Really? But over one.", "context": "Khan on how many people texted her to run for president after AOC said she would not."}
+}

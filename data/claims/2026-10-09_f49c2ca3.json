@@ -1,0 +1,108 @@
+{
+  "slug": "2026-10-09_f49c2ca3",
+  "date": "2026-10-09",
+  "title": "How AI Is Upending the World of Mathematics",
+  "guests": [{"name": "Justin Solomon", "affiliation": "MIT (associate dean for engineering education)"}],
+  "summary": "Solomon argues that AI's math breakthroughs, including OpenAI's apparent Navier-Stokes counterexample, are impressive but mostly recombine existing human insight and are checked by separate proof software, so the bottleneck shifts from producing proofs to verifying them, assigning credit and asking good questions. He says education must shift toward in-person, experiential learning because students using AI do not necessarily learn, while AI labs' compute advantage creates new inequities.",
+  "themes": ["ai_industry", "ai_jobs_economy"],
+  "claims": [
+    {
+      "speaker": "Justin Solomon",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "AI mathematical discovery",
+      "claim": "AI systems so far mostly produce proofs inside the span of existing knowledge, and there are few if any examples of truly new theories coming from them.",
+      "quote": "I don't think we've seen a whole lot of examples of that so far.",
+      "kind": "thesis",
+      "horizon": "as of October 2026",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Justin Solomon",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "OpenAI Navier-Stokes proof",
+      "claim": "The OpenAI Navier-Stokes counterexample is probably correct but not elegant, and rests heavily on construction by human mathematicians over a long period, though it has not yet been officially verified by the Clay Institute.",
+      "quote": "Is it elegant? Probably not. Is it correct? Yes, probably.",
+      "kind": "thesis",
+      "horizon": "as of October 2026",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Justin Solomon",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "AI proof verification and Lean",
+      "claim": "LLMs are actually bad at checking proofs, so recent progress depends on pairing them with a separate non-AI proof checker like Lean.",
+      "quote": "in fact, actually, they're quite bad at proof checking.",
+      "kind": "thesis",
+      "horizon": "current",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Justin Solomon",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "AI lab compute advantage in research",
+      "claim": "OpenAI poured huge amounts of compute into winning the Navier-Stokes race once others got close, creating a concern that the party with the most tokens wins prizes and credit in math and education.",
+      "quote": "it appears that OpenAI suddenly poured some ridiculous amount of tokens or money or whatever into writing their proof first.",
+      "kind": "thesis",
+      "horizon": "current",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Justin Solomon",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "AI and academic peer review",
+      "claim": "Flooding of machine-learning conferences with submissions (about 60,000 at ICLR versus 1,000-2,000 a decade ago) breaks traditional peer review, and AI will push every academic field into an era of proof abundance.",
+      "quote": "it completely breaks the academic system the way that we're used to thinking about it.",
+      "kind": "thesis",
+      "horizon": "ongoing",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Justin Solomon",
+      "speaker_role": "guest",
+      "theme": "ai_jobs_economy",
+      "subject": "AI and programming jobs",
+      "claim": "Jobs as an actual programmer are becoming rarer, shown by the first decline in computer science enrollment in about 20 years.",
+      "quote": "jobs as an actual programmer are becoming more rare, right? We see a decline, for example, in enrollment in computer science for the first time in like 20 years.",
+      "kind": "thesis",
+      "horizon": "current",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Justin Solomon",
+      "speaker_role": "guest",
+      "theme": "ai_jobs_economy",
+      "subject": "AI and math education",
+      "claim": "Students using AI believe they are learning but score worse on exams, so universities must shift toward experiential, in-person learning and oral assessment.",
+      "quote": "a lot of our students maybe perceive that they're learning when they use these different AI tools, but then they go and take the exam and the score would say otherwise.",
+      "kind": "thesis",
+      "horizon": "current",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Justin Solomon",
+      "speaker_role": "guest",
+      "theme": "ai_jobs_economy",
+      "subject": "AI and mathematicians",
+      "claim": "Rote proof writing is being pushed aside while the skill of choosing and asking good questions becomes more important, so math remains worth teaching.",
+      "quote": "All that boring proof writing stuff that everybody's allergic to is actually kind of being pushed to the side a bit.",
+      "kind": "forecast",
+      "horizon": "coming years",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    }
+  ],
+  "best_analogy": {"speaker": "Tracy Alloway", "quote": "we knew how to brew beer before we understood the science of yeast."},
+  "funny_moment": {"quote": "all you got to do to make a million dollars is prove that water doesn't explode.", "context": "Solomon recalls his differential equations professor's summary of the Navier-Stokes prize problem."}
+}

@@ -1,0 +1,99 @@
+{
+  "slug": "2026-07-30_519b7338",
+  "date": "2026-07-30",
+  "title": "How the Iranian Economy Actually Works",
+  "guests": [
+    {"name": "Yeganeh Torbati", "affiliation": "The New York Times"},
+    {"name": "Bozorgmehr Sharafedin", "affiliation": "Iran International"}
+  ],
+  "summary": "The authors argue Iran has become a layered 'mafia state' in which the Revolutionary Guards and religious foundations capture industry, oil exports and even the startup sector, and where competing factions make the business climate chaotic. They argue the regime treats the economy as a means to ideological ends, so peace talks are unlikely to change its behavior, and that Iran's higher pain tolerance may outlast US political patience in the war.",
+  "themes": ["iran_war", "geopolitics_other", "oil_energy"],
+  "claims": [
+    {
+      "speaker": "Bozorgmehr Sharafedin",
+      "speaker_role": "guest",
+      "theme": "iran_war",
+      "subject": "US-Iran war duration",
+      "claim": "The US administration will not keep prosecuting the Iran war for long because of its long-term economic impact, while the Islamic Republic can absorb far more pain.",
+      "quote": "I don't think they will continue the war. because of the long-term impacts it will have on the economy.",
+      "kind": "forecast",
+      "horizon": "coming months",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Bozorgmehr Sharafedin",
+      "speaker_role": "guest",
+      "theme": "oil_energy",
+      "subject": "Brent oil price",
+      "claim": "Trump can keep oil under $100 per barrel with negotiation signals for a while, but not for a long time.",
+      "quote": "But I think they can manage to do that for a bit, but I don't think it can continue for a long time.",
+      "kind": "forecast",
+      "horizon": "while the war continues",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Bozorgmehr Sharafedin",
+      "speaker_role": "guest",
+      "theme": "iran_war",
+      "subject": "Iran regime resilience",
+      "claim": "The Islamic Republic has survived the war so far because it is fighting for survival and has a much higher pain threshold than the US.",
+      "quote": "the reason that the Islamic Republic has survived the war so far is that its pain threshold is much higher.",
+      "kind": "thesis",
+      "horizon": "ongoing",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Yeganeh Torbati",
+      "speaker_role": "guest",
+      "theme": "iran_war",
+      "subject": "Iran sanctions relief and economic opening",
+      "claim": "Iran's leadership has never put the economy ahead of ideology, so absent a drastic change it will not pivot to an accord that lifts sanctions and opens the economy.",
+      "quote": "The important thing has always been Iran's ideology. And I think unless there's some drastic change, I don't necessarily expect that to change.",
+      "kind": "forecast",
+      "horizon": "absent drastic regime change",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Yeganeh Torbati",
+      "speaker_role": "guest",
+      "theme": "china",
+      "subject": "Iran foreign investment and China",
+      "claim": "Iran's leadership is looking to China, not the West, as the source of future investment.",
+      "quote": "we want investment, but they want it from China.",
+      "kind": "thesis",
+      "horizon": "post-war",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Bozorgmehr Sharafedin",
+      "speaker_role": "guest",
+      "theme": "geopolitics_other",
+      "subject": "Iran mafia state political economy",
+      "claim": "Iran is a 'mafia state' in which citizens and proxies are rewarded by loyalty to the system rather than treated equally.",
+      "quote": "But in a mafia state, you should imagine a layered society. And citizens are rewarded based on their loyalty to the system.",
+      "kind": "thesis",
+      "horizon": "since 1979",
+      "specificity": "vague",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Bozorgmehr Sharafedin",
+      "speaker_role": "guest",
+      "theme": "oil_energy",
+      "subject": "Iran oil exports and IRGC",
+      "claim": "The Revolutionary Guards now sell a large share, perhaps half, of Iran's oil exports.",
+      "quote": "Some estimate that half of the Iranian oil is sold by the Revolutionary Guards.",
+      "kind": "thesis",
+      "horizon": "current",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": false
+    }
+  ],
+  "best_analogy": {"speaker": "Bozorgmehr Sharafedin", "quote": "So Iran's supreme leader didn't have the absolute power. He needs to manage between all different gods and goddesses."},
+  "funny_moment": {"quote": "Next night, a single Japanese man comes into the bar, orders one beer, sits at the bar all night, taking up that seat.", "context": "Joe tells how a friend's Tokyo bar was slowly squeezed out of seats by the Yakuza after he refused protection money."}
+}

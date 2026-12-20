@@ -1,0 +1,60 @@
+{
+  "slug": "2026-05-23_2c3278e4",
+  "date": "2026-05-23",
+  "title": "Architect Norman Foster on Why the West Struggles to Build Big",
+  "guests": [{"name": "Norman Foster", "affiliation": "Foster + Partners"}],
+  "summary": "Foster argues that good design is a response to constraints and works best when architects, engineers and builders collaborate from day one, and that building cost should be judged over a building's lifetime. He contrasts China's rapid infrastructure delivery with Britain's decline in civic ambition, and argues AI is backward-looking and will not replace architectural invention.",
+  "themes": ["housing_cities", "china", "ai_jobs_economy"],
+  "claims": [
+    {
+      "speaker": "Norman Foster",
+      "speaker_role": "guest",
+      "theme": "ai_jobs_economy",
+      "subject": "AI and architects",
+      "claim": "AI is accumulated history and backward looking, so it will not replace architects' novel decisions and may make human judgment more valuable.",
+      "quote": "It's going to tell you everything that it knows about central core buildings. It's backward looking. You still have to make a decision.",
+      "kind": "thesis",
+      "horizon": "ongoing",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Norman Foster",
+      "speaker_role": "guest",
+      "theme": "real_economy_labor",
+      "subject": "architect pay and status",
+      "claim": "Architects are underappreciated, undervalued and underpaid relative to the impact of design on cost and performance, because the profession is brought in too late in decision making.",
+      "quote": "That is underappreciated. It's undervalued and it's underpaid.",
+      "kind": "thesis",
+      "horizon": "ongoing",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Norman Foster",
+      "speaker_role": "guest",
+      "theme": "china",
+      "subject": "China infrastructure build-out vs UK",
+      "claim": "China builds infrastructure far faster than the UK, with over 54,000 km of high-speed rail connecting 97% of cities, because the UK has lost its civic ambition and its status for makers.",
+      "quote": "just over 54,000 kilometers of high-speed train. 220 miles an hour, 350 kilometers an hour. Connecting by this 97% of Chinese cities.",
+      "kind": "thesis",
+      "horizon": "ongoing",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Joe Weisenthal",
+      "speaker_role": "host",
+      "theme": "housing_cities",
+      "subject": "construction industry labor and productivity",
+      "claim": "Societies admire big skylines but do not want to allocate resources or workers to actually build them, a core challenge of our time.",
+      "quote": "Everybody wants those glistening like Shenzhen Skylands, but nobody wants to. No one wants to build them.",
+      "kind": "thesis",
+      "horizon": "ongoing",
+      "specificity": "vague",
+      "checkable_by_dec_2026": false
+    }
+  ],
+  "best_analogy": {"speaker": "Tracy Alloway", "quote": "maybe it's a bit like going into the home of Steve Jobs and finding a rare book on a pedestal The rare book becomes even more valuable in the digital age."},
+  "funny_moment": {"quote": "Maybe I should say I feel inspired to start knocking down walls in my own house. Go for it, Tracy. I think you should.", "context": "Tracy jokes after the Foster interview that she wants to graduate from interior decorating to knocking down walls."}
+}

@@ -1,0 +1,84 @@
+{
+  "slug": "2026-03-07_1539622b",
+  "date": "2026-03-07",
+  "title": "Henry Blodget on the Software Selloff Hysteria and the Problem for OpenAI",
+  "guests": [{"name": "Henry Blodget", "affiliation": "Regenerator; formerly Business Insider"}],
+  "summary": "Blodget calls the software 'it will go to zero' fear hysteria, since enterprises will not replace accountable vendors with vibe-coded software, and likens AI to the 1990s internet. He thinks OpenAI is not the Google of this era given weak network effects, Gemini catching up in under two years, and a cash burn that forces it to raise hundreds of billions while rivals self-fund.",
+  "themes": ["software_saas", "ai_industry", "equities_valuation"],
+  "claims": [
+    {
+      "speaker": "Henry Blodget",
+      "speaker_role": "guest",
+      "theme": "software_saas",
+      "subject": "Software stock selloff and AI",
+      "claim": "The fear that Claude Code makes enterprise software obsolete is hysteria: software companies are not going away and large enterprises will not have junior staff rebuild their systems.",
+      "quote": "Software companies are not going away. Companies that are not in the software business are not going to suddenly say, oh, let's have a junior person who understands AI build all our software for us. It is not going to happen.",
+      "kind": "thesis",
+      "horizon": "next few years",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Henry Blodget",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "OpenAI valuation and competitive position",
+      "claim": "It is far too early to call OpenAI the Google of the AI era; someone may do to OpenAI what Google did to Yahoo, since Gemini caught up within two years.",
+      "quote": "somebody is going to come along soon and do to OpenAI what Google did to Yahoo, which, by the way, Yahoo was the big search engine winner, and then Google destroyed it.",
+      "kind": "forecast",
+      "horizon": "coming years",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Henry Blodget",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "OpenAI funding and cash burn",
+      "claim": "If OpenAI's economics do not improve soon it will run out of money, because unlike Google, Meta and Microsoft that fund chips from free cash flow, it must raise hundreds of billions in open markets.",
+      "quote": "So if those economics don't start to change soon, they're going to run out of money.",
+      "kind": "forecast",
+      "horizon": "next few years",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Henry Blodget",
+      "speaker_role": "guest",
+      "theme": "equities_valuation",
+      "subject": "AI bubble and company failure rate",
+      "claim": "We are in a euphoric bubble period and most of the startup R&D bets, like a karaoke company pivoting to AI, will fail, as in the dot-com era where only a handful of the first 500 IPOs paid off.",
+      "quote": "I think we are in a euphoric bubble period where we've just discovered this amazing new thing.",
+      "kind": "thesis",
+      "horizon": "current",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Henry Blodget",
+      "speaker_role": "guest",
+      "theme": "ai_jobs_economy",
+      "subject": "AI and white-collar jobs",
+      "claim": "Job-apocalypse predictions are overdone; historically big technology transitions produced more jobs, and current layoffs may reflect post-COVID over-hiring rather than AI.",
+      "quote": "Maybe it's still that companies way overhired after the COVID boom and are now sort of right sizing themselves.",
+      "kind": "thesis",
+      "horizon": "current",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Henry Blodget",
+      "speaker_role": "guest",
+      "theme": "equities_valuation",
+      "subject": "OpenAI valuation",
+      "claim": "At an $800 billion valuation (up from $300 billion last year), OpenAI needs a far larger revenue and profit stream, and its economics look brutal.",
+      "quote": "Now we're at 800 billion. So it's a much bigger multiple. And you've got to actually have a much bigger revenue stream and profits.",
+      "kind": "thesis",
+      "horizon": "current",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": true
+    }
+  ],
+  "best_analogy": {"speaker": "Henry Blodget", "quote": "Chess is bigger than it has ever been in person."},
+  "funny_moment": {"quote": "I'm just saying, be more optimistic.", "context": "Blodget reassures Joe and Tracy on stage that they will not be replaced by NotebookLM after Joe asks if they must defend their salaries."}
+}

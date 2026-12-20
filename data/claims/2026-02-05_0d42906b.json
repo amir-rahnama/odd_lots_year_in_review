@@ -1,0 +1,96 @@
+{
+  "slug": "2026-02-05_0d42906b",
+  "date": "2026-02-05",
+  "title": "This Is How The US Can Become a Player in Rare Earth Metals",
+  "guests": [{"name": "Heidi Crebo-Rediker", "affiliation": "Council on Foreign Relations"}],
+  "summary": "Crebo-Rediker argues the US cannot out-mine or out-spend China in rare earths, so it should leapfrog through innovation: rare-earth-free magnets, biotech extraction, and mining waste and e-waste, backed by government-led early-stage venture capital and offtake consortia. She compares the effort to synthetic rubber in WWII and shale fracking.",
+  "themes": ["commodities_metals", "china", "geopolitics_other"],
+  "claims": [
+    {
+      "speaker": "Heidi Crebo-Rediker",
+      "speaker_role": "guest",
+      "theme": "commodities_metals",
+      "subject": "US rare earth strategy",
+      "claim": "The US cannot beat China on conventional mining, processing and spending at scale, so it must leapfrog via innovation such as new magnets and biotech extraction.",
+      "quote": "we can't actually out-mine, out-process, and out-spend China, certainly not at scale and not in a cost-effective way.",
+      "kind": "thesis",
+      "horizon": "structural",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Heidi Crebo-Rediker",
+      "speaker_role": "guest",
+      "theme": "commodities_metals",
+      "subject": "rare earth recovery from waste",
+      "claim": "Mine tailings, coal ash and e-waste hold large domestic rare earth resources that new technologies can extract cheaply and cleanly, making waste America's next mine.",
+      "quote": "we shouldn't consider waste at this point to be a liability. It's literally America's next mine.",
+      "kind": "thesis",
+      "horizon": "coming years",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Heidi Crebo-Rediker",
+      "speaker_role": "guest",
+      "theme": "commodities_metals",
+      "subject": "critical minerals technology breakthrough",
+      "claim": "Critical-mineral and rare-earth technologies may be at a shale-revolution-style inflection where a sudden switch flip delivers abundance.",
+      "quote": "I do feel there's something similar in what we're seeing right now in the technology around critical minerals and rare earths.",
+      "kind": "forecast",
+      "horizon": "coming years",
+      "specificity": "vague",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Heidi Crebo-Rediker",
+      "speaker_role": "guest",
+      "theme": "commodities_metals",
+      "subject": "Vulcan Elements magnet production",
+      "claim": "Vulcan Elements, which raised about $1.4 billion with ReElement, aims to start rolling out domestically made rare-earth magnets in 2027.",
+      "quote": "I think they are aiming for 2027 to start rolling product out",
+      "kind": "forecast",
+      "horizon": "2027",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Heidi Crebo-Rediker",
+      "speaker_role": "guest",
+      "theme": "commodities_metals",
+      "subject": "Rio Tinto microbial copper extraction",
+      "claim": "Rio Tinto is deploying a proprietary microbe to extract copper cost-competitively from old Arizona mines and will roll it out within months.",
+      "quote": "And they're rolling this out right now. They'll be doing it in the months ahead.",
+      "kind": "forecast",
+      "horizon": "months after early 2026",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Heidi Crebo-Rediker",
+      "speaker_role": "guest",
+      "theme": "geopolitics_other",
+      "subject": "early-stage government venture funding",
+      "claim": "Lack of early-stage venture capital is a market failure that must be filled by government-backed entities like In-Q-Tel; otherwise breakthrough rare-earth technologies will sit on the shelf.",
+      "quote": "It's a market failure. Until we have solved for that market failure, these will just lie on the shelf.",
+      "kind": "thesis",
+      "horizon": "policy design",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Tracy Alloway",
+      "speaker_role": "host",
+      "theme": "us_politics",
+      "subject": "US national labs funding and coordination",
+      "claim": "The US has the know-how and money to fix rare earths, but the real risk is organizational: budget cuts at national labs and political factions working at cross purposes.",
+      "quote": "I only question, of course, whether we have this sort of organizational capacity.",
+      "kind": "thesis",
+      "horizon": "ongoing",
+      "specificity": "vague",
+      "checkable_by_dec_2026": false
+    }
+  ],
+  "best_analogy": {"speaker": "Heidi Crebo-Rediker", "quote": "it's a protein that is altered so that it can go in and sort of micro-target specific rare earth elements."},
+  "funny_moment": {"quote": "I could have been mining my ashes from burning the coal stove in Connecticut that first year, mining them for rare earths. If only I had known.", "context": "Tracy reacting to the idea that coal ash is a source of rare earths."}
+}

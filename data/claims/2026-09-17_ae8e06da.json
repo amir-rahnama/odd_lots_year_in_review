@@ -1,0 +1,96 @@
+{
+  "slug": "2026-09-17_ae8e06da",
+  "date": "2026-09-17",
+  "title": "What Francis Fukuyama Is Seeing at 'The End of History'",
+  "guests": [{"name": "Francis Fukuyama", "affiliation": "Stanford University"}],
+  "summary": "Fukuyama argues the 'last man' problem (a hunger for recognition and struggle that peaceful prosperity does not satisfy) drives today's illiberal populism, and that AI could worsen it by removing the work that gives people dignity. He thinks China's export-led model and unaccountable politics are more fragile than they look, and that liberals need a positive program of building things.",
+  "themes": ["geopolitics_other", "ai_jobs_economy", "china", "europe"],
+  "claims": [
+    {
+      "speaker": "Francis Fukuyama",
+      "speaker_role": "guest",
+      "theme": "china",
+      "subject": "China export-led growth model",
+      "claim": "Xi Jinping made a strategic error by doubling down on high-tech export-led growth rather than investing in domestic social services, and the model is unsustainable and provoking a global backlash.",
+      "quote": "Xi Jinping actually made a big mistake after he came to power because instead of investing in the interior of China, in social services and pensions and so forth",
+      "kind": "thesis",
+      "horizon": "ongoing",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Francis Fukuyama",
+      "speaker_role": "guest",
+      "theme": "china",
+      "subject": "China youth unemployment",
+      "claim": "Chinese youth unemployment is already dramatic and will get worse as AI is introduced into the Chinese economy.",
+      "quote": "The amount of unemployment for Chinese young people is really pretty dramatic, and it's just going to get worse as they introduce AI into their economy.",
+      "kind": "forecast",
+      "horizon": "coming years",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Francis Fukuyama",
+      "speaker_role": "guest",
+      "theme": "europe",
+      "subject": "European auto industry and Chinese EVs",
+      "claim": "Europe may lose its auto industry to Chinese EVs, as the US lost manufacturing in the early 2000s.",
+      "quote": "the Europeans may lose their auto industry, you know, as a result of Chinese EVs, and it's producing a big, big backlash.",
+      "kind": "forecast",
+      "horizon": "coming years",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Francis Fukuyama",
+      "speaker_role": "guest",
+      "theme": "china",
+      "subject": "Chinese political stability",
+      "claim": "Rising education and wealth in China may eventually cause discontent to be expressed politically, even though the dictatorship can currently squash it.",
+      "quote": "there still may come a point where that unhappiness is going to come out expressed politically.",
+      "kind": "forecast",
+      "horizon": "undefined, long run",
+      "specificity": "vague",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Francis Fukuyama",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "Agentic AI risk",
+      "claim": "The most dangerous aspect of AI is agentic AI, because humans delegate decision power to systems whose inner workings creators do not understand, risking loss of control.",
+      "quote": "the most dangerous aspect of AI is agentic AI. That is where human beings delegate to machines the power to make decisions.",
+      "kind": "thesis",
+      "horizon": "ongoing",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Francis Fukuyama",
+      "speaker_role": "guest",
+      "theme": "ai_jobs_economy",
+      "subject": "AI and work dignity",
+      "claim": "AI substituting for human labor may destroy the dignity people get from work, and universal basic income will not make people happy, leading to loneliness or political turmoil.",
+      "quote": "either people will be perpetually lonely and unhappy, or they will rebel against that and you'll have a lot of political turmoil.",
+      "kind": "forecast",
+      "horizon": "if AI substitutes widely for human labor",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Francis Fukuyama",
+      "speaker_role": "guest",
+      "theme": "geopolitics_other",
+      "subject": "Geopolitics of AI",
+      "claim": "The geopolitics of AI will hit like a freight train and become a determining factor in the distribution of global power, like nuclear weapons.",
+      "quote": "the geopolitics of AI is really going to hit us, I think, like a freight train",
+      "kind": "forecast",
+      "horizon": "coming years",
+      "specificity": "vague",
+      "checkable_by_dec_2026": false
+    }
+  ],
+  "best_analogy": {"speaker": "Francis Fukuyama", "quote": "everybody was fed clothed happy but content in happiness just like a cow you know grazing in the field"},
+  "funny_moment": {"quote": "Chad GPT, solve the crisis of the last man. Make no mistakes.", "context": "Joe jokes about prompting ChatGPT to resolve the philosophical crisis of the last man."}
+}

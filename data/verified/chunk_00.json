@@ -1,0 +1,403 @@
+[
+ {
+  "id": "17",
+  "verdict": "wrong",
+  "outcome": "The AAA national average gasoline price hit about $4.50-4.56 in May 2026 (highest in four years) and was still about $3.35 on Dec 19, roughly 50 cents above a year earlier.",
+  "reasoning": "Prices did not stay low; the surge came from the Iran war/Hormuz closure, which is a different cause than Venezuela but the outcome (low prices through 2026) did not happen.",
+  "sources": [
+   "https://gasprices.aaa.com/2026/",
+   "https://www.axios.com/2026/12/12/average-gas-prices-in-america-pinpoint"
+  ]
+ },
+ {
+  "id": "18",
+  "verdict": "mostly_wrong",
+  "outcome": "Brent never traded in the $50s in 2026: the low was about $61 on Jan 7 and the year average was about $96 (EIA spot), with a war-driven peak of $138 spot on Apr 7. The 2028-2030 $80-90 leg has not yet been tested.",
+  "reasoning": "The 2026 $50s leg is clearly wrong, though it was framed as OPEC+'s comfort/strategy rather than a firm price forecast and the war shock was exogenous; the 2028-30 leg is too early to grade.",
+  "sources": [
+   "https://globaloilshock.com/en/data/brent-crude-oil-price-history-2026/",
+   "https://en.wikipedia.org/wiki/2026_Strait_of_Hormuz_crisis"
+  ]
+ },
+ {
+  "id": "19",
+  "verdict": "wrong",
+  "outcome": "Instead of falling, Brent rose from about $61 in early January to above $100 by Mar 8, with EIA spot at $126.69 on Mar 31 and $138.21 on Apr 7, and futures peaking around $118-126.",
+  "reasoning": "An unhedged call for further declines in H1 was reversed by the Iran war; January was the 2026 low (headline Brent futures used).",
+  "sources": [
+   "https://globaloilshock.com/en/data/brent-crude-oil-price-history-2026/",
+   "https://mecouncil.org/blog_posts/why-has-the-price-of-oil-remained-below-war-time-expectations/"
+  ]
+ },
+ {
+  "id": "231",
+  "verdict": "right",
+  "outcome": "US diesel surged (AAA average $6.53/gal by Sept 22, up 77% y/y) and USPS, Amazon and FedEx introduced fuel surcharges, with spot truckers squeezed.",
+  "reasoning": "Surcharges kicked in as predicted, though the largest diesel moves came later than 'coming weeks'.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2026_Iran_war_fuel_crisis"
+  ]
+ },
+ {
+  "id": "248",
+  "verdict": "wrong",
+  "outcome": "The strait was effectively shut from early March, partially reopened under the April truce, and still carried only about 10% of normal traffic in December, yet Brent futures peaked near $118-126 (EIA spot $138 on Apr 7; physical Dated Brent $144) and averaged about $96, never near $200.",
+  "reasoning": "The condition (strait remains effectively closed) was largely met for months, and the 'at least $200' repricing did not occur; futures used as the measure, and even physical Dated Brent peaked at $144.",
+  "sources": [
+   "https://globaloilshock.com/en/data/brent-crude-oil-price-history-2026/",
+   "https://en.wikipedia.org/wiki/2026_Strait_of_Hormuz_crisis",
+   "https://mecouncil.org/blog_posts/why-has-the-price-of-oil-remained-below-war-time-expectations/"
+  ]
+ },
+ {
+  "id": "250",
+  "verdict": "mostly_right",
+  "outcome": "Flows only partly resumed after the June 17 MOU; Gulf exports were back near pre-war levels in October but global observed stocks were still about 419 million barrels below pre-war in November and full crude restocking may take until 2028; diesel stayed above $200/bbl in September.",
+  "reasoning": "Supply chains and stocks took far longer than the 'two to three months minimum', so the floor held; the scenario of immediate resumption never occurred, so it is only loosely testable.",
+  "sources": [
+   "https://www.iea.org/reports/oil-market-report-december-2026",
+   "https://en.wikipedia.org/wiki/2026_Strait_of_Hormuz_crisis",
+   "https://en.wikipedia.org/wiki/2026_Iran_war_fuel_crisis"
+  ]
+ },
+ {
+  "id": "252",
+  "verdict": "right",
+  "outcome": "Lower-income importers (Pakistan, Bangladesh, Sri Lanka, Ethiopia, Kenya, Zimbabwe, Nigeria, Vietnam) had outright fuel shortages, rationing and shortened work weeks, while the US saw pump prices up to about $4.50 without physical shortages.",
+  "reasoning": "Matches the predicted split between price pain in rich countries and physical shortage in poorer ones.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2026_Iran_war_fuel_crisis",
+   "https://gasprices.aaa.com/2026/"
+  ]
+ },
+ {
+  "id": "253",
+  "verdict": "mostly_right",
+  "outcome": "Diesel and jet fuel more than doubled (US diesel above $200/bbl, 94% above pre-war, in September; Asian diesel about $180) while Brent futures rose far less, and Asian/Australian jet fuel shortages and Korea's export cap emerged.",
+  "reasoning": "Product cracks led crude as predicted; that product prices 'drove' demand destruction is plausible but not cleanly measurable.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2026_Iran_war_fuel_crisis",
+   "https://en.wikipedia.org/wiki/Economic_impact_of_the_2026_Iran_war"
+  ]
+ },
+ {
+  "id": "254",
+  "verdict": "condition_not_met",
+  "outcome": "The White House took a crude export ban off the table in March and said it had no plans to ban oil or product exports; no price controls were imposed. Record US exports (about 12.9 mb/d in April) continued, and the administration used Jones Act waivers instead.",
+  "reasoning": "The export-ban/price-cap condition never occurred, so the predicted shortages were not tested.",
+  "sources": [
+   "https://www.supplychainbrain.com/articles/43695-white-house-takes-crude-oil-export-ban-off-the-table",
+   "https://en.wikipedia.org/wiki/2026_Iran_war_fuel_crisis"
+  ]
+ },
+ {
+  "id": "255",
+  "verdict": "mixed",
+  "outcome": "Russia got a real windfall (Urals from $57 to $115; about EUR 13.5bn extra Mar-Jun, roughly 0.5% of GDP) and India received a US waiver for stranded Russian oil, but the gain faded after June and Jan-Jul energy revenues were still down about 20% y/y; US producers (about $63bn windfall estimate) also gained and the EU did not ease sanctions.",
+  "reasoning": "Russia clearly benefited and the India waiver happened, but 'greatest beneficiary' is debatable, the windfall was temporary, and European sanctions easing did not materialise.",
+  "sources": [
+   "https://www.cnbc.com/2026/03/31/russia-energy-price-revenues-windfall-economic-outlook-inflation-putin-moscow.html",
+   "https://www.themoscowtimes.com/2026/09/01/why-the-middle-east-oil-shock-failed-to-save-russias-budget-a93552",
+   "https://www.cbsnews.com/news/iran-war-us-oil-producers-prices-63-billion-windfall/"
+  ]
+ },
+ {
+  "id": "256",
+  "verdict": "right",
+  "outcome": "The US released about 174 million barrels (about 0.7 mb/d averaged over the months) and the IEA coordinated roughly 350-400 million barrels, far short of a 10-20 mb/d gap; the gap was closed instead by China's import cuts, stock draws and demand loss.",
+  "reasoning": "SPR releases were indeed a small fraction of the loss; the 'start earlier' part is normative.",
+  "sources": [
+   "https://investinglive.com/commodities/us-strategic-oil-reserve-falls-to-lowest-since-1982-as-iran-war-release-drains-stocks/",
+   "https://www.iea.org/reports/oil-market-report-december-2026"
+  ]
+ },
+ {
+  "id": "273",
+  "verdict": "right",
+  "outcome": "China cut crude imports about 32% in Q2 (to 8.1 mb/d, low of 7.1 mb/d in June) and drew heavily on stockpiles (estimates around 1 billion barrels of draws), with the public largely insulated and analysts crediting China with cushioning global prices.",
+  "reasoning": "The stockpile cushion let China ride out the closure as claimed; the exact 120-day figure is the speaker's estimate and not independently checked.",
+  "sources": [
+   "https://www.eia.gov/todayinenergy/detail.php?id=67905",
+   "https://www.cnbc.com/2026/06/08/china-oil-iran-war-us-israel-energy-prices-strait-hormuz.html"
+  ]
+ },
+ {
+  "id": "274",
+  "verdict": "mixed",
+  "outcome": "Shandong teapot Russian crude imports were elevated in March but fell to around 1 mb/d in April from over 1.6 mb/d, while Iranian intake fell from about 1.4 mb/d to 0.6 mb/d, US sanctions hit teapots, and Bloomberg described them fighting to survive.",
+  "reasoning": "'A tough time for the teapots' was right, but the predicted rise in Russian imports held only briefly and Beijing's import quotas and Iraqi/Middle East barrels mattered more.",
+  "sources": [
+   "https://www.bloomberg.com/news/newsletters/2026-04-14/china-s-teapot-refiners-fight-to-survive-deepening-oil-crisis",
+   "https://www.aljazeera.com/news/2026/4/3/how-chinas-teapot-refineries-are-cushioning-it-from-iran-war-oil-crisis"
+  ]
+ },
+ {
+  "id": "289",
+  "verdict": "condition_not_met",
+  "outcome": "Brent futures never approached $180 (peak about $118-126; EIA spot $138 on Apr 7), and the highest product prices (US diesel above $200/bbl in September) were below the roughly $220 crude-plus-crack level he described, so the 'exit alarm' threshold was not reached.",
+  "reasoning": "Conditional on oil plus cracks reaching $180+ crude equivalent, which did not occur; the 'world is not there yet at $140' remark was consistent with outcomes.",
+  "sources": [
+   "https://globaloilshock.com/en/data/brent-crude-oil-price-history-2026/",
+   "https://en.wikipedia.org/wiki/2026_Iran_war_fuel_crisis"
+  ]
+ },
+ {
+  "id": "302",
+  "verdict": "mostly_right",
+  "outcome": "Brent was about $90 in mid-December ($86-98 range in Nov-Dec), well above $75, though it briefly fell to $68.53 on Jul 2 after the June 17 MOU and the conflict had not actually wrapped up.",
+  "reasoning": "The end-of-year test passed comfortably, but the July dip below $75 shows the 'even if it wraps up quickly' premise was weaker than stated; Brent futures used.",
+  "sources": [
+   "https://globaloilshock.com/en/data/brent-crude-oil-price-history-2026/",
+   "https://mecouncil.org/blog_posts/why-has-the-price-of-oil-remained-below-war-time-expectations/"
+  ]
+ },
+ {
+  "id": "307",
+  "verdict": "right",
+  "outcome": "The US drew 174.1 million barrels over about 8 months (roughly 0.7 mb/d), about half of April-May releases were exported, and prices stayed far above pre-war levels despite the releases while the SPR fell to its lowest since 1982.",
+  "reasoning": "Releases were small relative to a roughly 10 mb/d loss and fed exports, consistent with 'more a signal'.",
+  "sources": [
+   "https://investinglive.com/commodities/us-strategic-oil-reserve-falls-to-lowest-since-1982-as-iran-war-release-drains-stocks/",
+   "https://www.cnbc.com/2026/08/10/oil-in-strategic-petroleum-reserve-falls-below-300-million-barrels-lowest-since-1983.html"
+  ]
+ },
+ {
+  "id": "309",
+  "verdict": "right",
+  "outcome": "After Mar 20 the war worsened and prices rose: Dated Brent hit a record $144.42 on Apr 7 (EIA spot $138), futures peaked near $118-126, and later tanker attacks and the July truce collapse lifted Brent from $68 to about $100 by Jul 23.",
+  "reasoning": "The hedged escalation-leads-to-higher-prices call was borne out; the Omani above-$150 physical detail was not independently verified.",
+  "sources": [
+   "https://globaloilshock.com/en/data/brent-crude-oil-price-history-2026/",
+   "https://mecouncil.org/blog_posts/why-has-the-price-of-oil-remained-below-war-time-expectations/",
+   "https://en.wikipedia.org/wiki/Economic_impact_of_the_2026_Iran_war"
+  ]
+ },
+ {
+  "id": "334",
+  "verdict": "mostly_right",
+  "outcome": "Physical prices vastly exceeded futures (Dated Brent about $144 vs futures near $118-126; April physical premium averaged $15 vs futures), and import-dependent countries suffered real shortages even though Brent futures mostly stayed under $100-120.",
+  "reasoning": "Warnings about physical delivery proved more right than futures-implied calm; the Marines-operation scenario never played out so that part is untested.",
+  "sources": [
+   "https://mecouncil.org/blog_posts/why-has-the-price-of-oil-remained-below-war-time-expectations/",
+   "https://en.wikipedia.org/wiki/2026_Iran_war_fuel_crisis"
+  ]
+ },
+ {
+  "id": "368",
+  "verdict": "right",
+  "outcome": "The disruption either eased (Apr 8 ceasefire, June 17 MOU, Brent down to $68.53 on Jul 2) or prices rose sharply (EIA spot $138 on Apr 7, record $144 Dated Brent), exactly the either/or he described.",
+  "reasoning": "Directional either/or call that matched the sequence of events.",
+  "sources": [
+   "https://mecouncil.org/blog_posts/why-has-the-price-of-oil-remained-below-war-time-expectations/",
+   "https://en.wikipedia.org/wiki/2026_Strait_of_Hormuz_crisis"
+  ]
+ },
+ {
+  "id": "369",
+  "verdict": "right",
+  "outcome": "Within about a week Brent spot reached $138.21 (Apr 7) and Dated Brent a record $144.42, with futures peaking about $118-126; the physical buffers drained as predicted.",
+  "reasoning": "'A few more weeks' proved accurate on the physical measure; the futures peak was smaller but still the highest of the year.",
+  "sources": [
+   "https://mecouncil.org/blog_posts/why-has-the-price-of-oil-remained-below-war-time-expectations/",
+   "https://globaloilshock.com/en/data/brent-crude-oil-price-history-2026/"
+  ]
+ },
+ {
+  "id": "370",
+  "verdict": "right",
+  "outcome": "US crude output rose only modestly (record 13.9-14.0 mb/d in April and again in September) and shale executives were reluctant to boost output; oil rigs reached just 476 by December, the highest since April 2025.",
+  "reasoning": "No massive three-month drilling response and no material gap closure, as he predicted.",
+  "sources": [
+   "https://www.eia.gov/todayinenergy/detail.php?id=68125",
+   "https://boereport.com/2026/12/18/us-energy-firms-drilling-rig-count-rises-to-highest-since-april-2024-says-baker-hughes/"
+  ]
+ },
+ {
+  "id": "375",
+  "verdict": "mostly_wrong",
+  "outcome": "The AAA national average peaked around $4.50-4.56 in May 2026 and never reached $5 nationally; it was about $3.35 by Dec 19.",
+  "reasoning": "Hedged as 'very plausibly' so not fully wrong, but the national average missed $5 by roughly 45 cents.",
+  "sources": [
+   "https://gasprices.aaa.com/2026/",
+   "https://www.axios.com/2026/12/12/average-gas-prices-in-america-pinpoint"
+  ]
+ },
+ {
+  "id": "376",
+  "verdict": "mostly_wrong",
+  "outcome": "After the June 17 MOU and a surge in Hormuz flows, Brent fell to a wartime low of $68.53 on Jul 2 within two weeks, despite global stocks being far below normal; restocking only mattered later (IEA sees stock rebuilds in 2027).",
+  "reasoning": "The condition (quick resolution) was only partially met, but when flows did return the price relief was immediate rather than held up by restocking.",
+  "sources": [
+   "https://mecouncil.org/blog_posts/why-has-the-price-of-oil-remained-below-war-time-expectations/",
+   "https://www.iea.org/reports/oil-market-report-december-2026"
+  ]
+ },
+ {
+  "id": "430",
+  "verdict": "mixed",
+  "outcome": "Brent futures ranged from a $68.53 low (Jul 2) to about $118-126 high, never reaching $150 on futures (physical Dated Brent reached $144) nor $60, while Hormuz traffic stayed far below normal through December and Brent was about $90.",
+  "reasoning": "The bracket was so wide it contained the outcome, but neither tail played out and price rises were smaller than the physical shortfall implied.",
+  "sources": [
+   "https://mecouncil.org/blog_posts/why-has-the-price-of-oil-remained-below-war-time-expectations/",
+   "https://globaloilshock.com/en/data/brent-crude-oil-price-history-2026/"
+  ]
+ },
+ {
+  "id": "448",
+  "verdict": "mostly_right",
+  "outcome": "WTI was mostly above $80 from March to mid-June and again from late summer to December ($81-87 in December), and US crude output reached records of about 13.9-14.0 mb/d with December forecast near 14.2 mb/d and oil rigs up to 476 by December.",
+  "reasoning": "The $80 condition was met only intermittently, so the 300-500 kb/d response is only roughly confirmed; growth versus 2025 was about 200-400 kb/d.",
+  "sources": [
+   "https://www.eia.gov/todayinenergy/detail.php?id=68125",
+   "https://boereport.com/2026/12/18/us-energy-firms-drilling-rig-count-rises-to-highest-since-april-2024-says-baker-hughes/",
+   "https://energynow.com/2026/12/oil-prices-rebound-more-than-5-this-week-as-middle-east-tanker-attacks-renew-supply-concerns-wti-closes-at-81-25-brent-at-90-01/"
+  ]
+ },
+ {
+  "id": "449",
+  "verdict": "mostly_right",
+  "outcome": "WTI dipped to about $68-69 on Jul 2 (briefly in the high $60s) but never returned to the $50s, and traded around $75-87 in the second half, so the 'not going back to the 50s or 60s' claim held except for a brief touch.",
+  "reasoning": "Largely correct; the brief high-$60s print is the sliver against it, and the $70-75 sweet spot is an opinion.",
+  "sources": [
+   "https://www.tradingpedia.com/2026/07/02/wti-crude-near-multi-month-lows-as-bearish-trend-deepens/",
+   "https://www.fxstreet.com/news/wti-consolidates-around-7550-over-four-month-low-amid-supply-surplus-concerns-202612160113"
+  ]
+ },
+ {
+  "id": "451",
+  "verdict": "right",
+  "outcome": "Despite $80-100+ oil, US output growth was only about 0.2 mb/d for 2026 (13.9 vs 13.7 mb/d) and oil rigs rose only to 476 by December, a modest rise; Dallas Fed reporting describes the oil patch as no longer chasing higher prices.",
+  "reasoning": "Shows discipline and growth far short of 1 mb/d per year, as stated.",
+  "sources": [
+   "https://www.eia.gov/todayinenergy/detail.php?id=68125",
+   "https://boereport.com/2026/12/18/us-energy-firms-drilling-rig-count-rises-to-highest-since-april-2024-says-baker-hughes/"
+  ]
+ },
+ {
+  "id": "452",
+  "verdict": "unverifiable",
+  "outcome": "No public data series was found for the speaker's own oilfield-service business costs; this is a first-person anecdote.",
+  "reasoning": "A personal business cost figure cannot be checked against public data.",
+  "sources": [
+   "https://boereport.com/2026/12/18/us-energy-firms-drilling-rig-count-rises-to-highest-since-april-2024-says-baker-hughes/"
+  ]
+ },
+ {
+  "id": "465",
+  "verdict": "right",
+  "outcome": "US crude output plateaued near 14 mb/d (record about 13.9-14.0 mb/d in 2026, December projected about 14.2 mb/d).",
+  "reasoning": "The near-14 mb/d plateau is confirmed; the 'big producer for decades' leg is a long-horizon thesis not yet testable.",
+  "sources": [
+   "https://www.eia.gov/todayinenergy/detail.php?id=68125"
+  ]
+ },
+ {
+  "id": "555",
+  "verdict": "mostly_right",
+  "outcome": "The IMF's October forecast put 2026 global growth at 3.1% (upgraded from 3.0%), with the world avoiding recession despite a more persistent disruption than expected, though Gulf oil was never lost for good.",
+  "reasoning": "The outcome supports the 'not enough to derail the world economy' conclusion, but the 'lost for good' scenario itself did not occur, so it is only indirectly tested.",
+  "sources": [
+   "https://www.cnbc.com/2026/10/12/imf-world-bank-annual-meetings-october-bangkok-asia-.html"
+  ]
+ },
+ {
+  "id": "583",
+  "verdict": "wrong",
+  "outcome": "The MOU to resume Hormuz traffic was signed June 17 with Brent in the $70s-90s, and Brent futures never reached $150 (peak about $118-126), so no $150 oil was needed to bring both sides to an agreement; the deal later collapsed on Jul 8.",
+  "reasoning": "The claim framed $150 as the price needed to force a deal, and a deal came at much lower prices (Brent futures used).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2026_Strait_of_Hormuz_crisis",
+   "https://mecouncil.org/blog_posts/why-has-the-price-of-oil-remained-below-war-time-expectations/"
+  ]
+ },
+ {
+  "id": "584",
+  "verdict": "mostly_right",
+  "outcome": "European jet stocks fell to roughly 38 million barrels (under 30 days) in June and July, Lufthansa cut about 20,000 summer flights and jet prices doubled, but no widespread outright shortages occurred.",
+  "reasoning": "The market did get significantly tighter after June as predicted, though 'tighter' manifested mostly as price and flight cuts rather than shortages.",
+  "sources": [
+   "https://oilprice.com/Energy/Energy-General/Europe-Was-Supposed-to-Run-Out-of-Jet-Fuel-by-June-It-Didnt.html"
+  ]
+ },
+ {
+  "id": "585",
+  "verdict": "mixed",
+  "outcome": "Brent mostly stayed near or under $100 while global inventories drew record amounts (IEA about 5.1 mb/d in Q2) and bypass routes and SPR releases helped, but the IEA saw 2026 demand shrinking by only about 0.4 mb/d, so most of the 5 mb/d came from China's import cuts funded by stock draws rather than true demand destruction.",
+  "reasoning": "The 'price stayed below $200' explanations of buffers and stock draws were right, but the 5 mb/d demand-destruction figure is overstated.",
+  "sources": [
+   "https://www.cnbc.com/2026/06/08/china-oil-iran-war-us-israel-energy-prices-strait-hormuz.html",
+   "https://www.cfr.org/articles/the-import-cut-beijing-did-not-order",
+   "https://www.iea.org/reports/oil-market-report-december-2026"
+  ]
+ },
+ {
+  "id": "587",
+  "verdict": "mostly_right",
+  "outcome": "US crude output set records at 13.9-14.0 mb/d and EIA now expects a record 2026 average near 13.9 mb/d versus an EIA forecast of a slight decline made in late 2025, a beat of a few hundred thousand b/d; it did not move the global balance.",
+  "reasoning": "Direction and 'doesn't move the needle' both held; the beat was perhaps modestly larger than 'a couple hundred thousand'.",
+  "sources": [
+   "https://www.eia.gov/todayinenergy/detail.php?id=68125",
+   "https://www.eia.gov/todayinenergy/detail.php?id=66844"
+  ]
+ },
+ {
+  "id": "633",
+  "verdict": "condition_not_met",
+  "outcome": "The conflict was not unresolved and crude did not reach about $160: the June 17 MOU came about 3 weeks later and Brent fell to $68.53 by Jul 2 (futures peak had been about $118-126).",
+  "reasoning": "The conditional scenario (unresolved for a month with $160 crude) did not occur, so the rate-cut implication was not tested.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2026_Strait_of_Hormuz_crisis",
+   "https://mecouncil.org/blog_posts/why-has-the-price-of-oil-remained-below-war-time-expectations/"
+  ]
+ },
+ {
+  "id": "708",
+  "verdict": "mostly_right",
+  "outcome": "The SPR fell to its lowest since 1982-83 (263 million barrels by October), the 172 million-barrel drawdown commitment was completed on Oct 30, and the practical operating floor is cited around 250 million barrels, though prices had already eased so no buffer crunch occurred.",
+  "reasoning": "The buffer did run down and out on roughly the predicted timescale, but the feared price crunch did not materialise.",
+  "sources": [
+   "https://www.cnbc.com/2026/08/10/oil-in-strategic-petroleum-reserve-falls-below-300-million-barrels-lowest-since-1983.html",
+   "https://investinglive.com/commodities/us-strategic-oil-reserve-falls-to-lowest-since-1982-as-iran-war-release-drains-stocks/"
+  ]
+ },
+ {
+  "id": "750",
+  "verdict": "right",
+  "outcome": "China's crude imports fell from roughly 11-12 mb/d early in the year to 7.12 mb/d in June, a decade low (about -4.5 to -5 mb/d), a 32% drop q/q in Q2, which analysts said cushioned global prices.",
+  "reasoning": "Magnitude and cushioning effect match the claim.",
+  "sources": [
+   "https://www.eia.gov/todayinenergy/detail.php?id=67905",
+   "https://www.cnbc.com/2026/06/08/china-oil-iran-war-us-israel-energy-prices-strait-hormuz.html"
+  ]
+ },
+ {
+  "id": "751",
+  "verdict": "mixed",
+  "outcome": "Prices stayed far below early forecasts of $150-200 (futures peak about $118-126, average about $94-96), with China's import cuts a documented factor, but the sources I checked attribute the restraint mainly to reopening expectations, reserves, China and non-Gulf supply, and do not credit Trump jawboning.",
+  "reasoning": "The China half is supported while the jawboning half cannot be verified, so only partly confirmed.",
+  "sources": [
+   "https://mecouncil.org/blog_posts/why-has-the-price-of-oil-remained-below-war-time-expectations/",
+   "https://www.cnbc.com/2026/06/08/china-oil-iran-war-us-israel-energy-prices-strait-hormuz.html"
+  ]
+ },
+ {
+  "id": "752",
+  "verdict": "right",
+  "outcome": "The IEA's December report shows stocks 419 million barrels below pre-war, forecasts a surplus in Q4 2026 and 2027 (about 1.2 mb/d) and says fully restoring crude stocks could take until 2028; the curve moved to contango.",
+  "reasoning": "Stocks remain depleted and a surplus period is expected to rebuild them, as stated.",
+  "sources": [
+   "https://www.iea.org/reports/oil-market-report-december-2026"
+  ]
+ },
+ {
+  "id": "754",
+  "verdict": "mostly_right",
+  "outcome": "Brent fell below $75 and Dubai/Murban spreads flipped to contango on June 23-24 as Hormuz flows rose while China's imports hit a decade low of 7.12 mb/d in June; Brent flipped back to backwardation by mid-July after the July 8 truce collapse.",
+  "reasoning": "The June diagnosis was correct, but the contango proved brief and the rebound came from the truce collapse rather than China's re-entry (China's imports hit a three-month high in July).",
+  "sources": [
+   "https://www.bloomberg.com/news/articles/2026-06-24/key-oil-spread-flips-to-contango-as-supply-from-hormuz-climbs",
+   "https://www.cnbc.com/2026/08/07/china-crude-imports-july-hormuz-iran-war-.html",
+   "https://finance.yahoo.com/energy/articles/brent-futures-flip-backwardation-middle-095000421.html"
+  ]
+ }
+]

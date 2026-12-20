@@ -1,0 +1,84 @@
+{
+  "slug": "2026-03-05_b26130d7",
+  "date": "2026-03-05",
+  "title": "Former Goldman Sachs CEO Lloyd Blankfein on Why He Doesn't Tweet",
+  "guests": [{"name": "Lloyd Blankfein", "affiliation": "Former CEO, Goldman Sachs"}],
+  "summary": "Blankfein argues globalization is cyclical and will swing back, that private credit is fine for institutions but dangerous when extended to retail 401(k)s and insurers, and that the biggest systemic risk is technology fat-finger error as human oversight erodes. He is fully invested in equities and sees AI taking everything except risk-taking and judgment.",
+  "themes": ["private_credit", "equities_valuation", "ai_jobs_economy", "geopolitics_other"],
+  "claims": [
+    {
+      "speaker": "Lloyd Blankfein",
+      "speaker_role": "guest",
+      "theme": "equities_valuation",
+      "subject": "Equity market positioning",
+      "claim": "He is personally always 100 percent invested in risk assets and says everyone is effectively in tech because otherwise they would have been wrong for so long.",
+      "quote": "I'm always 100 percent in equities now.",
+      "kind": "thesis",
+      "horizon": "current positioning",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Lloyd Blankfein",
+      "speaker_role": "guest",
+      "theme": "private_credit",
+      "subject": "Private credit systemic risk and retail access",
+      "claim": "Private credit is fine if returns compensate for illiquidity, but the risk is much worse when it spreads into 401(k)s, ETFs and insurers, because the official sector gets perturbed when retail investors lose money.",
+      "quote": "Have some trepidation about extending your business from institutions into 401ks, people, ETS, people who are less than the highest net worth individuals.",
+      "kind": "thesis",
+      "horizon": "next few years",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Lloyd Blankfein",
+      "speaker_role": "guest",
+      "theme": "geopolitics_other",
+      "subject": "Globalization and deglobalization cycle",
+      "claim": "Deglobalization is a cycle, not a permanent break, and the long-run tendency is for things to improve and reintegrate.",
+      "quote": "there are cycles to everything it's not a question of something being a blip everything is a blip and everything gets a little bit undone",
+      "kind": "forecast",
+      "horizon": "long run",
+      "specificity": "vague",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Lloyd Blankfein",
+      "speaker_role": "guest",
+      "theme": "us_politics",
+      "subject": "US government response to a financial crisis",
+      "claim": "Despite polarization, the current administration would be fleet of foot and bail out the banking system in a crisis because they would have to, even if they hated it.",
+      "quote": "my guess is they would be fleet of foot and they would do it because you have to do what you have to do.",
+      "kind": "forecast",
+      "horizon": "hypothetical crisis",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Lloyd Blankfein",
+      "speaker_role": "guest",
+      "theme": "ai_jobs_economy",
+      "subject": "AI and bank jobs",
+      "claim": "AI will take over nearly everything in a bank except the risk-taking and judgment role of the top job, with dislocation for some workers but eventually new jobs and shorter work weeks.",
+      "quote": "Everything shy of the job I had.",
+      "kind": "forecast",
+      "horizon": "coming decades",
+      "specificity": "vague",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Lloyd Blankfein",
+      "speaker_role": "guest",
+      "theme": "other",
+      "subject": "Technology operational risk",
+      "claim": "The underappreciated systemic risk is not malicious state actors but accidental fat-finger errors, because more layers of checks make each checker less careful and digital trading rooms no longer have people hearing mistakes.",
+      "quote": "technology is leverage and leverage is good when it's going the right way and leverage is bad when it's going the wrong way",
+      "kind": "thesis",
+      "horizon": "ongoing",
+      "specificity": "vague",
+      "checkable_by_dec_2026": false
+    }
+  ],
+  "best_analogy": {"speaker": "Lloyd Blankfein", "quote": "Everybody walking by it like they were walking remember the movie 2001 a space yeah odyssey remember the obelisk the obelisk"},
+  "funny_moment": {"quote": "I was fighting with people that had subpoena power.", "context": "Blankfein explains why he quit tweeting, after Joe asks how he resists the temptation to post."}
+}

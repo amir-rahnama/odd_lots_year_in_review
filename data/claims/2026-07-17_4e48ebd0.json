@@ -1,0 +1,99 @@
+{
+  "slug": "2026-07-17_4e48ebd0",
+  "date": "2026-07-17",
+  "title": "Lev Menand and Nathan Tankus on Why Fed Independence Is Now Hanging by a Thread",
+  "guests": [
+    {"name": "Lev Menand", "affiliation": "Columbia Law School"},
+    {"name": "Nathan Tankus", "affiliation": "Notes on the Crises (president)"}
+  ],
+  "summary": "The guests argue that the Supreme Court's 5-4 Cook ruling carves out the Fed from its sweeping Slaughter decision using a shaky 'history and tradition' argument about Hamilton that only two justices fully buy. They say this makes the Fed's independence an unstable equilibrium that depends on Roberts and Kavanaugh and leaves it as the lone agency standing out for presidentialists.",
+  "themes": ["fed_policy", "us_politics"],
+  "claims": [
+    {
+      "speaker": "unclear",
+      "speaker_role": "guest",
+      "theme": "fed_policy",
+      "subject": "Fed chair / Fed independence",
+      "claim": "A guest says the Fed is not safe after the Cook and Slaughter decisions, because it is now the only independent agency that may be constitutionally permissible.",
+      "quote": "The Fed is not safe. This is not a good situation that the Fed has found itself in. The Fed is an endangered species now.",
+      "kind": "thesis",
+      "horizon": "coming years",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "unclear",
+      "speaker_role": "guest",
+      "theme": "fed_policy",
+      "subject": "Fed chair / Fed independence",
+      "claim": "A guest says only Roberts and Kavanaugh truly buy the Fed carve-out, so the arrangement is an unstable equilibrium that depends on the current composition of the Court.",
+      "quote": "it's only Kavanaugh and Roberts that really buy this equilibrium, which suggests this is an unstable equilibrium that's very dependent on the current composition of the court.",
+      "kind": "thesis",
+      "horizon": "until Roberts and Kavanaugh leave the Court",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "unclear",
+      "speaker_role": "guest",
+      "theme": "fed_policy",
+      "subject": "Fed chair / Fed independence",
+      "claim": "A guest predicts that the carve-out for the Fed will not outlast Roberts and Kavanaugh, given skepticism on both the right and the left.",
+      "quote": "it is hard to imagine that this equilibrium will outlast them, given all of the skepticism on both sides about the carve out",
+      "kind": "forecast",
+      "horizon": "after Roberts and Kavanaugh leave the Court (years)",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "unclear",
+      "speaker_role": "guest",
+      "theme": "fed_policy",
+      "subject": "Bank capital requirements",
+      "claim": "A guest says the Trump administration's relaxation of bank equity capital requirements is effectively monetary stimulus, illustrating that the Fed's regulatory and monetary functions cannot be separated.",
+      "quote": "what the Trump administration is doing is relaxing the equity capital requirements on banks. This is stimulative.",
+      "kind": "thesis",
+      "horizon": "current",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Nathan Tankus",
+      "speaker_role": "guest",
+      "theme": "fed_policy",
+      "subject": "Fed chair / Fed independence",
+      "claim": "Tankus argues that a presidentially controlled Fed could use non-recourse loans against bad collateral as de facto fiscal spending, threatening the constitutional separation between the executive and the power of the purse.",
+      "quote": "Deeply threatens the actual constitutional scheme to let the president have access to the money printing machine.",
+      "kind": "thesis",
+      "horizon": "hypothetical future",
+      "specificity": "vague",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Lev Menand",
+      "speaker_role": "guest",
+      "theme": "us_politics",
+      "subject": "Supreme Court reasoning on the Fed carve-out",
+      "claim": "Menand suggests the Court preferred an incoherent legal rationale for the Fed carve-out over risking a market-driven legitimacy crisis from overruling Fed independence.",
+      "quote": "I do think there is some element here where the court would rather have an incoherent legal explanation for the carve-out than face the legitimacy crisis that might occur.",
+      "kind": "thesis",
+      "horizon": "already decided",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Lev Menand",
+      "speaker_role": "guest",
+      "theme": "us_politics",
+      "subject": "Rule of law and executive power",
+      "claim": "Menand says the unitary-executive trend, with agencies not doing their legally required jobs and courts not compelling them, is pushing the US toward a constitutional crisis and a degradation in the rule of law.",
+      "quote": "we are sort of approaching a constitutional crisis where we have a degradation in rule of law",
+      "kind": "thesis",
+      "horizon": "current trend",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    }
+  ],
+  "best_analogy": {"speaker": "unclear", "quote": "Humphrey's executor is cowering in the basement of the Eccles building."},
+  "funny_moment": {"quote": "Hamilton being a great musical is going to be the most controversial opinion in this entire episode.", "context": "Joe opens the Supreme Court Fed episode by defending the Hamilton musical."}
+}

@@ -1,0 +1,112 @@
+{
+  "slug": "2026-07-06_7ed31c1e",
+  "date": "2026-07-06",
+  "title": "These Are the Sharps Actually Making Money on Prediction Markets",
+  "guests": [
+    {"name": "Brian Golden", "affiliation": "Prediction market trader (inflation contracts), MAGA Kiwi Club Discord"},
+    {"name": "Daniel Reichman", "affiliation": "Prediction market trader (aka Carnitas Taco; elections), MAGA Kiwi Club Discord"},
+    {"name": "Adam Iscoe", "affiliation": "Journalist/producer; New York Times Magazine profile of the traders"}
+  ],
+  "summary": "A small group of prediction-market traders makes money through hard work (rebuilding the BLS CPI formula, door-to-door polling, election-night models), not through efficient-market insight, and they say institutional forecasters are surprisingly lazy. They expect economics markets to tighten while election markets stay soft and vibe-driven, and they argue insiders and LLM-driven retail traders are the main risks and the main dumb money.",
+  "themes": ["prediction_markets", "inflation"],
+  "claims": [
+    {
+      "speaker": "Brian Golden",
+      "speaker_role": "guest",
+      "theme": "prediction_markets",
+      "subject": "US CPI inflation forecasting",
+      "claim": "Golden says his bottom-up CPI model has had a lower average absolute error than Bloomberg consensus over the past two years, which he takes as a sign that institutional forecasters are not trying hard enough.",
+      "quote": "my average absolute error on predicting inflation is better over the last two years than the Bloomberg consensus",
+      "kind": "thesis",
+      "horizon": "past two years",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Brian Golden",
+      "speaker_role": "guest",
+      "theme": "prediction_markets",
+      "subject": "Prediction market efficiency",
+      "claim": "Golden expects economics prediction markets to become more efficient over time, while election markets stay soft because voters have an emotional stake.",
+      "quote": "I do think that the future of economics markets is probably a tightening.",
+      "kind": "forecast",
+      "horizon": "coming years",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Brian Golden",
+      "speaker_role": "guest",
+      "theme": "prediction_markets",
+      "subject": "Election prediction markets mispricing",
+      "claim": "Golden argues that siloed media and emotional attachment mean election contracts (e.g. Spencer Pratt for LA mayor) will always be among the most mispriced prediction markets.",
+      "quote": "elections will always be some of the most mispriced markets because, you know, people don't really have a heart connection to",
+      "kind": "thesis",
+      "horizon": "ongoing",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Daniel Reichman",
+      "speaker_role": "guest",
+      "theme": "prediction_markets",
+      "subject": "Prediction market edge for sharps",
+      "claim": "Reichman says dumb money should eventually be competed away as in poker and daily fantasy sports, but prediction markets are still new and still beatable.",
+      "quote": "Daily Fantasy Sports was big money for a lot of people. That got harder over time you know certainly it should happen that way",
+      "kind": "forecast",
+      "horizon": "over time; markets still new",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "unclear",
+      "speaker_role": "guest",
+      "theme": "prediction_markets",
+      "subject": "Prediction market insider trading",
+      "claim": "A guest says platforms and prosecutors are moving toward making serious insider trading financially irrational (job loss, charges), while small, ambiguous insider cases cannot be policed.",
+      "quote": "the sites and the companies making the serious insider trading not make financial sense for the people that do it.",
+      "kind": "forecast",
+      "horizon": "near term",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Daniel Reichman",
+      "speaker_role": "guest",
+      "theme": "prediction_markets",
+      "subject": "Polymarket resolution oracle",
+      "claim": "Reichman argues Polymarket has undermined its oracle so that markets effectively settle however Polymarket clarifies, while Kalshi's resolutions have been fine.",
+      "quote": "I think Polymarket's system is very problematic. They have basically undermined their oracle, and now every market just settles on how Polymarket clarifies.",
+      "kind": "thesis",
+      "horizon": "ongoing",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Daniel Reichman",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "LLMs as a trading edge",
+      "claim": "Reichman says traders who rely on LLM answers for probabilities are the 'squarest money' because the models tailor answers to the prompt and have no edge over beatable expert consensus.",
+      "quote": "the people who just ask LLMs a question and think that that gives them an edge on a market are some of the squarest money out there.",
+      "kind": "thesis",
+      "horizon": "current models",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Tracy Alloway",
+      "speaker_role": "host",
+      "theme": "ai_industry",
+      "subject": "Value of proprietary data in the age of AI",
+      "claim": "Alloway concludes that even in the age of AI, the edge in forecasting still comes from going out and finding new data, since LLMs are backward looking.",
+      "quote": "in the age of AI, the edge is still going out and finding new data, picking up on turning points because most of the LLMs are still very backward looking.",
+      "kind": "thesis",
+      "horizon": "ongoing",
+      "specificity": "vague",
+      "checkable_by_dec_2026": false
+    }
+  ],
+  "best_analogy": {"speaker": "unclear", "quote": "I would describe it almost as an Avengers model, where there are different people in the group that have different specialties."},
+  "funny_moment": {"quote": "I would often be in tournaments all night and then stay up for breakfast tacos in the morning.", "context": "Daniel Reichman explains why he goes by Carnitas Taco online."}
+}

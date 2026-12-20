@@ -1,0 +1,36 @@
+{
+  "slug": "2026-05-30_019909ba",
+  "date": "2026-05-30",
+  "title": "How the Invention of Rope Gave Us Modern Civilization",
+  "guests": [{"name": "Tim Queeney", "affiliation": "Author, Rope: How a Bundle of Twisted Fibers Became the Backbone of Civilization"}],
+  "summary": "Queeney argues rope, built on friction, twist and a 'helix effect', was the technology behind much other technology, from sailing and whaling to the Royal Navy's industrialization and the Brooklyn Bridge's wire rope. He says graphene tethers could make a space elevator buildable soon, with the main obstacle being manufacturing a defect-free tether of enormous length.",
+  "themes": ["other"],
+  "claims": [
+    {
+      "speaker": "Tim Queeney",
+      "speaker_role": "guest",
+      "theme": "other",
+      "subject": "space elevator",
+      "claim": "Space elevator proponents who Queeney interviewed believe a graphene tether can make one buildable soon, limited mainly by manufacturing a flawless tether of enormous length.",
+      "quote": "they are both very bullish about this idea that it can be done and that it will be done soon.",
+      "kind": "forecast",
+      "horizon": "soon, per proponents",
+      "specificity": "vague",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Tim Queeney",
+      "speaker_role": "guest",
+      "theme": "other",
+      "subject": "graphene tether strength",
+      "claim": "Graphene has been tested to 120 gigapascals, above the roughly 90 gigapascals needed for a space elevator tether, so the material is capable and manufacturing is the bottleneck.",
+      "quote": "You need something that's capable of 90 gigapascals of tensile strength to do this. And this graphene has been tested up to 120 gigapascals of strength.",
+      "kind": "thesis",
+      "horizon": "ongoing",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": false
+    }
+  ],
+  "best_analogy": {"speaker": "Tim Queeney", "quote": "each one of those individual fibers can't do much on its own. But if you twist them all together, now you have a tool that's immensely useful."},
+  "funny_moment": {"quote": "So really, the Moby Dick whale was Mocha Joe.", "context": "Tracy riffs that since Dick was a common name like Joe, the whale that inspired Moby Dick, Mocha Dick, was really 'Mocha Joe'."}
+}

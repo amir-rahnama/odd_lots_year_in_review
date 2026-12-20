@@ -1,0 +1,96 @@
+{
+  "slug": "2026-08-03_6ea24954",
+  "date": "2026-08-03",
+  "title": "The Tungsten Market Is Warning of an Upcoming War",
+  "guests": [{"name": "David Fickling", "affiliation": "Bloomberg Opinion"}],
+  "summary": "Fickling argues tungsten mining works like a century-old prediction market for war: mines reopen when investors sense conflict and close in peacetime, while China's 80% share and the lack of a futures market make non-Chinese supply hard to finance. Current prices are elevated partly because of Chinese export controls and speculation, so a lifting of controls would crash prices and bankrupt new miners.",
+  "themes": ["commodities_metals", "china", "geopolitics_other"],
+  "claims": [
+    {
+      "speaker": "David Fickling",
+      "speaker_role": "guest",
+      "theme": "commodities_metals",
+      "subject": "tungsten as war signal",
+      "claim": "Investment in tungsten mining has acted as a century-old prediction market for war, with mines opening ahead of conflicts and shutting after them.",
+      "quote": "you can look at it as a bit like a sort of century old missing prediction market for war, basically.",
+      "kind": "thesis",
+      "horizon": "since 1900",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "David Fickling",
+      "speaker_role": "guest",
+      "theme": "commodities_metals",
+      "subject": "tungsten price",
+      "claim": "Tungsten prices are inflated by speculation ahead of Chinese export controls; if those controls are lifted, prices would fall and bankrupt miners who depend on high prices.",
+      "quote": "that speculative action goes away. And so that would certainly bring down prices and then in turn bankrupt a lot of miners who were dependent on those higher prices.",
+      "kind": "forecast",
+      "horizon": "if China lifts tungsten export controls",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "David Fickling",
+      "speaker_role": "guest",
+      "theme": "commodities_metals",
+      "subject": "critical minerals financing",
+      "claim": "Without a futures market or forward curve, non-Chinese tungsten mines cannot be financed because bankers cannot underwrite revenues.",
+      "quote": "There simply is no futures market in this.",
+      "kind": "thesis",
+      "horizon": "ongoing",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "David Fickling",
+      "speaker_role": "guest",
+      "theme": "commodities_metals",
+      "subject": "tungsten supply outside China",
+      "claim": "If the Tasmanian Dolphin mine gets running, it could supply about 2.5% of global tungsten, roughly one-sixth of the non-China, non-Russia 'free world' market.",
+      "quote": "it should be able to supply about two and a half percent of the global market.",
+      "kind": "forecast",
+      "horizon": "if the Dolphin mine gets up and running",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "David Fickling",
+      "speaker_role": "guest",
+      "theme": "commodities_metals",
+      "subject": "US critical minerals policy / Project Vault",
+      "claim": "The US Project Vault stockpile risks becoming a price-hedge for common commodities like copper and nickel rather than securing truly strategic minerals like tungsten and rare earths.",
+      "quote": "I think the risk is that Project Vault becomes a way of hedging price risk for fairly common commodities like copper, like nickel, like aluminium, like metallurgical coal.",
+      "kind": "forecast",
+      "horizon": "as Project Vault criteria are set",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "David Fickling",
+      "speaker_role": "guest",
+      "theme": "commodities_metals",
+      "subject": "rare earths supply diversification",
+      "claim": "If China proves an unreliable supplier, rare earth ionic absorption clays will be found and developed in other countries such as Brazil, Malaysia and Australia.",
+      "quote": "But if China becomes an unreliable resource, people are going to find them somewhere else.",
+      "kind": "forecast",
+      "horizon": "medium term",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "unclear",
+      "speaker_role": "host",
+      "theme": "commodities_metals",
+      "subject": "critical minerals oversupply and inflation",
+      "claim": "If every country builds its own strategic mineral supply without a buyer of last resort, the market could become oversupplied and the duplicated spending would be marginally inflationary.",
+      "quote": "If everyone's doing it all at once and then you don't have a definitive buyer of last resort at the end, then people are going to think that we're going to become oversupplied.",
+      "kind": "forecast",
+      "horizon": "as supply chains are rebuilt",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    }
+  ],
+  "best_analogy": {"speaker": "David Fickling", "quote": "they will make a sort of metal rain that will smash anything in the vicinity."},
+  "funny_moment": {"quote": "I'll create a bet on a prediction market about whether you'll find your tungsten cube.", "context": "Tracy responds to Joe's admission that he has lost the 2022 tungsten cube he bought."}
+}

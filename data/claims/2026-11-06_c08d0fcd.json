@@ -1,0 +1,108 @@
+{
+  "slug": "2026-11-06_c08d0fcd",
+  "date": "2026-11-06",
+  "title": "The Macro Implications of the Blue Tsunami",
+  "guests": [{"name": "Skanda Amarnath", "affiliation": "Employ America"}],
+  "summary": "Amarnath argues Democrats' landslide in both chambers and in statehouses like Texas will make it harder to pass policy or fill Fed seats, and will add political friction to data center construction, though economics matters more than politics for AI capex. On the macro side he sees inflation lingering near 3% from energy, AI-related prices and tariffs, while an AI capex slowdown could be binary rather than smooth.",
+  "themes": ["us_politics", "fed_policy", "ai_industry", "inflation"],
+  "claims": [
+    {
+      "speaker": "Skanda Amarnath",
+      "speaker_role": "guest",
+      "theme": "inflation",
+      "subject": "US CPI inflation",
+      "claim": "Energy, AI-related prices and tariffs may not push inflation to 4%, but inflation could stay stuck around 3% far longer than markets expect.",
+      "quote": "it may not mean that we're going to go to 4% inflation, but we might be stuck around three a lot longer than is currently suspected.",
+      "kind": "forecast",
+      "horizon": "next several months to a year",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Skanda Amarnath",
+      "speaker_role": "guest",
+      "theme": "inflation",
+      "subject": "Energy prices and inflation",
+      "claim": "The energy shock from the Strait of Hormuz closure may stay as aggressive as it has been over the last several months, with food and airfare pass-through still to come.",
+      "quote": "It may not be more aggressive in the next several months, but it may be just as aggressive or pretty close to what we've seen in the last several months.",
+      "kind": "forecast",
+      "horizon": "next several months",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Skanda Amarnath",
+      "speaker_role": "guest",
+      "theme": "fed_policy",
+      "subject": "Fed chair / Fed independence",
+      "claim": "A vacancy on the Fed board from Powell's seat would likely go unfilled because of Democratic veto points in the Senate, unless Trump picks someone Democrats trust.",
+      "quote": "that math gets very difficult and so probably won't get filled.",
+      "kind": "forecast",
+      "horizon": "through the Powell term ending 2028",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Skanda Amarnath",
+      "speaker_role": "guest",
+      "theme": "us_politics",
+      "subject": "Divided government and policy gridlock",
+      "claim": "Divided government will make it harder to pass legislation, including in a crisis.",
+      "quote": "I think it means it's harder to pass policy. It becomes harder to pass policy in a crisis.",
+      "kind": "forecast",
+      "horizon": "2027-2028 Congress",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Skanda Amarnath",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "AI data center buildout",
+      "claim": "Whether data center construction slows will depend more on economics (investors rewarding capital efficiency over raw capex) than on the new Democratic political landscape.",
+      "quote": "I suspect what will matter most there is economics more than the politics.",
+      "kind": "thesis",
+      "horizon": "next 12 months",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Skanda Amarnath",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "AI capex",
+      "claim": "If AI capex cooled, it would likely switch off abruptly rather than gradually, and nothing like housing would quickly offset it.",
+      "quote": "these things tend to not be very linear. It tends to be more binary. It's on or off.",
+      "kind": "thesis",
+      "horizon": "if AI capex cools",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Skanda Amarnath",
+      "speaker_role": "guest",
+      "theme": "us_politics",
+      "subject": "2028 Democratic presidential nomination",
+      "claim": "Jon Ossoff is a reasonable early favorite for the 2028 Democratic nomination, and a Democratic socialist nominee is unlikely.",
+      "quote": "So I think Ossoff is a pretty reasonable favorite right now",
+      "kind": "forecast",
+      "horizon": "2028 Democratic primary",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Joe Weisenthal",
+      "speaker_role": "host",
+      "theme": "us_politics",
+      "subject": "Elon Musk political spending",
+      "claim": "Elon Musk's political involvement and posting may turn out to be one of the most colossal wastes of money ever.",
+      "quote": "just seems like may end up being one of the most colossal wastes of like money we ever imagine right",
+      "kind": "thesis",
+      "horizon": "by 2028",
+      "specificity": "vague",
+      "checkable_by_dec_2026": false
+    }
+  ],
+  "best_analogy": {"speaker": "Skanda Amarnath", "quote": "What was once the best business model in the world, ads, is now one that looks a lot more like an industrial."},
+  "funny_moment": {"quote": "It's really incredible how in addition to being a great car industrialist and a great spaceship industrialist, he really decided to get into politics.", "context": "Hosts joke about Elon Musk after Tesla and SpaceX shares fell post-election, saying he could have just built cars and spaceships."}
+}

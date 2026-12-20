@@ -1,0 +1,72 @@
+{
+  "slug": "2026-03-31_900daa27",
+  "date": "2026-03-31",
+  "title": "Why NASA Hired a Chief Economist",
+  "guests": [{"name": "Alexander MacDonald", "affiliation": "CSIS Aerospace Security Project; NASA's first chief economist"}],
+  "summary": "NASA's budget has been inflation-flat since 1972 while its ambitions grew, so it has leaned on private capital (SpaceX, commercial crew, planned commercial stations) and treats the moon base as the kind of high-risk infrastructure government must still run. MacDonald argues the real economic payoff of space is technology spinoffs like semiconductors, while no one yet has a product that is profitably made in orbit.",
+  "themes": ["other", "geopolitics_other"],
+  "claims": [
+    {
+      "speaker": "Alexander MacDonald",
+      "speaker_role": "guest",
+      "theme": "other",
+      "subject": "Artemis II launch",
+      "claim": "Artemis II, the first crewed return to the moon since 1972, was less than a month from launching as of the March 10 recording.",
+      "quote": "we're now about less than a month away, depending on when the launch actually happens, from Artemis 2, the first time that we've returned to the moon since 1972",
+      "kind": "forecast",
+      "horizon": "April 2026",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Alexander MacDonald",
+      "speaker_role": "guest",
+      "theme": "other",
+      "subject": "NASA lunar landing timeline",
+      "claim": "NASA is targeting 2028 for a crewed lunar landing but the timeline is uncertain because it depends on Starship performance and refueling flights.",
+      "quote": "I think the agency is targeted at 28 for a landing, but we will see.",
+      "kind": "forecast",
+      "horizon": "2028",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Alexander MacDonald",
+      "speaker_role": "guest",
+      "theme": "other",
+      "subject": "space manufacturing economics",
+      "claim": "No product yet can be made in microgravity profitably and repeatedly; the field is still in R&D and a commercial hit may be a long way off.",
+      "quote": "We are still searching one product that we can actually make in space sufficiently profitably and make it again and again and again.",
+      "kind": "thesis",
+      "horizon": "",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Alexander MacDonald",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "orbital data centers",
+      "claim": "Orbital data center profitability is unknowable now since none exist at scale and it hinges on launch cost, GPU failure rates and radiator performance.",
+      "quote": "given the fact that we don't have any orbital data centers of scale, it's hard to know exactly what their profitability is going to be.",
+      "kind": "thesis",
+      "horizon": "",
+      "specificity": "vague",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Joe Weisenthal",
+      "speaker_role": "host",
+      "theme": "other",
+      "subject": "space economy productivity",
+      "claim": "Joe is skeptical that space (mining or otherwise) will deliver real economic productivity anytime soon, though he still supports spending on it.",
+      "quote": "I'm pretty skeptical of the fact that anytime soon we're going to get, like, actual economic productivity out of space",
+      "kind": "forecast",
+      "horizon": "anytime soon",
+      "specificity": "vague",
+      "checkable_by_dec_2026": false
+    }
+  ],
+  "best_analogy": {"speaker": "Alexander MacDonald", "quote": "This is kind of how you know something about someone when they're driving a Lamborghini versus, you know, say a Ford Pinto, right?"},
+  "funny_moment": {"quote": "How often do you think about the economic impacts of an alien invasion? You know, only on Fridays.", "context": "Tracy's closing question to NASA's former chief economist."}
+}

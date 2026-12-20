@@ -1,0 +1,108 @@
+{
+  "slug": "2026-09-03_52b31e33",
+  "date": "2026-09-03",
+  "title": "What's Behind the Big Surge in US Government Bond Yields",
+  "guests": [{"name": "Darrell Duffie", "affiliation": "Stanford University"}],
+  "summary": "Duffie argues the surge in long yields is a supply story: governments, led by the US, are stuffing ever more bonds into yield-sensitive domestic investors while foreign central banks have stopped buying, so investors need more compensation. He says Treasury buybacks are mostly signaling and cannot overpower the market, and expects the Fed's balance-sheet task force to recommend shifting its holdings toward bills.",
+  "themes": ["rates_bonds_fiscal", "fed_policy", "ai_industry"],
+  "claims": [
+    {
+      "speaker": "Darrell Duffie",
+      "speaker_role": "guest",
+      "theme": "rates_bonds_fiscal",
+      "subject": "10-year Treasury yield",
+      "claim": "Long yields are high because of the sheer volume of government debt being placed with yield-sensitive domestic investors, not primarily inflation fears.",
+      "quote": "I think they're looking at the supply relative to the demand. Again, foreign central banks have had all that they need, and they're not buying more.",
+      "kind": "thesis",
+      "horizon": "",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Darrell Duffie",
+      "speaker_role": "guest",
+      "theme": "rates_bonds_fiscal",
+      "subject": "Treasury buyback program",
+      "claim": "The Treasury's expanded buybacks, at only four to eight billion dollars, are mostly a signal and cannot move yields against the market; even the Treasury cannot hold yields down if markets want 6%.",
+      "quote": "if markets decide that yields are going to be at 6%, the U.S. Treasury Department is not going to be able to have a strong say in that, not without taking a lot of risk.",
+      "kind": "thesis",
+      "horizon": "",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Darrell Duffie",
+      "speaker_role": "guest",
+      "theme": "fed_policy",
+      "subject": "Fed balance sheet task force",
+      "claim": "Duffie predicts the Fed balance-sheet task force will recommend cutting long-term Treasuries and replacing them with bills to reduce the volatility of the Fed's interest expense, with mortgage-backed securities left to roll off.",
+      "quote": "I predict that they will recommend reducing the quantity of long-term treasury securities that the Fed holds and replacing those with treasury bills in order to reduce the volatility of the Fed's interest expense.",
+      "kind": "forecast",
+      "horizon": "when the task force reports",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Darrell Duffie",
+      "speaker_role": "guest",
+      "theme": "fed_policy",
+      "subject": "Fed balance sheet size",
+      "claim": "The Fed cannot easily return to a 2005-sized balance sheet because banks are hooked on interest-bearing reserves and liquidity rules; shrinking requires new tools it hasn't developed.",
+      "quote": "It's not going to happen, Joe, because back in 2005, liquidity regulations were much different.",
+      "kind": "thesis",
+      "horizon": "",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Darrell Duffie",
+      "speaker_role": "guest",
+      "theme": "fed_policy",
+      "subject": "Fed independence / fiscal dominance",
+      "claim": "The FOMC will do everything possible to avoid fiscal dominance and would not entertain yield curve control with the Treasury.",
+      "quote": "The FOMC will do everything possible not to get into fiscal dominance.",
+      "kind": "forecast",
+      "horizon": "",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Darrell Duffie",
+      "speaker_role": "guest",
+      "theme": "rates_bonds_fiscal",
+      "subject": "Treasury market dealer balance sheets",
+      "claim": "Despite huge trading volumes, dealers still have balance-sheet capacity and liquidity measures are normal, so there is no Treasury market dysfunction to justify intervention.",
+      "quote": "dealer balance sheets seem to be in good shape. Bit offer spreads, market depth are in normal range.",
+      "kind": "thesis",
+      "horizon": "",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Darrell Duffie",
+      "speaker_role": "guest",
+      "theme": "rates_bonds_fiscal",
+      "subject": "US Treasury debt maturity and bill issuance",
+      "claim": "If the Treasury keeps long-term issuance flat for years while piling up bills, the growth in short-term debt would become notable and cause concern, though there are no alarm bells yet.",
+      "quote": "if they were to keep doing that for years, then the piling up of short-term debt would eventually be notable and it would cause concern.",
+      "kind": "forecast",
+      "horizon": "if long issuance is held flat for years",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Darrell Duffie",
+      "speaker_role": "guest",
+      "theme": "inflation",
+      "subject": "Breakeven inflation expectations",
+      "claim": "Market-implied forward inflation from real and nominal bonds is not signaling alarm, so inflation is not what is foremost on long-end bond investors' minds.",
+      "quote": "if you look at forward implied inflation numbers coming from real and nominal bonds, they're not showing alarm bells at all.",
+      "kind": "thesis",
+      "horizon": "",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    }
+  ],
+  "best_analogy": {"speaker": "Darrell Duffie", "quote": "It's the Swiss army knife of finance. We're not going to give those up easily."},
+  "funny_moment": {"quote": "James Carville had not considered that the bond vigilantes could be bombed into submission, potentially.", "context": "Joe riffs on Trump's remark about military intervention in the bond market when the hosts bring up Carville's famous bond-market quote."}
+}

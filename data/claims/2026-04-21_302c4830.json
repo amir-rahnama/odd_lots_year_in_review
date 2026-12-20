@@ -1,0 +1,84 @@
+{
+  "slug": "2026-04-21_302c4830",
+  "date": "2026-04-21",
+  "title": "Brad Jacobs on His Big Bet on Building Insulation",
+  "guests": [{"name": "Brad Jacobs", "affiliation": "QXO"}],
+  "summary": "Jacobs defends QXO's roughly $17 billion TopBuild deal as a reasonably priced, accretive step toward becoming the second-largest building products distributor, and argues that building products demand is currently soft but hinges on mortgage rates falling. He also says AI makes him more productive as a CEO and that trucking looks to have turned a corner.",
+  "themes": ["housing_cities", "real_economy_labor", "equities_valuation"],
+  "claims": [
+    {
+      "speaker": "Brad Jacobs",
+      "speaker_role": "guest",
+      "theme": "housing_cities",
+      "subject": "US mortgage rates",
+      "claim": "Once the Iran war ends and interest rates fall under this administration, mortgage rates will likely drop and building products business will start booming.",
+      "quote": "it's pretty good odds that mortgage rates will come down and business will start booming.",
+      "kind": "forecast",
+      "horizon": "after the Iran war ends and rates fall",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Brad Jacobs",
+      "speaker_role": "guest",
+      "theme": "housing_cities",
+      "subject": "US building products demand",
+      "claim": "Demand across building and construction is currently very weak, and the real driver is mortgage rates, not oil or tariffs.",
+      "quote": "Super soft. Super, super soft.",
+      "kind": "thesis",
+      "horizon": "past year",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Brad Jacobs",
+      "speaker_role": "guest",
+      "theme": "equities_valuation",
+      "subject": "QXO TopBuild acquisition",
+      "claim": "The TopBuild deal is reasonably priced at 14.9x 2025 EBITDA pre-synergies and about 11.8x post-synergies, with roughly $300 million of synergies targeted over five years.",
+      "quote": "We're paying 14.9 times 2025 EBITDA pre-synergies and about 11.8 times EBITDA post-synergies.",
+      "kind": "thesis",
+      "horizon": "next five years",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Brad Jacobs",
+      "speaker_role": "guest",
+      "theme": "real_economy_labor",
+      "subject": "US trucking freight cycle",
+      "claim": "Trucking freight looks to have inflected upward in recent months, though it is early days and a couple of months is not yet a trend.",
+      "quote": "At the time, it looks like it's inflected. It looks like there's more goods moving.",
+      "kind": "forecast",
+      "horizon": "2026",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Brad Jacobs",
+      "speaker_role": "guest",
+      "theme": "ai_jobs_economy",
+      "subject": "AI and corporate productivity",
+      "claim": "AI will make corporate America far more efficient, as everything measurable will be measured, analyzed and optimized in real time.",
+      "quote": "AI is going to make corporate America far more efficient than it is right now.",
+      "kind": "forecast",
+      "horizon": "coming years",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Brad Jacobs",
+      "speaker_role": "guest",
+      "theme": "software_saas",
+      "subject": "AI and white-collar jobs",
+      "claim": "Insulation will not be disrupted by AI, and over the long term AI and robotics will disrupt many jobs but productivity gains will let people enjoy more free time.",
+      "quote": "It's not going to be disrupted by AI or LLMs. It's just not going to go away.",
+      "kind": "thesis",
+      "horizon": "long term",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    }
+  ],
+  "best_analogy": {"speaker": "Brad Jacobs", "quote": "Well, your balance sheet never, ever forgets the purchase price. That's money that you've wired out of your account into someone else's account. and it's not coming back."},
+  "funny_moment": {"quote": "One exception. Which one? ExxonMobil. You didn't found that one? You didn't found ExxonMobil? No, no. I wish I had.", "context": "Tracy notes every ticker with XO was founded by Brad Jacobs, who jokes about the one that got away."}
+}

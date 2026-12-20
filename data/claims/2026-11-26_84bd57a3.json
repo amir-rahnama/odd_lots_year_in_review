@@ -1,0 +1,11 @@
+{
+  "slug": "2026-11-26_84bd57a3",
+  "date": "2026-11-26",
+  "title": "Marc Levinson on How UPS Created Modern Logistics",
+  "guests": [{"name": "Marc Levinson", "affiliation": "Historian and economist, author of UPS Man"}],
+  "summary": "A business-history episode arguing that UPS's real breakthrough was organizational rather than technological: central sorting stations and multi-retailer route density, borrowed from scientific management. Levinson also covers how WWI labor shortages, favorable parcel-only regulation and contract lock-in built UPS, and why its promote-from-within culture left it late on barcodes and computing.",
+  "themes": ["other"],
+  "claims": [],
+  "best_analogy": {"speaker": "Tracy Alloway", "quote": "I was kind of thinking about how much of the early sort of business breakthroughs were just, I guess, consolidation slash coming up with maybe an early version of a sort of distributed ledger."},
+  "funny_moment": {"quote": "UPS trucks are the Derek Zoolanders of the logistics world. They can't turn left.", "context": "Joe riffs on UPS's no-left-turn routing at the end of the guest interview."}
+}

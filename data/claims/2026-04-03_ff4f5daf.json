@@ -1,0 +1,84 @@
+{
+  "slug": "2026-04-03_ff4f5daf",
+  "date": "2026-04-03",
+  "title": "Scott Bok Explains What Investment Bankers Actually Do All Day",
+  "guests": [{"name": "Scott Bok", "affiliation": "Former CEO of Greenhill; author of Surviving Wall Street"}],
+  "summary": "Bok argues the investment banking boom since 1981 came from deregulation, buybacks and shareholder-value ideology, and that the late nights are mostly perfectionist polishing rather than hard analysis. He thinks AI will thin the junior base of the pyramid and turn analytical output into a commodity, so client relationships, one-stop balance-sheet services and human psychology become the edge.",
+  "themes": ["ai_jobs_economy", "equities_valuation", "other"],
+  "claims": [
+    {
+      "speaker": "Scott Bok",
+      "speaker_role": "guest",
+      "theme": "ai_jobs_economy",
+      "subject": "AI and white-collar jobs",
+      "claim": "AI will shrink the junior base of the investment banking pyramid because tasks like comps analyses and standard charts are now largely done by machine.",
+      "quote": "I think the pyramid, I have to think, is going to get less fat at the bottom",
+      "kind": "forecast",
+      "horizon": "coming years",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Scott Bok",
+      "speaker_role": "guest",
+      "theme": "ai_jobs_economy",
+      "subject": "AI and investment banking",
+      "claim": "AI makes information available equally to bankers and clients, so much of what bankers deliver becomes commodity-like and the edge shifts to human psychology and deal tactics.",
+      "quote": "But a lot of that information is going to be commodity-like.",
+      "kind": "forecast",
+      "horizon": "coming years",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Scott Bok",
+      "speaker_role": "guest",
+      "theme": "ai_jobs_economy",
+      "subject": "AI and investment banking",
+      "claim": "With analytical magic commoditized, one-stop shopping across lending, bonds, research and hedging becomes more attractive for large banks in winning mandates.",
+      "quote": "that's why I think sort of the one-stop shopping is kind of a little more appealing again",
+      "kind": "forecast",
+      "horizon": "coming years",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Scott Bok",
+      "speaker_role": "guest",
+      "theme": "equities_valuation",
+      "subject": "Wall Street cycle and finance career appeal",
+      "claim": "After a long post-2008 run, some shock (he names a war or a private credit problem) will bring a retrenchment that dampens interest in finance careers.",
+      "quote": "But something will happen, I think, and sort of dampen the interest again",
+      "kind": "forecast",
+      "horizon": "at some point, unspecified",
+      "specificity": "vague",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Scott Bok",
+      "speaker_role": "guest",
+      "theme": "equities_valuation",
+      "subject": "mega IPOs and Morgan Stanley",
+      "claim": "Morgan Stanley's Michael Grimes will be the banker driving the pursuit of Elon Musk's large upcoming IPOs.",
+      "quote": "that banker is still at Morgan Stanley and is, I'm sure, going to be the one driving the pursuit of Elon Musk's large IPOs to come.",
+      "kind": "forecast",
+      "horizon": "2026 IPO window",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Tracy Alloway",
+      "speaker_role": "host",
+      "theme": "ai_jobs_economy",
+      "subject": "AI and investment banking",
+      "claim": "If information edge and culture flatten, competition among banks will come down to size and scale.",
+      "quote": "it's very much going to be fought just on size and scale.",
+      "kind": "forecast",
+      "horizon": "coming years",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    }
+  ],
+  "best_analogy": {"speaker": "Scott Bok", "quote": "I sort of think it's like a corporate bar mitzvah"},
+  "funny_moment": {"quote": "Massive lead inflation. Title inflation. Everyone gets to be a lead. It's like getting an A at Harvard.", "context": "Joe and Scott on how every bank now gets a lead underwriter title on big IPOs."}
+}

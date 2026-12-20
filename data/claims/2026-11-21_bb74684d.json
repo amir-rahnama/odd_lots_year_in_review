@@ -1,0 +1,98 @@
+{
+  "slug": "2026-11-21_bb74684d",
+  "date": "2026-11-21",
+  "title": "How AI Is Forcing China to Reshape Industrial Policy",
+  "guests": [
+    {"name": "Kyle Chan", "affiliation": "Brookings Institution (High Capacity newsletter)"}
+  ],
+  "summary": "Kyle Chan argues Chinese firms expand across adjacent industries (EVs, phones, chips, robotics) and that Beijing prioritizes high-tech self-reliance over GDP, consumers or stock returns, even at the cost of AI model performance today. Huawei is nearing the point of pretraining frontier models on its own chips but is capped by SMIC capacity, lithography and HBM, while thin moats and overcapacity explain why Chinese tech success does not produce equity returns.",
+  "themes": ["china", "chips_compute", "ai_industry", "equities_valuation"],
+  "claims": [
+    {
+      "speaker": "Kyle Chan",
+      "speaker_role": "guest",
+      "theme": "china",
+      "subject": "Huawei Ascend chips and Chinese AI training",
+      "claim": "Chinese AI labs are reaching a tipping point where large models can be pretrained on Huawei chips, with rumors the next DeepSeek model will be fully pretrained on Huawei hardware.",
+      "quote": "there's rumors that the next DeepSeq model, for example, will be fully pre-trained on Huawei chips.",
+      "kind": "forecast",
+      "horizon": "next DeepSeek model release",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Kyle Chan",
+      "speaker_role": "guest",
+      "theme": "chips_compute",
+      "subject": "Huawei chip production capacity and HBM bottleneck",
+      "claim": "Huawei's production is constrained by SMIC capacity, DUV lithography from ASML and HBM; Chinese HBM maker CXMT is only two to three years from good-enough HBM, so Huawei currently tells customers to bring their own HBM.",
+      "quote": "in the next two to three years, trying to get to at least good enough HBM to then pair up with Huawei chips.",
+      "kind": "forecast",
+      "horizon": "2-3 years",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Kyle Chan",
+      "speaker_role": "guest",
+      "theme": "china",
+      "subject": "Chinese industrial policy priorities",
+      "claim": "Xi Jinping does not primarily care about GDP, consumers or households; the goal is high-tech self-reliance, so large consumer stimulus is unlikely and is seen as secondary to the high-tech push.",
+      "quote": "Xi Jinping does not really care that much about the economy or about consumers or about households in the sense that, you know, in the traditional sense that we might think about in the US or in the West.",
+      "kind": "thesis",
+      "horizon": "ongoing",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Kyle Chan",
+      "speaker_role": "guest",
+      "theme": "china",
+      "subject": "Nvidia H200 exports to China",
+      "claim": "Chinese AI companies want to buy the H200s the Trump administration allowed, but Beijing is restraining purchases to push them toward domestic chipmakers.",
+      "quote": "you have the Chinese companies clamoring to get the H200s that Trump allowed to be exported to China.",
+      "kind": "thesis",
+      "horizon": "Nov 2026",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Kyle Chan",
+      "speaker_role": "guest",
+      "theme": "equities_valuation",
+      "subject": "Chinese stock returns",
+      "claim": "Chinese tech success does not translate to stock returns because moats are weak and low barriers to entry, with cheap local-government financing and mobile engineers, produce overcapacity and thin profits.",
+      "quote": "it's hard to make profits in China. It's hard to have a sustained competitive moat.",
+      "kind": "thesis",
+      "horizon": "ongoing",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Kyle Chan",
+      "speaker_role": "guest",
+      "theme": "chips_compute",
+      "subject": "China semiconductor catch-up",
+      "claim": "Chinese chipmakers are chasing a moving frontier like catching a bullet train, so the key uncertainty is whether lithography (DUV immersion, EUV) can be indigenized.",
+      "quote": "I kind of compare the whole chip industry to like trying to catch a bullet train because you like trying to run as fast as possible and accelerate as fast as possible.",
+      "kind": "thesis",
+      "horizon": "five years",
+      "specificity": "vague",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Joe Weisenthal",
+      "speaker_role": "host",
+      "theme": "ai_industry",
+      "subject": "commodification of AI intelligence",
+      "claim": "Most economically productive uses can only absorb so much intelligence, so frontier models' high margins may apply to a small market while the rest of AI gets commodified with little money.",
+      "quote": "most economically productive things in the economy can only absorb so much intelligence, unquote.",
+      "kind": "thesis",
+      "horizon": "unspecified",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    }
+  ],
+  "best_analogy": {"speaker": "Kyle Chan", "quote": "They're jumping from tree to tree, not making a huge leap into quantum or something like that, but into kind of adjacent overlapping industries."},
+  "funny_moment": {"quote": "So I bought these headphones. They broke recently. They seem to be as good as beets.", "context": "Joe derails the China manufacturing discussion into a product review, with Tracy and Joe trading anecdotes about squeaking running shoes and eye massagers."}
+}

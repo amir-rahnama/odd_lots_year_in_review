@@ -1,0 +1,96 @@
+{
+  "slug": "2026-10-21_fc8d0d2b",
+  "date": "2026-10-21",
+  "title": "James Robinson on What It Looks Like When a State is Failing",
+  "guests": [{"name": "James Robinson", "affiliation": "University of Chicago"}],
+  "summary": "Robinson argues the US is not a failing state but has a real failure of inclusion, with non-college workers' incomes flat for 50 years and Trump a symptom of that discontent. He thinks outside powers cannot fix Venezuela's extractive institutions, that China's extractive growth will eventually go off the rails, and that AI could hit wages like the Industrial Revolution did weavers.",
+  "themes": ["us_politics", "china", "ai_jobs_economy", "latam"],
+  "claims": [
+    {
+      "speaker": "James Robinson",
+      "speaker_role": "guest",
+      "theme": "us_politics",
+      "subject": "US institutions and inclusion",
+      "claim": "The US has a serious failure of economic inclusion, which explains distrust of institutions and the rise of Trump as a symptom rather than a cause.",
+      "quote": "if you don't have a college degree, which is the sort of narrow majority of people in this country, your income is no higher than it was 50 years ago.",
+      "kind": "thesis",
+      "horizon": "ongoing",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "James Robinson",
+      "speaker_role": "guest",
+      "theme": "us_politics",
+      "subject": "US election integrity",
+      "claim": "The key things to watch are how the November midterms are conducted and the attempts to undermine confidence in elections, for which there is little evidence of fraud.",
+      "quote": "I think what we've seen in this country in the last few years is enormous attempts to undermine, you know, elections.",
+      "kind": "thesis",
+      "horizon": "November 2026 midterms",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "James Robinson",
+      "speaker_role": "guest",
+      "theme": "china",
+      "subject": "China long-run growth",
+      "claim": "China's growth under unreformed political institutions is extractive growth that will eventually go off the rails, though he cannot say how.",
+      "quote": "we call that extractive growth. And it'll go off the rails.",
+      "kind": "forecast",
+      "horizon": "long run",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "James Robinson",
+      "speaker_role": "guest",
+      "theme": "latam",
+      "subject": "US role in Venezuela",
+      "claim": "Outside powers like the US cannot fix Venezuela's extractive institutions; transitions come from within, as in Chile, and Venezuela under Rodriguez remains extractive.",
+      "quote": "I don't think the US can really solve that problem in Venezuela.",
+      "kind": "thesis",
+      "horizon": "ongoing",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "James Robinson",
+      "speaker_role": "guest",
+      "theme": "ai_jobs_economy",
+      "subject": "AI and wages",
+      "claim": "AI is likely to follow the Industrial Revolution pattern in which mechanization crushed weavers' wages, and computers already hurt non-college workers.",
+      "quote": "I think the analogy to falling wages is probably pretty apt",
+      "kind": "thesis",
+      "horizon": "coming years",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "James Robinson",
+      "speaker_role": "guest",
+      "theme": "ai_jobs_economy",
+      "subject": "AI productivity gains",
+      "claim": "AI will bring big productivity improvements like the Industrial Revolution, and the critical issue is how the benefits are spread.",
+      "quote": "there's going to be big improvements in productivity like there was in the Industrial Revolution.",
+      "kind": "forecast",
+      "horizon": "coming years",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "James Robinson",
+      "speaker_role": "guest",
+      "theme": "tariffs_trade",
+      "subject": "US industrial policy",
+      "claim": "The US could build strategic industries as South Korea did, but only with serious planning and strategy that he does not currently see.",
+      "quote": "in order to do it, you need to be immensely serious. You need to plan. You need to have strategy. I don't see that.",
+      "kind": "thesis",
+      "horizon": "ongoing",
+      "specificity": "vague",
+      "checkable_by_dec_2026": false
+    }
+  ],
+  "best_analogy": {"speaker": "unclear", "quote": "social systems are not like computer programs."},
+  "funny_moment": {"quote": "Now, the British elite, they're just a bunch of, like, demobilized warlords, you know.", "context": "Robinson contrasts China's exam-based meritocracy with the British aristocracy."}
+}

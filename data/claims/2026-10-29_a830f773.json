@@ -1,0 +1,132 @@
+{
+  "slug": "2026-10-29_a830f773",
+  "date": "2026-10-29",
+  "title": "What Wall Street Really Thinks About the AI Trade Now",
+  "guests": [{"name": "Alexander Altmann", "affiliation": "Barclays"}],
+  "summary": "Altmann says investor consensus is still overwhelmingly bullish on AI, which he reads as the denial phase of a bubble, even as neocloud financing (CoreWeave, Cipher) cracks and net debt issuance has decoupled from interest rates in 2026. He argues enterprise revenue cannot close the gap with AI capex on the market's timeline, that a consumer killer app is needed, and that S&P earnings growth is becoming concentrated in semiconductors (the 'KOSPI-fication').",
+  "themes": ["ai_industry", "equities_valuation", "rates_bonds_fiscal", "private_credit"],
+  "claims": [
+    {
+      "speaker": "Alexander Altmann",
+      "speaker_role": "guest",
+      "theme": "equities_valuation",
+      "subject": "AI trade sentiment and bubble phase",
+      "claim": "The AI trade is in the denial phase of a bubble roll-over: everyone is still extremely bullish even though early cracks are visible.",
+      "quote": "we're in the denial phase right now because everyone is still extremely bullish.",
+      "kind": "thesis",
+      "horizon": "autumn 2026",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Alexander Altmann",
+      "speaker_role": "guest",
+      "theme": "private_credit",
+      "subject": "Neocloud financing stress",
+      "claim": "Neoclouds are the tip of the spear with a clear financing problem, analogous to subprime vehicles before the GFC, and stress there ripples into hyperscaler-linked debt.",
+      "quote": "there is evidently a financing problem within NeoClouds",
+      "kind": "thesis",
+      "horizon": "ongoing",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Alexander Altmann",
+      "speaker_role": "guest",
+      "theme": "rates_bonds_fiscal",
+      "subject": "AI and interest rate sensitivity",
+      "claim": "The widely held investor view that AI is immune to high interest rates has proven false, and net debt issuance in 2026 has broken from its historical relationship with the two-year yield.",
+      "quote": "ai was immune to high interest rates yeah evidently is not true right",
+      "kind": "thesis",
+      "horizon": "2026",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Alexander Altmann",
+      "speaker_role": "guest",
+      "theme": "rates_bonds_fiscal",
+      "subject": "US corporate net debt issuance",
+      "claim": "Barclays forecasts net IG plus high-yield issuance of about $1.1 trillion this year, and capital for AI competes with other borrowers for a finite pool.",
+      "quote": "IG issuance and a high yield this year on a net basis, we forecast to be $1.1 trillion",
+      "kind": "forecast",
+      "horizon": "full-year 2026",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Alexander Altmann",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "AI revenue and ROI",
+      "claim": "Enterprise revenue alone cannot plug the gap to AI capex on the timeline the market wants; a killer consumer application layer is needed.",
+      "quote": "enterprise revenues, I just don't think is going to plug that gap.",
+      "kind": "thesis",
+      "horizon": "near term",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Alexander Altmann",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "AI agentic workflows adoption",
+      "claim": "A modest '100 IQ' agentic workflow, rather than frontier models, becomes nearly ubiquitous within 12 to 18 months and drives the next AI upswing.",
+      "quote": "the 100 IQ agentic workflow that still kind of becomes almost ubiquitous within the next 12 to 18 months.",
+      "kind": "forecast",
+      "horizon": "next 12 to 18 months",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Alexander Altmann",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "AI capex",
+      "claim": "The first real sign of trouble would be a hyperscaler reining in capex, but he does not expect it in this earnings round and may have to wait until the new year.",
+      "quote": "it's not going to be these set of results and that may be we have to wait till the new year",
+      "kind": "forecast",
+      "horizon": "late 2026 to early 2027",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Alexander Altmann",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "Open-weight versus frontier models",
+      "claim": "Open-weight models have gone from about 20 percent to as much as 80 percent market share by usage, with token costs a fraction of frontier models.",
+      "quote": "open weight has kind of gone from a 20% market share to anything up to about an 80% market share.",
+      "kind": "thesis",
+      "horizon": "current",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Alexander Altmann",
+      "speaker_role": "guest",
+      "theme": "equities_valuation",
+      "subject": "S&P 500 earnings concentration in semiconductors",
+      "claim": "About two-thirds of next year's S&P 500 earnings growth, and roughly 75 percent counting the broader AI ecosystem, will come from semiconductors and memory.",
+      "quote": "Concentration of S&P, next year, 75% of your earnings growth in the S&P is going to come from memory, from semiconductors.",
+      "kind": "forecast",
+      "horizon": "2027",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Alexander Altmann",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "AI capex",
+      "claim": "Forward hyperscaler AI capex is about 12 percent of GDP, a historically unprecedented buildout dwarfing the railroads or Louisiana Purchase.",
+      "quote": "it's about 12% of GDP right it's like two Netherlands",
+      "kind": "thesis",
+      "horizon": "forward capex plans",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": true
+    }
+  ],
+  "best_analogy": {"speaker": "Alexander Altmann", "quote": "I call it like a knife fight in a phone booth, you know, for all these funds that have to run long short portfolios."},
+  "funny_moment": {"quote": "And now a bunch of people are going to know that I have an alt.", "context": "Joe is dismayed that Tracy outed his private alt Twitter account on air."}
+}

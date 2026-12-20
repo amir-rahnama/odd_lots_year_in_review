@@ -1,0 +1,96 @@
+{
+  "slug": "2026-06-12_3cfa0968",
+  "date": "2026-06-12",
+  "title": "How a Vibecoded Newsletter Is Making the Hay Market More Transparent",
+  "guests": [{"name": "Aiden Johnson", "affiliation": "HayWire"}],
+  "summary": "The hay market is fragmented, hyper-local and opaque, but AI and vibecoding let two college students turn buried USDA auction PDFs into a paid newsletter. Hay supply is tight (drought in the West, light first cut, 2025 carryover gone), and the hosts argue a benchmark index could eventually enable hedging instruments.",
+  "themes": ["food_agriculture", "ai_jobs_economy"],
+  "claims": [
+    {
+      "speaker": "Aiden Johnson",
+      "speaker_role": "guest",
+      "theme": "food_agriculture",
+      "subject": "US hay prices",
+      "claim": "Hay supply and demand will keep tightening, with farmers expecting even higher prices after a light first cut and exhausted 2025 carryover.",
+      "quote": "So he's kind of predicting it to get even tighter.",
+      "kind": "forecast",
+      "horizon": "summer 2026",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Aiden Johnson",
+      "speaker_role": "guest",
+      "theme": "food_agriculture",
+      "subject": "US hay prices",
+      "claim": "Drought across nearly half of alfalfa acreage could push Western buyers east, lifting prices in Midwest auctions (the 'Missouri pattern').",
+      "quote": "46 of the u.s alfalfa acreage is actually in a drought so you might see some demand coming from the west maybe moving east",
+      "kind": "forecast",
+      "horizon": "2026 growing season",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Aiden Johnson",
+      "speaker_role": "guest",
+      "theme": "food_agriculture",
+      "subject": "alfalfa and data center water use",
+      "claim": "If data centers are sited in drought-hit Western states, alfalfa (a water-intensive crop) will end up competing with them for water.",
+      "quote": "So then alfalfa is going to have to be competing with these big data centers for water.",
+      "kind": "forecast",
+      "horizon": "unspecified",
+      "specificity": "vague",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Joe Weisenthal",
+      "speaker_role": "host",
+      "theme": "food_agriculture",
+      "subject": "hay futures and hedging",
+      "claim": "A tradable, hedgeable hay futures market cannot exist until there is an agreed-upon benchmark price index.",
+      "quote": "you can't have a hedgeable, tradable, financialized market until you first have that index, right?",
+      "kind": "thesis",
+      "horizon": "",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Tracy Alloway",
+      "speaker_role": "host",
+      "theme": "food_agriculture",
+      "subject": "agricultural commodity volatility",
+      "claim": "Recent agricultural and food markets are defined by volatility with spikes larger than drops, creating need for transparency and hedging instruments.",
+      "quote": "there seems to be this overriding theme in recent years which is volatility volatility right like we're getting these big spikes sometimes we're getting big drops down",
+      "kind": "thesis",
+      "horizon": "",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Joe Weisenthal",
+      "speaker_role": "host",
+      "theme": "ai_jobs_economy",
+      "subject": "AI-enabled small businesses",
+      "claim": "AI and vibecoding make previously uneconomic niche data businesses viable for tiny teams, unlocking many new markets.",
+      "quote": "here is a new type of business that might not have been economical to run.",
+      "kind": "thesis",
+      "horizon": "",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Aiden Johnson",
+      "speaker_role": "guest",
+      "theme": "food_agriculture",
+      "subject": "hay market transparency",
+      "claim": "Intermediaries in the hay supply chain are the ones who lose out when pricing becomes more transparent.",
+      "quote": "I do think that the middleman will always have something to lose with more transparency.",
+      "kind": "thesis",
+      "horizon": "",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    }
+  ],
+  "best_analogy": {"speaker": "Aiden Johnson", "quote": "it's like a Lego set. I'm kind of just like building piece by piece and it's like a puzzle trying to solve the puzzle."},
+  "funny_moment": {"quote": "Do you have a girlfriend now? Did you get one yet? Absolutely not.", "context": "Tracy asks the 20-year-old HayWire founder whether his hay newsletter has improved his dating life."}
+}

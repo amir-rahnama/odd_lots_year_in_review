@@ -1,0 +1,48 @@
+{
+  "slug": "2026-10-17_80a8c551",
+  "date": "2026-10-17",
+  "title": "David Byrne Explains How Forgotten Ideas Come Back to Life",
+  "guests": [{"name": "David Byrne", "affiliation": "Musician and author, Sleeping Beauties"}],
+  "summary": "Byrne argues that good ideas (Moby-Dick, Minsky, Roman concrete) go dormant through institutional hubris and category silos, and get rediscovered after catastrophes or shifts in audience and context. Cross-disciplinary reading is the best defense against missing them, and the hosts speculate that AI pattern-matching could become a discovery engine for forgotten ideas.",
+  "themes": ["other", "ai_industry"],
+  "claims": [
+    {
+      "speaker": "David Byrne",
+      "speaker_role": "guest",
+      "theme": "other",
+      "subject": "Rediscovery of forgotten ideas",
+      "claim": "Catastrophes, including war, are one of the main mechanisms through which dormant ideas get rediscovered.",
+      "quote": "I have a whole section of the book on how catastrophes, including war, are kind of a way that these things get rediscovered.",
+      "kind": "thesis",
+      "horizon": "historical pattern",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "David Byrne",
+      "speaker_role": "guest",
+      "theme": "other",
+      "subject": "Roman concrete revival",
+      "claim": "Modern Portland cement is worse than Roman self-healing concrete, and MIT's spin-out may revive the Roman formula, though whether the world adopts it is unknown.",
+      "quote": "whether the world kind of beats a path to their door it remains to be seen but it has been rediscovered",
+      "kind": "thesis",
+      "horizon": "uncertain",
+      "specificity": "vague",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Joe Weisenthal",
+      "speaker_role": "host",
+      "theme": "ai_industry",
+      "subject": "AI cross-disciplinary discovery",
+      "claim": "AI models, which embed similar problem shapes near each other, could trigger a flurry of rediscoveries of forgotten ideas across disciplines.",
+      "quote": "So I think it's possible we might just have the ultimate sleeping beauty discovery engine for better or worse.",
+      "kind": "forecast",
+      "horizon": "coming years",
+      "specificity": "vague",
+      "checkable_by_dec_2026": false
+    }
+  ],
+  "best_analogy": {"speaker": "Joe Weisenthal", "quote": "it sort of acts as like a clearing in the woods where new ideas can be discovered and so forth."},
+  "funny_moment": {"quote": "That's where I keep all my unpublished manuscripts. Exactly. my bread box is just filled with manuscripts.", "context": "Joe quips about Melville's Billy Budd being discovered in a bread box after his death."}
+}

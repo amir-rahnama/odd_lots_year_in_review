@@ -1,0 +1,108 @@
+{
+  "slug": "2026-02-06_0b483f16",
+  "date": "2026-02-06",
+  "title": "How a Former Fed Vice-Chair Is thinking About the Next Fed Chair",
+  "guests": [{"name": "Richard Clarida", "affiliation": "PIMCO, Columbia University, former Fed Vice Chair"}],
+  "summary": "Clarida argues the Fed chair's real power is persuasion, that Warsh is a sensible pick who will work well with Treasury, and that less forward guidance will push interest rate volatility back toward pre-GFC norms. He expects rates to reach the neutral low-3s this year, Powell to leave the board, and the courts to protect Fed independence.",
+  "themes": ["fed_policy", "rates_bonds_fiscal", "inflation"],
+  "claims": [
+    {
+      "speaker": "Richard Clarida",
+      "speaker_role": "guest",
+      "theme": "rates_bonds_fiscal",
+      "subject": "interest rate volatility",
+      "claim": "A Warsh Fed that uses less forward guidance will raise market volatility, especially rate volatility, back toward pre-GFC levels.",
+      "quote": "I think the most robust prediction I would make is it would increase to some extent market volatility, in particular interest rate volatility.",
+      "kind": "forecast",
+      "horizon": "under a Warsh Fed",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Richard Clarida",
+      "speaker_role": "guest",
+      "theme": "fed_policy",
+      "subject": "Fed funds rate",
+      "claim": "In the baseline economic scenario the Fed funds rate reaches the committee's neutral destination in the low 3s (around 3.25%) sometime in 2026, after which political pressure to cut further becomes the issue.",
+      "quote": "under the sort of baseline scenario for the economy, we may get to that level of rates sometime this year.",
+      "kind": "forecast",
+      "horizon": "during 2026",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Richard Clarida",
+      "speaker_role": "guest",
+      "theme": "fed_policy",
+      "subject": "Fed chair / Fed independence",
+      "claim": "Powell is unlikely to stay on the Fed board as a governor after his term as chair ends.",
+      "quote": "I would be surprised if Jay Powell stays on for the remainder of his term as governor",
+      "kind": "forecast",
+      "horizon": "after May 2026",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Richard Clarida",
+      "speaker_role": "guest",
+      "theme": "fed_policy",
+      "subject": "Fed chair / Fed independence",
+      "claim": "Despite attacks on Powell and the Lisa Cook case, the Fed will keep enough independence to set rates and the courts will uphold it.",
+      "quote": "I think ultimately the courts are going to back that up.",
+      "kind": "forecast",
+      "horizon": "pending Supreme Court cases",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Richard Clarida",
+      "speaker_role": "guest",
+      "theme": "fed_policy",
+      "subject": "Fed balance sheet",
+      "claim": "The current Fed has no appetite to shrink its balance sheet by selling securities, so any Warsh balance sheet overhaul will be slow and involve Treasury, banks and reserve levels.",
+      "quote": "right now, there is no appetite in the existing Fed to think about shrinking the balance sheet through any sort of a sale.",
+      "kind": "thesis",
+      "horizon": "near term",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Richard Clarida",
+      "speaker_role": "guest",
+      "theme": "inflation",
+      "subject": "AI and inflation",
+      "claim": "Though AI may be disinflationary in five years, the near-term capex build-out adds demand in a fully employed economy before productivity gains show up, so the monetary policy implications are not a slam dunk.",
+      "quote": "the CapEx build out to train the models is going to be increasing demand in a fully employed economy before the productivity benefits arise.",
+      "kind": "thesis",
+      "horizon": "next few years",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Richard Clarida",
+      "speaker_role": "guest",
+      "theme": "fed_policy",
+      "subject": "Fed chair / Fed independence",
+      "claim": "Warsh is a sensible choice who will work well with Treasury Secretary Bessent, which matters practically for Treasury market liquidity and bank regulation.",
+      "quote": "Walsh will work very well with Scott Besson at the Treasury.",
+      "kind": "forecast",
+      "horizon": "Warsh's tenure",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "unclear",
+      "speaker_role": "host",
+      "theme": "fed_policy",
+      "subject": "Fed communications",
+      "claim": "A host predicts Warsh will scrap the post-meeting press conference, since forward guidance innovations were designed for the zero-rate era.",
+      "quote": "I wonder if he's going to get rid of the press conference. That's my prediction.",
+      "kind": "forecast",
+      "horizon": "Warsh's tenure",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    }
+  ],
+  "best_analogy": {"speaker": "Richard Clarida", "quote": "we've heard of legendary football coaches who like script the first 50 plays of the game."},
+  "funny_moment": {"quote": "I don't think Powell's going to do that because I don't think it's monetary policy by trolling.", "context": "Clarida joking that Powell could cut in March and April to leave nothing for his successor to do."}
+}

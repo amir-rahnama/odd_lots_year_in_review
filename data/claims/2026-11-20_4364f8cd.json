@@ -1,0 +1,110 @@
+{
+  "slug": "2026-11-20_4364f8cd",
+  "date": "2026-11-20",
+  "title": "How an American AI Company Uses Chinese Open-Weight Models",
+  "guests": [
+    {"name": "Daniel Saidi", "affiliation": "Minerva"}
+  ],
+  "summary": "An AI-native startup builds with closed frontier models but fine-tunes Chinese open-weight models (Qwen, Kimi) for repeatable production tasks, because cost per completed task and data sovereignty matter more than benchmark leadership. The risks are less about data leakage to China and more about abliterated open models being used for mass offensive hacking, and the cost of fine-tuning has collapsed to the point that the moat is data and evals.",
+  "themes": ["ai_industry", "china", "chips_compute"],
+  "claims": [
+    {
+      "speaker": "Daniel Saidi",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "open-weight vs closed frontier models",
+      "claim": "Fine-tuning open-weight models on proprietary data is the primary benefit to the application layer, yielding faster, cheaper, and better task-specific performance that gives startups pricing leverage over the labs.",
+      "quote": "I actually think that this is the primary benefit to the application layer right now is the ability to fine tune on top of those open.",
+      "kind": "thesis",
+      "horizon": "current",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Daniel Saidi",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "enterprise data sovereignty and AI model choice",
+      "claim": "Data sovereignty and control over models will become a huge issue in 2027 as companies realize they send data to Anthropic and OpenAI without their own models improving.",
+      "quote": "I imagine this is going to be a huge issue in 27 as companies realize they're sending their data out to Anthropic and OpenAI, and they're not getting anything in return for it.",
+      "kind": "forecast",
+      "horizon": "2027",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Daniel Saidi",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "cost of fine-tuning open-weight models",
+      "claim": "The economics of fine-tuning have collapsed: some strong fine-tunes cost as little as $90 for the final run, and Harvey spent about $6 million on compute to reach the frontier of legal tasks, two to three orders of magnitude below running the newest frontier model.",
+      "quote": "there are people out there who have have fine tuned models that perform really well for as low as $90 on their final training run. So the economics have collapsed.",
+      "kind": "thesis",
+      "horizon": "current",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Daniel Saidi",
+      "speaker_role": "guest",
+      "theme": "china",
+      "subject": "Chinese open-weight models vs US frontier",
+      "claim": "Reflection AI's US open-weight flagship, trained on 12-14k Blackwells, lags Chinese open models by 3-6 months, which lag the frontier by about 3 months, implying distillation is not the main reason Chinese labs are close to the frontier.",
+      "quote": "it was probably about three to six months behind the Chinese open source models, which were about, at the time, three months behind the publicly released frontier.",
+      "kind": "thesis",
+      "horizon": "Nov 2026",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Daniel Saidi",
+      "speaker_role": "guest",
+      "theme": "geopolitics_other",
+      "subject": "abliterated open-weight models and cyber risk",
+      "claim": "The real risk from open-weight Chinese models is that abliterated versions, cheap to run at about 30 cents per million tokens, let attackers run swarms of capable hacking agents, and the current wave of hacks may be driven by such swarms.",
+      "quote": "the theory on the Internet is people are running swarms of these deep seek obliterated models.",
+      "kind": "thesis",
+      "horizon": "current",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Daniel Saidi",
+      "speaker_role": "guest",
+      "theme": "chips_compute",
+      "subject": "AI compute demand vs supply",
+      "claim": "Roughly one B300-worth of compute per knowledge worker will be needed within four years, versus 5-10 million Blackwells in the US for around 100 million knowledge workers, so the economy remains massively short of compute in the long run despite temporary overbuild.",
+      "quote": "It won't be a surprise that we have kind of one B300 worth of computational capacity for every knowledge working employee in the economy.",
+      "kind": "forecast",
+      "horizon": "four years from now",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Joe Weisenthal",
+      "speaker_role": "host",
+      "theme": "ai_industry",
+      "subject": "open-weight vs closed frontier models",
+      "claim": "Joe would bet on cheaper models winning out over premium frontier models, though he is unsure.",
+      "quote": "I would place my bets on the cheaper models winning out, but I don't know.",
+      "kind": "forecast",
+      "horizon": "unspecified",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Joe Weisenthal",
+      "speaker_role": "host",
+      "theme": "chips_compute",
+      "subject": "GPU rental prices",
+      "claim": "GPU rental price indices, including H100, are still rising to multi-month highs despite AI trade volatility.",
+      "quote": "One thing that hasn't gone down, and I think this was pretty important, is any measure of GPU rental prices.",
+      "kind": "thesis",
+      "horizon": "Nov 2026",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    }
+  ],
+  "best_analogy": {"speaker": "Daniel Saidi", "quote": "that's the real risk and what's scary... I have this PhD level, you know, Elliot Alderson, if you watched Mr. Robot, I have a thousand of these Mr. Robots now running in the cloud and I can tell them to hack anything."},
+  "funny_moment": {"quote": "That sounds so evil when you say it like that. You need to be like stroking a cat.", "context": "Tracy teases Joe for gleefully wanting to get his hands on an obliterated model."}
+}

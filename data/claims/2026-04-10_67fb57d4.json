@@ -1,0 +1,51 @@
+{
+  "slug": "2026-04-10_67fb57d4",
+  "date": "2026-04-10",
+  "title": "How Shipping Insurance Really Works During a War",
+  "guests": [
+    {"name": "Dorothea Ioannou", "affiliation": "American P&I Club (CEO of the managers)"},
+    {"name": "Steven Ogullukian", "affiliation": "American P&I Club (reinsurance director)"}
+  ],
+  "summary": "The guests explain that P&I clubs mutually insure shipowners' liabilities (not hull or war), that the early-war cancellation headlines were notices to re-rate war cover rather than withdrawals of cover, and that insurance stayed available at a price. The takeaway is that ships stayed out of Hormuz because owners and masters would not risk crews, not because insurance vanished.",
+  "themes": ["iran_war", "geopolitics_other"],
+  "claims": [
+    {
+      "speaker": "Steven Ogullukian",
+      "speaker_role": "guest",
+      "theme": "iran_war",
+      "subject": "Strait of Hormuz shipping",
+      "claim": "The early-war war-risk cancellation headlines were notices cancelling the cheap peacetime rate, not the cover itself, so vessels were not trapped for lack of insurance.",
+      "quote": "it's really a cancellation of the rate, not of the cover.",
+      "kind": "thesis",
+      "horizon": "",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "unclear",
+      "speaker_role": "unclear",
+      "theme": "iran_war",
+      "subject": "Strait of Hormuz shipping",
+      "claim": "Ships stayed out of the Gulf because owners would not put crews at risk, not because insurance was unavailable or too expensive.",
+      "quote": "they weren't trapped because there was no insurance or because the rates went up. They just don't want to put their crews at risk.",
+      "kind": "thesis",
+      "horizon": "",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Tracy Alloway",
+      "speaker_role": "host",
+      "theme": "iran_war",
+      "subject": "Strait of Hormuz shipping",
+      "claim": "Insurance is not the limiting factor on transits through the Strait of Hormuz; physical survival is.",
+      "quote": "Well, it also seems like the limiting factor on ships getting through the strait at the moment isn't, in fact, insurance at all.",
+      "kind": "thesis",
+      "horizon": "as of April 8, 2026",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    }
+  ],
+  "best_analogy": {"speaker": "unclear", "quote": "A charter, it's kind of like when you lease a car, it's like you're chartering it."},
+  "funny_moment": {"quote": "I'm glad she's planning for home ownership at an early age.", "context": "Tracy's quip after Joe describes explaining insurance to his 10-year-old daughter."}
+}

@@ -1,0 +1,96 @@
+{
+  "slug": "2026-05-13_d05e23d4",
+  "date": "2026-05-13",
+  "title": "Samanth Subramanian on the Undersea Cables That Keep the Internet Alive",
+  "guests": [{"name": "Samanth Subramanian", "affiliation": "Author, The Web Beneath the Waves; Equator magazine"}],
+  "summary": "The internet still rides on about 500 undersea cables that look and are repaired much like Victorian telegraph lines, and four US tech giants now fund two-thirds of new ones, giving them power over who gets connected. Subramanian argues AI will accelerate cable building rather than change its path, that satellites cannot replace cables, and that US-China sanctions are pushing toward a bifurcated internet.",
+  "themes": ["ai_industry", "geopolitics_other", "china"],
+  "claims": [
+    {
+      "speaker": "Samanth Subramanian",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "AI capex and subsea cables",
+      "claim": "The AI boom will accelerate demand for undersea cables, ending the pre-AI worry that enough cables already existed, as long as the boom persists.",
+      "quote": "as long as that persists, I think we'll still need to see more and more cables being laid just to be able to just to make this entire project possible.",
+      "kind": "forecast",
+      "horizon": "as long as the AI boom lasts",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Samanth Subramanian",
+      "speaker_role": "guest",
+      "theme": "chips_compute",
+      "subject": "satellite vs subsea cable internet",
+      "claim": "Satellites will not replace undersea fiber because demand for data grows faster than satellite capacity improves.",
+      "quote": "however much satellites improve, our appetite, our sheer thirst for data is just going to improve exponentially.",
+      "kind": "thesis",
+      "horizon": "for the foreseeable future",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Samanth Subramanian",
+      "speaker_role": "guest",
+      "theme": "geopolitics_other",
+      "subject": "undersea cable security",
+      "claim": "Industry insiders and governments think intentional cable sabotage (gray-zone warfare) is increasing, prompting more naval patrols; Taiwan fears China would cut all 15 of its cables in a war.",
+      "quote": "people within the industry seem to think so. And I think governments seem to think so as well.",
+      "kind": "thesis",
+      "horizon": "current",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Samanth Subramanian",
+      "speaker_role": "guest",
+      "theme": "china",
+      "subject": "internet bifurcation US vs China",
+      "claim": "US sanctions on Chinese cable firms like HMN and frozen joint projects risk a bifurcated internet with parallel US and Chinese cable systems.",
+      "quote": "people in the industry start to worry that something like a bifurcation of the internet is going to start setting in.",
+      "kind": "forecast",
+      "horizon": "coming years",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Samanth Subramanian",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "big tech control of subsea cables",
+      "claim": "Big tech funding of cables concentrates control over who gets the internet, forcing countries like Cote d'Ivoire to trade data sovereignty for access.",
+      "quote": "two out of every three new cables were being funded and owned either in part or in full by one of these four tech companies.",
+      "kind": "thesis",
+      "horizon": "current",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Samanth Subramanian",
+      "speaker_role": "guest",
+      "theme": "oil_energy",
+      "subject": "Strait of Hormuz shipping",
+      "claim": "Conflict in the Hormuz area is forcing cable builders to consider overland routes through Syria and Iraq that they long avoided.",
+      "quote": "people are being forced to reconsider to use other routes, which I think is a good thing as well.",
+      "kind": "forecast",
+      "horizon": "coming years",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Joe Weisenthal",
+      "speaker_role": "host",
+      "theme": "equities_valuation",
+      "subject": "dot-com era overbuilding",
+      "claim": "The dot-com telecom buildout looks less crazy in retrospect because the internet really did get that big; it was a timing mismatch, so technology can be underhyped and overvalued simultaneously.",
+      "quote": "Technology can be underhyped and overvalued at a single point in time.",
+      "kind": "thesis",
+      "horizon": "historical, applies to AI",
+      "specificity": "vague",
+      "checkable_by_dec_2026": false
+    }
+  ],
+  "best_analogy": {"speaker": "Samanth Subramanian", "quote": "Alexandria is at that point kind of like a storehouse or a hub of information, very similar to how it was back in the day when the Library of Alexandria was still in place."},
+  "funny_moment": {"quote": "You could send out little drone lobsters and they like cut the cables on the deep sea bed with their little lobster claws. That's probably literally happening.", "context": "Joe imagines drone lobsters sabotaging undersea cables."}
+}

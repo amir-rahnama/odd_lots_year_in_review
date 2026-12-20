@@ -1,0 +1,398 @@
+[
+ {
+  "id": "121",
+  "verdict": "mostly_right",
+  "outcome": "In 2026 METR measured Claude Mythos Preview at a 50% time horizon of roughly 17 hours (May 2026), and METR's post-2023 doubling time is about 4.3 months, well ahead of the earlier 7-month trend.",
+  "reasoning": "Capability and trend data in 2026 kept coming in faster than the consensus 7-month pace, supporting the upside-surprise thesis; it is a loose, unquantified claim so not a clean 'right'.",
+  "sources": [
+   "https://metr.org/time-horizons/",
+   "https://en.wikipedia.org/wiki/METR"
+  ]
+ },
+ {
+  "id": "190",
+  "verdict": "mostly_right",
+  "outcome": "METR's updated measurements put the doubling time of 50% task horizons at about 3.6-4.3 months (Mythos Preview ~17 hours, May 2026), faster than the 6-7 months cited.",
+  "reasoning": "Direction and exponential shape are right but the pace was understated by roughly 40%; the '10-20 years of applications from frozen models' sub-claim cannot be checked.",
+  "sources": [
+   "https://metr.org/time-horizons/",
+   "https://en.wikipedia.org/wiki/METR"
+  ]
+ },
+ {
+  "id": "214",
+  "verdict": "mostly_right",
+  "outcome": "METR's best 50% estimate for Claude Mythos Preview is ~17 hours (95% CI 8.5-55h) in May 2026, matching the 8-16 hour figure; METR says measurements above 16 hours are unreliable, and no multi-day autonomy has been demonstrated on its suite.",
+  "reasoning": "The historical leg (minutes to ~16 hours in about two years) checks out; the multi-day/multi-week leg was framed as a possibility and is not yet verified.",
+  "sources": [
+   "https://metr.org/time-horizons/",
+   "https://en.wikipedia.org/wiki/METR"
+  ]
+ },
+ {
+  "id": "445",
+  "verdict": "right",
+  "outcome": "No slowdown appeared through 2026: Mythos set a new METR record in May 2026 and METR's doubling time since 2023 is about 4.3 months, with 3.6 months in its late-2026 summary.",
+  "reasoning": "Benchmarks and METR data show continued fast progress through the stated 2026 horizon.",
+  "sources": [
+   "https://metr.org/time-horizons/",
+   "https://en.wikipedia.org/wiki/METR"
+  ]
+ },
+ {
+  "id": "480",
+  "verdict": "right",
+  "outcome": "METR's updated analysis estimates a post-2023 doubling time of about 131 days (4.3 months), and its Nov 2026 summary reports ~3.6 months (CI 2.1-4.9), not 7 months.",
+  "reasoning": "The measured doubling time matches the speaker's four-month figure.",
+  "sources": [
+   "https://metr.org/time-horizons/",
+   "https://en.wikipedia.org/wiki/METR"
+  ]
+ },
+ {
+  "id": "481",
+  "verdict": "too_early",
+  "outcome": "As of December 2026 there is no sign of a slowdown (METR doubling ~4 months, frontier labs' compute spend still growing 3-4x/year), but the horizon runs through 2027-2028.",
+  "reasoning": "The horizon has not elapsed and early signals are consistent with the call.",
+  "sources": [
+   "https://metr.org/time-horizons/",
+   "https://epoch.ai/data-insights/anthropic-openai-compute-spend-growth"
+  ]
+ },
+ {
+  "id": "482",
+  "verdict": "unverifiable",
+  "outcome": "METR has not updated its time-horizon page since Mythos Preview in May 2026 (80% horizon ~3h06m), so there is no published comparison of an 80% horizon with April 2026's 50% level.",
+  "reasoning": "The eight-month check (December 2026) cannot be done with public METR data; Mythos's 50% horizon is ~17h versus 80% ~3h, a ~5x gap consistent with the speaker's ratio.",
+  "sources": [
+   "https://metr.org/time-horizons/",
+   "https://en.wikipedia.org/wiki/METR"
+  ]
+ },
+ {
+  "id": "483",
+  "verdict": "mostly_right",
+  "outcome": "Epoch AI estimates Anthropic's compute spend is growing ~4x/year and OpenAI's ~3x/year, and frontier training compute ~4-5x/year, versus a roughly 7-8x/year rise in METR time horizons (4-month doubling).",
+  "reasoning": "Both are exponential and tightly linked, but compute spend is growing somewhat slower than horizons, so 'essentially the same rate' is a little generous.",
+  "sources": [
+   "https://epoch.ai/data-insights/anthropic-openai-compute-spend-growth",
+   "https://epoch.ai/trends"
+  ]
+ },
+ {
+  "id": "673",
+  "verdict": "too_early",
+  "outcome": "Nvidia Vera Rubin entered full production in June 2026 and began shipping in August 2026 (1,000+ racks a month by late 2026), but no frontier model trained at scale on it has publicly shown scaling-law results yet.",
+  "reasoning": "The claim concerns models trained on Vera Rubin-generation infrastructure, which are only now being deployed.",
+  "sources": [
+   "https://developer.nvidia.com/blog/inside-the-nvidia-rubin-platform-six-new-chips-one-ai-supercomputer/",
+   "https://thedefiant.io/frontier/technology/nvidia-says-vera-rubin-ships-over-1-000-racks-a-month"
+  ]
+ },
+ {
+  "id": "798",
+  "verdict": "mostly_right",
+  "outcome": "METR's 16-hour-plus result for Mythos (May 2026) matches the level cited, but its updated doubling time is ~3.6-4.3 months, not ~7 months.",
+  "reasoning": "The 7-month figure was METR's 2025 headline and was outdated by July 2026; the level was right and the rate understated.",
+  "sources": [
+   "https://metr.org/time-horizons/",
+   "https://en.wikipedia.org/wiki/METR"
+  ]
+ },
+ {
+  "id": "840",
+  "verdict": "too_early",
+  "outcome": "Cherny reported at YC Startup School (July 2026) that about half of the founders in the room had Claude Code write 100% of their code and only one in a couple hundred wrote none; no later data shows human-typed code vanishing.",
+  "reasoning": "The 'goes away really fast' call is a months-scale trend that cannot be confirmed from public data yet.",
+  "sources": [
+   "https://www.ycombinator.com/library/UN-boris-cherny-building-claude-code"
+  ]
+ },
+ {
+  "id": "841",
+  "verdict": "too_early",
+  "outcome": "Cherny's July 2026 audience was about half 100%-Claude-Code founders; no subsequent YC talk or poll has been published showing 'everyone'.",
+  "reasoning": "The test is the next YC batch talk, which has not happened or been reported.",
+  "sources": [
+   "https://www.ycombinator.com/library/UN-boris-cherny-building-claude-code"
+  ]
+ },
+ {
+  "id": "844",
+  "verdict": "mostly_right",
+  "outcome": "METR data show the horizon doubling time shortened from ~7 months (2024-25) to about 4 months (since 2023 fit, ~3 months since 2024), and Mythos and Opus 5 arrived in 2026, consistent with acceleration.",
+  "reasoning": "Capability trends in 2026 support 'smooth and slightly accelerating', though 'accelerating' rests on a short, noisy series.",
+  "sources": [
+   "https://metr.org/time-horizons/",
+   "https://en.wikipedia.org/wiki/METR"
+  ]
+ },
+ {
+  "id": "1123",
+  "verdict": "mostly_right",
+  "outcome": "As of late 2026 most claimed AI mathematical results (including OpenAI's Sept 2026 Navier-Stokes blowup) are built from existing analytic techniques, and no AI-originated new mathematical theory has been broadly accepted.",
+  "reasoning": "The statement is a qualified state-of-the-world observation that holds up, though it is partly subjective and the Navier-Stokes case is contested.",
+  "sources": [
+   "https://www.kcl.ac.uk/news/openais-navier-stokes-proof-called-into-question",
+   "https://www.claymath.org/news/millennium-prize-problems-update/"
+  ]
+ },
+ {
+  "id": "1124",
+  "verdict": "too_early",
+  "outcome": "OpenAI announced the Navier-Stokes blowup on Sept 8, 2026; Clay (Sept 10) has not accepted it, and an Oct 2026 KCL/Cambridge preprint found the Lean version does not fully match the written proof, without showing it is wrong.",
+  "reasoning": "The 'probably correct, not officially verified' hedge is consistent with the unresolved status; correctness itself is still undetermined.",
+  "sources": [
+   "https://www.kcl.ac.uk/news/openais-navier-stokes-proof-called-into-question",
+   "https://www.claymath.org/news/millennium-prize-problems-update/"
+  ]
+ },
+ {
+  "id": "100",
+  "verdict": "wrong",
+  "outcome": "Warsh was sworn in May 22, 2026 and the Fed under him raised rates twice: 25bp on Sept 16 (to 3.75-4.00%) and 25bp on Dec 9 (to 4.00-4.25%), with two more hikes signaled for 2027; there were no cuts in 2026.",
+  "reasoning": "The forecast of a dovish Warsh was hedged ('probably') but pointed the wrong way and was contradicted by every decision under his chairmanship.",
+  "sources": [
+   "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+   "https://www.cnbc.com/2026/09/16/fed-rate-decision-september-2026.html"
+  ]
+ },
+ {
+  "id": "133",
+  "verdict": "wrong",
+  "outcome": "The Fed made no cuts in 2026 and instead hiked in September and December to 4.00-4.25%, well above the ~3.25% neutral level; the FOMC's longer-run rate estimate rose to 3.4%.",
+  "reasoning": "The baseline path of easing to the low 3s did not occur; inflation reaccelerated and policy moved up, not down.",
+  "sources": [
+   "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+   "https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html"
+  ]
+ },
+ {
+  "id": "171",
+  "verdict": "condition_not_met",
+  "outcome": "The Fed did not cut into reaccelerating inflation; under Warsh it raised rates in September and December 2026.",
+  "reasoning": "The conditional (a chair cutting while inflation reaccelerates) never occurred.",
+  "sources": [
+   "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+   "https://www.cnbc.com/2026/09/16/fed-rate-decision-september-2026.html"
+  ]
+ },
+ {
+  "id": "631",
+  "verdict": "mostly_right",
+  "outcome": "The December 2026 FOMC projections lifted the median longer-run funds rate to 3.4% (from 3.0-3.2%), implying a real neutral rate around 1.2-1.4%, with officials citing sticky inflation.",
+  "reasoning": "The 'about 1% and could be higher' call is directionally confirmed by the Fed's own upward revision, with details on drivers (deficits, AI capex) not verifiable.",
+  "sources": [
+   "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+   "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm"
+  ]
+ },
+ {
+  "id": "632",
+  "verdict": "mixed",
+  "outcome": "The Fed's median longer-run rate was ~3.0-3.2% when said, rising to 3.4% in Dec 2026, but the actual policy rate was raised to 4.00-4.25%, well above 3%.",
+  "reasoning": "The neutral-rate arithmetic was about right but the implication that policy would settle near 3% was overtaken by inflation-driven hikes.",
+  "sources": [
+   "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm",
+   "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+  ]
+ },
+ {
+  "id": "957",
+  "verdict": "mostly_right",
+  "outcome": "Schmid repeated in November that policy was 'fairly accommodative' and called for tighter policy; the Fed then hiked in September and December, with Musalem and Warsh also describing policy as still accommodative.",
+  "reasoning": "The stance judgment was echoed by the committee majority through hikes, though the FOMC's own neutral estimate (3.4%) suggests policy is now above neutral.",
+  "sources": [
+   "https://finance.yahoo.com/economy/policy/article/kansas-city-feds-schmid-says-inflation-is-too-hot-rates-too-accommodative-on-eve-of-jackson-hole-113000818.html",
+   "https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html"
+  ]
+ },
+ {
+  "id": "972",
+  "verdict": "right",
+  "outcome": "Inflation did not improve (St. Louis Fed's Musalem put core near 3.5%; Waller said inflation was worsening) and the Fed raised rates on Sept 16 and Dec 9, 2026.",
+  "reasoning": "The conditional that failure to improve inflation would call for higher rates played out as stated.",
+  "sources": [
+   "https://www.cnbc.com/2026/09/16/fed-rate-decision-september-2026.html",
+   "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+  ]
+ },
+ {
+  "id": "980",
+  "verdict": "mostly_right",
+  "outcome": "Warsh declined forward guidance again at his December 9 press conference, and the Fed did hike in September (25bp to 3.75-4.00%), so the call to read no guidance into the speech was reasonable and the hawkish inflation focus was borne out.",
+  "reasoning": "Barkin's point on Warsh's aversion to guidance held, but the outcome was a hike, so the market-relevant takeaway was mildly hawkish.",
+  "sources": [
+   "https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html",
+   "https://www.cnbc.com/2026/09/16/fed-rate-decision-september-2026.html"
+  ]
+ },
+ {
+  "id": "982",
+  "verdict": "too_early",
+  "outcome": "The Fed hiked 25bp on Sept 16 and 25bp on Dec 9 (+50bp since Sept 1), and the December dots imply two to three more 2027 hikes; the 75-100bp by March 2027 target requires one or two more moves at the Jan/March meetings.",
+  "reasoning": "The December hike leg is correct and the cumulative path is on track, but the March 2027 horizon and inflation turn have not elapsed.",
+  "sources": [
+   "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+   "https://www.cnbc.com/2026/09/16/fed-rate-decision-september-2026.html"
+  ]
+ },
+ {
+  "id": "983",
+  "verdict": "right",
+  "outcome": "The Fed hiked in September (Sept 16, to 3.75-4.00%) and hiked again in December (Dec 9, to 4.00-4.25%).",
+  "reasoning": "This matches the second branch of the conditional exactly.",
+  "sources": [
+   "https://www.cnbc.com/2026/09/16/fed-rate-decision-september-2026.html",
+   "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+  ]
+ },
+ {
+  "id": "988",
+  "verdict": "mostly_right",
+  "outcome": "Inflation re-accelerated in 2026 and the Fed delivered two hikes, with core inflation near 3.5%; the 2025 cuts (three) and a Fed pivot to hikes by Sept 2026 are consistent with being behind the curve.",
+  "reasoning": "The thesis is an opinion partly vindicated by the policy U-turn; the specific ECB/SNB comparison was not checked.",
+  "sources": [
+   "https://www.cnbc.com/2026/09/16/fed-rate-decision-september-2026.html",
+   "https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html"
+  ]
+ },
+ {
+  "id": "1265",
+  "verdict": "right",
+  "outcome": "Waller said on Nov 10, 2026 he leaned toward 25bp in December but was open to 50bp, and on Nov 18 said the Fed may need to 'shock people' with a half-point hike.",
+  "reasoning": "Waller did float a 50bp December hike as described.",
+  "sources": [
+   "https://www.cnbc.com/2026/11/10/fed-governor-waller-sees-december-hike-likely.html",
+   "https://www.cnbc.com/2026/11/18/federal-reserve-governor-christopher-waller.html"
+  ]
+ },
+ {
+  "id": "1340",
+  "verdict": "mixed",
+  "outcome": "The Fed hiked 25bp on Dec 9 as expected and projected two or three more hikes in 2027 (median 4.6%), roughly in line with the pricing cited; the S&P 500 then retested lows, closing at 6,893 on Dec 15 before rebounding to 7,301 on Dec 18.",
+  "reasoning": "The December hike and a roughly aligned dot path were right, but whether the Nov bounce was a 'dead cat' is ambiguous given the December retest and then rebound.",
+  "sources": [
+   "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+   "https://247wallst.com/investing/2026/12/19/the-sp-500-is-43-points-from-ending-a-3-month-losing-streak/"
+  ]
+ },
+ {
+  "id": "1393",
+  "verdict": "right",
+  "outcome": "The Fed raised rates 25bp on Dec 9, 2026 (12-0), as widely expected, after Waller pushed for 50bp.",
+  "reasoning": "The expectation and the Waller 50bp debate both occurred as described.",
+  "sources": [
+   "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+   "https://www.cnbc.com/2026/11/10/fed-governor-waller-sees-december-hike-likely.html"
+  ]
+ },
+ {
+  "id": "333",
+  "verdict": "right",
+  "outcome": "On April 7-8, 2026 the US and Iran agreed a two-week ceasefire: the S&P 500 rose 2.5%, Brent fell 13% to about $95, and the S&P gained 10.5% in April, though risks persisted.",
+  "reasoning": "The ceasefire squeeze (stocks up, oil down) happened as called, and the tail-risk caveat was prudent.",
+  "sources": [
+   "https://www.cnbc.com/2026/04/08/us-iran-ceasefire-gold-oil-stocks-treasuries.html",
+   "https://www.nbcnews.com/business/markets/oil-prices-stocks-trump-iran-ceasefire-rcna267182"
+  ]
+ },
+ {
+  "id": "408",
+  "verdict": "unverifiable",
+  "outcome": "No consensus public measure confirms whether the free-cash-flow multiple was only modestly above its historical average; the S&P 500 later fell 11.8% peak to trough in Q4 2026.",
+  "reasoning": "The claim is a valuation judgment dependent on a specific metric and has no resolvable horizon.",
+  "sources": [
+   "https://www.cnbc.com/2026/11/20/sp-500-correction-market-sell-off.html"
+  ]
+ },
+ {
+  "id": "413",
+  "verdict": "mixed",
+  "outcome": "The US did lag in early 2026 (S&P about -0.5% YTD vs MSCI ACWI ex-US +8.5% in mid-February; +3% YTD on Apr 22), but the S&P gained 10.5% in April and ended up about +6.7% by Dec 18 vs ACWX around +2.8%.",
+  "reasoning": "True as an April observation but it reversed over the full-year horizon, so US underperformance did not hold for 2026.",
+  "sources": [
+   "https://www.cnbc.com/2026/04/22/us-stocks-outperform-global-rivals-this-year-2026-markets.html",
+   "https://247wallst.com/investing/2026/12/19/the-sp-500-is-43-points-from-ending-a-3-month-losing-streak/"
+  ]
+ },
+ {
+  "id": "558",
+  "verdict": "mostly_right",
+  "outcome": "The S&P 500 rose from May to a record 7,818 on Oct 6, 2026 and Q3 S&P earnings grew ~31%, before an 11.8% drawdown into Dec 15 driven by AI-spending doubts, oil near $100 and Fed hikes.",
+  "reasoning": "Profits stayed robust and the war was shrugged off, but the later selloff was partly energy- and inflation-related, so 'right to shrug off' was only mostly correct.",
+  "sources": [
+   "https://insight.factset.com/sp-500-earnings-season-update-november-6-2026",
+   "https://www.cnbc.com/2026/11/20/sp-500-correction-market-sell-off.html"
+  ]
+ },
+ {
+  "id": "568",
+  "verdict": "mostly_right",
+  "outcome": "Consensus IT earnings growth is expected to slow from ~90% in 2026 to ~45% in 2027, and Nasdaq fell ~10% in the week of Nov 20 on doubts over AI spending, while Q3 2026 S&P earnings still grew ~31%.",
+  "reasoning": "The second-derivative slowdown shows up in estimates and price action, though realized earnings remained strong through Q3.",
+  "sources": [
+   "https://insight.factset.com/sp-500-earnings-season-update-november-6-2026",
+   "https://www.cnbc.com/2026/11/20/sp-500-correction-market-sell-off.html"
+  ]
+ },
+ {
+  "id": "592",
+  "verdict": "unverifiable",
+  "outcome": "The S&P 500 kept rising from May to a record on Oct 6, 2026, but whether positioning explained it cannot be established from public data.",
+  "reasoning": "The claim is a causal attribution about positioning, not a measurable forecast; the continued rally was consistent with it.",
+  "sources": [
+   "https://www.cnbc.com/2026/11/20/sp-500-correction-market-sell-off.html"
+  ]
+ },
+ {
+  "id": "807",
+  "verdict": "mixed",
+  "outcome": "The S&P 500 closed 7,575.39 on July 10 and 7,591.70 on Sept 10, 2026 (+0.2%), then hit a record 7,818 on Oct 6 before falling.",
+  "reasoning": "A flat two months is consistent with 'not great' asymmetry but did not deliver downside, so the tactical signal was neither confirmed nor clearly wrong.",
+  "sources": [
+   "https://247wallst.com/investing/2026/12/19/the-sp-500-is-43-points-from-ending-a-3-month-losing-streak/",
+   "https://portfolio-terminal.com/markets/stock-market-close/september-10-2026"
+  ]
+ },
+ {
+  "id": "808",
+  "verdict": "mostly_right",
+  "outcome": "The 10-year yield reached 4.94% on Sept 10, 2026 and the S&P 500 then fell 11.8% from its Oct 6 peak to Dec 15 (6,893), before rebounding about 6% by Dec 18.",
+  "reasoning": "A ~10% de-rating occurred during the high real-yield episode but was largely retraced, and the horizon was unspecified.",
+  "sources": [
+   "https://www.cnbc.com/2026/11/20/sp-500-correction-market-sell-off.html",
+   "https://247wallst.com/investing/2026/12/19/the-sp-500-is-43-points-from-ending-a-3-month-losing-streak/"
+  ]
+ },
+ {
+  "id": "1336",
+  "verdict": "mostly_right",
+  "outcome": "VIX closed at 35.89 on Nov 20, 2026; the S&P 500 had 4.7% up days (Nov 23), re-entered correction on Dec 15 (6,893), then gained roughly 6% in three days to 7,301 by Dec 18.",
+  "reasoning": "The elevated-vol regime with large two-way daily moves was confirmed, while the 'not a dead cat bounce' call was complicated by the December retest.",
+  "sources": [
+   "https://www.cnbc.com/2026/11/20/sp-500-correction-market-sell-off.html",
+   "https://247wallst.com/investing/2026/12/19/the-sp-500-is-43-points-from-ending-a-3-month-losing-streak/"
+  ]
+ },
+ {
+  "id": "1337",
+  "verdict": "mixed",
+  "outcome": "From about 7,301 in late November the S&P 500 slid to 6,893 on Dec 15 (-6%) and recovered to 7,301 on Dec 18, so the tactical buy was flat after round-tripping.",
+  "reasoning": "Leaning bullish was a weeks-horizon call that earned nothing over the period and carried a sharp drawdown, while an 'AI relief' bounce did eventually appear.",
+  "sources": [
+   "https://247wallst.com/investing/2026/12/19/the-sp-500-is-43-points-from-ending-a-3-month-losing-streak/",
+   "https://www.cnbc.com/2026/11/20/sp-500-correction-market-sell-off.html"
+  ]
+ },
+ {
+  "id": "1352",
+  "verdict": "mixed",
+  "outcome": "The S&P 500 peaked at 7,818 on Oct 6 and fell 11.8% to Dec 15, a correction but not a bear market (-20%), while the Fed hiked in September and December rather than easing.",
+  "reasoning": "No bear market has occurred, but there is no evidence that policymakers intervened to stop one, so the causal claim is unsupported.",
+  "sources": [
+   "https://www.cnbc.com/2026/11/20/sp-500-correction-market-sell-off.html",
+   "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+  ]
+ }
+]

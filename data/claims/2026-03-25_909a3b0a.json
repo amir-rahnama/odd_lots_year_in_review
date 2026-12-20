@@ -1,0 +1,108 @@
+{
+  "slug": "2026-03-25_909a3b0a",
+  "date": "2026-03-25",
+  "title": "The Petrochemicals Shock That's Already Rippling Through Plastics",
+  "guests": [{"name": "Philip Geurts", "affiliation": "BloombergNEF"}],
+  "summary": "Geurts argues the Hormuz closure hits plastics both directly (about 12% of global polyethylene capacity) and via naphtha and LPG feedstock cuts to Asian crackers (about 15-17% of global polyethylene output), with physical shortages peaking around early April. He expects the shock to accelerate closure of already-troubled Asian crackers and shift petrochemical investment toward the US and possibly Europe.",
+  "themes": ["oil_energy", "iran_war", "commodities_metals", "china"],
+  "claims": [
+    {
+      "speaker": "Philip Geurts",
+      "speaker_role": "guest",
+      "theme": "commodities_metals",
+      "subject": "polyethylene and plastics supply",
+      "claim": "Hormuz disruption removes about 12% of global polyethylene capacity directly and cuts about 15-17% of global production via lost naphtha and crude feedstock to Asian crackers, with the biggest impact coming from the feedstock side.",
+      "quote": "if we take the NAFTA exports and the crude oil exports and we translate that into how much does ethylene and consequently polyethylene production would have to be cut in Asia, that's probably around 15 to 17 percent of global production.",
+      "kind": "thesis",
+      "horizon": "if Hormuz stays closed",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Philip Geurts",
+      "speaker_role": "guest",
+      "theme": "oil_energy",
+      "subject": "naphtha crack spread",
+      "claim": "The spread between naphtha and crude will widen further, with a surge peaking in early April as Asian naphtha inventories run down and delayed voyage effects arrive.",
+      "quote": "Firstly, spread between NAFTA and crude oil, especially in Asia. I expect a surge, especially the surge in early April.",
+      "kind": "forecast",
+      "horizon": "early April 2026",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Philip Geurts",
+      "speaker_role": "guest",
+      "theme": "commodities_metals",
+      "subject": "polyethylene and plastics supply",
+      "claim": "The physical impact has been limited so far due to shipping lags of 18-25 days, but material shortages will deteriorate significantly over the next two to three weeks and get worse quickly from early April.",
+      "quote": "I would be very surprised if this does not deteriorate very significantly over the next two to three weeks.",
+      "kind": "forecast",
+      "horizon": "April 2026",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Philip Geurts",
+      "speaker_role": "guest",
+      "theme": "commodities_metals",
+      "subject": "Asian cracker closures",
+      "claim": "Heightened Hormuz risk plus pre-existing overcapacity will lead many Asian crackers (Korea, Japan, Taiwan, Singapore), already expected to lose 30-50% of about 30 million tons by 2030, to close over the coming months.",
+      "quote": "I would be very surprised if that does not happen.",
+      "kind": "forecast",
+      "horizon": "next few months",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Philip Geurts",
+      "speaker_role": "guest",
+      "theme": "oil_energy",
+      "subject": "Strait of Hormuz shipping",
+      "claim": "Assuming that shipping through Hormuz returns to normal in coming weeks or months is very hard to justify, even if the war ends.",
+      "quote": "the assumption that the Strait of Hormuz will become passable again, to me, is very hard to make.",
+      "kind": "forecast",
+      "horizon": "next weeks or months",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Philip Geurts",
+      "speaker_role": "guest",
+      "theme": "geopolitics_other",
+      "subject": "global petrochemical investment shift",
+      "claim": "The shock will redirect petrochemical investment to the US (ethane), the Western Hemisphere, and possibly Europe, where producers get a net benefit.",
+      "quote": "this heightened risk or this heightened And perception of risk at Hormuz really shifts a lot of production potentially to the U.S.",
+      "kind": "forecast",
+      "horizon": "next few years",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Philip Geurts",
+      "speaker_role": "guest",
+      "theme": "food_agriculture",
+      "subject": "food packaging and polyethylene shortage",
+      "claim": "Polyethylene food packaging has no viable substitute at scale, making it the main end-use concern if the shortage persists.",
+      "quote": "My main concern without a doubt would be food packaging.",
+      "kind": "thesis",
+      "horizon": "if shortage persists",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Philip Geurts",
+      "speaker_role": "guest",
+      "theme": "china",
+      "subject": "China petrochemical capacity",
+      "claim": "China cannot compensate for the Middle East and Asian shortfall in the short term, and a coal-based push would need to quadruple coal-to-ethylene capacity, which would take months to years.",
+      "quote": "Short term, no.",
+      "kind": "forecast",
+      "horizon": "short term",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    }
+  ],
+  "best_analogy": {"speaker": "Joe Weisenthal", "quote": "if you think all swans are white and you see a black swan, then you know for the rest of your life that you know that they exist."},
+  "funny_moment": {"quote": "We're busting the ethane hype on Onwatch. It's like all these people going around. This ends now.", "context": "Joe mock-triumphantly declares an end to ethane hype after Geurts explains China's ethane imports are modest."}
+}

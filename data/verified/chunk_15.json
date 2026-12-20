@@ -1,0 +1,108 @@
+[
+ {
+  "id": "70",
+  "verdict": "too_early",
+  "outcome": "As of mid-December 2026 the DXY is about 106 (21-month high, up roughly 8% on the year from ~98), while GBP/USD is about 1.28 (down ~4.5% YTD) and AUD/USD about 0.65 (down ~2-4%), so both currencies lost ground against the dollar.",
+  "reasoning": "The stated window is 12-24 months from January 2026 and only ~11 months have elapsed, but the trade has moved clearly against the call so far (hedged as a 'theme' and partial allocation, so not graded wrong yet).",
+  "sources": [
+   "https://www.fxstreet.com/news/united-states-dollar-index-pulls-back-after-reaching-fresh-21-month-highs-202612170236",
+   "https://www.federalreserve.gov/releases/h10/hist/dat00_uk.htm"
+  ]
+ },
+ {
+  "id": "337",
+  "verdict": "mostly_wrong",
+  "outcome": "The DXY peaked near 100.6 in March/early April and then retreated to ~98 after the April ceasefire; it later reached a 2026 high of about 106.65 in mid-December, never approaching 110-111.",
+  "reasoning": "The direction (a dollar squeeze higher) was right, but the 110-111 target was missed by ~4 points and the late-year rally was driven by Fed-hike repricing rather than a flight-to-safety liquidation.",
+  "sources": [
+   "https://www.fxstreet.com/news/united-states-dollar-index-pulls-back-after-reaching-fresh-21-month-highs-202612170236",
+   "https://www.federalreserve.gov/releases/h10/hist/dat00_uk.htm"
+  ]
+ },
+ {
+  "id": "373",
+  "verdict": "mostly_right",
+  "outcome": "Even in the Hormuz crisis the main yuan activity was Iran charging some tolls in yuan and Iran-China trade, i.e. sanctioned parties; no major non-sanctioned producer moved to yuan pricing, and the dollar remained dominant (DXY at 21-month highs in December).",
+  "reasoning": "Matches the 'only sanctioned countries use other currencies' thesis, though the yuan toll episode shows more yuan experimentation than a flat denial, and evidence on Gulf producers' invoicing is thin.",
+  "sources": [
+   "https://fortune.com/2026/03/26/iran-toll-strait-of-hormuz-oil-paid-in-yuan/",
+   "https://www.cfr.org/articles/de-reservification-not-de-dollarization"
+  ]
+ },
+ {
+  "id": "432",
+  "verdict": "right",
+  "outcome": "IMF COFER shows the dollar share of reserves at 57.13% in Q1 2026 (up from 56.42% in Q4 2025) and 56.70% in Q2; the DXY rose about 8% in 2026 to a 21-month high, and TIC data showed large foreign net purchases of US long-term securities ($263bn in May, $207bn in June).",
+  "reasoning": "A strong dollar and stable reserve share through 2026 support the claim that a credible de-dollarization story was hard to make, though the long-run share drift down from ~71% in 2000 persists.",
+  "sources": [
+   "https://data.imf.org/en/news/imf%20data%20brief%20september%2030",
+   "https://www.cfr.org/articles/de-reservification-not-de-dollarization",
+   "https://www.fxstreet.com/news/united-states-dollar-index-pulls-back-after-reaching-fresh-21-month-highs-202612170236",
+   "https://www.federalreserve.gov/releases/h10/hist/dat00_uk.htm"
+  ]
+ },
+ {
+  "id": "433",
+  "verdict": "mostly_right",
+  "outcome": "2026 data show foreign investors continuing heavy net purchases of US long-term securities and reserve share holding near 57%, with commentary (CFR) framing it as 'de-reservification' rather than exit from dollar assets.",
+  "reasoning": "Consistent with no exit from dollar assets, but I could not confirm the specific equities-over-bonds rotation split in 2026 data.",
+  "sources": [
+   "https://data.imf.org/en/news/imf%20data%20brief%20september%2030",
+   "https://www.cfr.org/articles/de-reservification-not-de-dollarization",
+   "https://home.treasury.gov/news/press-releases/sb0631"
+  ]
+ },
+ {
+  "id": "279",
+  "verdict": "right",
+  "outcome": "CSIS/press estimates show the US fired more than 1,000 Tomahawks (WSJ) in the war plus roughly 1,060-1,430 Patriot interceptors, large shares of JASSM, PrSM, SM-3/6 and THAAD, with replenishment estimated at 3-5 years for Tomahawk and others.",
+  "reasoning": "Offensive long-range missile expenditure ran well into the many hundreds to thousands and stocks proved hard to rebuild, as stated.",
+  "sources": [
+   "https://www.csis.org/analysis/last-rounds-status-key-munitions-iran-war-ceasefire",
+   "https://www.csis.org/analysis/rebuilding-us-missile-inventory-multiyear-project"
+  ]
+ },
+ {
+  "id": "280",
+  "verdict": "mostly_right",
+  "outcome": "CSIS estimates 3 to 3.5 years to rebuild THAAD, ~3 years for Patriot and 4-5 years for Tomahawk, so nothing was replaced within a year; China held large drills around Taiwan in November 2026 (100+ ships) but took no invasion/blockade action through December.",
+  "reasoning": "The 'not replaced in a year' part is clearly right, while the China-tempted-to-act part is unresolved with the 2027 window still open, so it is only graded on what is checkable.",
+  "sources": [
+   "https://www.csis.org/analysis/last-rounds-status-key-munitions-iran-war-ceasefire",
+   "https://www.csis.org/analysis/rebuilding-us-missile-inventory-multiyear-project",
+   "https://www.france24.com/en/asia-pacific/20261113-chinese-army-military-exercises-taiwan"
+  ]
+ },
+ {
+  "id": "281",
+  "verdict": "mostly_right",
+  "outcome": "OMB sent an $87.6B supplemental on June 24, 2026 including $21B for munitions, about three months after the claim; as of mid-December Congress still had not passed it and there was no path forward.",
+  "reasoning": "The prediction that a munitions supplemental would be needed and requested soon was right, but it never actually got funded, and the 'soon' timeline was loosely met only as a request.",
+  "sources": [
+   "https://breakingdefense.com/2026/06/white-house-sends-87-6b-supplemental-to-congress-with-67b-for-defense/",
+   "https://www.realclearpolicy.com/articles/2026/10/03/congress_hasnt_voted_to_pay_for_the_iran_war_1209676.html"
+  ]
+ },
+ {
+  "id": "282",
+  "verdict": "mostly_right",
+  "outcome": "CSIS/CNN reporting put the US at roughly 80% of THAAD and 65% of Patriot pre-war inventory expended (fewer than ~827 Patriots and ~278 THAAD left), with CNN in August reporting nearly 80% of a key interceptor system depleted; the US did not fully run out.",
+  "reasoning": "Hedged 'specter' of running out of interceptors materialized as severe depletion and a real readiness risk, though a true Winchester event was not reported.",
+  "sources": [
+   "https://www.csis.org/analysis/last-rounds-status-key-munitions-iran-war-ceasefire",
+   "https://www.csis.org/analysis/rebuilding-us-missile-inventory-multiyear-project",
+   "https://www.cnn.com/2026/08/04/politics/us-iran-key-missile-interceptors-low"
+  ]
+ },
+ {
+  "id": "1003",
+  "verdict": "mostly_right",
+  "outcome": "By mid-2026 the US had expended roughly half to 65% of its Patriots and ~80% of THAAD interceptors against cheap Iranian drones and missiles, and the war restarted in July with stocks still depleted; CBO estimated about $21.7B in munitions replacement through August 1.",
+  "reasoning": "The thesis (interceptor attrition against cheap threats imposes economic cost) is well supported, though 'losing' economically is a framing not measured directly.",
+  "sources": [
+   "https://www.csis.org/analysis/last-rounds-status-key-munitions-iran-war-ceasefire",
+   "https://www.csis.org/analysis/rebuilding-us-missile-inventory-multiyear-project",
+   "https://www.cnn.com/2026/07/29/politics/us-weapons-stockpiles-dwindle-iran-war"
+  ]
+ }
+]

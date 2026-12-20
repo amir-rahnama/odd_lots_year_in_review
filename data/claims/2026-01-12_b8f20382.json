@@ -1,0 +1,72 @@
+{
+  "slug": "2026-01-12_b8f20382",
+  "date": "2026-01-12",
+  "title": "Cullen Roche on the Art of Building a Perfect Portfolio",
+  "guests": [{"name": "Cullen Roche", "affiliation": "Discipline Funds"}],
+  "summary": "Roche argues there is no single perfect portfolio: 60/40 remains a good-enough default, but portfolios should be built by matching assets to liabilities and treating human capital as a bond-like allocation, not by questionnaires about risk tolerance. After huge run-ups in gold and housing, he expects more volatile and weaker forward returns, while bonds look more attractive after the yield reset.",
+  "themes": ["equities_valuation", "commodities_metals", "housing_cities", "rates_bonds_fiscal"],
+  "claims": [
+    {
+      "speaker": "Cullen Roche",
+      "speaker_role": "guest",
+      "theme": "housing_cities",
+      "subject": "US housing prices",
+      "claim": "After the big post-COVID boom, forward real estate returns are likely sideways or poor because returns were crammed into a short period.",
+      "quote": "I'm not super optimistic about future real estate prices for now, because we went through this big boom",
+      "kind": "forecast",
+      "horizon": "coming years",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Cullen Roche",
+      "speaker_role": "guest",
+      "theme": "commodities_metals",
+      "subject": "gold price",
+      "claim": "Gold's roughly 65 percent jump in a single year raises sequence-of-returns risk, making future gold returns more volatile.",
+      "quote": "I think what happens is you create a higher probability of what a financial advisor would call sequence of returns risk",
+      "kind": "forecast",
+      "horizon": "coming years",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Cullen Roche",
+      "speaker_role": "guest",
+      "theme": "rates_bonds_fiscal",
+      "subject": "Bond returns after yield reset",
+      "claim": "Bonds are not dead; after the price decline and yield rise, their future returns are more stable and probable, so they are more attractive.",
+      "quote": "bonds are actually probably more attractive because mathematically from a yield perspective relative to the falling price decline, the future returns are much more stable now",
+      "kind": "thesis",
+      "horizon": "forward-looking",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Cullen Roche",
+      "speaker_role": "guest",
+      "theme": "equities_valuation",
+      "subject": "Big tech vs the dot-com bubble",
+      "claim": "Today's tech giants differ from the dot-com era because they earn more profit than any firms in history, though high expectations raise short-term sequence-of-returns risk.",
+      "quote": "these companies are they make more money than any entities have ever in human existence.",
+      "kind": "thesis",
+      "horizon": "current",
+      "specificity": "vague",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Cullen Roche",
+      "speaker_role": "guest",
+      "theme": "equities_valuation",
+      "subject": "Tech weight in the S&P 500",
+      "claim": "The technology share of the S&P 500 may eventually rise from about 35 percent to 50-70 percent as more of the economy becomes tech.",
+      "quote": "I don't think it's unreasonable to say that in 40 or 50 years, the market cap of technology in the S&P 500 might be 50, 60, 70 percent.",
+      "kind": "forecast",
+      "horizon": "40-50 years",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": false
+    }
+  ],
+  "best_analogy": {"speaker": "Cullen Roche", "quote": "it's skating to where the puck maybe is going rather than when you buy a market cap weighted index fund, what you're doing is you're basically skating with the puck"},
+  "funny_moment": {"quote": "I was 100 percent invested in a leveraged Doge ETF.", "context": "Joe, on chasing life-changing returns while others get rich on hot stocks."}
+}

@@ -1,0 +1,120 @@
+{
+  "slug": "2026-08-31_095923e3",
+  "date": "2026-08-31",
+  "title": "Richmond Fed's Tom Barkin on the Surprisingly Resilient Real Economy",
+  "guests": [{"name": "Tom Barkin", "affiliation": "Federal Reserve Bank of Richmond"}],
+  "summary": "Barkin argues the economy is resilient because consumers are creatively borrowing from the future to keep spending, while AI-driven investment has nearly doubled and inflation remains stuck in the wrong place. He says AI's main near-term effects are political (data-center backlash) and softer hiring rather than a productivity boom, and that the Fed may need to lean against a world of recurring inflationary shocks.",
+  "themes": ["real_economy_labor", "inflation", "fed_policy", "ai_jobs_economy"],
+  "claims": [
+    {
+      "speaker": "Tom Barkin",
+      "speaker_role": "guest",
+      "theme": "real_economy_labor",
+      "subject": "US consumer spending",
+      "claim": "Consumer spending will keep going as long as markets are healthy and people have jobs, because consumers are finding ways to borrow from the future.",
+      "quote": "as long as the markets are healthy and people have jobs, they're going to keep finding a way to spend.",
+      "kind": "forecast",
+      "horizon": "while markets are healthy and employment holds",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Tom Barkin",
+      "speaker_role": "guest",
+      "theme": "inflation",
+      "subject": "US CPI inflation",
+      "claim": "The inflation backdrop today may be the new normal: factors that suppressed inflation a decade ago (fracking, demographics, e-commerce, globalization) are gone, so the Fed will have to lean against a stream of inflationary shocks.",
+      "quote": "I don't think it's ridiculous to imagine that 10 years later, you might have a bunch of factors that would bring inflation up.",
+      "kind": "thesis",
+      "horizon": "coming years",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Tom Barkin",
+      "speaker_role": "guest",
+      "theme": "housing_cities",
+      "subject": "US housing market",
+      "claim": "Housing demand from a generation of would-be buyers will come back and, without enough inventory, prices will rise again.",
+      "quote": "At some point they'll have their second kid and they need a bigger house. And so the demand will come. And then if you don't have the housing inventory, whether it's rental or single family, then the prices will go back up.",
+      "kind": "forecast",
+      "horizon": "eventually, unspecified",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Tom Barkin",
+      "speaker_role": "guest",
+      "theme": "ai_jobs_economy",
+      "subject": "AI and US productivity growth",
+      "claim": "The current productivity boom is mostly from automation investments made after 2022 labor shortages, not yet AI, outside areas like call centers and programming.",
+      "quote": "I don't think it's having this massive productivity impact quite yet, outside of just a couple areas where there really is a structure where you can substitute an agent for call centers, programming.",
+      "kind": "thesis",
+      "horizon": "",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Tom Barkin",
+      "speaker_role": "guest",
+      "theme": "ai_jobs_economy",
+      "subject": "AI and white-collar jobs",
+      "claim": "AI is showing up in hiring: firms across the economy try to fill roles with AI first and hire later.",
+      "quote": "why don't you leverage and see if you can't fill the job using AI first and then we'll hire later. That's happening, you know, at some scale.",
+      "kind": "thesis",
+      "horizon": "",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Tom Barkin",
+      "speaker_role": "guest",
+      "theme": "ai_jobs_economy",
+      "subject": "AI data center buildout",
+      "claim": "Political backlash against data centers could end up preventing overbuilding or causing underbuilding; the size of the buildout is unknowable and the forecasts will be wrong either way.",
+      "quote": "there could be a backlash on data centers and maybe that'll be the perfect thing to do economically because we won't overbuild the way we would have otherwise overbuilt.",
+      "kind": "forecast",
+      "horizon": "coming years",
+      "specificity": "vague",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Tom Barkin",
+      "speaker_role": "guest",
+      "theme": "tariffs_trade",
+      "subject": "Tariff refunds",
+      "claim": "Tariff refunds after the Supreme Court ruling are stimulative through earnings, making firms less likely to lay off and more likely to hire and invest, but pass through to prices only in targeted ways.",
+      "quote": "positive earnings are stimulative. I mean, companies do less likely to do layoffs, more likely to hire, more likely to invest. So it is stimulative.",
+      "kind": "thesis",
+      "horizon": "",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Tom Barkin",
+      "speaker_role": "guest",
+      "theme": "fed_policy",
+      "subject": "Fed funds rate",
+      "claim": "Barkin says you should not read September rate guidance into Warsh's Jackson Hole speech since Warsh dislikes forward guidance, while insisting inflation must be brought under control.",
+      "quote": "I'm pretty sure he doesn't like forward guidance. So I don't think you should take any forward guidance from a speech from a guy who doesn't give forward guidance.",
+      "kind": "thesis",
+      "horizon": "September 2026 FOMC",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Tom Barkin",
+      "speaker_role": "guest",
+      "theme": "inflation",
+      "subject": "US CPI inflation",
+      "claim": "Barkin says the economy has strong momentum, with AI spending nearly doubling business investment, and inflation is simply not where it should be.",
+      "quote": "artificial intelligence spending has led business investment to almost double versus this historic thing.",
+      "kind": "thesis",
+      "horizon": "",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": true
+    }
+  ],
+  "best_analogy": {"speaker": "Tom Barkin", "quote": "I like to use the analogy of sailing, you know, you just sail differently if you've got the wind behind you than if you're sailing into the wind, you can still get there. You just have to, you know, tighten your sheet."},
+  "funny_moment": {"quote": "I tease sometimes that they ought to name an elementary school after Microsoft or Google or whoever and say, here's Google.", "context": "Barkin on how data-center companies could win local political support despite employing few workers."}
+}

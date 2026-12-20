@@ -1,0 +1,96 @@
+{
+  "slug": "2026-09-07_bbee8dff",
+  "date": "2026-09-07",
+  "title": "Why Money Launderers Love $100 Bills",
+  "guests": [{"name": "Oliver Bullough", "affiliation": "journalist; author of Everybody Loves Our Dollars"}],
+  "summary": "Bullough argues global money laundering is a constant 2% to 5% of world GDP, that anti-money-laundering rules costing about $200 billion a year have failed to shrink it, and that value mostly moves via cash smuggling and trade (tractors, handbags, drugs) rather than through banks. Central banks keep printing record amounts of banknotes because of a collective-action problem and seigniorage income, and stablecoins now supercharge the cash-based system.",
+  "themes": ["other", "crypto_tokenization", "china"],
+  "claims": [
+    {
+      "speaker": "Oliver Bullough",
+      "speaker_role": "guest",
+      "theme": "other",
+      "subject": "Global money laundering scale",
+      "claim": "Laundering is estimated at 2% to 5% of global GDP, or $2 to $5 trillion a year, an estimate unchanged since the late 1990s.",
+      "quote": "the most widely used estimate is that we're talking about between 2% and 5% of global GDP.",
+      "kind": "thesis",
+      "horizon": "",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Oliver Bullough",
+      "speaker_role": "guest",
+      "theme": "other",
+      "subject": "Anti-money-laundering regulation effectiveness",
+      "claim": "Because the criminal share of the economy is unchanged since the 1990s, three decades of AML rules have failed to shrink money laundering at a cost of roughly $200 billion a year.",
+      "quote": "has essentially failed to do anything except perhaps prevent the criminal economy from getting bigger.",
+      "kind": "thesis",
+      "horizon": "",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Oliver Bullough",
+      "speaker_role": "guest",
+      "theme": "other",
+      "subject": "Trade-based money laundering",
+      "claim": "Trade-based laundering, estimated at about $1 trillion a year, and cash smuggling in the hundreds of billions dwarf what is laundered through regulated banks.",
+      "quote": "even that is dwarfed by what we refer to as trade-based money laundering.",
+      "kind": "thesis",
+      "horizon": "",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Oliver Bullough",
+      "speaker_role": "guest",
+      "theme": "china",
+      "subject": "Chinese capital outflows and money laundering networks",
+      "claim": "China's $50,000 per-person capital export limit creates demand that Chinese money laundering networks meet by pairing wealthy Chinese with drug-gang cash, netting out via goods flows (the Vancouver model).",
+      "quote": "there is a restriction on moving money out of China of $50,000 per person per year.",
+      "kind": "thesis",
+      "horizon": "",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Oliver Bullough",
+      "speaker_role": "guest",
+      "theme": "other",
+      "subject": "Physical cash in circulation / $100 bills",
+      "claim": "The paradox of record cash in circulation despite low use is not explained by store of value, since average Americans hold about $430 versus over $7,000 per capita printed; the likeliest user is crime.",
+      "quote": "The average American adult has, I think, something like $430 odd either on their person or at home at any one time. And yet there's more than $7,000 out there for every man, woman and child in the United States.",
+      "kind": "thesis",
+      "horizon": "",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Oliver Bullough",
+      "speaker_role": "guest",
+      "theme": "other",
+      "subject": "Abolishing large banknotes",
+      "claim": "Without an international agreement, no single central bank will drop big bills, because criminals would just switch to euros or francs and the exiting country would lose seigniorage.",
+      "quote": "if one of them went out the game, it essentially wouldn't make that much difference to the criminals",
+      "kind": "forecast",
+      "horizon": "no near-term change",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Oliver Bullough",
+      "speaker_role": "guest",
+      "theme": "crypto_tokenization",
+      "subject": "Stablecoins and money laundering",
+      "claim": "Stablecoins are where crypto matters for money laundering, as criminals combine street-level cash with instant crypto transfers that supercharge each other.",
+      "quote": "Specifically, we're really talking about stable coins when we talk about crypto being big in money laundering.",
+      "kind": "thesis",
+      "horizon": "",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    }
+  ],
+  "best_analogy": {"speaker": "Oliver Bullough", "quote": "if you imagine that this was not banknotes that we're talking about, but was VHS cassettes, that Netflix has boomed, everyone's watching Disney Plus, and yet somehow VHS cassette production is hitting record highs year after year after year."},
+  "funny_moment": {"quote": "if it's a really important one, it's a four letter acronym, not a three letter one.", "context": "Bullough on how you can tell Chinese money laundering networks (CMLNs) matter, since money laundering studies is infested with acronyms."}
+}

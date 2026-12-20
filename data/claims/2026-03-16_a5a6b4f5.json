@@ -1,0 +1,96 @@
+{
+  "slug": "2026-03-16_a5a6b4f5",
+  "date": "2026-03-16",
+  "title": "War in Iran is Chewing Through American Missile Stockpiles",
+  "guests": [{"name": "Tom Karako", "affiliation": "Center for Strategic and International Studies"}],
+  "summary": "Karako argues the Iran war is rapidly depleting US offensive and interceptor inventories that were already too small, forcing Patriot and THAAD moves out of the Pacific and risking a tempting window for China. The planned multi-year munitions ramp predates the war, is underfunded by about $28.8 billion, and is limited by sole-source suppliers and solid rocket motor capacity.",
+  "themes": ["iran_war", "geopolitics_other", "china"],
+  "claims": [
+    {
+      "speaker": "Tom Karako",
+      "speaker_role": "guest",
+      "theme": "geopolitics_other",
+      "subject": "US munitions stockpiles",
+      "claim": "The US is burning through offensive long-range missiles at a rate of at least many hundreds and likely thousands, finite stocks that cannot be quickly replaced.",
+      "quote": "we are chewing those up by at least the many hundreds. And it may, I suspect, turn out to be thousands.",
+      "kind": "forecast",
+      "horizon": "Iran war",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Tom Karako",
+      "speaker_role": "guest",
+      "theme": "china",
+      "subject": "China Taiwan deterrence and US munitions depletion",
+      "claim": "The vaporization of US interceptor inventory and moving Patriots and THAAD from Asia will not be replaced within a year and could tempt China to act, possibly as a self-fulfilling prophecy.",
+      "quote": "this extraordinary expenditure of stuff is not going to be replaced in a year. Absolutely not. And that in fact, this may kind of be a self-fulfilling prophecy of encouraging, of tempting China to do something very bad.",
+      "kind": "thesis",
+      "horizon": "next year or so, Davidson window 2027",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Tom Karako",
+      "speaker_role": "guest",
+      "theme": "geopolitics_other",
+      "subject": "Pentagon munitions ramp-up",
+      "claim": "The Pentagon's planned seven-year munitions ramp (Tomahawks to 1,000 a year, Patriot PAC-3 from 600 to 2,000 a year, THAAD quadrupled) has not started because of a $28.8 billion appropriations shortfall, so Congress will need a munitions supplemental soon.",
+      "quote": "this appropriation is $28.8 billion with a B short of what the Pentagon requested just for munitions.",
+      "kind": "forecast",
+      "horizon": "very near term",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Tom Karako",
+      "speaker_role": "guest",
+      "theme": "geopolitics_other",
+      "subject": "US interceptor supply (going Winchester)",
+      "claim": "There is a real specter of the US running out of defensive interceptors, which would be a very bad day, since hundreds of missiles require hundreds of interceptors.",
+      "quote": "the specter of going Winchester, of running out of defensive interceptors, and that would be a very bad day.",
+      "kind": "forecast",
+      "horizon": "Iran war",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Tom Karako",
+      "speaker_role": "guest",
+      "theme": "iran_war",
+      "subject": "Iran missile launch rate and war duration",
+      "claim": "Iranian launch rates are flattening from hundreds a day, and the US is shifting to cheaper gravity bombs, but ending the war will require political change rather than air power alone.",
+      "quote": "To really end this, you're going to have to have, I would say, a political change.",
+      "kind": "forecast",
+      "horizon": "Iran war",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Tom Karako",
+      "speaker_role": "guest",
+      "theme": "geopolitics_other",
+      "subject": "drone vs interceptor cost asymmetry",
+      "claim": "The widely cited cheap-drone versus expensive-interceptor cost comparison is misleading, since long-range Iranian drones cost more like $50,000-$80,000 and a thousand drones cannot replicate a Tomahawk or Patriot.",
+      "quote": "you could throw a thousand cheap UAVs into the sky and it won't do the job of a single Patriot interceptor.",
+      "kind": "thesis",
+      "horizon": "ongoing",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Tom Karako",
+      "speaker_role": "guest",
+      "theme": "geopolitics_other",
+      "subject": "Iran rebuild after 12-day war",
+      "claim": "He predicted last summer that Iran would rebuild and the US would be back in a year, but it took only nine months, so he was wrong on timing.",
+      "quote": "I was wrong, because it didn't take a year. It's only nine months.",
+      "kind": "thesis",
+      "horizon": "past prediction",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": true
+    }
+  ],
+  "best_analogy": {"speaker": "Tom Karako", "quote": "there is the risk that we're kind of, I like to say, fiddling with the bass and the treble knobs and not turning up the volume."},
+  "funny_moment": {"quote": "Joe, I was going to say we should sound the monopsony klaxon, but I don't think we want any loud noises on a podcast about missiles.", "context": "Tracy jokes after Karako explains that the DOD is a monopsony buyer of munitions."}
+}

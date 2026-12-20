@@ -1,0 +1,87 @@
+{
+  "slug": "2026-03-06_f93d9375",
+  "date": "2026-03-06",
+  "title": "Lots More on the Seaborne Chaos Around the Strait of Hormuz",
+  "guests": [
+    {"name": "Anton Posner", "affiliation": "Mercury Group"},
+    {"name": "Margo Brock", "affiliation": "Mercury Group"}
+  ],
+  "summary": "Recorded days into the Iran war, the guests describe how war-risk insurance cancellations are lifting premiums 10x to 30x, rerouting dry bulk like aluminum away from the Gulf and pushing up US diesel and fuel surcharges. They argue the key wild card is duration, and that liquid cargoes have no alternative to Hormuz while dry cargoes can detour at higher cost.",
+  "themes": ["iran_war", "oil_energy", "commodities_metals"],
+  "claims": [
+    {
+      "speaker": "Margo Brock",
+      "speaker_role": "guest",
+      "theme": "iran_war",
+      "subject": "Strait of Hormuz war risk insurance",
+      "claim": "War-risk add-on premiums are being quoted at 0.5% to 1.5% of cargo value, a 10x to 30x jump over the roughly 0.0055% total baseline premium.",
+      "quote": "they're seeing offers coming anywhere from 0.5 to 1.5%. So this is a 10x to 30x increase in that premium.",
+      "kind": "thesis",
+      "horizon": "March 2026",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Anton Posner",
+      "speaker_role": "guest",
+      "theme": "oil_energy",
+      "subject": "US diesel prices and fuel surcharges",
+      "claim": "The jump in US diesel prices will trickle into barge, truck and rail freight as fuel surcharge clauses kick in.",
+      "quote": "we're going to potentially start seeing fuel surcharge clauses kick into effect as diesel starts to move up.",
+      "kind": "forecast",
+      "horizon": "coming weeks",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Margo Brock",
+      "speaker_role": "guest",
+      "theme": "commodities_metals",
+      "subject": "Aluminum price and Gulf supply",
+      "claim": "The inability of Gulf aluminum producers to ship out of the Strait has already spiked global aluminum markets, with producers shifting to fulfill orders from stockpiles elsewhere.",
+      "quote": "that's already created a spike in global aluminum markets.",
+      "kind": "thesis",
+      "horizon": "March 2026",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Anton Posner",
+      "speaker_role": "guest",
+      "theme": "iran_war",
+      "subject": "Global supply chain disruption from Hormuz closure",
+      "claim": "The longer the disruption lasts, the more supply chains compound and prices rise, though he hopes it will not reach the scale of COVID because that hit every port in the world.",
+      "quote": "Boy, I hope not. I mean, COVID hit every part of the world, every port in the world had problems and so forth. So I think it would take quite a bit for it to get to that stage.",
+      "kind": "forecast",
+      "horizon": "depends on war duration",
+      "specificity": "vague",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Margo Brock",
+      "speaker_role": "guest",
+      "theme": "iran_war",
+      "subject": "Strait of Hormuz shipping",
+      "claim": "For dry cargo it is likely still cheaper to take the long way around than pay war-risk premiums, while liquid petroleum cargoes have no choice but to go through the Strait.",
+      "quote": "I'd venture to guess it's still cheaper to take the long way around now.",
+      "kind": "thesis",
+      "horizon": "current",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Anton Posner",
+      "speaker_role": "guest",
+      "theme": "iran_war",
+      "subject": "Houthi Red Sea attacks",
+      "claim": "Houthi threats to restart Red Sea attacks are already causing container lines to divert to the Cape of Good Hope even before any attack.",
+      "quote": "The threat in and of itself already causes reactions, though, right?",
+      "kind": "thesis",
+      "horizon": "March 2026",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    }
+  ],
+  "best_analogy": {"speaker": "Anton Posner", "quote": "imagine two crazy people came up with a scheme to load a teddy bear in a container and then you're heading to the Persian Gulf. Do you want to risk your life as a ship's crew, like for somebody's teddy bear"},
+  "funny_moment": {"quote": "I played tennis on a road to Spain, you know, on a NATO exercise.", "context": "Banter about Anton's reserve naval experience, which Margo mocks as mostly tennis."}
+}

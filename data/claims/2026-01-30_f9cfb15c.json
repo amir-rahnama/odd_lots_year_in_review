@@ -1,0 +1,120 @@
+{
+  "slug": "2026-01-30_f9cfb15c",
+  "date": "2026-01-30",
+  "title": "Jeff Currie on the Crazy Surge in Metals, And Why The Supercycle Has Years to Run",
+  "guests": [{"name": "Jeff Currie", "affiliation": "Carlyle"}],
+  "summary": "Currie argues the simultaneous surge in gold, silver and copper is the start of a policy-driven commodity capex supercycle that typically lasts about 12 years, driven by debasement, de-dollarization and diversity of supply, and that hyperscalers are turning into asset-heavy commodity consumers. He expects a volatile, spiky path rather than a smooth trend, with capital still severely underweight the old economy.",
+  "themes": ["commodities_metals", "dollar_fx", "ai_industry", "geopolitics_other"],
+  "claims": [
+    {
+      "speaker": "Jeff Currie",
+      "speaker_role": "guest",
+      "theme": "commodities_metals",
+      "subject": "commodity supercycle",
+      "claim": "The commodity supercycle that began around 2020 is early and will run for at least another decade, since supply response takes long and policy drivers remain intact.",
+      "quote": "which is why I think it's going to go on for at least another decade.",
+      "kind": "forecast",
+      "horizon": "at least another decade",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Jeff Currie",
+      "speaker_role": "guest",
+      "theme": "commodities_metals",
+      "subject": "commodity price volatility",
+      "claim": "This cycle will feature much higher volatility across commodities, with spiky price sequences rather than a steady uptrend, and silver-style swings will be common.",
+      "quote": "it's going to create much higher levels of volatility across the commodity space.",
+      "kind": "forecast",
+      "horizon": "the supercycle",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Jeff Currie",
+      "speaker_role": "guest",
+      "theme": "commodities_metals",
+      "subject": "gold price",
+      "claim": "Central banks and emerging markets still have a long way to go in diversifying from dollars into gold, so gold buying will continue.",
+      "quote": "there's still a lot more buying by central banks who diversify themselves out of dollars.",
+      "kind": "forecast",
+      "horizon": "ongoing",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Jeff Currie",
+      "speaker_role": "guest",
+      "theme": "commodities_metals",
+      "subject": "silver price",
+      "claim": "The silver run to $120 is mainly a squeeze caused by hoarding among the Chinese population and industry over export-control worries, not just financial speculation.",
+      "quote": "The reality is this is a squeeze by the population of the people in China.",
+      "kind": "thesis",
+      "horizon": "January 2026 rally",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Jeff Currie",
+      "speaker_role": "guest",
+      "theme": "commodities_metals",
+      "subject": "copper price",
+      "claim": "Copper has the best fundamentals of any trade he has seen, and holding it long enough will pay off as physical tightness shows up in prices.",
+      "quote": "copper is the best trade I've seen in terms of fundamentals.",
+      "kind": "forecast",
+      "horizon": "medium term",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Jeff Currie",
+      "speaker_role": "guest",
+      "theme": "equities_valuation",
+      "subject": "hyperscaler valuation multiples",
+      "claim": "As hyperscalers pour steel into the ground, they stop being asset-light software companies and their valuation multiples will be re-rated toward those of miners and oil producers.",
+      "quote": "You are a commodity producer. Your multiple is going to get re-rated.",
+      "kind": "forecast",
+      "horizon": "as AI capex continues",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Jeff Currie",
+      "speaker_role": "guest",
+      "theme": "commodities_metals",
+      "subject": "capital rotation into commodities",
+      "claim": "Because mining and energy equities are tiny relative to tech, a rotation of capital from asset-light to asset-heavy sectors could push prices very high.",
+      "quote": "You can go really high because you're talking about moving trillions of dollars out of asset light into asset heavy",
+      "kind": "forecast",
+      "horizon": "when tech returns fade",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Jeff Currie",
+      "speaker_role": "guest",
+      "theme": "europe",
+      "subject": "European defense spending",
+      "claim": "European defense spending alone will total around 9 trillion euros over the coming decade, comparable to China's 2000s boom.",
+      "quote": "It's likely to be 9 trillion euros over the next decade.",
+      "kind": "forecast",
+      "horizon": "next decade",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Jeff Currie",
+      "speaker_role": "guest",
+      "theme": "commodities_metals",
+      "subject": "metals rally drivers",
+      "claim": "The broad metals rally reflects government and central-bank hoarding of critical minerals, not tighter fundamentals, alongside debasement, de-dollarization and diversity of supply.",
+      "quote": "What's going on in the metal space is hoarding, given the concerns over having availability of these critical minerals.",
+      "kind": "thesis",
+      "horizon": "current rally",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    }
+  ],
+  "best_analogy": {"speaker": "Jeff Currie", "quote": "I like to say it's a bubbling cauldron of supply and demand imbalances."},
+  "funny_moment": {"quote": "That metal that you were obsessed with and now you've forgotten the name. I should have asked. That's my one. That's my main exposure to hard assets is that tungsten cube.", "context": "Joe and Tracy riffing on Tracy's tungsten cube as her only hard-asset exposure."}
+}

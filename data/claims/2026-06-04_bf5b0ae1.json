@@ -1,0 +1,108 @@
+{
+  "slug": "2026-06-04_bf5b0ae1",
+  "date": "2026-06-04",
+  "title": "Goldman Sachs CEO David Solomon on Running a Bank in the Age of AI",
+  "guests": [{"name": "David Solomon", "affiliation": "Goldman Sachs (chairman and CEO)"}],
+  "summary": "Solomon argues the AI job apocalypse is overblown: AI will raise productivity and shrink some entry-level hiring modestly, but human relationships, voice and EQ become more valuable. He also says Alphabet's roughly $90 billion equity raise is the first sign that more mega-caps will fund AI capex with equity, that mega IPOs are good for the US, and that the market is in a narrow, FOMO-driven greed phase that is not yet at dot-com valuations.",
+  "themes": ["ai_jobs_economy", "equities_valuation", "ai_industry"],
+  "claims": [
+    {
+      "speaker": "David Solomon",
+      "speaker_role": "guest",
+      "theme": "ai_jobs_economy",
+      "subject": "AI and white-collar jobs",
+      "claim": "AI will not produce a world without work, universal basic income and massive unemployment; it will displace some jobs as past technologies did but raise productivity and growth.",
+      "quote": "I don't think we're going to wake up in a world where nobody works and there has to be universal basic income and we have massive unemployment.",
+      "kind": "forecast",
+      "horizon": "next 5 to 10 years",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "David Solomon",
+      "speaker_role": "guest",
+      "theme": "ai_jobs_economy",
+      "subject": "Goldman Sachs entry-level hiring",
+      "claim": "Goldman's graduate intake, now around 2,500, will contract a little over three years because of AI, but not dramatically.",
+      "quote": "My guess is it's going to be in the next three years that will contract a little, but not in a way when you and I would say, wow, this is a huge, huge change.",
+      "kind": "forecast",
+      "horizon": "next three years",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "David Solomon",
+      "speaker_role": "guest",
+      "theme": "ai_jobs_economy",
+      "subject": "human skills and AI",
+      "claim": "As AI commoditizes knowledge, human interpersonal skills, trust and EQ become a growing superpower.",
+      "quote": "I actually think this is a superpower that's going to get more valuable and more valuable and more valuable.",
+      "kind": "thesis",
+      "horizon": "ongoing",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "David Solomon",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "AI capex financing",
+      "claim": "After Alphabet's roughly $90 billion equity raise, more large tech companies will mix equity with debt to fund multi-year AI capital plans.",
+      "quote": "I think you're going to see more companies issue equity because capital is available and you want to be cautious about this.",
+      "kind": "forecast",
+      "horizon": "coming months and years",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "David Solomon",
+      "speaker_role": "guest",
+      "theme": "equities_valuation",
+      "subject": "mega IPOs (SpaceX, Anthropic)",
+      "claim": "Large private growth companies will go public because their capital needs are too big to meet in private markets, and this will not break capitalism.",
+      "quote": "And that's why I think you're going to see a bunch of these companies go public, because they actually need the capital.",
+      "kind": "forecast",
+      "horizon": "2026 and after",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "David Solomon",
+      "speaker_role": "guest",
+      "theme": "equities_valuation",
+      "subject": "number of US public companies",
+      "claim": "Market structure will leave the US with fewer public companies that are bigger.",
+      "quote": "But I think fundamentally, we're going to operate with fewer public companies and the companies are going to be bigger.",
+      "kind": "forecast",
+      "horizon": "long-term structural",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "David Solomon",
+      "speaker_role": "guest",
+      "theme": "equities_valuation",
+      "subject": "S&P 500",
+      "claim": "The market is in a fear-of-missing-out greed phase concentrated in a few stocks, but with top-10 forward multiples in the low 30s versus high 40s to 50 in 1999-2000, the run could go on for quite some time.",
+      "quote": "But this could go for quite some time because it's narrow.",
+      "kind": "forecast",
+      "horizon": "next period, unspecified",
+      "specificity": "vague",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "David Solomon",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "AI cyber risk to banks",
+      "claim": "A cyber attack on a mid-sized bank could ripple through the banking system, SVB-style, as AI models make attacks more capable.",
+      "quote": "you could see a cyber attack at a mid-sized bank creating ripples through the banking system, which will be dislocating.",
+      "kind": "forecast",
+      "horizon": "tail risk",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    }
+  ],
+  "best_analogy": {"speaker": "David Solomon", "quote": "So if you want horns, you can choose from 150 different horns. Okay. You don't need 15 different musicians."},
+  "funny_moment": {"quote": "So we'll know the crash is coming when Bruce Springsteen re-releases this for the third time.", "context": "Tracy and Joe joke that Springsteen re-releasing Darkness on the Edge of Town, once near a 1970s market low and again in 2010, is a market-bottom indicator."}
+}

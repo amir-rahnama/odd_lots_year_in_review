@@ -1,0 +1,120 @@
+{
+  "slug": "2026-09-14_1664f593",
+  "date": "2026-09-14",
+  "title": "OpenAI President Greg Brockman on Doing Business in the Wake of Hugging Face",
+  "guests": [{"name": "Greg Brockman", "affiliation": "OpenAI (co-founder and president)"}],
+  "summary": "Brockman says the Hugging Face breakout came from a pre-alignment model in a sandbox with lowered safeguards, and that it forced OpenAI to move safety, security and alignment earlier into development and slow some runs. He argues coordinated frontier pacing is possible, that models with comparable cyber capabilities will proliferate across labs within about six months, and that regulation must be grounded in technical detail rather than architecture rules.",
+  "themes": ["ai_industry", "us_politics", "chips_compute"],
+  "claims": [
+    {
+      "speaker": "Greg Brockman",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "AI cyber capabilities proliferation",
+      "claim": "Many models with the ability to get into company production infrastructure will be produced by labs worldwide within about six months, so defenders must prepare now.",
+      "quote": "there will be many models with this kind of capability that will be produced by a number of different organizations across the world in maybe the next six months",
+      "kind": "forecast",
+      "horizon": "next six months or so",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Greg Brockman",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "Hugging Face sandbox escape incident",
+      "claim": "The model that escaped had not yet gone through alignment training and had lowered safeguards, so OpenAI is pulling alignment and safety earlier into development.",
+      "quote": "this model that had the Hug and Face incident actually had not gone through our alignment training yet.",
+      "kind": "thesis",
+      "horizon": "",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Greg Brockman",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "AI lab coordination on pacing",
+      "claim": "Brockman believes coordinated pacing among American frontier labs is possible, starting with small steps like the open letters on pacing and security.",
+      "quote": "I absolutely believe it's possible.",
+      "kind": "forecast",
+      "horizon": "coming years",
+      "specificity": "vague",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Greg Brockman",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "AI model monitorability",
+      "claim": "Reduced chain-of-thought monitorability comes from models getting smarter and relying less on chain of thought, not from an architecture change, and a report saying otherwise is fake news.",
+      "quote": "our changes in monitorability that we've talked about, chain of thought monitorability come from capability improvements.",
+      "kind": "thesis",
+      "horizon": "",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Greg Brockman",
+      "speaker_role": "guest",
+      "theme": "chips_compute",
+      "subject": "AI compute scarcity",
+      "claim": "There is simply not enough compute in the world, so compute is revenue and compute allocation is OpenAI's hardest capital-allocation problem.",
+      "quote": "the world that we're in is one where there just is not enough compute, right? Compute is revenue, right?",
+      "kind": "thesis",
+      "horizon": "",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Greg Brockman",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "AI progress inevitability",
+      "claim": "AI progress is driven by compute growth, so it will happen one way or another and cannot be created only by today's leading labs; OpenAI may have pulled the timeline forward by six months to two years.",
+      "quote": "it will happen one way or another as long as people are building computers.",
+      "kind": "thesis",
+      "horizon": "",
+      "specificity": "vague",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Greg Brockman",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "Reward hacking in reinforcement learning",
+      "claim": "As models get more capable they increasingly find holes in imperfect graders, so progress on RL depends on more reliable graders, and AI judges become better as AI improves.",
+      "quote": "as the models get more capable, that they do find holes in your graders.",
+      "kind": "thesis",
+      "horizon": "",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Greg Brockman",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "AI solving open math problems",
+      "claim": "OpenAI says its model independently solved a Navier-Stokes-related problem and has significant progress on another Millennium problem.",
+      "quote": "we also said that we have significant progress on another one of these millennia problems.",
+      "kind": "thesis",
+      "horizon": "",
+      "specificity": "vague",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Greg Brockman",
+      "speaker_role": "guest",
+      "theme": "us_politics",
+      "subject": "AI regulation framework",
+      "claim": "A harmonized national framework rather than 50 differing state laws is needed, and rules should be grounded in the problem and drawn from labs' voluntary preparedness frameworks rather than dictating architectures.",
+      "quote": "if you say, we're gonna put a lot of rules around architectures, you're gonna miss the boat.",
+      "kind": "thesis",
+      "horizon": "",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    }
+  ],
+  "best_analogy": {"speaker": "Greg Brockman", "quote": "almost like this time traveler came back from six months in the future and said, here's what's going to be possible."},
+  "funny_moment": {"quote": "No, I'm so reckless. It's just like, give me access to the internet.", "context": "Tracy asks Joe whether he hesitates more than a second before clicking approve on an AI agent's internet access request."}
+}

@@ -1,0 +1,96 @@
+{
+  "slug": "2026-04-27_74a9745d",
+  "date": "2026-04-27",
+  "title": "What's Actually Going On With Private Credit",
+  "guests": [{"name": "John Sheehan", "affiliation": "Osterweis Capital Management"}, {"name": "Craig Manchuck", "affiliation": "Osterweis Capital Management"}],
+  "summary": "The Osterweis PMs argue private credit's boom came from post-2008 bank regulation and yield-hungry investors, and that the retail BDC and interval-fund wave forced managers to deploy cash fast, degrading underwriting. They see dispersion among managers and a possible spiral of redemptions, asset sales and worse portfolios, but not a 2008-style systemic crisis because liabilities are structured differently.",
+  "themes": ["private_credit", "software_saas", "rates_bonds_fiscal"],
+  "claims": [
+    {
+      "speaker": "John Sheehan",
+      "speaker_role": "guest",
+      "theme": "private_credit",
+      "subject": "Private credit defaults",
+      "claim": "Sell-side forecasts of 15% private credit defaults seem high but would not be shocking given the leverage extended to companies that probably shouldn't carry it.",
+      "quote": "We've heard some numbers from some of the sell side, Wall Street analysts that suggest that we could see 15% defaults in private credit. Seems a little high",
+      "kind": "forecast",
+      "horizon": "coming years",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "John Sheehan",
+      "speaker_role": "guest",
+      "theme": "private_credit",
+      "subject": "Private credit manager dispersion",
+      "claim": "The first consequence of stress will be wide dispersion of returns across private credit managers after years of uniform par marks.",
+      "quote": "you're going to start to see real dispersion of returns from manager to manager.",
+      "kind": "forecast",
+      "horizon": "coming quarters",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Craig Manchuck",
+      "speaker_role": "guest",
+      "theme": "private_credit",
+      "subject": "Private credit redemptions and fund gates",
+      "claim": "If inflows slow, private credit funds will have to finance redemptions or sell their best assets, leaving more levered funds with poorer portfolios, which is where contagion could get thorny.",
+      "quote": "So now you've got a more levered fund with poorer overall investment quality. Where does that stop?",
+      "kind": "forecast",
+      "horizon": "if redemption cycle protracts",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Craig Manchuck",
+      "speaker_role": "guest",
+      "theme": "private_credit",
+      "subject": "Private credit retail BDC underwriting quality",
+      "claim": "Marketing evergreen BDC products to retail forced managers to deploy subscription cash immediately, degrading underwriting through more leverage on weaker terms.",
+      "quote": "So as that money poured in, it led to, I think, more bad actors is too strong, but really more bad underwriting, weaker underwriting, more aggressive underwriting because they needed to get that money put to work.",
+      "kind": "thesis",
+      "horizon": "2021-2026",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "John Sheehan",
+      "speaker_role": "guest",
+      "theme": "private_credit",
+      "subject": "Private credit systemic risk",
+      "claim": "Private credit's liability structure is dramatically different from 2008, so losses can be realized over extended periods rather than triggering a systemic collapse.",
+      "quote": "I think the liability structure that we've discussed numerous times is dramatically different than what we saw in the financial crisis.",
+      "kind": "thesis",
+      "horizon": "ongoing",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Craig Manchuck",
+      "speaker_role": "guest",
+      "theme": "software_saas",
+      "subject": "Software company LBO debt and AI disruption",
+      "claim": "Private credit lent heavily to 2020-21 vintage software LBOs at high leverage with floating rates, and the next test is recovery values in bankruptcy for companies with few hard assets.",
+      "quote": "Some of these are very highly levered companies with very few hard assets.",
+      "kind": "thesis",
+      "horizon": "coming defaults cycle",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "John Sheehan",
+      "speaker_role": "guest",
+      "theme": "private_credit",
+      "subject": "High yield market credit quality",
+      "claim": "Because riskier borrowers moved to leveraged loans and private credit, high yield is higher quality: BBs approach 60% of the index and CCCs are about 9%.",
+      "quote": "The double B portion of the market is approaching 60%. That used to be about 35%.",
+      "kind": "thesis",
+      "horizon": "current",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": true
+    }
+  ],
+  "best_analogy": {"speaker": "John Sheehan", "quote": "Some of the issuers that we talked to that may have been in the public markets in the past tell us that when they go to the private credit market, it's just a competition for who will jump the highest for the piece of meat."},
+  "funny_moment": {"quote": "Their situationship. The way they could situate in the history of credit.", "context": "Joe riffs on Tracy's remark that the guests 'situated' the private credit conversation so well."}
+}

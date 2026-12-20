@@ -1,0 +1,87 @@
+{
+  "slug": "2026-02-26_c65255ab",
+  "date": "2026-02-26",
+  "title": "How Insurance Costs Make NYC Construction So Expensive",
+  "guests": [
+    {"name": "Elizabeth Crowley", "affiliation": "Building Trades Employers' Association (BTEA)"},
+    {"name": "Michael Capasso", "affiliation": "CAC Industries"}
+  ],
+  "summary": "Industry guests argue NYC construction is expensive mainly because of insurance driven by New York's 'scaffold law' (absolute liability), plus long delays in land use and design changes, not union wages. They claim insurance is about 10% of project cost versus about 2% elsewhere and that reform in Albany or Washington is now plausible.",
+  "themes": ["housing_cities", "real_economy_labor"],
+  "claims": [
+    {
+      "speaker": "Elizabeth Crowley",
+      "speaker_role": "guest",
+      "theme": "housing_cities",
+      "subject": "NYC construction insurance costs",
+      "claim": "Insurance consumes around 10% of NYC construction costs versus about 2% in other states, largely due to the scaffold law's absolute-liability standard.",
+      "quote": "contractors in New York are paying 10% of total construction costs to insurance, that's 500% more than other states.",
+      "kind": "thesis",
+      "horizon": "current",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Elizabeth Crowley",
+      "speaker_role": "guest",
+      "theme": "housing_cities",
+      "subject": "New York scaffold law reform",
+      "claim": "Moving to comparative negligence on a project like a $7 billion Penn Station rebuild would save over $500 million, and reform may come first via a federal surface transportation reauthorization.",
+      "quote": "we think that we'll see reform there first. And we're very hopeful that reform will come soon in Albany.",
+      "kind": "forecast",
+      "horizon": "2026 legislative session",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Elizabeth Crowley",
+      "speaker_role": "guest",
+      "theme": "housing_cities",
+      "subject": "NYC land use review timeline",
+      "claim": "The new mayor and council speaker aim to cut the NYC land use approval process from two years to under six months.",
+      "quote": "the land use process from two years down to under six months. And we support that.",
+      "kind": "forecast",
+      "horizon": "Mamdani administration",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Michael Capasso",
+      "speaker_role": "guest",
+      "theme": "housing_cities",
+      "subject": "Construction labor share of cost",
+      "claim": "Labor is only about 30 to 35 percent of total construction cost, and union wages are in line with public prevailing wage law, so unions are not the main driver of high costs.",
+      "quote": "I would say typically labor ranges 30 to 35 percent of the total construction cost.",
+      "kind": "thesis",
+      "horizon": "current",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Michael Capasso",
+      "speaker_role": "guest",
+      "theme": "ai_jobs_economy",
+      "subject": "AI and construction work",
+      "claim": "AI will not replace construction workers outright, but workers who use AI will replace those who do not.",
+      "quote": "AI isn't replacing employees, but employees who use AI will replace the employees who aren't.",
+      "kind": "forecast",
+      "horizon": "coming years",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Elizabeth Crowley",
+      "speaker_role": "guest",
+      "theme": "real_economy_labor",
+      "subject": "Construction worker safety under scaffold law",
+      "claim": "Despite the strict-liability law, New York's construction fatality rate is about 20% higher than the national average, undermining the safety argument for it.",
+      "quote": "we have nearly 12 fatalities per hundred thousand workers, whereas the national average is under 10.",
+      "kind": "thesis",
+      "horizon": "current",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": true
+    }
+  ],
+  "best_analogy": {"speaker": "Michael Capasso", "quote": "Somehow those fuel surcharges never go away."},
+  "funny_moment": {"quote": "I also want to say my contractor knows I have a podcast. He's a very good contractor. Delays rarely happen. So thank you very much.", "context": "Tracy hedges a question about construction delays in case her own home contractor is listening."}
+}

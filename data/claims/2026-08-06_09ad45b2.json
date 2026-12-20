@@ -1,0 +1,108 @@
+{
+  "slug": "2026-08-06_09ad45b2",
+  "date": "2026-08-06",
+  "title": "Brad Setser on the US's Unusual Japanese Yen Intervention",
+  "guests": [{"name": "Brad Setser", "affiliation": "Council on Foreign Relations"}],
+  "summary": "Setser argues the joint US-Japan yen intervention (including US euro sales and the Fed FIMA repo facility) is meant to re-establish fear around 160 per dollar and will work only if the Bank of Japan hikes rates, possibly several times. He argues the yen is undervalued, East Asian currencies are weak despite huge surpluses because of idiosyncratic flows, and Japan's fiscal position is far better than the US's despite the rhetoric.",
+  "themes": ["dollar_fx", "rates_bonds_fiscal", "geopolitics_other"],
+  "claims": [
+    {
+      "speaker": "Brad Setser",
+      "speaker_role": "guest",
+      "theme": "dollar_fx",
+      "subject": "USD/JPY yen exchange rate",
+      "claim": "The US-Japan yen intervention will be enough to stabilize the currency if the Bank of Japan raises rates, possibly several times, and faster than the Fed.",
+      "quote": "I think it will be enough if the Bank of Japan is going to raise rates and maybe raise rates several times.",
+      "kind": "forecast",
+      "horizon": "after the September BOJ meeting",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Brad Setser",
+      "speaker_role": "guest",
+      "theme": "dollar_fx",
+      "subject": "Bank of Japan rate hike",
+      "claim": "The BOJ is likely to raise rates in September, and a failure to do so would signal weak Japanese commitment to defending the yen and test the intervention.",
+      "quote": "The BOJ seems likely to raise rates in September.",
+      "kind": "forecast",
+      "horizon": "September 2026",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Brad Setser",
+      "speaker_role": "guest",
+      "theme": "dollar_fx",
+      "subject": "USD/JPY yen exchange rate",
+      "claim": "The intervention is fundamentally about re-establishing the market's fear that Japan's Ministry of Finance will defend a level around 160 yen per dollar.",
+      "quote": "And so I think this is fundamentally about saying we're going to defend 160.",
+      "kind": "thesis",
+      "horizon": "coming months",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Brad Setser",
+      "speaker_role": "guest",
+      "theme": "dollar_fx",
+      "subject": "yen valuation",
+      "claim": "The yen has overshot its fundamentals and is deeply undervalued on purchasing power and behavioral models, and its long-run rate differential now favors a stronger currency.",
+      "quote": "I would say the yen has overshot.",
+      "kind": "thesis",
+      "horizon": "current",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Brad Setser",
+      "speaker_role": "guest",
+      "theme": "dollar_fx",
+      "subject": "Korea current account surplus",
+      "claim": "Korea's current account surplus will balloon to several hundred billion dollars and Taiwan's will roughly double, driven by the AI chip boom.",
+      "quote": "Korea's current account surplus is going to go from 100 billion and change to somewhere between three and 400 billion.",
+      "kind": "forecast",
+      "horizon": "2026",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Brad Setser",
+      "speaker_role": "guest",
+      "theme": "rates_bonds_fiscal",
+      "subject": "Japan fiscal sustainability",
+      "claim": "Japan's primary balance is flat and heading to surplus, so its debt dynamics are benign and nowhere near fiscal dominance, and better than the US.",
+      "quote": "you're not in a position where things are on the edge of spiraling out of control.",
+      "kind": "thesis",
+      "horizon": "current",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Brad Setser",
+      "speaker_role": "guest",
+      "theme": "rates_bonds_fiscal",
+      "subject": "US vs Japan net debt",
+      "claim": "Without policy change, US net debt will pass or approach Japan's within five years.",
+      "quote": "In five years without much change, net debt in the U.S. will surpass or be close to that of Japan.",
+      "kind": "forecast",
+      "horizon": "five years",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Tracy Alloway",
+      "speaker_role": "host",
+      "theme": "fed_policy",
+      "subject": "Treasury vs Fed on long-term yields",
+      "claim": "Treasury wants lower long-term yields while the Fed under Warsh is letting markets set them, creating tension between the two.",
+      "quote": "So now you have this weird situation where like treasury clearly wants them to come down, whereas the Fed is kind of like, do your own thing.",
+      "kind": "thesis",
+      "horizon": "current",
+      "specificity": "vague",
+      "checkable_by_dec_2026": false
+    }
+  ],
+  "best_analogy": {"speaker": "Joe Weisenthal", "quote": "It's like the mafia whacking you, right?"},
+  "funny_moment": {"quote": "Keep calm and carry yen.", "context": "Tracy reveals the pun she thought of for the Japanese carry trade, then notes it has already been used."}
+}

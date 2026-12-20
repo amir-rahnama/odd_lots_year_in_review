@@ -1,0 +1,416 @@
+[
+ {
+  "id": "230",
+  "verdict": "mostly_right",
+  "outcome": "In early March 2026 Gulf war-risk premiums were quoted at roughly 1-2.5% of hull value per seven-day period (some stranded tankers paid up to ~10%), easing to about 1% by late March, versus pre-war rates of roughly 0.1-0.15%.",
+  "reasoning": "The 0.5-1.5% range matches the early-to-late March quotes, but other sources put the baseline at about 0.1-0.15% (so roughly 4-10x rather than 10-30x), and the speaker's 0.0055% baseline is a different measure.",
+  "sources": [
+   "https://www.spglobal.com/energy/en/news-research/latest-news/shipping/033026-war-risk-insurance-cost-off-highs-but-still-elevated-in-persian-gulf",
+   "https://www.spglobal.com/energy/en/news-research/latest-news/shipping/030926-tankers-take-insurance-at-record-premiums-yet-stay-away-from-hormuz"
+  ]
+ },
+ {
+  "id": "249",
+  "verdict": "wrong",
+  "outcome": "Hormuz was not reopened within weeks: it stayed effectively closed, apart from a partial reopening after the 17 June memorandum that collapsed on 8 July, and in December 2026 daily transits were still in single figures against about 85 pre-war.",
+  "reasoning": "An unhedged call that market pressure would force Trump to back down within weeks was clearly wrong; the closure lasted roughly 10 months (Brent futures peaked near $126, spot near $138 on 7 April).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2026_Strait_of_Hormuz_crisis",
+   "https://www.aljazeera.com/news/2026/7/9/strait-hormuz-what-has-happened-since-the-us-iran-mou-on-june-17"
+  ]
+ },
+ {
+  "id": "329",
+  "verdict": "right",
+  "outcome": "Transits never returned to normal even through the June-July partial reopening, and the ceasefire collapsed on 8 July. PortWatch averaged 12.9 transits a day in the best month (June) against about 85 pre-war, and 3.8 a day in October.",
+  "reasoning": "The speaker said assuming a return to normal was very hard to justify, and that held through December.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2026_Strait_of_Hormuz_crisis",
+   "https://news.usni.org/2026/08/28/strait-of-hormuz-tanker-transits-up-but-still-below-pre-war-levels"
+  ]
+ },
+ {
+  "id": "372",
+  "verdict": "mostly_right",
+  "outcome": "Iran set up a toll and permit regime (Persian Gulf Strait Authority, May 2026). Bahrain, Kuwait, Qatar, Saudi Arabia and the UAE jointly rejected it on 21-22 May, and the US and China jointly said in May that no tolls should be charged.",
+  "reasoning": "The war did not end with Iran in control, so the stated condition is only loosely met, but the substance (Gulf states and China unhappy with a toll booth) was borne out.",
+  "sources": [
+   "https://www.bloomberg.com/news/articles/2026-05-21/gulf-states-tell-ships-not-to-use-iran-s-strait-of-hormuz-route",
+   "https://maritime-executive.com/article/iran-launches-persian-gulf-strait-authority-to-administer-hormuz-tolls"
+  ]
+ },
+ {
+  "id": "405",
+  "verdict": "mostly_right",
+  "outcome": "In early March some P&I clubs (Gard, Skuld, NorthStandard and others) issued cancellation notices effective 5 March, but most insurers said war cover was still available from Lloyd's and elsewhere at much higher prices. Only a small number of charterers' covers were cancelled outright.",
+  "reasoning": "Mostly a repricing via standard cancellation notices, as claimed, but a few covers were genuinely withdrawn.",
+  "sources": [
+   "https://www.spglobal.com/energy/en/news-research/latest-news/shipping/030926-tankers-take-insurance-at-record-premiums-yet-stay-away-from-hormuz",
+   "https://lmalloyds.com/safety-concerns-not-insurance-availability-driving-reduced-vessel-traffic-in-the-strait-of-hormuz/"
+  ]
+ },
+ {
+  "id": "406",
+  "verdict": "right",
+  "outcome": "Underwriters and the Lloyd's Market Association said in March-April that insurance was available and traffic fell because of crew and vessel safety, with ships staying out despite coverage being offered.",
+  "reasoning": "Matches the LMA statement that safety concerns, not insurance availability, drove the drop in traffic.",
+  "sources": [
+   "https://lmalloyds.com/safety-concerns-not-insurance-availability-driving-reduced-vessel-traffic-in-the-strait-of-hormuz/",
+   "https://www.spglobal.com/energy/en/news-research/latest-news/shipping/030926-tankers-take-insurance-at-record-premiums-yet-stay-away-from-hormuz"
+  ]
+ },
+ {
+  "id": "407",
+  "verdict": "right",
+  "outcome": "As of April 2026, insurance was available at high prices and the binding constraint was the physical risk of attack, with about 40 long-range tankers sitting in the Gulf.",
+  "reasoning": "Consistent with LMA and underwriter statements that crew safety, not insurance, was the limiting factor.",
+  "sources": [
+   "https://lmalloyds.com/safety-concerns-not-insurance-availability-driving-reduced-vessel-traffic-in-the-strait-of-hormuz/",
+   "https://www.spglobal.com/energy/en/news-research/latest-news/shipping/033026-war-risk-insurance-cost-off-highs-but-still-elevated-in-persian-gulf"
+  ]
+ },
+ {
+  "id": "428",
+  "verdict": "right",
+  "outcome": "Iran's parliament passed a transit-fee law on 30 March and launched the Persian Gulf Strait Authority in May to collect fees. OFAC issued a toll-payment alert in August and Al Jazeera reported in October on Iran charging tolls. The strait never returned to normal.",
+  "reasoning": "Both parts held: the IRGC-linked authority did collect tolls, and traders' doubts about a quick normalisation proved correct.",
+  "sources": [
+   "https://maritime-executive.com/article/iran-launches-persian-gulf-strait-authority-to-administer-hormuz-tolls",
+   "https://ofac.treasury.gov/media/936751/download?inline=",
+   "https://www.aljazeera.com/news/2026/10/5/is-iran-charging-a-toll-to-allow-oil-traffic-through-hormuz"
+  ]
+ },
+ {
+  "id": "429",
+  "verdict": "right",
+  "outcome": "Physical traders' doubts proved well founded. Transits stayed far below normal after the April ceasefire and through the year (June 12.9 a day, October 3.8, against about 85 pre-war).",
+  "reasoning": "The view as of 9 April that flows would not normalise quickly was borne out.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2026_Strait_of_Hormuz_crisis",
+   "https://news.usni.org/2026/08/28/strait-of-hormuz-tanker-transits-up-but-still-below-pre-war-levels"
+  ]
+ },
+ {
+  "id": "450",
+  "verdict": "right",
+  "outcome": "Oil fell after the 8 April ceasefire (Brent spot peaked at $138 on 7 April), but Hormuz access did not normalise. A US blockade began on 13 April, restrictions were reimposed, and the truce collapsed on 8 July.",
+  "reasoning": "The market did price de-escalation, and the speaker's skepticism about real Hormuz access was vindicated.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2026_Strait_of_Hormuz_crisis",
+   "https://www.aljazeera.com/news/2026/7/9/strait-hormuz-what-has-happened-since-the-us-iran-mou-on-june-17"
+  ]
+ },
+ {
+  "id": "460",
+  "verdict": "condition_not_met",
+  "outcome": "Peace never fully took hold: the 17 June Islamabad Memorandum brought a partial reopening, but the ceasefire collapsed on 8 July and the strait was still largely shut in December, so the post-peace normalisation timeline was never tested.",
+  "reasoning": "The forecast was conditional on peace breaking out, which did not durably happen.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2026_Strait_of_Hormuz_crisis",
+   "https://www.aljazeera.com/news/2026/7/9/strait-hormuz-what-has-happened-since-the-us-iran-mou-on-june-17"
+  ]
+ },
+ {
+  "id": "571",
+  "verdict": "mostly_right",
+  "outcome": "Asia was hit hardest: over 80% of Hormuz LNG and petroleum goes to Asia, and urea prices roughly doubled from about $400 to over $850 per tonne by April. India sources roughly 35% of its fertilizer from the Gulf, and its fertilizer imports and CPI risk rose (forecasts of 5-6% CPI).",
+  "reasoning": "Direction and region were right, though the food-inflation pass-through was moderate rather than dramatic.",
+  "sources": [
+   "https://www.ifpri.org/blog/how-are-fertilizer-markets-coping-with-the-continued-closure-of-the-strait-of-hormuz/",
+   "https://blogs.worldbank.org/en/opendata/fertilizer-prices-surge-as-strait-of-hormuz-disruptions-tighten-"
+  ]
+ },
+ {
+  "id": "582",
+  "verdict": "mostly_right",
+  "outcome": "A US-Iran deal did not come in May. A reported near-deal on 24 May led to the Islamabad Memorandum on 17 June, about six weeks after the speaker's 7 May vantage point, and it collapsed on 8 July without durably reopening the strait.",
+  "reasoning": "Not imminent as of early May held up for about six weeks, and the eventual deal failed to reopen the strait.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2026_Strait_of_Hormuz_crisis",
+   "https://www.aljazeera.com/news/2026/7/9/strait-hormuz-what-has-happened-since-the-us-iran-mou-on-june-17"
+  ]
+ },
+ {
+  "id": "641",
+  "verdict": "mostly_wrong",
+  "outcome": "The strait stayed effectively shut for most of the year and 600+ ships were stranded, but no commodity-finance breakdown was reported. Traders pre-arranged credit lines (Trafigura +$3bn, about $7bn across traders in March), Trafigura posted $4.1bn in six-month profit, and UAE trade finance volumes rose.",
+  "reasoning": "The 'many more months closed' condition was met, but the predicted big strains did not materialise (some strain appeared in Q2 bank data); this was framed as a risk ('could see'), so mostly_wrong rather than wrong.",
+  "sources": [
+   "https://www.bloomberg.com/news/articles/2026-03-10/oil-traders-line-up-7-billion-in-credit-to-weather-war-turmoil",
+   "https://discoveryalert.com.au/trafigura-profit-surge-hormuz-closure-oil-trading-2026-2/",
+   "https://www.gtreview.com/magazine/gtr-issue-1-2026/commodity-finance-in-the-age-of-uncertainty/"
+  ]
+ },
+ {
+  "id": "642",
+  "verdict": "right",
+  "outcome": "Through mid-2026 commodity finance functioned: banks extended and expanded credit lines, merchants held ample liquidity, and trading houses posted strong profits.",
+  "reasoning": "The system was not breaking as of late May, which matches the evidence.",
+  "sources": [
+   "https://www.bloomberg.com/news/articles/2026-03-10/oil-traders-line-up-7-billion-in-credit-to-weather-war-turmoil",
+   "https://discoveryalert.com.au/trafigura-profit-surge-hormuz-closure-oil-trading-2026-2/",
+   "https://www.gtreview.com/magazine/gtr-issue-1-2026/commodity-finance-in-the-age-of-uncertainty/"
+  ]
+ },
+ {
+  "id": "643",
+  "verdict": "right",
+  "outcome": "Gulf producers moved to build bypass capacity. The UAE accelerated a Fujairah pipeline (nearly 50% complete by May, targeting 3.6 mb/d total bypass in 2027), and Saudi Arabia leaned on its East-West line. Kpler reported new bypass pipelines could come online within 1-2 years.",
+  "reasoning": "The post-conflict hunt for alternatives to the chokepoint has been under way throughout the year.",
+  "sources": [
+   "https://www.cnbc.com/2026/05/20/uae-pipeline-strait-hormuz-iran-war-oil.html",
+   "https://www.kpler.com/blog/new-pipelines-bypassing-the-strait-of-hormuz-could-come-online-in-1-2-years"
+  ]
+ },
+ {
+  "id": "1041",
+  "verdict": "mostly_right",
+  "outcome": "In September the strait was still largely shut, with 10+ mb/d of Gulf output shut in (about 10% of global supply) in August. The IEA put full-year 2026 supply down about 4-6% year on year, and Q3 Hormuz flows were about 42% of Q4 2025.",
+  "reasoning": "The closure and roughly 10% supply hit as of that time match; the 'terrifying second-order effects' are rhetorical and the full-year average is lower.",
+  "sources": [
+   "https://www.iea.org/reports/oil-market-report-august-2026",
+   "https://www.iea.org/reports/oil-market-report-september-2026",
+   "https://en.wikipedia.org/wiki/2026_Strait_of_Hormuz_crisis"
+  ]
+ },
+ {
+  "id": "16",
+  "verdict": "mixed",
+  "outcome": "Majors engaged faster than predicted: Chevron, Shell, Repsol and Eni signed deals in February-April, and Chevron pledged $7bn+ in September. But output only rose from about 1.0 to 1.3 mb/d by December, the highest since 2019.",
+  "reasoning": "The 'not anytime soon' on majors was wrong within months, while the 'no quick output rebound' held up.",
+  "sources": [
+   "https://commonslibrary.parliament.uk/research-briefings/cbp-12211/",
+   "https://www.thestreet.com/investing/stocks/chevron-shell-ink-more-surprising-venezuela-deals",
+   "https://www.axios.com/2026/01/09/us-oil-giants-noncommittal-on-venezuela"
+  ]
+ },
+ {
+  "id": "23",
+  "verdict": "right",
+  "outcome": "Delcy Rodriguez was sworn in as acting president on 5 January and remained in office in December, and Washington worked with her (sanctions licenses, a 31 August oil deal) instead of installing a new government.",
+  "reasoning": "It was removal, not regime change, and the same chavista government persisted with US tolerance.",
+  "sources": [
+   "https://commonslibrary.parliament.uk/research-briefings/cbp-12211/",
+   "https://en.wikipedia.org/wiki/2026_United_States_intervention_in_Venezuela"
+  ]
+ },
+ {
+  "id": "25",
+  "verdict": "mixed",
+  "outcome": "Sanctions relief came quickly: OFAC issued GL 47 on 3 February after the government reformed its hydrocarbons law, BCV sanctions were lifted, and GL 58 (5 May) allowed debt-restructuring advisers. Venezuela launched restructuring on 13 May, but as of October there was no negotiation or exchange.",
+  "reasoning": "Relief was tied to a compliant government, as predicted, but it came within a month, not 'probably not' after removal alone.",
+  "sources": [
+   "https://www.hklaw.com/en/insights/publications/2026/02/ofac-authorizes-certain-venezuelan-oil-sector-activities",
+   "https://www.atlanticcouncil.org/blogs/econographics/inside-the-power-struggle-over-venezuelas-debt-restructuring/"
+  ]
+ },
+ {
+  "id": "28",
+  "verdict": "too_early",
+  "outcome": "The restructuring remains in the preparatory stage as of October: Venezuela acknowledged $237.5bn of debt and no exchange or claims waterfall had been proposed. I found no public record of a US claim for naval deployment costs, though royalties and taxes go into a US-managed fund.",
+  "reasoning": "The creditor waterfall has not yet been negotiated, so this cannot be graded.",
+  "sources": [
+   "https://www.atlanticcouncil.org/blogs/econographics/inside-the-power-struggle-over-venezuelas-debt-restructuring/",
+   "https://commonslibrary.parliament.uk/research-briefings/cbp-12211/"
+  ]
+ },
+ {
+  "id": "32",
+  "verdict": "mixed",
+  "outcome": "Companies were not rushing in January (Axios: noncommittal), but Chevron, Shell, Repsol, Eni and others signed deals within months, and oil was central to US policy (US-managed revenue fund, 31 August deal). Output rose to 1.3 mb/d.",
+  "reasoning": "The capital-needs point held in the near term, but the claim that oil was not a convincing rationale is contradicted by how the US handled oil revenues.",
+  "sources": [
+   "https://www.axios.com/2026/01/09/us-oil-giants-noncommittal-on-venezuela",
+   "https://www.thestreet.com/investing/stocks/chevron-shell-ink-more-surprising-venezuela-deals",
+   "https://commonslibrary.parliament.uk/research-briefings/cbp-12211/"
+  ]
+ },
+ {
+  "id": "33",
+  "verdict": "mostly_right",
+  "outcome": "The US took control of how oil revenues are handled (royalties and taxes go into a US-managed fund, and a 31 August oil deal followed), while elections stayed unscheduled and Washington's priority was stability with Rodriguez. A Rubio roadmap for elections only came on 9 December.",
+  "reasoning": "The tribute-style arrangement fits the evidence; 'vassal state' is rhetorical.",
+  "sources": [
+   "https://www.hklaw.com/en/insights/publications/2026/02/ofac-authorizes-certain-venezuelan-oil-sector-activities",
+   "https://commonslibrary.parliament.uk/research-briefings/cbp-12211/",
+   "https://www.riotimesonline.com/venezuela-still-has-no-election-date-rodriguez-machado/"
+  ]
+ },
+ {
+  "id": "91",
+  "verdict": "mostly_right",
+  "outcome": "Large commitments came slowly and mostly from firms with existing assets (Chevron $7bn over five years, Repsol and Eni $2bn combined). Analysts through the year described persistent caution on legal durability and capital recovery.",
+  "reasoning": "The hard-sell view held for newcomers, but incumbents did commit.",
+  "sources": [
+   "https://www.axios.com/2026/01/09/us-oil-giants-noncommittal-on-venezuela",
+   "https://www.thestreet.com/investing/stocks/chevron-shell-ink-more-surprising-venezuela-deals",
+   "https://commonslibrary.parliament.uk/research-briefings/cbp-12211/"
+  ]
+ },
+ {
+  "id": "148",
+  "verdict": "mostly_wrong",
+  "outcome": "Within three weeks Venezuela rewrote its hydrocarbons law (29 January), OFAC issued licenses, and Shell, Repsol, Eni and Chevron signed deals despite the same ruling clique staying in power.",
+  "reasoning": "Serious investors did enter, though mostly legacy operators; the prediction was clearly off.",
+  "sources": [
+   "https://www.mayerbrown.com/en/insights/publications/2026/02/venezuela-transforms-hydrocarbons-sector-with-new-hydrocarbons-law-amendment",
+   "https://www.thestreet.com/investing/stocks/chevron-shell-ink-more-surprising-venezuela-deals"
+  ]
+ },
+ {
+  "id": "149",
+  "verdict": "mostly_wrong",
+  "outcome": "Venezuela saw oil output up about 30% and a government target of 6.5% GDP growth in 2026 (government target, not an independent estimate), with no political transition or established rights.",
+  "reasoning": "Recovery began without political rules, contradicting 'very little recovery'; the 6.5% figure is a government projection.",
+  "sources": [
+   "https://commonslibrary.parliament.uk/research-briefings/cbp-12211/",
+   "https://www.congress.gov/crs-product/R49186"
+  ]
+ },
+ {
+  "id": "150",
+  "verdict": "wrong",
+  "outcome": "The hydrocarbons law was amended on 29 January 2026, before this 9 February statement, allowing private firms full operational control via production-participation contracts, with royalty and tax terms in force from April.",
+  "reasoning": "The legislature changed the law quickly, so the premise that it could not be changed was wrong.",
+  "sources": [
+   "https://www.mayerbrown.com/en/insights/publications/2026/02/venezuela-transforms-hydrocarbons-sector-with-new-hydrocarbons-law-amendment"
+  ]
+ },
+ {
+  "id": "151",
+  "verdict": "condition_not_met",
+  "outcome": "No transition happened: as of December there was still no election date. The US prioritised stabilisation with the Rodriguez government rather than pressuring the clique to hand over power.",
+  "reasoning": "The conditional ('if enough pressure') was never met since Washington chose cooperation.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Next_Venezuelan_presidential_election",
+   "https://www.congress.gov/crs-product/R49186",
+   "https://www.riotimesonline.com/venezuela-still-has-no-election-date-rodriguez-machado/"
+  ]
+ },
+ {
+  "id": "152",
+  "verdict": "mixed",
+  "outcome": "Mass prisoner releases happened (about 1,200 released by December), but an election sequence was only set out by Rubio on 9 December, ten months later, with no election date and no clear threat of force.",
+  "reasoning": "One element (prisoner releases) came; the election timetable and force backing did not arrive in the days-and-weeks horizon.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2026_political_prisoner_release_in_Venezuela",
+   "https://www.riotimesonline.com/venezuela-still-has-no-election-date-rodriguez-machado/",
+   "https://www.congress.gov/crs-product/R49186"
+  ]
+ },
+ {
+  "id": "1178",
+  "verdict": "unverifiable",
+  "outcome": "No institutional transition had occurred as of December (no election date, Rodriguez still acting president), but the claim about what the US can or cannot achieve cannot be tested from public data.",
+  "reasoning": "An open-ended structural thesis with no measurable endpoint.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Next_Venezuelan_presidential_election",
+   "https://www.congress.gov/crs-product/R49186"
+  ]
+ },
+ {
+  "id": "1239",
+  "verdict": "right",
+  "outcome": "As of 20 December, no election date had been set, so no presidential election occurred in 2026. Rubio's 9 December roadmap implies a vote at least six months after a declared vacancy.",
+  "reasoning": "The call that there would be no 2026 election held.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Next_Venezuelan_presidential_election",
+   "https://www.riotimesonline.com/venezuela-still-has-no-election-date-rodriguez-machado/"
+  ]
+ },
+ {
+  "id": "1242",
+  "verdict": "mixed",
+  "outcome": "Several large firms (Chevron, Shell, Repsol, Eni, BP) are authorised under GL 50A and have signed deals, including Chevron's $7bn plan in September. But ExxonMobil and ConocoPhillips have not returned, and analysts describe majors as cautious about legal durability.",
+  "reasoning": "Partly right for newcomers, but the claim that only small firms would go in is contradicted by incumbents' commitments.",
+  "sources": [
+   "https://www.thestreet.com/investing/stocks/chevron-shell-ink-more-surprising-venezuela-deals",
+   "https://commonslibrary.parliament.uk/research-briefings/cbp-12211/",
+   "https://www.axios.com/2026/01/09/us-oil-giants-noncommittal-on-venezuela"
+  ]
+ },
+ {
+  "id": "22",
+  "verdict": "right",
+  "outcome": "Cuba became the next focus: a US fuel blockade since January, Cuba GDP down about 11-12%, escalating sanctions in December, and Pentagon options reported. No US military action had occurred by 20 December.",
+  "reasoning": "Matches both parts: heavy pressure on Cuba, no near-term military action to date.",
+  "sources": [
+   "https://www.npr.org/2026/12/17/nx-s1-6081561/cuba-us-venezuela-castro-trump-rubio",
+   "https://www.aljazeera.com/news/2026/12/20/cuba-warns-against-us-invasion-will-trump-topple-its-communist-government",
+   "https://www.pbs.org/newshour/politics/as-trump-administration-rhetoric-against-cuba-rises-how-likely-is-the-u-s-to-invade"
+  ]
+ },
+ {
+  "id": "473",
+  "verdict": "too_early",
+  "outcome": "As of 20 December, Cuba had not aligned with Washington: Diaz-Canel was defiant ('hell on earth' if attacked) though he admitted there were direct talks with the US and Trump said officials would 'have no choice but to fall'.",
+  "reasoning": "The 12-month window runs to April 2027, with no deal or leadership change yet.",
+  "sources": [
+   "https://www.npr.org/2026/12/17/nx-s1-6081561/cuba-us-venezuela-castro-trump-rubio",
+   "https://www.aljazeera.com/news/2026/12/20/cuba-warns-against-us-invasion-will-trump-topple-its-communist-government",
+   "https://www.pbs.org/newshour/politics/as-trump-administration-rhetoric-against-cuba-rises-how-likely-is-the-u-s-to-invade"
+  ]
+ },
+ {
+  "id": "474",
+  "verdict": "right",
+  "outcome": "Lula won the 25 October runoff with 51.79% against Flavio Bolsonaro's 48.21%, a fourth term.",
+  "reasoning": "Direction and outcome matched, though the race was closer than 'much more likely' suggests.",
+  "sources": [
+   "https://www.npr.org/2026/10/25/nx-s1-6016299/brazil-lula-bolsonaro-election",
+   "https://www.cnn.com/2026/10/26/americas/brazil-election-results-takeaways-latam-hk-intl"
+  ]
+ },
+ {
+  "id": "475",
+  "verdict": "mostly_wrong",
+  "outcome": "Argentina's annual inflation was 31.9% in November (33.1% in October), so 2026 will likely end near 30-32%, not 40-45%.",
+  "reasoning": "The shock did push inflation above the 20-25% some expected, but at about 31-32% it is closer to 25% than to the 40-45% called for.",
+  "sources": [
+   "https://www.investing.com/news/economy-news/argentina-monthly-inflation-slows-to-15-in-november-5088099",
+   "https://batimes.com.ar/news/economy/argentina-november-inflation-slows-to-15-lowest-monthly-reading-of-year.phtml"
+  ]
+ },
+ {
+  "id": "477",
+  "verdict": "mostly_right",
+  "outcome": "Chile's Kast approval fell from about 59% at inauguration to 33% by mid-April (29% late April) after a fuel-price spike, a steeper drop than described. Milei's approval was 33.9-37.2% in April depending on the poll.",
+  "reasoning": "Direction and magnitude broadly right; Milei's 'below 35%' held in some polls only.",
+  "sources": [
+   "https://www.riotimesonline.com/kast-approval-collapse-33-percent-chile-fuel-crisis/",
+   "https://www.riotimesonline.com/milei-approval-ranking-argentina-april-2026-cb-global/"
+  ]
+ },
+ {
+  "id": "479",
+  "verdict": "mixed",
+  "outcome": "Ecuador's homicides ran about 11% below 2025 through mid-2026 (from a record 51 per 100,000), while remaining historically high. Noboa's approval rose to about 47% in September and ended the year at 39.6%.",
+  "reasoning": "Crime did not clearly rise and popularity did not clearly fall, though the security results remain poor.",
+  "sources": [
+   "https://www.expatecuador.com/en/articles/ecuador-police-violent-deaths-down-11-percent-2026",
+   "https://www.prensa-latina.cu/2026/12/15/noboa-cierra-2026-con-396-por-ciento-de-aprobacion-en-ecuador/",
+   "https://insightcrime.org/news/why-ecuador-is-losing-its-fight-against-organized-crime/"
+  ]
+ },
+ {
+  "id": "1244",
+  "verdict": "mostly_right",
+  "outcome": "The oil shock hurt several incumbents: Kast's approval collapsed on fuel prices, Milei fell, and Colombia's left government lost to a right-wing outsider in June. Lula still won re-election in October.",
+  "reasoning": "Broadly supported, with Lula a notable counterexample.",
+  "sources": [
+   "https://www.riotimesonline.com/kast-approval-collapse-33-percent-chile-fuel-crisis/",
+   "https://www.aljazeera.com/news/2026/6/22/colombian-right-wing-candidate-de-la-espriella-wins-tight-presidential-race",
+   "https://www.npr.org/2026/10/25/nx-s1-6016299/brazil-lula-bolsonaro-election"
+  ]
+ },
+ {
+  "id": "1246",
+  "verdict": "mixed",
+  "outcome": "Evidence is split: Lula beat Bolsonaro in a race framed by US influence and CNN described it as halting the region's right-wing wave, while Trump-aligned de la Espriella won in Colombia and others did not visibly pay a penalty.",
+  "reasoning": "Some penalty is plausible in Brazil but it was not uniform across countries.",
+  "sources": [
+   "https://www.cnn.com/2026/10/26/americas/brazil-election-results-takeaways-latam-hk-intl",
+   "https://www.aljazeera.com/news/2026/6/22/colombian-right-wing-candidate-de-la-espriella-wins-tight-presidential-race"
+  ]
+ }
+]

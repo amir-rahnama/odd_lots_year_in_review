@@ -1,0 +1,108 @@
+{
+  "slug": "2026-07-13_bf18344e",
+  "date": "2026-07-13",
+  "title": "Why AI Might Actually Create More Work for Lawyers",
+  "guests": [{"name": "Gary Wingens", "affiliation": "Lowenstein Sandler (Chair)"}],
+  "summary": "Lowenstein Sandler's chair argues that AI cuts the cost of legal tasks (a 70% drop on a trust-agreement diligence project) but expands total legal work via a Jevons paradox, while hourly rates keep rising even as prices for deals fall. He says firms will not build their own models, that all-you-can-eat AI pricing is moving to tokens with unknown true costs, and that junior lawyers will do more interesting work sooner.",
+  "themes": ["ai_jobs_economy", "ai_industry"],
+  "claims": [
+    {
+      "speaker": "Gary Wingens",
+      "speaker_role": "guest",
+      "theme": "ai_jobs_economy",
+      "subject": "AI and lawyer demand (Jevons paradox)",
+      "claim": "Wingens argues that cheaper legal work (e.g. 70% lower diligence and discovery costs) makes previously uneconomic deals and lawsuits worthwhile, so total legal work expands and law firms do fine economically.",
+      "quote": "I think that the Jevons paradox applies to legal.",
+      "kind": "thesis",
+      "horizon": "coming years",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Gary Wingens",
+      "speaker_role": "guest",
+      "theme": "ai_jobs_economy",
+      "subject": "Law firm hourly rates",
+      "claim": "Wingens expects top-tier hourly rates to keep rising (2025 rates were up 10.1% at the largest firms versus about 3% CPI) even as the total price of client solutions falls because they take fewer hours.",
+      "quote": "I would expect those hourly rates will continue to go up.",
+      "kind": "forecast",
+      "horizon": "coming years",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Gary Wingens",
+      "speaker_role": "guest",
+      "theme": "ai_jobs_economy",
+      "subject": "Billable hour model",
+      "claim": "Wingens says AI should finally push law toward project- or outcome-based pricing, though hourly billing will persist in many cases.",
+      "quote": "We should be able to move to project-based pricing or outcome-based pricing. I think that that will finally take off.",
+      "kind": "forecast",
+      "horizon": "coming years",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Gary Wingens",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "Enterprise AI token pricing",
+      "claim": "Wingens says enterprise AI tools sold on all-you-can-eat pricing are all going to switch to token-based pricing (Claude first), and that the true cost of AI labor is unknown because it may be subsidized by investors.",
+      "quote": "They're all going to be switching to token-based pricing. Claude is doing it first.",
+      "kind": "forecast",
+      "horizon": "near term",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Gary Wingens",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "Law firms building their own AI models",
+      "claim": "Wingens says law firms won't train their own foundation models and will customize existing ones with their own playbooks and data, calling it unrealistic even for Kirkland.",
+      "quote": "I don't think that's realistic for a firm of our size. I don't think it's even realistic for a Kirkland.",
+      "kind": "forecast",
+      "horizon": "coming years",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Gary Wingens",
+      "speaker_role": "guest",
+      "theme": "ai_jobs_economy",
+      "subject": "In-house legal teams",
+      "claim": "Wingens expects large clients with dedicated legal teams to keep more routine legal work in-house, as banks already did with ISDA work, while outside firms keep value where market knowledge matters.",
+      "quote": "you will see larger clients that have dedicated legal teams keeping more of the routine legal work in-house.",
+      "kind": "forecast",
+      "horizon": "coming years",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Gary Wingens",
+      "speaker_role": "guest",
+      "theme": "ai_jobs_economy",
+      "subject": "AI and junior lawyers",
+      "claim": "Wingens says AI removes tedious tasks first, so junior lawyers will do more interesting work sooner and the firm has not cut its associate hiring, though training methods must change.",
+      "quote": "Junior lawyers, I think, are going to be doing more interesting work sooner.",
+      "kind": "thesis",
+      "horizon": "coming years",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Tracy Alloway",
+      "speaker_role": "host",
+      "theme": "ai_jobs_economy",
+      "subject": "AI and bureaucracy",
+      "claim": "Alloway worries that AI will not raise productivity but will be used by all sides to expand bureaucracy and busywork indefinitely.",
+      "quote": "you could have a situation where AI is just used to expand bureaucracy forever and ever and ever.",
+      "kind": "thesis",
+      "horizon": "long run",
+      "specificity": "vague",
+      "checkable_by_dec_2026": false
+    }
+  ],
+  "best_analogy": {"speaker": "Joe Weisenthal", "quote": "First spend 15 years learning how to clean rice or whatever it is, and then we get to sushi."},
+  "funny_moment": {"quote": "Two minutes of your billable time.", "context": "After Wingens says his Claude usage cost $36 this month, Tracy quips about it in lawyer-hours."}
+}

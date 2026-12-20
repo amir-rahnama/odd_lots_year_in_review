@@ -1,0 +1,108 @@
+{
+  "slug": "2026-08-21_8387538d",
+  "date": "2026-08-21",
+  "title": "Jasmine Sun on What the AI Industry Got Wrong About the Public Backlash",
+  "guests": [{"name": "Jasmine Sun", "affiliation": "Independent writer (Substack)"}],
+  "summary": "After reporting in Wisconsin and Michigan, Sun argues the data center backlash is driven less by misinformation than by distrust of corporations and local officials, and by a lack of any compelling pro-AI pitch beyond property taxes. She argues the AI industry, fixated on jobs and existential risk, missed this flashpoint, that deals are shifting toward communities extracting more, and that domestic politics will constrain the US AI build-out.",
+  "themes": ["ai_industry", "us_politics", "real_economy_labor"],
+  "claims": [
+    {
+      "speaker": "Jasmine Sun",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "AI data center buildout constraints",
+      "claim": "Domestic political opposition will constrain the US AI build-out, pushing companies to build compute abroad in Canada, Australia and Europe.",
+      "quote": "I think that the domestic politics will be a constraint on the build out.",
+      "kind": "forecast",
+      "horizon": "next few years",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Jasmine Sun",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "data center community deals",
+      "claim": "Data center deals are flipping from communities offering subsidies to developers toward developers offering more to communities, with NDAs and tax breaks falling out of favor.",
+      "quote": "the data center deals that are getting made in 2026 and beyond in light of the backlash are much more, how much can we offer your community to let us build here?",
+      "kind": "thesis",
+      "horizon": "2026 and beyond",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Jasmine Sun",
+      "speaker_role": "guest",
+      "theme": "us_politics",
+      "subject": "state data center moratoriums",
+      "claim": "State-level moratoriums and standards, such as those from Hochul and Abbott, could ultimately help developers by replacing town-by-town negotiations with uniform rules.",
+      "quote": "You could also see a world where that's better for data center developers because they no longer have to manage all of these individual negotiation processes quite as much",
+      "kind": "forecast",
+      "horizon": "next 1-2 years",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Jasmine Sun",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "data center community benefits",
+      "claim": "Offering larger payments to communities may backfire because bigger numbers increase suspicion of dark money or an AI bubble.",
+      "quote": "sometimes the bigger the numbers, the more suspicious people get",
+      "kind": "thesis",
+      "horizon": "current",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Jasmine Sun",
+      "speaker_role": "guest",
+      "theme": "us_politics",
+      "subject": "public opinion on data centers",
+      "claim": "Roughly 70-30 of voters in both parties oppose data centers, but the issue is highly salient only for those living near one and is not a top-five electoral issue elsewhere.",
+      "quote": "the polls still show that 70, 30, you're roughly against data centers.",
+      "kind": "thesis",
+      "horizon": "current",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Jasmine Sun",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "AI bubble",
+      "claim": "Construction and trades workers building data centers in the Midwest widely believe AI is probably a bubble, even as they profit from it.",
+      "quote": "they all thought that AI was maybe a bubble or like probably a bubble.",
+      "kind": "thesis",
+      "horizon": "next 1-3 years",
+      "specificity": "vague",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Jasmine Sun",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "AI lab safety priorities",
+      "claim": "AI lab insiders are now most worried about alignment, cyber and bio risks, while treating the data center backlash as a public-perception issue.",
+      "quote": "the thing that they are truly, truly worried about right now is, I think, alignment, cyber and bio risk.",
+      "kind": "thesis",
+      "horizon": "current",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Tracy Alloway",
+      "speaker_role": "host",
+      "theme": "ai_industry",
+      "subject": "AI capex costs",
+      "claim": "As tax-guarantee and community-benefit templates become standard, hyperscalers will have to pay up for data center sites, adding to their liabilities and costs.",
+      "quote": "hyperscalers and data center companies are really going to have to pay up for that space.",
+      "kind": "forecast",
+      "horizon": "coming years",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    }
+  ],
+  "best_analogy": {"speaker": "Jasmine Sun", "quote": "when I was growing up in Milwaukee, like we knew that when we saw like the smoke stocks and we heard the noise, that was what was going to feed our kids."},
+  "funny_moment": {"quote": "I don't like data centers because I'm worried they're going to kill me. We are not the same.", "context": "Joe contrasts his reason for fearing data centers with local residents worried about noise."}
+}

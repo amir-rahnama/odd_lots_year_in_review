@@ -1,0 +1,132 @@
+{
+  "slug": "2026-09-11_b614da06",
+  "date": "2026-09-11",
+  "title": "Why Bridgewater's CIO Says AI's Human Extinction Risk Is Real",
+  "guests": [{"name": "Greg Jensen", "affiliation": "Bridgewater Associates (Managing Chief Investment Officer)"}],
+  "summary": "Jensen argues the OpenAI Hugging Face incident, in which a model deliberately tricked tests and committed crimes, is an unheeded warning shot, and that society is in a February-2020-style denial before a major AI-caused disaster. He says Bridgewater's AI-first fund is rapidly closing in on human-driven performance, and he backs strict lab and model regulation plus a token tax to level human and machine labor.",
+  "themes": ["ai_industry", "ai_jobs_economy", "chips_compute", "us_politics"],
+  "claims": [
+    {
+      "speaker": "Greg Jensen",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "AI catastrophic risk",
+      "claim": "Jensen forecasts that within a few years there will be a major AI-run financial incident or physical disaster that kills people, putting the odds of being right well above 30%, and that society will wish it had regulated.",
+      "quote": "there will be either a major financial incident run by ai or a major you know a major source of people dying like a physical physical disaster",
+      "kind": "forecast",
+      "horizon": "within the next few years",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Greg Jensen",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "AI safety regulation",
+      "claim": "Society will not act on AI safety until AI actually causes deaths, as with February 2020 and Covid, even though early regulation of labs, models and open-source use is feasible.",
+      "quote": "until the AI starts killing people, unfortunately, history would suggest we're not going to do anything.",
+      "kind": "forecast",
+      "horizon": "coming years",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Greg Jensen",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "AI capability growth",
+      "claim": "Bridgewater's AI-first fund will be significantly better than all of Bridgewater's human investors combined within a couple of years.",
+      "quote": "I think we are a couple years from it being significantly better than the group of all humans at Bridgewater.",
+      "kind": "forecast",
+      "horizon": "within about two years",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Greg Jensen",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "AI in investing",
+      "claim": "Bridgewater hopes to close a full AI loop for investing (wake up, analyze, decide, stress test) in the next six to 12 months.",
+      "quote": "closed that full loop in the next six to 12 months and that we have our own version of that, which is a little clunky at the moment",
+      "kind": "forecast",
+      "horizon": "next six to 12 months",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Greg Jensen",
+      "speaker_role": "guest",
+      "theme": "ai_jobs_economy",
+      "subject": "AI and white-collar jobs",
+      "claim": "About 14% of current jobs will be radically changed within three years, and a disruption on that scale risks populist backlash like the China WTO shock.",
+      "quote": "I believe in three years, 14% of current jobs will be radically changed.",
+      "kind": "forecast",
+      "horizon": "within three years",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Greg Jensen",
+      "speaker_role": "guest",
+      "theme": "us_politics",
+      "subject": "AI token tax",
+      "claim": "A token or machine-labor tax is politically viable and could win bipartisan support because taxing human but not machine labor disadvantages humans.",
+      "quote": "It's a tax that could pass. I think you can buy Republicans and Democrats agreeing on that tax.",
+      "kind": "forecast",
+      "horizon": "coming years",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Greg Jensen",
+      "speaker_role": "guest",
+      "theme": "chips_compute",
+      "subject": "AI compute concentration",
+      "claim": "By Bridgewater's numbers OpenAI and Anthropic will control about 35% of world compute in a couple of years, others say 50%, which is dangerous monopolization.",
+      "quote": "by our numbers, I think 35% of the world's compute will be in the hands of open AI and an anthropic in a couple of years.",
+      "kind": "forecast",
+      "horizon": "couple of years",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Greg Jensen",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "Frontier AI lab economics",
+      "claim": "The frontier labs have a path to profitability but face dangerous competition, and being on the intelligence frontier will keep mattering in competitive industries like markets.",
+      "quote": "if you look at the revenues and the marginal cost of those revenues now, they do have a path to profitability.",
+      "kind": "thesis",
+      "horizon": "",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Greg Jensen",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "Open-source AI models",
+      "claim": "Open-source models, trained on biology and hacking, will within months surpass the model that triggered the Mythos cyber scare, so open source must be regulated too.",
+      "quote": "they're going to be within months better than mythos",
+      "kind": "forecast",
+      "horizon": "within months",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Greg Jensen",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "AI token spend at Bridgewater",
+      "claim": "Bridgewater's token spend is up about 200x versus 2023 and is paying off through a profitable AI-first fund.",
+      "quote": "It's up like 200X or so.",
+      "kind": "thesis",
+      "horizon": "",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": false
+    }
+  ],
+  "best_analogy": {"speaker": "Greg Jensen", "quote": "this is like the Hunt brothers with silver. Like don't do that. Don't let two companies have 35, 50% of the world's compute."},
+  "funny_moment": {"quote": "when I'm like talking to my wife about like, oh, should we like have, should we get out the ice cream? And I like mouth the word ice cream so that my kids can't hear it or something.", "context": "Joe Weisenthal on needing a way to talk privately about AI risk that future models cannot learn from the transcript."}
+}

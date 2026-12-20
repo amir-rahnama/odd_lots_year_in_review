@@ -1,0 +1,96 @@
+{
+  "slug": "2026-04-25_b5332c19",
+  "date": "2026-04-25",
+  "title": "Understanding the Most Viral Chart in Artificial Intelligence",
+  "guests": [{"name": "Chris Painter", "affiliation": "METR"}, {"name": "Joel Becker", "affiliation": "METR"}],
+  "summary": "METR's leaders argue that the length of tasks AI can complete (measured by human completion time) has been doubling about every four months, not seven, and shows no sign of slowing in the near term because compute investment is already baked in. They are candid that the measure covers a narrow, software-focused task slice, overstates real-world productivity somewhat, and has weak baselines.",
+  "themes": ["ai_industry", "chips_compute", "ai_jobs_economy"],
+  "claims": [
+    {
+      "speaker": "Joel Becker",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "AI time horizon doubling time",
+      "claim": "AI task time horizons are doubling about every four months, faster than the earlier seven-month estimate, with some chance of speeding up again.",
+      "quote": "it's very clear that the answer to that is the four-month doubling time and not this seven-month doubling time.",
+      "kind": "forecast",
+      "horizon": "near term",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Joel Becker",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "AI model capability progress",
+      "claim": "Capabilities progress is unlikely to slow in the next few years because compute and data-center investments are already baked in.",
+      "quote": "it's hard for me to consider it plausible that it will slow down in the next at least small number of years",
+      "kind": "forecast",
+      "horizon": "next few years (through 2027-2028)",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Joel Becker",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "AI 80% reliability time horizon",
+      "claim": "The 80% reliability time horizon is roughly five times shorter than the 50% one but shows the same pace, so 80% reliability would match today's 50% level in about eight months.",
+      "quote": "in eight months' time, you're going to have the same 80% success rate roughly as you do 50% success rate today.",
+      "kind": "forecast",
+      "horizon": "about eight months from April 2026",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Joel Becker",
+      "speaker_role": "guest",
+      "theme": "chips_compute",
+      "subject": "AI compute R&D spend",
+      "claim": "Frontier labs' R&D compute spend has risen exponentially at essentially the same rate as time horizon progress.",
+      "quote": "it's risen exponentially at essentially the same rate as time horizon progress.",
+      "kind": "thesis",
+      "horizon": "recent years",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Chris Painter",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "Chinese AI models vs US frontier",
+      "claim": "Chinese models lag US frontier models by roughly nine to twelve months, and by more on time horizon than on benchmark scores.",
+      "quote": "the Chinese models have been something like, you know, nine to 12 months, let's say, behind the US models.",
+      "kind": "thesis",
+      "horizon": "ongoing",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Joel Becker",
+      "speaker_role": "guest",
+      "theme": "ai_jobs_economy",
+      "subject": "AI productivity gains in practice",
+      "claim": "Benchmark results somewhat overestimate real-world productivity because real tasks are messier and need verification, but productivity gains will show up increasingly as frictions shrink.",
+      "quote": "I think that the productivity improvements are also going to show up increasingly.",
+      "kind": "forecast",
+      "horizon": "coming years",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Chris Painter",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "AI debt-funded data center build-out and safety",
+      "claim": "Debt-financed data-center commitments could create financial pressure to keep scaling even if evidence of loss-of-control risk emerges.",
+      "quote": "Do you now have like a financial commitment to build up those data centers and like continue kind of the pace of progress?",
+      "kind": "thesis",
+      "horizon": "coming years",
+      "specificity": "vague",
+      "checkable_by_dec_2026": false
+    }
+  ],
+  "best_analogy": {"speaker": "Tracy Allaway", "quote": "OpenAI was sort of like the Manhattan Project, except the goal was to not build the bomb at the very end, if that makes any sense."},
+  "funny_moment": {"quote": "Joe, these are the future jobs for displaced engineers, right? It's competing against the codes for benchmark purposes.", "context": "Tracy jokes that human baselining against AI models will be the last job for displaced engineers."}
+}

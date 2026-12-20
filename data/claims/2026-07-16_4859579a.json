@@ -1,0 +1,51 @@
+{
+  "slug": "2026-07-16_4859579a",
+  "date": "2026-07-16",
+  "title": "Why Soccer Analytics Works Like Volatility Arbitrage Trading",
+  "guests": [
+    {"name": "Mike Treacy", "affiliation": "Apex Fintech Solutions (head of risk); advises Austin FC"},
+    {"name": "Joris Bekkers", "affiliation": "Soccer analytics consultant"}
+  ],
+  "summary": "Soccer analytics has moved from on-ball event data to tracking data and soon full-body pose, and the guests argue the game is a set of distributions much like volatility trading, with a hard translation problem between model output and coaches. Treacy applies a portfolio-management view to MLS salary-cap slots, and the hosts muse that chess-like computability may apply to everything.",
+  "themes": ["other"],
+  "claims": [
+    {
+      "speaker": "Mike Treacy",
+      "speaker_role": "guest",
+      "theme": "other",
+      "subject": "Soccer analytics and volatility trading",
+      "claim": "Treacy argues that every aspect of soccer (match performance, player output, seasonal outcomes with relegation) is a distribution, so working in soccer resembles volatility trading: highly levered bets on imperfect, weakly predictive information.",
+      "quote": "soccer is unique because I'd say every aspect of the game is distribution.",
+      "kind": "thesis",
+      "horizon": "n/a",
+      "specificity": "vague",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Joris Bekkers",
+      "speaker_role": "guest",
+      "theme": "other",
+      "subject": "Soccer tracking data and body pose",
+      "claim": "Bekkers expects soccer data to move from tracking coordinates to full skeletal body-pose data, an even denser data set that models will use.",
+      "quote": "at some point, we will get full body pose so we know where the whole skeleton of all players are basically.",
+      "kind": "forecast",
+      "horizon": "unspecified, 'at some point'",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Joe Weisenthal",
+      "speaker_role": "host",
+      "theme": "other",
+      "subject": "Computability of art and intuition",
+      "claim": "Weisenthal reflects that, as with chess, soccer and likely most things in life may reduce to discrete events a computer can model, leaving little room for unmodelable intuition.",
+      "quote": "It's probably just computers all the way down.",
+      "kind": "thesis",
+      "horizon": "long run",
+      "specificity": "vague",
+      "checkable_by_dec_2026": false
+    }
+  ],
+  "best_analogy": {"speaker": "Mike Treacy", "quote": "Tracy, I'm going to give you $10 million. You can spend $2 million on NVIDIA, $7 million on Walmart, and $1 million on a speculative biotech stock."},
+  "funny_moment": {"quote": "There's a rich fountain of bad data.", "context": "Joe's quip after the guests explain that a nine-man Tottenham match produced a skewed three-goal game that distorts a player's season stats."}
+}

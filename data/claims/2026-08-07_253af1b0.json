@@ -1,0 +1,72 @@
+{
+  "slug": "2026-08-07_253af1b0",
+  "date": "2026-08-07",
+  "title": "How a Sardine Gets From the Ocean to a Can",
+  "guests": [{"name": "Becca Millstein", "affiliation": "Fishwife"}],
+  "summary": "Fishwife's founder explains how a premium tinned-fish brand sources from family-owned European canneries, and how Morocco's frozen-sardine export ban has left retail shelves empty and sent sardine demand soaring. She argues climate-driven shifts in sardine stocks, not overfishing, are the likeliest cause, and that sardine prices will rise.",
+  "themes": ["food_agriculture", "tariffs_trade"],
+  "claims": [
+    {
+      "speaker": "Becca Millstein",
+      "speaker_role": "guest",
+      "theme": "food_agriculture",
+      "subject": "sardine prices",
+      "claim": "Fishwife expects its sardine prices to rise as the two certified fisheries it sources from become more competitive amid the Moroccan shortage.",
+      "quote": "I do think that we expect our sardine prices to go up.",
+      "kind": "forecast",
+      "horizon": "coming months",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Becca Millstein",
+      "speaker_role": "guest",
+      "theme": "food_agriculture",
+      "subject": "Moroccan sardine shortage cause",
+      "claim": "The Moroccan sardine decline is most likely a climate story (warming waters, shifting migration, leaner plankton) rather than overfishing, given the fishery's strong regulation.",
+      "quote": "overfishing is not not the main culprit.",
+      "kind": "thesis",
+      "horizon": "current",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Becca Millstein",
+      "speaker_role": "guest",
+      "theme": "food_agriculture",
+      "subject": "premium tinned fish demand",
+      "claim": "Consumers are willing to pay for high-quality products, so Fishwife's brand moat has kept new premium entrants fewer than in other hot categories.",
+      "quote": "in terms of like categories that clearly have heat, I would say ours has had less meaningful new entrants than many.",
+      "kind": "thesis",
+      "horizon": "current",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Joe Weisenthal",
+      "speaker_role": "host",
+      "theme": "inflation",
+      "subject": "food inflation trading up",
+      "claim": "Food inflation is driving trade-up behavior: when the commodity version becomes scarce or pricey, shoppers move to premium versions.",
+      "quote": "I honestly think the trading up phenomenon when it comes to food inflation is a real thing.",
+      "kind": "thesis",
+      "horizon": "current",
+      "specificity": "vague",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Joe Weisenthal",
+      "speaker_role": "host",
+      "theme": "food_agriculture",
+      "subject": "commodity vs premium supply chains",
+      "claim": "Shocks to the commodity sardine supply chain will inevitably spill over into the premium supply chain.",
+      "quote": "the impairment of the sort of commodity supply chain will invariably affect the premium supply chain.",
+      "kind": "thesis",
+      "horizon": "current",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    }
+  ],
+  "best_analogy": null,
+  "funny_moment": {"quote": "i hate a skinny plankton", "context": "Tracy quips about leaner, less fatty plankton as one theory for the sardine shortage."}
+}

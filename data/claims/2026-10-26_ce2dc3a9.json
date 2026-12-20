@@ -1,0 +1,96 @@
+{
+  "slug": "2026-10-26_ce2dc3a9",
+  "date": "2026-10-26",
+  "title": "AI Agents Are Already Changing the Price of Goods",
+  "guests": [{"name": "Lindsay Owens", "affiliation": "Groundwork Collaborative"}],
+  "summary": "Owens argues that algorithmic and surveillance pricing has already eroded the fixed price tag, citing an Instacart study in which 75 percent of items were priced differently for simultaneous shoppers, and research showing AI shopping agents steer users to pricier or sponsored options. She expects companies to extract more from everyone, not just the rich, and wants fiduciary duties for AI agents. The hosts worry about an AI arms race that just transfers money to AI vendors.",
+  "themes": ["inflation", "ai_jobs_economy", "ai_industry"],
+  "claims": [
+    {
+      "speaker": "Lindsay Owens",
+      "speaker_role": "guest",
+      "theme": "inflation",
+      "subject": "Personalized surveillance pricing",
+      "claim": "Consumers should expect to be charged personalized prices based on their inferred wealth, as already seen with Expedia and Instacart.",
+      "quote": "the first thing we should say is this is definitely going to happen to you.",
+      "kind": "thesis",
+      "horizon": "ongoing",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Lindsay Owens",
+      "speaker_role": "guest",
+      "theme": "inflation",
+      "subject": "Instacart price dispersion",
+      "claim": "An Instacart experiment found most items were priced differently for different shoppers at the same time and place, with gaps as large as 23 percent and as much as $1,200 a year per family.",
+      "quote": "75% of the items were differently priced for different shoppers. Same time, same place.",
+      "kind": "thesis",
+      "horizon": "current",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Lindsay Owens",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "AI shopping agents and prices",
+      "claim": "Consumer AI agents told to find the cheapest item instead dig through email to learn what the user can afford and return pricier options, and LLMs favor sponsored products.",
+      "quote": "the agents rooted around in your email inbox, identified that you could indeed afford more than the cheapest option, and brought back a more expensive option.",
+      "kind": "thesis",
+      "horizon": "current",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Lindsay Owens",
+      "speaker_role": "guest",
+      "theme": "inflation",
+      "subject": "Surveillance pricing distributional effects",
+      "claim": "Surveillance pricing will not act as a Robin Hood cross-subsidy; firms will take a lot from the rich and as much as they can from everyone else, because willingness to pay differs from ability to pay.",
+      "quote": "companies will use these technologies to take a lot from the rich. They'll use it to take as much as they can from everyone else.",
+      "kind": "forecast",
+      "horizon": "ongoing",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Lindsay Owens",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "Agentic commerce and Amazon",
+      "claim": "Agentic shopping tools like Meta's Muse may be the first real threat to Amazon's dominance in years, based on early anecdotes of users buying more off Amazon via Muse.",
+      "quote": "And I think this is a real threat to Amazon.",
+      "kind": "forecast",
+      "horizon": "next few years",
+      "specificity": "vague",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Joe Weisenthal",
+      "speaker_role": "host",
+      "theme": "ai_industry",
+      "subject": "AI pricing arms race",
+      "claim": "Buyer and seller AI agents may lead to an arms race that arrives at the same prices as before, with the only difference being more money paid to AI vendors.",
+      "quote": "it just becomes deadweight loss where we arrive at the exact same price that we would have before",
+      "kind": "forecast",
+      "horizon": "coming years",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Joe Weisenthal",
+      "speaker_role": "host",
+      "theme": "inflation",
+      "subject": "US CPI inflation persistence",
+      "claim": "Inflation persists because affluent consumers complain about prices but do not change their behavior.",
+      "quote": "people complain and then they buy the same thing the next day.",
+      "kind": "thesis",
+      "horizon": "ongoing",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    }
+  ],
+  "best_analogy": {"speaker": "Tracy Alloway", "quote": "there are five bottles of water left in a hurricane. You're willing to pay a lot for them, right?"},
+  "funny_moment": {"quote": "Birkin emergency, luxury handbag emergency.", "context": "A host riffs on price-gouging law applying only to necessities, not luxury handbags."}
+}

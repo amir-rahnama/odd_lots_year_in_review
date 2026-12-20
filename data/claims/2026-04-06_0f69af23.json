@@ -1,0 +1,108 @@
+{
+  "slug": "2026-04-06_0f69af23",
+  "date": "2026-04-06",
+  "title": "Gina Raimondo on How European Industry Is Getting Crushed",
+  "guests": [{"name": "Gina Raimondo", "affiliation": "Council on Foreign Relations; former US Commerce Secretary"}],
+  "summary": "Raimondo argues China is hollowing out European industry (especially Germany) with subsidized dumping, so Europe cozying up to China is self-destructive and the US should be rebuilding allied supply chains rather than alienating partners. On AI, she is an optimist on eventual job creation but warns that a mismanaged transition, with 15% unemployment and no cushioning system, would be automating America's decline and could trigger regulation to stop AI.",
+  "themes": ["europe", "china", "ai_jobs_economy", "chips_compute"],
+  "claims": [
+    {
+      "speaker": "Gina Raimondo",
+      "speaker_role": "guest",
+      "theme": "europe",
+      "subject": "European industry and China imports",
+      "claim": "China's subsidize-and-dump strategy, with Chinese imports into Europe up 20-30% year to date, will gut Germany's industrial base.",
+      "quote": "the german industrial base is going to get crushed",
+      "kind": "forecast",
+      "horizon": "coming years",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Gina Raimondo",
+      "speaker_role": "guest",
+      "theme": "geopolitics_other",
+      "subject": "US-Europe alliance and China strategy",
+      "claim": "The administration's biggest China-strategy mistake is angering allies, since the US cannot compete with China technologically or economically without Europe and others.",
+      "quote": "I don't think we can effectively compete with China economically, technologically without allies.",
+      "kind": "thesis",
+      "horizon": "",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Gina Raimondo",
+      "speaker_role": "guest",
+      "theme": "ai_jobs_economy",
+      "subject": "AI and white-collar jobs",
+      "claim": "Eventually, by the middle innings of the AI revolution, there will be more jobs than before, though the transition will be painful.",
+      "quote": "when we get to the fifth or sixth inning of this AI revolution, whatever you want to call it, I firmly believe there will be more jobs.",
+      "kind": "forecast",
+      "horizon": "mid-stage of AI revolution, years out",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Gina Raimondo",
+      "speaker_role": "guest",
+      "theme": "ai_jobs_economy",
+      "subject": "AI-driven unemployment and political stability",
+      "claim": "If tens of millions of Americans are put out of work abruptly by AI, it would destabilize democracy; she names 15% unemployment, civil unrest and political violence as the failure case.",
+      "quote": "putting tens of millions of Americans out of work precipitously will create the end of democracy",
+      "kind": "forecast",
+      "horizon": "if AI displacement is rapid and unmanaged",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Gina Raimondo",
+      "speaker_role": "guest",
+      "theme": "ai_jobs_economy",
+      "subject": "AI adoption speed at large companies",
+      "claim": "Big enterprises move slowly, so a fully agentic transformation takes years rather than months, and mass layoffs will not happen overnight.",
+      "quote": "it takes years, not months, which means we have a minute to figure it out.",
+      "kind": "forecast",
+      "horizon": "next few years",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Gina Raimondo",
+      "speaker_role": "guest",
+      "theme": "ai_jobs_economy",
+      "subject": "AI regulation backlash",
+      "claim": "If the US waits for mass unemployment before preparing, a backlash will bring regulation to stop AI, which would be bad.",
+      "quote": "If that happens, I think there will be regulation to stop AI, and I think it'll be bad.",
+      "kind": "forecast",
+      "horizon": "if mass unemployment arrives unprepared",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Gina Raimondo",
+      "speaker_role": "guest",
+      "theme": "chips_compute",
+      "subject": "US semiconductor manufacturing and CHIPS Act",
+      "claim": "The CHIPS Act survived the political transition thanks to bipartisan support, and the US is on path to reach about 20% of global leading-edge capacity by 2030.",
+      "quote": "Our goal was to get from 0% of leading-edge chips in the U.S. to I think 20% of global capacity by 2030. We're on path to hit that goal.",
+      "kind": "forecast",
+      "horizon": "2030",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Gina Raimondo",
+      "speaker_role": "guest",
+      "theme": "chips_compute",
+      "subject": "chip industry cyclicality",
+      "claim": "AI demand meant the chip industry would not suffer the usual cyclical downturn right after CHIPS Act subsidies were handed out.",
+      "quote": "So I always felt that the bottom wasn't going to fall out of the chip industry because of AI.",
+      "kind": "thesis",
+      "horizon": "",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    }
+  ],
+  "best_analogy": {"speaker": "Gina Raimondo", "quote": "It's just like supply chain in America. It's like the frog's boiled and doesn't know it."},
+  "funny_moment": {"quote": "I'm remarkably busy for someone who doesn't have a single job.", "context": "Raimondo on what she has been doing since leaving the Commerce Department."}
+}

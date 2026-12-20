@@ -1,0 +1,72 @@
+{
+  "slug": "2026-01-09_d0877f58",
+  "date": "2026-01-09",
+  "title": "Greg Grandin on how the Monroe Doctrine Became the Donroe Doctrine",
+  "guests": [{"name": "Greg Grandin", "affiliation": "Yale University"}],
+  "summary": "Grandin argues the Venezuela operation fits a historical pattern in which the US retreats to Latin America when its global ambitions falter, but that Trump uniquely lacks any governing ideology or coalition-building aim and is simply extracting tribute. He is skeptical that oil explains the move, since restarting Venezuelan output is capital-intensive and companies are not rushing in.",
+  "themes": ["latam", "geopolitics_other", "us_politics"],
+  "claims": [
+    {
+      "speaker": "Greg Grandin",
+      "speaker_role": "guest",
+      "theme": "geopolitics_other",
+      "subject": "US hemispheric retrenchment",
+      "claim": "Trump's Venezuela action fits a recurring pattern where the US, after failed global ambitions, falls back on dominating Latin America.",
+      "quote": "Trump's actions in Venezuela are a perfect example of what happens when the United States, its bid to go global fails, and it has to return to its hemisphere.",
+      "kind": "thesis",
+      "horizon": "structural",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Greg Grandin",
+      "speaker_role": "guest",
+      "theme": "oil_energy",
+      "subject": "Venezuela oil production",
+      "claim": "Getting Venezuelan oil back online needs huge capital and oil companies will not rush in, so oil is not a convincing rationale for the operation.",
+      "quote": "to get Venezuela back online is going to cost an enormous amount of capital investment.",
+      "kind": "forecast",
+      "horizon": "near term",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Greg Grandin",
+      "speaker_role": "guest",
+      "theme": "latam",
+      "subject": "US policy toward Venezuela",
+      "claim": "The administration is aiming at extracting oil tribute and turning Venezuela into a vassal state rather than promoting democracy.",
+      "quote": "he's demanding tribute, right? He's just trying to turn Venezuela into a vassal state.",
+      "kind": "thesis",
+      "horizon": "2026",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Greg Grandin",
+      "speaker_role": "guest",
+      "theme": "us_politics",
+      "subject": "Trumpism as governing coalition",
+      "claim": "Unlike FDR or Reagan, Trump is not trying to build a durable governing ideology or majoritarian coalition and instead stokes grievance and culture wars.",
+      "quote": "Trump isn't even trying to cobble together a new worldview, right?",
+      "kind": "thesis",
+      "horizon": "ongoing",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Greg Grandin",
+      "speaker_role": "guest",
+      "theme": "geopolitics_other",
+      "subject": "Trump foreign policy style",
+      "claim": "Trump prefers limited one-and-done targeted strikes and then continuing threats, rather than occupation or nation-building, informed by the post-2003 Iraq lesson.",
+      "quote": "Trump seems to like these targeted attacks, right? Whether they're in Iran, whether they're in Nigeria, you know, these one and done attacks.",
+      "kind": "thesis",
+      "horizon": "ongoing",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    }
+  ],
+  "best_analogy": {"speaker": "Greg Grandin", "quote": "I mean, the colony sent the ships filled with gold to Spain. Now they're sending the ships filled with oil to Port Arthur, Texas."},
+  "funny_moment": {"quote": "they had a lot of time to read. It was a different period. There were no iPhones.", "context": "Grandin on why Latin Americans parsed Monroe's scattered paragraphs so closely."}
+}

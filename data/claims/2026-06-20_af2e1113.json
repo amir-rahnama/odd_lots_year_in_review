@@ -1,0 +1,112 @@
+{
+  "slug": "2026-06-20_af2e1113",
+  "date": "2026-06-20",
+  "title": "How Substack Creators Are Covering This Strange Markets Era",
+  "guests": [
+    {"name": "James van Geelen", "affiliation": "Citrini Research"},
+    {"name": "Sam Ro", "affiliation": "TKer"},
+    {"name": "Jasmine Sun", "affiliation": "Substack writer on AI and Silicon Valley culture"}
+  ],
+  "summary": "A live panel on how writers cover AI and markets while being threatened by AI themselves. The panelists argue that original reporting, secrets and tacit knowledge are the durable human edge, while generic investment research will be commoditized by models. Van Geelen predicts the next DeepSeek-style shock will be in hardware (memory) and argues the US should keep selling chips to China.",
+  "themes": ["ai_industry", "chips_compute", "ai_jobs_economy", "china"],
+  "claims": [
+    {
+      "speaker": "James van Geelen",
+      "speaker_role": "guest",
+      "theme": "chips_compute",
+      "subject": "China AI hardware and memory",
+      "claim": "The next Chinese DeepSeek-style shock will come from hardware (memory) rather than a model.",
+      "quote": "Chinese deep seek moment will not be about a model. It will be about hardware.",
+      "kind": "forecast",
+      "horizon": "within the next year or so",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "James van Geelen",
+      "speaker_role": "guest",
+      "theme": "chips_compute",
+      "subject": "DRAM prices and memory bottleneck",
+      "claim": "If DRAM prices keep rising meteorically, strong incentives will lead to engineering workarounds and Chinese capacity (CXMT IPO) that widen the memory bottleneck, hurting the crowded bottleneck trade.",
+      "quote": "there will be a bunch of nerds in their basement that are very, very incentivized to fix this.",
+      "kind": "forecast",
+      "horizon": "if DRAM prices keep rising",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "James van Geelen",
+      "speaker_role": "guest",
+      "theme": "china",
+      "subject": "US chip export controls to China",
+      "claim": "The US should keep selling chips to China rather than cutting it off or cracking down on smuggling, while controlling other parts of the stack.",
+      "quote": "I think that it's very important that we continue to sell chips to China.",
+      "kind": "thesis",
+      "horizon": "",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "James van Geelen",
+      "speaker_role": "guest",
+      "theme": "ai_jobs_economy",
+      "subject": "AI and investment research",
+      "claim": "Generic investment research will be commoditized by AI models, so analysts must do something models cannot.",
+      "quote": "I'm pretty confident that investment research won't exist in the same way that it does now.",
+      "kind": "forecast",
+      "horizon": "coming years",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Jasmine Sun",
+      "speaker_role": "guest",
+      "theme": "ai_jobs_economy",
+      "subject": "AI and journalism",
+      "claim": "Original reporting that converts private or tacit knowledge into public knowledge is robust to AI.",
+      "quote": "my job is to take the tacit or to take the private and to turn it into public knowledge. Like that particular task, I think, is extremely robust in the era of AI.",
+      "kind": "thesis",
+      "horizon": "",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Jasmine Sun",
+      "speaker_role": "guest",
+      "theme": "ai_jobs_economy",
+      "subject": "AI job losses and political backlash",
+      "claim": "Even small net job losses from AI could trigger political backlash because large-scale reskilling has never worked in the US.",
+      "quote": "people are right to be concerned both morally and about the political backlash that could occur, even with relatively small numbers of net job loss.",
+      "kind": "thesis",
+      "horizon": "",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "James van Geelen",
+      "speaker_role": "guest",
+      "theme": "ai_jobs_economy",
+      "subject": "robotics and factory automation",
+      "claim": "A quiet robotics boom is under way, with Amazon employing twice as many robots as humans this year and factory automation inflecting.",
+      "quote": "Amazon this year will employ twice as many robots as they do humans.",
+      "kind": "forecast",
+      "horizon": "2026",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Jasmine Sun",
+      "speaker_role": "guest",
+      "theme": "china",
+      "subject": "Chinese AI labs and safety",
+      "claim": "Chinese AI labs are collaborative and open-source and devote little compute to safety because of chip constraints, in an 'academic era' of AI research.",
+      "quote": "China is weirdly still in the academic era more so.",
+      "kind": "thesis",
+      "horizon": "",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    }
+  ],
+  "best_analogy": {"speaker": "James van Geelen", "quote": "you build your enemy a golden bridge upon which to retreat."},
+  "funny_moment": {"quote": "I've gotten two credible death threats, but not on the street.", "context": "James van Geelen answers whether people recognize him and scream at him about AI job losses after his viral doom scenario."}
+}

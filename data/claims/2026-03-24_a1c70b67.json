@@ -1,0 +1,111 @@
+{
+  "slug": "2026-03-24_a1c70b67",
+  "date": "2026-03-24",
+  "title": "David Shor and Byrne Hobart on the Politics of a White-Collar Wipeout",
+  "guests": [
+    {"name": "David Shor", "affiliation": "Blue Rose Research"},
+    {"name": "Byrne Hobart", "affiliation": "The Diff / Anomaly Fund"}
+  ],
+  "summary": "Shor argues AI progress is exponential and voters already fear mass job loss, so politicians must act before it hits and the public is far more radical (jobs and income guarantees) than commentators think. Hobart argues AI will be diffused like electricity, pushing median white-collar pay down but mean pay up, with guild-like human-in-the-loop liability roles surviving.",
+  "themes": ["ai_jobs_economy", "us_politics", "ai_industry"],
+  "claims": [
+    {
+      "speaker": "David Shor",
+      "speaker_role": "guest",
+      "theme": "ai_jobs_economy",
+      "subject": "AI and white-collar jobs",
+      "claim": "Because AI autonomy has doubled roughly every 112 days, large-scale white-collar and other job loss could come quickly, like COVID, and the economy could look radically different within 12-18 months.",
+      "quote": "the amount of time that an AI can operate autonomously without a human really has been doubling every 112 days or so for the past six years.",
+      "kind": "forecast",
+      "horizon": "next 12-18 months",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "David Shor",
+      "speaker_role": "guest",
+      "theme": "us_politics",
+      "subject": "AI public opinion and politics",
+      "claim": "70% of Americans think large-scale AI job loss in five years is likely, and the share of voters who care about AI has risen faster than for any of 39 other tracked issues.",
+      "quote": "70% of the population says that it's either very likely or somewhat likely.",
+      "kind": "thesis",
+      "horizon": "polling as of March 2026",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "David Shor",
+      "speaker_role": "guest",
+      "theme": "us_politics",
+      "subject": "AI populism and policy response",
+      "claim": "The public is more radical than politicians think: a message guaranteeing income up to $150,000, a job and no eviction tested better than 98% of Democratic professionals' clips, and AI populism is the best-testing topic.",
+      "quote": "The very best testing topic, better than populism, better than AI, is AI populism.",
+      "kind": "thesis",
+      "horizon": "2026 political cycle",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "David Shor",
+      "speaker_role": "guest",
+      "theme": "us_politics",
+      "subject": "Democrats vs Republicans on AI",
+      "claim": "Democrats are better positioned than Republicans to capitalize on AI anxiety, since Trump and Vance have cornered themselves with claims of job creation and no regulation.",
+      "quote": "Democrats are in a much better position to capitalize on this than Republicans are, just for the basic reason that Republicans have really painted themselves in a corner on this.",
+      "kind": "thesis",
+      "horizon": "2026 midterms",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Byrne Hobart",
+      "speaker_role": "guest",
+      "theme": "ai_jobs_economy",
+      "subject": "AI and white-collar jobs",
+      "claim": "For most careers people worry about, AI raises the mean compensation but lowers the median, as many people are washed out, similar to how spreadsheets changed accounting.",
+      "quote": "the average, like the mean compensation goes up, the median compensation of people who are in that industry right now, the median compensation they get from being in that industry probably goes down where a lot of people get washed out.",
+      "kind": "forecast",
+      "horizon": "multi-year",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Byrne Hobart",
+      "speaker_role": "guest",
+      "theme": "ai_jobs_economy",
+      "subject": "AI and professional licensing",
+      "claim": "Workers in regulated, supply-limited professions whose output rises with AI will mint money, producing a more guildified economy where humans exist partly to take liability.",
+      "quote": "what we might end up with is a more kind of guildified economy where we have limits on who specifically, not who can do the job, but who can actually stamp it",
+      "kind": "forecast",
+      "horizon": "multi-year",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Byrne Hobart",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "AI as general purpose technology",
+      "claim": "AI companies will not remain a discrete category; as with electricity, AI will be subsumed into every company and its impact will become widely distributed and hard to trace.",
+      "quote": "eventually every company becomes an electricity company just in the sense of you would run a very different business if the lights did not turn on.",
+      "kind": "thesis",
+      "horizon": "long run",
+      "specificity": "vague",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "David Shor",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "Anthropic revenue growth",
+      "claim": "Anthropic's 2025 revenue came in at about 2x what already AI-pilled experts predicted, the biggest surprise of the year.",
+      "quote": "I think Anthropics revenue last year was something like 2x what experts who already, I think, were quite AI-pilled predicted.",
+      "kind": "thesis",
+      "horizon": "2025 outcome",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": true
+    }
+  ],
+  "best_analogy": {"speaker": "Byrne Hobart", "quote": "eventually every company becomes an electricity company just in the sense of you would run a very different business if the lights did not turn on."},
+  "funny_moment": {"quote": "So we're all going to be healthcare workers.", "context": "Joe's quip after Byrne explains that healthcare has effectively unlimited demand and will absorb displaced white-collar workers."}
+}

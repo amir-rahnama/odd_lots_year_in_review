@@ -1,0 +1,96 @@
+{
+  "slug": "2026-01-19_8077744f",
+  "date": "2026-01-19",
+  "title": "Why the Tech World Is Going Crazy for Claude Code",
+  "guests": [{"name": "Noah Brier", "affiliation": "Alephic"}],
+  "summary": "Brier argues Claude Code works because Anthropic gave a model file-system and Unix access and designed it as a pair programmer, which shifts engineers into managing agents and threatens much SaaS, since AI can replace human data-entry wrappers around databases and build-versus-buy has swung. The hosts conclude AI can be underhyped yet hard to monetize because top models are at parity.",
+  "themes": ["ai_industry", "software_saas", "ai_jobs_economy"],
+  "claims": [
+    {
+      "speaker": "Noah Brier",
+      "speaker_role": "guest",
+      "theme": "software_saas",
+      "subject": "SaaS disruption by AI coding",
+      "claim": "A lot of SaaS software is in trouble because AI can replace human data-entry wrappers around databases, though some categories like payroll and databases survive.",
+      "quote": "I think software is pretty screwed. A lot of it, at least. Not all of it.",
+      "kind": "thesis",
+      "horizon": "coming years",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Noah Brier",
+      "speaker_role": "guest",
+      "theme": "software_saas",
+      "subject": "Build versus buy enterprise software",
+      "claim": "Enterprises can now build narrow, specific tools cheaply with AI instead of buying bloated generic SaaS, so the build-versus-buy balance has shifted toward building.",
+      "quote": "the sort of build versus buy pendulum has just swung.",
+      "kind": "thesis",
+      "horizon": "current",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Noah Brier",
+      "speaker_role": "guest",
+      "theme": "ai_jobs_economy",
+      "subject": "AI and white-collar jobs",
+      "claim": "AI models produce median-quality work for pennies, so middle management is under threat and part of recent tech layoffs reflects firms substituting model output for median employees.",
+      "quote": "I think the other thing that's happening is middle management is under threat",
+      "kind": "thesis",
+      "horizon": "current and near term",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Noah Brier",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "AGI definition",
+      "claim": "AGI will be a perpetually moving goalpost, like the Turing test, which was passed and then dismissed as unimportant.",
+      "quote": "It's just going to be a sort of forever moving goalpost because it turns out that the idea we had for what general intelligence looks like is not quite that.",
+      "kind": "forecast",
+      "horizon": "ongoing",
+      "specificity": "vague",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Noah Brier",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "Frontier AI model parity and lock-in",
+      "claim": "The best models from Google, OpenAI and Anthropic are at parity, so Anthropic is trying to lock developers into Claude Code, a product that is harder to disrupt than a model.",
+      "quote": "Like the Google, OpenAI and Anthropic, their best models are all on par with each other.",
+      "kind": "thesis",
+      "horizon": "current",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Noah Brier",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "AI subscription subsidies",
+      "claim": "The $200 Claude Max plan is heavily subsidized, giving roughly $1,000-2,000 of tokens, which means heavy users cost Anthropic money.",
+      "quote": "It is a super, super discounted plan.",
+      "kind": "thesis",
+      "horizon": "current",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Tracy Alloway",
+      "speaker_role": "host",
+      "theme": "ai_industry",
+      "subject": "AI model monetization",
+      "claim": "AI may be a big deal yet hard to monetize because better technology makes it easier for competitors to copy and compute keeps getting cheaper.",
+      "quote": "The better the technology gets, like the easier it is to just do what everyone else is doing.",
+      "kind": "thesis",
+      "horizon": "near term",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    }
+  ],
+  "best_analogy": {"speaker": "Noah Brier", "quote": "I think of them as like a fuzzy interface. They can sort of turn any data into any other data, right?"},
+  "funny_moment": {"quote": "By the way, I don't have AI psychosis. I have a Claude Complex.", "context": "Joe's pun at the end of the Claude Code episode, which Tracy initially missed."}
+}

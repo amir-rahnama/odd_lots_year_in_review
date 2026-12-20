@@ -1,0 +1,120 @@
+{
+  "slug": "2026-11-14_9d24ac51",
+  "date": "2026-11-14",
+  "title": "How Wall Street Is Bracing For the Post-Jensen Huang Nvidia Era",
+  "guests": [{"name": "Stacy Rasgon", "affiliation": "Bernstein Research"}],
+  "summary": "Rasgon argues that Jensen Huang's ouster is a disaster with no good outcomes: near-term Nvidia fundamentals are intact, but key-man risk, legal and political tape bombs, and uncertain long-run roadmap and vendor-financing decisions led him to downgrade the stock and halve his price target. He expects China policy to get tougher, including a crackdown on remote cloud access, even though he thinks selling older chips to China was the right policy.",
+  "themes": ["chips_compute", "china", "equities_valuation", "ai_industry"],
+  "claims": [
+    {
+      "speaker": "Stacy Rasgon",
+      "speaker_role": "guest",
+      "theme": "chips_compute",
+      "subject": "Nvidia stock",
+      "claim": "After Jensen Huang's dismissal he downgraded Nvidia to market-perform because he can't advocate owning it ahead of more investigations, CEO uncertainty and key-man handshake deals, despite its cheap valuation.",
+      "quote": "I just find it very difficult to advocate to my clients to own the stock in front of all of that.",
+      "kind": "forecast",
+      "horizon": "near term",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Stacy Rasgon",
+      "speaker_role": "guest",
+      "theme": "chips_compute",
+      "subject": "Nvidia leadership and Jensen Huang",
+      "claim": "He thinks Nvidia's board will come to see letting Jensen go as a mistake, though keeping him may have been an even bigger one.",
+      "quote": "I think the board and NVIDIA will find that it was a mistake to let him go.",
+      "kind": "forecast",
+      "horizon": "coming months",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Stacy Rasgon",
+      "speaker_role": "guest",
+      "theme": "geopolitics_other",
+      "subject": "Nvidia investigations",
+      "claim": "More negative news flow, spun in the worst light, and more calls for investigations of Nvidia are coming, including from within the US government.",
+      "quote": "But you're going to see more and more calls for investigation.",
+      "kind": "forecast",
+      "horizon": "coming weeks and months",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Stacy Rasgon",
+      "speaker_role": "guest",
+      "theme": "chips_compute",
+      "subject": "Nvidia data center demand",
+      "claim": "He did not cut his estimates, because near-term demand is not at risk: customers will not buy fewer Nvidia data center chips next year because of the scandal.",
+      "quote": "I don't think customers at this point are buying less data center stuff from them next year because of this.",
+      "kind": "forecast",
+      "horizon": "2027",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Stacy Rasgon",
+      "speaker_role": "guest",
+      "theme": "chips_compute",
+      "subject": "Nvidia revenue growth",
+      "claim": "Nvidia is guided for at least 70% revenue growth in 2027, putting revenue near $700 billion.",
+      "quote": "NVIDIA currently is guided for revenue growth of at least 70%, which would put them in the ballpark and spitting distance of $700 billion",
+      "kind": "forecast",
+      "horizon": "2027",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Stacy Rasgon",
+      "speaker_role": "guest",
+      "theme": "chips_compute",
+      "subject": "AI accelerator competition",
+      "claim": "Broadcom has suggested its data center revenue will double to about $115 billion in 2027 and double again in 2028, illustrating that alternatives to Nvidia are growing in a bigger pie.",
+      "quote": "Broadcom has suggested that their data center revenues will double year over year in 27 to like 115 billion, and will double again in 2028 to 230.",
+      "kind": "forecast",
+      "horizon": "2027-2028",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Stacy Rasgon",
+      "speaker_role": "guest",
+      "theme": "china",
+      "subject": "US chip export policy toward China",
+      "claim": "China policy will get tougher, and Jensen can no longer be a public voice on China AI policy, though Rasgon thinks selling older chips there was the right policy.",
+      "quote": "because I do think China policy is going to get tougher.",
+      "kind": "forecast",
+      "horizon": "coming months",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Stacy Rasgon",
+      "speaker_role": "guest",
+      "theme": "china",
+      "subject": "Remote access to Nvidia compute by Chinese firms",
+      "claim": "The US government appears to be preparing to crack down on Chinese firms remotely accessing cloud GPU capacity.",
+      "quote": "it looks like they're going to be cracking down on remote access.",
+      "kind": "forecast",
+      "horizon": "coming months",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Tracy Alloway",
+      "speaker_role": "host",
+      "theme": "china",
+      "subject": "US chip export policy toward China",
+      "claim": "Given the optics of the scandal, China hawkishness in Washington will ratchet up.",
+      "quote": "it feels like the China hawkishness is going to ratchet up in DC.",
+      "kind": "forecast",
+      "horizon": "coming months",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    }
+  ],
+  "best_analogy": {"speaker": "Tracy Alloway", "quote": "Besson didn't just like throw Lutnik under the bus. He had the bus driver, like, back up and run him over a few more times and then block the ambulance."},
+  "funny_moment": {"quote": "I'm assuming Larry Ellison's not sneaking into Shenzhen, you know, with Avira Rubin shoved up his behind, right?", "context": "Rasgon argues that an Oracle data center in Malaysia isn't really a Chinese sale, with a vivid image of chip smuggling."}
+}

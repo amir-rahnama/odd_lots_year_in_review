@@ -1,0 +1,96 @@
+{
+  "slug": "2026-03-23_ecf2f4a5",
+  "date": "2026-03-23",
+  "title": "What the Iran War Means for Dubai's Luxury Boom",
+  "guests": [{"name": "Hiten Samtani", "affiliation": "1031 Media / The Promote"}],
+  "summary": "Samtani argues Dubai is in the sentiment business, with real estate, tourism and commerce all dependent on feeling safe, so a prolonged war would test property prices, Islamic financing and the Gulf sovereign capital flows behind private credit and AI. He sees no sign yet that the party is stopping, but flags LP conversations with Abu Dhabi and Saudi funds as the early warning.",
+  "themes": ["iran_war", "housing_cities", "private_credit", "geopolitics_other"],
+  "claims": [
+    {
+      "speaker": "Hiten Samtani",
+      "speaker_role": "guest",
+      "theme": "housing_cities",
+      "subject": "Dubai property prices",
+      "claim": "If people start leaving Dubai, a real estate correction that people have long predicted would be on the table, and financing of projects (bond and Islamic markets) would be tested.",
+      "quote": "If people start leaving, that is certainly going to be on the table, right? And then the kind of the back infrastructure of financing a lot of these projects will be tested.",
+      "kind": "forecast",
+      "horizon": "if an exodus occurs",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Hiten Samtani",
+      "speaker_role": "guest",
+      "theme": "housing_cities",
+      "subject": "Dubai economy and safety perception",
+      "claim": "Dubai's real estate, tourism and commerce revenue are all sentiment-based, so the model only works if the city feels safe.",
+      "quote": "Dubai is in the sentiment business, right? Their primary sources of revenue are real estate, tourism, and commerce",
+      "kind": "thesis",
+      "horizon": "ongoing",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Hiten Samtani",
+      "speaker_role": "guest",
+      "theme": "private_credit",
+      "subject": "Gulf sovereign wealth capital flows",
+      "claim": "If the conflict lasts months, Gulf sovereign wealth funds (Mubadala, PIF, QIA, MGX) funding private credit, AI infrastructure and LBOs will face a reckoning; if it ends in weeks, the UAE gets out of the hole quickly.",
+      "quote": "If this goes on for months and longer, then you have to have those questions.",
+      "kind": "forecast",
+      "horizon": "if conflict lasts months",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Hiten Samtani",
+      "speaker_role": "guest",
+      "theme": "private_credit",
+      "subject": "Gulf LP commitments to private funds",
+      "claim": "The early warning sign would be LPs in Abu Dhabi and Saudi becoming wishy-washy in fundraising and staking conversations, and big deals like the $55 billion EA LBO would take longer in this environment.",
+      "quote": "if you start seeing those conversations where God knows, Brookfield is going to raise another distressed credit fund and the conversations with Abu Dhabi or with Saudi, et cetera, get a little bit more wishy-washy, that is something definitely to look out for",
+      "kind": "forecast",
+      "horizon": "2026",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Hiten Samtani",
+      "speaker_role": "guest",
+      "theme": "geopolitics_other",
+      "subject": "US-Gulf relations",
+      "claim": "A rift between the US and Gulf governments is not apparent so far, but could emerge if the war becomes months-long.",
+      "quote": "if this is a months-long conflict or longer, God forbid, then there might be a little bit more of a fracture, right?",
+      "kind": "forecast",
+      "horizon": "if conflict lasts months",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Hiten Samtani",
+      "speaker_role": "guest",
+      "theme": "housing_cities",
+      "subject": "Dubai population",
+      "claim": "Dubai's population will rise from about 3.8 million to 5.8 million by 2040 (an expectation, not his forecast), with the war a test of that trajectory.",
+      "quote": "it's expected to surge to 5.8 million by 2040.",
+      "kind": "forecast",
+      "horizon": "2040",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Hiten Samtani",
+      "speaker_role": "guest",
+      "theme": "iran_war",
+      "subject": "Qatar LNG capacity damage",
+      "claim": "Qatar's energy minister said 17% of export capacity was taken out and force majeure may be invoked on exports, which Samtani sees as a stunning revelation that should give investors pause.",
+      "quote": "he said that it took out 17% of Qatar's export capacity. That is a stunning revelation to make.",
+      "kind": "thesis",
+      "horizon": "2026",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": true
+    }
+  ],
+  "best_analogy": {"speaker": "Hiten Samtani", "quote": "I like to say that New York is a great city any day of the week, any weather at all times. Los Angeles has to be on its best weather behavior at all times. And there is a similar analogy to be made at the UAE."},
+  "funny_moment": {"quote": "when I'm in Miami, I get this feeling that it is a very diverse on paper city.", "context": "Joe riffs on the 'ethnically ambiguous Miami guy' and whether Dubai fuses its diverse population into a single Dubai guy."}
+}

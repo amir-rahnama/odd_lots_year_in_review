@@ -1,0 +1,132 @@
+{
+  "slug": "2026-07-15_b0947973",
+  "date": "2026-07-15",
+  "title": "NY Governor Kathy Hochul on Her One Year Data Center Moratorium",
+  "guests": [{"name": "Kathy Hochul", "affiliation": "Governor of New York"}],
+  "summary": "Hochul says her one-year data center moratorium is a pause, not a ban, to set rules on bringing your own power and paying into the grid, and that she would rather spend scarce power on chip fabs like Micron. She frames AI job anxiety, housing supply and cost of living as the drivers of voter anger, and wants a nuclear build-out and more housing. The hosts see the moratorium as possibly the first of many and Waymo as an early test of AI politics.",
+  "themes": ["ai_industry", "oil_energy", "housing_cities", "us_politics"],
+  "claims": [
+    {
+      "speaker": "Kathy Hochul",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "Data center moratorium",
+      "claim": "Hochul says the moratorium is a temporary pause to set rules (bring your own power or pay a premium, community payments) and she does not expect it to turn into a ban.",
+      "quote": "I'm not expecting the need for a ban.",
+      "kind": "forecast",
+      "horizon": "one-year moratorium from July 2026",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Kathy Hochul",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "Data center moratorium",
+      "claim": "Hochul says the Public Service Commission will finish its framework for data center power and community contributions within the one-year moratorium window.",
+      "quote": "They'll be done within this year of the moratorium so we can have certainty for businesses.",
+      "kind": "forecast",
+      "horizon": "within 12 months of July 2026",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Tracy Alloway",
+      "speaker_role": "host",
+      "theme": "ai_industry",
+      "subject": "State data center moratoria",
+      "claim": "Alloway thinks New York's moratorium could be the first of many, as data center politics are negative and bipartisan.",
+      "quote": "it definitely seems like it could be the first of many.",
+      "kind": "forecast",
+      "horizon": "coming months or years",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Kathy Hochul",
+      "speaker_role": "guest",
+      "theme": "oil_energy",
+      "subject": "New York nuclear power build-out",
+      "claim": "Hochul says she wants New York to build more nuclear capacity than the whole country has in 30 years, and is waiting on federal approval and a low-interest loan.",
+      "quote": "I want to build more nuclear in New York than the entire country has in 30 years.",
+      "kind": "forecast",
+      "horizon": "long term; awaiting DOE approval",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Kathy Hochul",
+      "speaker_role": "guest",
+      "theme": "oil_energy",
+      "subject": "US offshore wind",
+      "claim": "Hochul says the New York offshore wind facility that will power half a million Brooklyn homes should be ready to launch this fall, despite federal opposition to offshore wind.",
+      "quote": "We should be ready to launch with that in the fall.",
+      "kind": "forecast",
+      "horizon": "fall 2026",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Kathy Hochul",
+      "speaker_role": "guest",
+      "theme": "ai_jobs_economy",
+      "subject": "AI and white-collar jobs",
+      "claim": "Hochul says people who followed advice to study STEM and coding, especially women, are in the jobs most vulnerable to AI layoffs.",
+      "quote": "And those people, and especially women, are in the jobs that are most vulnerable.",
+      "kind": "thesis",
+      "horizon": "current",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Kathy Hochul",
+      "speaker_role": "guest",
+      "theme": "housing_cities",
+      "subject": "New York City commercial real estate",
+      "claim": "Hochul says New York commercial leasing has boomed in recent months and finance firms expanding elsewhere are not leaving New York.",
+      "quote": "I cannot get over the number of leases for commercial space that have been let in the last three, four months. It is extraordinary.",
+      "kind": "thesis",
+      "horizon": "current",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Kathy Hochul",
+      "speaker_role": "guest",
+      "theme": "us_politics",
+      "subject": "Democratic socialist appeal",
+      "claim": "Hochul attributes the rise of democratic socialists to frustration over cost of living, unaffordable homes and AI job fears, rather than ideology.",
+      "quote": "It is extreme frustration with the cost of everything going up",
+      "kind": "thesis",
+      "horizon": "current",
+      "specificity": "vague",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Kathy Hochul",
+      "speaker_role": "guest",
+      "theme": "housing_cities",
+      "subject": "Housing affordability and supply",
+      "claim": "Hochul argues that unaffordable rents and homes come from a lack of ambition to build, with laws like SEQRA and NIMBYism blocking supply.",
+      "quote": "the reason you cannot afford your rent or own a home is because we didn't have the ambition to build more housing.",
+      "kind": "thesis",
+      "horizon": "ongoing",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Joe Weisenthal",
+      "speaker_role": "host",
+      "theme": "ai_jobs_economy",
+      "subject": "AI politics and displaced workers (Waymo)",
+      "claim": "Weisenthal says how the Waymo fight resolves (concentrated losses for drivers versus diffuse benefits) will be an early warning for how AI politics plays out.",
+      "quote": "how this resolves, if ever, is kind of like an instructive early warning about like how AI politics will actually go down.",
+      "kind": "thesis",
+      "horizon": "coming years",
+      "specificity": "vague",
+      "checkable_by_dec_2026": false
+    }
+  ],
+  "best_analogy": {"speaker": "Kathy Hochul", "quote": "This is the winds of change are coming in at hurricane force."},
+  "funny_moment": {"quote": "Do you find wacky old school stuff about horses allowed on the streets and things? Yeah, everything has to be sent in many rules by telegram.", "context": "Hochul describes running the state legal code through AI to find outdated regulations."}
+}

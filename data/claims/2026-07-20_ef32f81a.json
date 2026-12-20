@@ -1,0 +1,120 @@
+{
+  "slug": "2026-07-20_ef32f81a",
+  "date": "2026-07-20",
+  "title": "The Creator of Claude Code on The Hottest Piece of Software in the World",
+  "guests": [{"name": "Boris Cherny", "affiliation": "Anthropic (creator and head of Claude Code)"}],
+  "summary": "Cherny argues that Claude Code's growth tracked model releases (inflections at Opus 4, 4.5 and 4.6) rather than the harness, that nearly all code at Anthropic is now written by Claude Code, and that software engineering is splitting into new roles (prototypers, builders, sweepers). He says SaaS moats like switching costs will weaken but multi-moat businesses will stay strong, programming languages are becoming largely irrelevant, and scaling laws are not slowing.",
+  "themes": ["ai_industry", "software_saas", "ai_jobs_economy"],
+  "claims": [
+    {
+      "speaker": "Boris Cherny",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "AI coding share of code written",
+      "claim": "Cherny says human-typed code at Anthropic is now a small pocket (such as config tweaks) and expects it to disappear quickly, and he expects that soon every Y Combinator founder will say they write 100% of their code with Claude Code.",
+      "quote": "But honestly, I think this is going to go away really fast.",
+      "kind": "forecast",
+      "horizon": "near term (months)",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Boris Cherny",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "AI coding share of code written",
+      "claim": "Cherny says the share of YC founders who write all their code with Claude Code went from about a quarter to just over half, and he bets that next time it will be everyone.",
+      "quote": "And I bet the next time I ask, it's going to be everyone.",
+      "kind": "forecast",
+      "horizon": "next YC batch talk",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Boris Cherny",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "AI coding model quality",
+      "claim": "Cherny claims that since roughly Opus 4.7/4.8 and Fable, the code Claude writes is almost always better than what he would have written.",
+      "quote": "Nowadays, the code the model writes is almost every time better than the code I would have written.",
+      "kind": "thesis",
+      "horizon": "current",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Boris Cherny",
+      "speaker_role": "guest",
+      "theme": "software_saas",
+      "subject": "SaaS business moats",
+      "claim": "Cherny argues that moats such as switching costs will weaken over the next couple of years because Claude Code can port you between vendors, but big SaaS companies stack multiple moats and remain mostly as powerful as before.",
+      "quote": "some of these modes are going to get less important over the next couple of years because of products like QuadCode.",
+      "kind": "forecast",
+      "horizon": "next couple of years",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Boris Cherny",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "AI model scaling laws",
+      "claim": "Cherny says scaling laws are remarkably smooth and may even be accelerating beyond expectations from eight years ago, with the trend continuing through Fable.",
+      "quote": "it actually seems to be accelerating a bit.",
+      "kind": "thesis",
+      "horizon": "ongoing",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Boris Cherny",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "Open-source vs frontier AI models for enterprises",
+      "claim": "Cherny argues that because model progress continues, most businesses benefit more from staying on the frontier than from hosting their own open-source models, which only make sense for tiny models.",
+      "quote": "actually for most businesses, there's a really big upside of staying on the frontier and benefiting from that intelligence.",
+      "kind": "thesis",
+      "horizon": "ongoing",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Boris Cherny",
+      "speaker_role": "guest",
+      "theme": "software_saas",
+      "subject": "AI code migration economics",
+      "claim": "Cherny says AI code migrations (e.g. the Bun team moving from Zig to Rust in 11 days for about $150,000 in credits) change the economics of legacy modernization, including COBOL at banks, from impossible to affordable.",
+      "quote": "In the past, this would have taken like a few engineers, like a year or something.",
+      "kind": "thesis",
+      "horizon": "current",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Boris Cherny",
+      "speaker_role": "guest",
+      "theme": "software_saas",
+      "subject": "Programming languages in the age of AI",
+      "claim": "Cherny says programming languages are already largely irrelevant to LLMs and could see a Cambrian explosion of new languages as writing code in any language gets cheap.",
+      "quote": "I could see a world where there's just a Cambrian explosion of new languages, of new ways to think about computing.",
+      "kind": "forecast",
+      "horizon": "unspecified",
+      "specificity": "vague",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Boris Cherny",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "Anthropic Mythos model rollout",
+      "claim": "Cherny says Anthropic gated its Mythos model to defenders first because it is so good at finding zero-day exploits that universal access on day one would cause widespread hacking.",
+      "quote": "if we just gave everyone Mythos access on day one, everyone would just kind of be hacking.",
+      "kind": "thesis",
+      "horizon": "current rollout",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    }
+  ],
+  "best_analogy": {"speaker": "Boris Cherny", "quote": "this time you're making a sculpture and you got to wear a blindfold. You can't see it. And you also can't feel it."},
+  "funny_moment": {"quote": "Claude has never grown a tomato. That's true. I have. But it has read millions of books about tomato agronomy.", "context": "Joe and Tracy joke about whether Claude in their group chat would out-expert Tracy on tomatoes."}
+}

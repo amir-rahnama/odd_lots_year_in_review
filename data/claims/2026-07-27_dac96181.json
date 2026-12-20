@@ -1,0 +1,120 @@
+{
+  "slug": "2026-07-27_dac96181",
+  "date": "2026-07-27",
+  "title": "Branko Milanovic on What Comes After Globalization",
+  "guests": [{"name": "Branko Milanovic", "affiliation": "CUNY Graduate Center"}],
+  "summary": "Milanovic argues globalization has been replaced by 'national market liberalism': neoliberal policy at home combined with mercantilist, zero-sum policy abroad. He says China's rise squeezed Western lower-middle classes in global rankings, and that the West chose to blame China instead of redistributing at home.",
+  "themes": ["tariffs_trade", "china", "geopolitics_other"],
+  "claims": [
+    {
+      "speaker": "Branko Milanovic",
+      "speaker_role": "guest",
+      "theme": "tariffs_trade",
+      "subject": "post-globalization economic order",
+      "claim": "Neoliberal globalization is expiring and being replaced by 'national market liberalism', in which activity is brought home and external policy is mercantilist rather than free-trade.",
+      "quote": "a new economic order where lots of activities would be brought back home and where external economic policies would be essentially mercantilistic and not free trade",
+      "kind": "thesis",
+      "horizon": "ongoing",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Branko Milanovic",
+      "speaker_role": "guest",
+      "theme": "us_politics",
+      "subject": "Trump economic policy",
+      "claim": "Trump, Macron and similar leaders are continuing neoliberal policies at home while abandoning the international liberal order.",
+      "quote": "I really see the administrations like Trump, Macron, and others, I see them as essentially continuing with neoliberal policies domestically.",
+      "kind": "thesis",
+      "horizon": "ongoing",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Branko Milanovic",
+      "speaker_role": "guest",
+      "theme": "china",
+      "subject": "China consumption and savings",
+      "claim": "China's low consumption share of GDP (about 40-45% versus 70% in the US) persists because wage compression and retained state-enterprise profits serve the government's political-economy goals, so reform is less likely than officials say.",
+      "quote": "I think there is a political economy reason why China needs to have, from the point of view of the government, these large amounts of money.",
+      "kind": "thesis",
+      "horizon": "ongoing",
+      "specificity": "vague",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Branko Milanovic",
+      "speaker_role": "guest",
+      "theme": "china",
+      "subject": "China soft power",
+      "claim": "China's soft power will stay limited because its intellectuals write almost exclusively about China rather than shaping other countries' self-understanding.",
+      "quote": "And so long as China does not have that, its own soft power, I think, will be limited.",
+      "kind": "thesis",
+      "horizon": "long-run",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Branko Milanovic",
+      "speaker_role": "guest",
+      "theme": "geopolitics_other",
+      "subject": "global income inequality",
+      "claim": "Chinese growth now raises global inequality, and whether the 21st century reduces it depends on whether Africa and India catch up; if Africa does not, global inequality rises again.",
+      "quote": "If Africa doesn't catch up, we will have another increase in global inequality.",
+      "kind": "forecast",
+      "horizon": "21st century",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Branko Milanovic",
+      "speaker_role": "guest",
+      "theme": "europe",
+      "subject": "Europe economic outlook",
+      "claim": "Europe is structurally trapped: it needs cheap energy and immigrants but has cut off Russian energy and resists immigration, while also facing a China shock in autos.",
+      "quote": "And so they need people, but they don't want people. They need cheap energy, but they decided to cut off the energy.",
+      "kind": "thesis",
+      "horizon": "ongoing",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Branko Milanovic",
+      "speaker_role": "guest",
+      "theme": "geopolitics_other",
+      "subject": "global economic order reform",
+      "claim": "In his optimistic scenario, ending the Ukraine and Middle East wars would let the world renegotiate a new Bretton Woods giving China and India more influence.",
+      "quote": "But at least then we could start, I think, redesigning economic system, having, as people have said, a new Bretton Woods and having a solution where actually China would have greater influence",
+      "kind": "forecast",
+      "horizon": "if ceasefires are reached in Ukraine and the Middle East",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Branko Milanovic",
+      "speaker_role": "guest",
+      "theme": "us_politics",
+      "subject": "US elites and meritocracy",
+      "claim": "The US top 10% increasingly earn both high labor and high capital income, forming a meritocratic, property-defending elite that is hard to dislodge.",
+      "quote": "And I would venture to say this is a new combination in history of capitalism.",
+      "kind": "thesis",
+      "horizon": "ongoing",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "unclear",
+      "speaker_role": "host",
+      "theme": "us_politics",
+      "subject": "Trump voters and immigration",
+      "claim": "A host argues Trump's electoral success owes more to immigration and perceived cultural change than to resentment about inequality or globalization's losers.",
+      "quote": "a big part of Trump's success specifically clearly has to do with immigration, which is a different story and perceived cultural change rather than inequities of capitalism or whatever.",
+      "kind": "thesis",
+      "horizon": "2016 and 2024 elections",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    }
+  ],
+  "best_analogy": {"speaker": "Branko Milanovic", "quote": "many people treat Trump like a tiger in a cage. You're with the tiger there, and you just want to survive until the tiger is gone, you know?"},
+  "funny_moment": {"quote": "In other words, if Italy had qualified for the World Cup, that Italian would not have the money to come to watch Italy.", "context": "Milanovic illustrates the slide of Western lower classes in global income rankings with a World Cup ticket joke."}
+}

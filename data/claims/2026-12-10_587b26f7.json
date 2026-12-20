@@ -1,0 +1,108 @@
+{
+  "slug": "2026-12-10_587b26f7",
+  "date": "2026-12-10",
+  "title": "How Bloomberg Economics Built a Totally New Way to Track Inflation",
+  "guests": [{"name": "Anna Wong", "affiliation": "Bloomberg Economics"}],
+  "summary": "Wong explains the Bloomberg Price Project, a measurement (not nowcast) index of about 1,000 line items built from alternative data, and uses it to argue that the 2026 gap between core PCE and core CPI is a measurement anomaly driven by an odd computer-software item (SD cards and storage drives) that carries AI-memory-chip inflation. She says tariff pass-through peaked in October 2025 and that current price pressures come from diesel, aluminum, copper and AI-driven memory costs, not tariffs.",
+  "themes": ["inflation", "fed_policy", "ai_jobs_economy"],
+  "claims": [
+    {
+      "speaker": "Anna Wong",
+      "speaker_role": "guest",
+      "theme": "inflation",
+      "subject": "US CPI inflation",
+      "claim": "Bloomberg Economics forecasts a weak November CPI of about -0.2% month on month for headline and roughly 0.1% for core.",
+      "quote": "Our forecast is the headline of negative 0.2%, and core also roughly at 0.1%.",
+      "kind": "forecast",
+      "horizon": "November 2026 CPI, released Dec 10, 2026",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Tracy Alloway",
+      "speaker_role": "host",
+      "theme": "fed_policy",
+      "subject": "Fed funds rate",
+      "claim": "The Fed is widely expected to hike rates at its December meeting, with some members arguing for a 50bp move.",
+      "quote": "We're also getting it the day after the Fed is widely expected to hike rates.",
+      "kind": "forecast",
+      "horizon": "Dec 9, 2026 FOMC",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Joe Weisenthal",
+      "speaker_role": "host",
+      "theme": "inflation",
+      "subject": "US CPI inflation",
+      "claim": "Realized inflation has been bad, but tightening financial conditions, especially in AI-infrastructure areas, mean inflation should come down.",
+      "quote": "we have reason to think that it's going to come down because of this tightening financial conditions.",
+      "kind": "forecast",
+      "horizon": "2027",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Anna Wong",
+      "speaker_role": "guest",
+      "theme": "inflation",
+      "subject": "PCE vs CPI gap",
+      "claim": "The 2026 gap between core PCE (3.3%) and core CPI (2.6%) is a historical anomaly caused by a computer-software line item, driven by SD cards and storage drives, that has weight in PCE but nearly none in CPI.",
+      "quote": "core PCE has drifted up to now 3.3%, whereas the core CPI is only at 2.6% around there. This gap is a clear historical anomaly.",
+      "kind": "thesis",
+      "horizon": "2026",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Anna Wong",
+      "speaker_role": "guest",
+      "theme": "fed_policy",
+      "subject": "Fed policy mistake",
+      "claim": "The Fed's 2026 hiking can be blamed on mismeasured AI-driven computer-software inflation, and further hikes next year could pop the AI bubble.",
+      "quote": "Imagine if the Fed does decide to hike three more times next year and pop the AI bubble.",
+      "kind": "thesis",
+      "horizon": "2027",
+      "specificity": "vague",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Anna Wong",
+      "speaker_role": "guest",
+      "theme": "tariffs_trade",
+      "subject": "tariff pass-through to inflation",
+      "claim": "Tariff pass-through to prices peaked in October 2025 and is over; current price increases in appliances, tools and food are from diesel freight costs and metals, not tariffs.",
+      "quote": "And we already know the tariff shock is done.",
+      "kind": "thesis",
+      "horizon": "as of Dec 2026",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Anna Wong",
+      "speaker_role": "guest",
+      "theme": "chips_compute",
+      "subject": "memory chip prices",
+      "claim": "AI-driven memory chip demand is raising consumer electronics prices and shrinking Black Friday discounts on video and audio products.",
+      "quote": "clearly there's some AI-driven memory chips stuff happening that's causing these electronics discounts to be smaller than before.",
+      "kind": "thesis",
+      "horizon": "2026",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Anna Wong",
+      "speaker_role": "guest",
+      "theme": "inflation",
+      "subject": "BLS CPI methodology",
+      "claim": "BLS will eventually add an AI item or handle AI via hedonic adjustment, and an imminent update of CPI line items is coming, though a ChatGPT-type item will not be in it.",
+      "quote": "the CPI line items, as we see in the report right now, is based in 1998. They haven't updated for a while. And it's actually set for an imminent update.",
+      "kind": "forecast",
+      "horizon": "imminent",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    }
+  ],
+  "best_analogy": {"speaker": "Anna Wong", "quote": "if you've a person fell off your boat it's like man overboard a long time ago it's like all the way back back there"},
+  "funny_moment": {"quote": "The male urge to create an inflation index. The male urge to think they could do better than the BLS and an inflation index.", "context": "Joe on every guy with Claude Code deciding to scrape the web and build his own price index."}
+}

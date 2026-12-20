@@ -1,0 +1,96 @@
+{
+  "slug": "2026-06-01_9d19da5c",
+  "date": "2026-06-01",
+  "title": "The Hidden Plumbing of Commodity Finance",
+  "guests": [{"name": "Lewis Hart", "affiliation": "Brown Brothers Harriman"}],
+  "summary": "Hart explains that commodity finance is a roughly $4-5 trillion self-liquidating, mark-to-market lending business whose key risks are price, counterparty and character, and that it works because turnover (velocity) of capital is high. He argues the Hormuz closure is so far absorbed by well-capitalized merchants but that trapped working capital will cause real strain if it drags on.",
+  "themes": ["iran_war", "commodities_metals", "chips_compute", "oil_energy"],
+  "claims": [
+    {
+      "speaker": "Lewis Hart",
+      "speaker_role": "guest",
+      "theme": "iran_war",
+      "subject": "Strait of Hormuz shipping",
+      "claim": "Commodity finance is functioning well for now because merchants raised extra capital after COVID and Ukraine, but if the strait stays shut, trapped working capital will cause big strains.",
+      "quote": "And if the strait doesn't open sooner than later, then I think you could see big strains because there's so much trap capital there.",
+      "kind": "forecast",
+      "horizon": "if the Strait of Hormuz stays closed for many more months",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Lewis Hart",
+      "speaker_role": "guest",
+      "theme": "iran_war",
+      "subject": "commodity merchant liquidity",
+      "claim": "As of late May 2026 the commodity finance system is not breaking: banks are supportive and merchants have enough liquidity.",
+      "quote": "right now the system is functioning well, actually.",
+      "kind": "thesis",
+      "horizon": "as of late May 2026",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Lewis Hart",
+      "speaker_role": "guest",
+      "theme": "iran_war",
+      "subject": "Strait of Hormuz shipping",
+      "claim": "Even if the Hormuz conflict subsides, countries and shippers will keep seeking alternative routes and pipelines because of the chokepoint reliance exposed.",
+      "quote": "Even if it does subside, I think people are still going to want to find alternatives because we've realized how reliant we are on this one choke point.",
+      "kind": "forecast",
+      "horizon": "after the conflict subsides",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Lewis Hart",
+      "speaker_role": "guest",
+      "theme": "chips_compute",
+      "subject": "memory chip and compute futures",
+      "claim": "Memory chips and compute are volatile enough, with both producers and consumers wanting to hedge, to be a good candidate for a futures market, though uptake is uncertain.",
+      "quote": "So I actually think it's a great candidate for the futures market, whether it takes off.",
+      "kind": "forecast",
+      "horizon": "coming years",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Lewis Hart",
+      "speaker_role": "guest",
+      "theme": "private_credit",
+      "subject": "institutional investors in commodity finance",
+      "claim": "Institutional investors are increasingly entering commodity finance as banks retreat, attracted by short duration, floating rates and low equity correlation.",
+      "quote": "you're seeing more and more interest in this asset class from institutional investors.",
+      "kind": "thesis",
+      "horizon": "ongoing trend",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Joe Weisenthal",
+      "speaker_role": "host",
+      "theme": "commodities_metals",
+      "subject": "copper price",
+      "claim": "Copper is as important as power to the AI build-out, and record copper prices are largely driven by data center electrical demand.",
+      "quote": "Copper is as important. And you see copper prices at record highs, largely because of how much copper data centers are consuming because of all the electrical capacity that needs to be in that infrastructure.",
+      "kind": "thesis",
+      "horizon": "ongoing",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "unclear",
+      "speaker_role": "host",
+      "theme": "iran_war",
+      "subject": "Strait of Hormuz shipping",
+      "claim": "A host remarks that the Hormuz closure now feels permanent and may well still be closed a year later.",
+      "quote": "it's probably going to be closed a year from now too.",
+      "kind": "forecast",
+      "horizon": "one year from May 2026",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    }
+  ],
+  "best_analogy": {"speaker": "Lewis Hart", "quote": "So the bill of lading is like, I call it the talisman of trade finance."},
+  "funny_moment": {"quote": "It sounds like Texas A&M propaganda. Believe me, I would be the last person to advocate for Texas A&M propaganda.", "context": "Tracy and Joe banter about the Texas 1015 onion while discussing whether onion futures would work."}
+}

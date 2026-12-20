@@ -1,0 +1,108 @@
+{
+  "slug": "2026-03-30_53fa2d7c",
+  "date": "2026-03-30",
+  "title": "Goldman CIO Marco Argenti on the Warp-Speed Improvements in AI",
+  "guests": [{"name": "Marco Argenti", "affiliation": "Goldman Sachs (Chief Information Officer)"}],
+  "summary": "Goldman's CIO argues the age of AI experimentation is over: agentic coding tools are already changing developer work, the build-versus-buy pendulum is swinging toward build for small apps, and token costs per unit fall while total token spend balloons. He thinks software vendors tied to stable, regulated processes are safe while those layered on changing workflows are exposed.",
+  "themes": ["ai_industry", "software_saas", "ai_jobs_economy"],
+  "claims": [
+    {
+      "speaker": "Marco Argenti",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "AI token costs",
+      "claim": "Per-unit token prices will fall quite a bit but token volumes will rise even more, so total token spend becomes a major organizational cost item.",
+      "quote": "token cost is going to go down quite a bit but token numbers are going to go up",
+      "kind": "forecast",
+      "horizon": "ongoing",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Marco Argenti",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "AI token costs",
+      "claim": "CFOs will get a token sticker shock in 2026 as AI bills come in far above expectations.",
+      "quote": "there's going to be a token sticker shock for CFOs, right?",
+      "kind": "forecast",
+      "horizon": "2026",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Marco Argenti",
+      "speaker_role": "guest",
+      "theme": "ai_jobs_economy",
+      "subject": "AI and software developer jobs",
+      "claim": "Despite AI coding tools, he has not seen technology waves reduce developer headcount because the unfunded backlog is huge; extra capacity gets redeployed.",
+      "quote": "I kind of never seen a moment where really people were reducing the number of developers",
+      "kind": "thesis",
+      "horizon": "",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Marco Argenti",
+      "speaker_role": "guest",
+      "theme": "software_saas",
+      "subject": "buy versus build software",
+      "claim": "Goldman has already terminated third-party software contracts, and for small applications the build-vs-buy pendulum is swinging back toward building in-house.",
+      "quote": "the pendulum is starting to swing back towards the build, at least for that category, for sure.",
+      "kind": "thesis",
+      "horizon": "",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Marco Argenti",
+      "speaker_role": "guest",
+      "theme": "software_saas",
+      "subject": "AI disruption of SaaS vendors",
+      "claim": "Software tied to developer lifecycle mechanics and thin UX layers will be heavily disrupted by AI agents, whereas general-ledger style regulated software is safe.",
+      "quote": "a software development lifecycle, deployments, rollbacks, monitoring, observability, and all that, I think that part will be very much disrupted.",
+      "kind": "forecast",
+      "horizon": "within about five years",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Marco Argenti",
+      "speaker_role": "guest",
+      "theme": "software_saas",
+      "subject": "AI disruption of SaaS vendors",
+      "claim": "Accounting and closing-the-books software is in safe mode because the process is regulated and unlikely to change, so LLMs will not magically replace it.",
+      "quote": "I don't think all of a sudden you take a GPT or a cloud and it's going to close your books magically.",
+      "kind": "thesis",
+      "horizon": "next five years",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Marco Argenti",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "AI and investment banking profitability",
+      "claim": "AI lets outsiders replicate about 90% of a bank's research, but clients still pay Goldman for the last 10% from data, cross-asset view, and global relationships.",
+      "quote": "I think you can get to the 90%, but I think clients are really paying us for that extra 10%.",
+      "kind": "thesis",
+      "horizon": "",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Marco Argenti",
+      "speaker_role": "guest",
+      "theme": "ai_jobs_economy",
+      "subject": "AI and white-collar jobs",
+      "claim": "Working with agents turns nearly every worker into a manager who must explain, delegate and supervise, so hiring will shift toward those skills.",
+      "quote": "AI is kind of turning everybody a little bit into a manager.",
+      "kind": "thesis",
+      "horizon": "",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    }
+  ],
+  "best_analogy": {"speaker": "Marco Argenti", "quote": "Instead of a fashion assistant, you want to talk to the tailor because they can actually make it."},
+  "funny_moment": {"quote": "And then the flight attendant comes on and says, unprompted, by the way, we have plenty of gas.", "context": "Joe's tangent on a stormy Newark flight, after Marco's autopilot analogy, about how the announcement made everyone nervous."}
+}

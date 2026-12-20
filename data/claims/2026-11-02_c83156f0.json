@@ -1,0 +1,84 @@
+{
+  "slug": "2026-11-02_c83156f0",
+  "date": "2026-11-02",
+  "title": "The $300 Billion Structured Notes Market Is Booming",
+  "guests": [{"name": "Alex Micalizzi", "affiliation": "Nomura"}],
+  "summary": "US registered structured notes, especially worst-of autocallables, are booming, and the dealers who hedge them hold large vega and gamma exposures that can amplify market moves. A grinding, sideways or lower market would extend the notes' lives, leave dealers short vega and gamma, and dry up demand.",
+  "themes": ["equities_valuation", "ai_industry"],
+  "claims": [
+    {
+      "speaker": "Alex Micalizzi",
+      "speaker_role": "guest",
+      "theme": "equities_valuation",
+      "subject": "US structured notes issuance",
+      "claim": "US SEC-registered structured notes are on track for about $300 billion of sales this year versus about $200 billion last year.",
+      "quote": "SEC registered notes this year on track to hit about 300 billion versus approximately 200 billion last year.",
+      "kind": "forecast",
+      "horizon": "full-year 2026",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Alex Micalizzi",
+      "speaker_role": "guest",
+      "theme": "equities_valuation",
+      "subject": "Structured notes dealer hedging and volatility",
+      "claim": "If markets rally quickly after a drop, autocallables knock out while dealers still hold short hedges, leaving them short a lot of vega even on a small rally.",
+      "quote": "there's a situation where dealers can be left short a lot of vega on the street just on a small rally",
+      "kind": "thesis",
+      "horizon": "on a small rally after a sell-off",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Alex Micalizzi",
+      "speaker_role": "guest",
+      "theme": "equities_valuation",
+      "subject": "Structured notes dealer hedging and volatility",
+      "claim": "As markets fall toward knock-in barriers such as a 40% decline, dealers will turn short gamma and exacerbate market moves.",
+      "quote": "As we approach it, you'll start to get dealers short gamma.",
+      "kind": "forecast",
+      "horizon": "if indices or stocks approach the knock-in strike (e.g. down 40%)",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Alex Micalizzi",
+      "speaker_role": "guest",
+      "theme": "equities_valuation",
+      "subject": "US structured notes issuance",
+      "claim": "Structured note demand follows market direction, so if the market goes sideways or down, demand for autocallables will fall.",
+      "quote": "if we do go sideways and there's less auto callables or we go down, you're just not going to get the demand for more",
+      "kind": "forecast",
+      "horizon": "if markets move sideways or lower",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Tracy Alloway",
+      "speaker_role": "host",
+      "theme": "equities_valuation",
+      "subject": "Structured notes dealer hedging and volatility",
+      "claim": "The most painful environment for structured product dealers is the slow grind, not a sharp move, and that is what markets have been doing recently.",
+      "quote": "sometimes the most painful environment isn't the big sharp move down or the sharp move up. It's that slow grind",
+      "kind": "thesis",
+      "horizon": "current",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Tracy Alloway",
+      "speaker_role": "host",
+      "theme": "equities_valuation",
+      "subject": "Structured notes market impact",
+      "claim": "When the structured notes market gets this big, hedging flows can get negative-gamma and force selling into a down market, so the derivatives wag the underlying stock market.",
+      "quote": "you get these sort of weird like negative gamma instances where people have to sell into a down market and things like that. and it just sort of starts wagging the tail.",
+      "kind": "thesis",
+      "horizon": "in a market downturn",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    }
+  ],
+  "best_analogy": {"speaker": "Tracy Alloway", "quote": "I like to describe it as like a bank deposit or a bank IOU. I don't know if they like met a derivative and had a baby."},
+  "funny_moment": {"quote": "I'd be like, I don't really get what we're talking about either. But I, you know, I aspire.", "context": "Joe jokes that some listeners say they don't understand some episodes, and he doesn't always either, before the Greek-letter-heavy discussion."}
+}

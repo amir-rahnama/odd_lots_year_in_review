@@ -1,0 +1,120 @@
+{
+  "slug": "2026-04-01_b2d2fa26",
+  "date": "2026-04-01",
+  "title": "Javier Blas on Why Oil Could Go Much, Much Higher",
+  "guests": [{"name": "Javier Blas", "affiliation": "Bloomberg Opinion"}],
+  "summary": "Blas argues the oil shock is still young and cushioned by inventories, strategic stocks and floating storage, so prices are lower than the physical loss (about 10% of global supply) implies; either the war ends soon or prices must go much higher. The real stress shows up in refined products (Singapore diesel near $200), in East Asia first, while US gas, European power and global food are far less affected than in 2022.",
+  "themes": ["iran_war", "oil_energy", "commodities_metals", "food_agriculture"],
+  "claims": [
+    {
+      "speaker": "Javier Blas",
+      "speaker_role": "guest",
+      "theme": "oil_energy",
+      "subject": "Brent oil price",
+      "claim": "With roughly 10% of global oil supply lost, either the conflict ends soon or crude prices have to move much, much higher; he is surprised prices are not higher already.",
+      "quote": "We are losing so much oil that either the conflict ends soon or prices need to move much, much higher.",
+      "kind": "forecast",
+      "horizon": "if the Strait of Hormuz disruption persists",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Javier Blas",
+      "speaker_role": "guest",
+      "theme": "oil_energy",
+      "subject": "Brent oil price",
+      "claim": "Prices are not yet at crazy highs only because the disruption is a month old; a few more weeks will get them there as buffers drain.",
+      "quote": "Give it a few more weeks and certainly we will get there.",
+      "kind": "forecast",
+      "horizon": "a few more weeks from March 31, 2026",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Javier Blas",
+      "speaker_role": "guest",
+      "theme": "oil_energy",
+      "subject": "US shale production response",
+      "claim": "US shale cannot close the gap over the next three months, and the loss is too big for shale to matter beyond the margins.",
+      "quote": "do I see a massive amount of extra drilling coming in the US over the next three months, which is what really we needed? No, that's not going to happen over the next three months.",
+      "kind": "forecast",
+      "horizon": "next three months",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Javier Blas",
+      "speaker_role": "guest",
+      "theme": "food_agriculture",
+      "subject": "global food prices",
+      "claim": "A Hormuz-driven food crisis is not his base case because the battleground is desert rather than a breadbasket and stocks of wheat and rice are high, though a prolonged war or a bad Indian monsoon could change that.",
+      "quote": "Today, I'm not very concerned. This could all change if the war just goes on for months.",
+      "kind": "forecast",
+      "horizon": "next several months; watch the Indian monsoon",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Javier Blas",
+      "speaker_role": "guest",
+      "theme": "iran_war",
+      "subject": "Strait of Hormuz shipping",
+      "claim": "A permanent Iranian toll booth on Hormuz would be unacceptable to Gulf states and China and set a bad precedent, even if oil would still flow at a small fee.",
+      "quote": "I don't think that any countries will be happy that an international strait just becomes a tollboot for passing ships.",
+      "kind": "forecast",
+      "horizon": "if the war ends with Iran retaining control",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Javier Blas",
+      "speaker_role": "guest",
+      "theme": "dollar_fx",
+      "subject": "dollar oil pricing",
+      "claim": "Oil producers are not moving away from dollar pricing; the yuan lacks the liquidity, convertibility and rates, and only sanctioned countries use other currencies.",
+      "quote": "I think that the yuan is not there yet for oil producers.",
+      "kind": "thesis",
+      "horizon": "",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Javier Blas",
+      "speaker_role": "guest",
+      "theme": "oil_energy",
+      "subject": "Asia electrification and coal",
+      "claim": "Asia will lean on more coal immediately, then over the medium to longer term shift to solar plus batteries, squeezing LNG out of power generation.",
+      "quote": "we are going to see a movement for more solar alongside batteries.",
+      "kind": "forecast",
+      "horizon": "medium to longer term",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Joe Weisenthal",
+      "speaker_role": "host",
+      "theme": "oil_energy",
+      "subject": "US gasoline price",
+      "claim": "Joe thinks US gasoline will very plausibly reach $5 a gallon.",
+      "quote": "gasoline prices are going to go to five dollars very plausibly.",
+      "kind": "forecast",
+      "horizon": "near term",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Tracy Alloway",
+      "speaker_role": "host",
+      "theme": "oil_energy",
+      "subject": "Brent oil price",
+      "claim": "Even if the crisis resolved quickly, global restocking of depleted inventories would keep upward pressure on oil prices.",
+      "quote": "everyone around the world is going to be scrambling to rebuild some of their stockpiles of oil. So I just don't see like that immediate pressure on price necessarily dissipating that fast.",
+      "kind": "forecast",
+      "horizon": "after a resolution within weeks",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    }
+  ],
+  "best_analogy": {"speaker": "Javier Blas", "quote": "That basically means having an enormous fridge that cools gas from room temperature to minus 160 Celsius."},
+  "funny_moment": {"quote": "Wait, are you sure someone's not like laying a trap for you or something? There's cyanide in it. Like trying to lure you out of your house?", "context": "Tracy and Joe riff on Joe finding a free copy of Oil 101 on his sidewalk."}
+}

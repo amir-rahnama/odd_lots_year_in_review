@@ -1,0 +1,132 @@
+{
+  "slug": "2026-09-01_ffabb0eb",
+  "date": "2026-09-01",
+  "title": "Adam Posen Thinks Things Could Get Very 'Messy' for the Fed",
+  "guests": [{"name": "Adam Posen", "affiliation": "Peterson Institute for International Economics"}],
+  "summary": "Posen grades Warsh's Jackson Hole speech a B-, argues the implicit message is that the Fed must hike, and warns that Warsh's preference for last-minute discretion is the most worrying feature of his approach. He expects 75 to 100 bps of hikes over six months, sees the Powell Fed as late and behind the curve, and says the data show no AI job displacement yet, consistent with the 'messy jobs' theory.",
+  "themes": ["fed_policy", "inflation", "ai_jobs_economy", "us_politics"],
+  "claims": [
+    {
+      "speaker": "Adam Posen",
+      "speaker_role": "guest",
+      "theme": "fed_policy",
+      "subject": "Fed funds rate",
+      "claim": "Posen expects the Fed to hike by 75 to 100 basis points over the next six months, with a hike in December at the latest, after which inflation starts falling.",
+      "quote": "six months from now, Fed funds will be 75 pips or 100 pips higher than it is now. And inflation will start coming down for reals, as the kids say.",
+      "kind": "forecast",
+      "horizon": "by roughly March 2027",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Adam Posen",
+      "speaker_role": "guest",
+      "theme": "fed_policy",
+      "subject": "Fed funds rate",
+      "claim": "If the Fed does not hike in September it will certainly hike in December, and if it hikes in September it will hike again in December.",
+      "quote": "if they don't hike in september they're certainly going to hike in december i expect",
+      "kind": "forecast",
+      "horizon": "September and December 2026 FOMC meetings",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Adam Posen",
+      "speaker_role": "guest",
+      "theme": "inflation",
+      "subject": "US CPI inflation",
+      "claim": "Until hikes take effect, US inflation will stay in a 3.5% to 4.5% range with upside risk, with persistent services-driven core inflation.",
+      "quote": "until then, we're going to be in this three and a half to four and a half range with some upside risk.",
+      "kind": "forecast",
+      "horizon": "next several months",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Adam Posen",
+      "speaker_role": "guest",
+      "theme": "fed_policy",
+      "subject": "Fed chair / Fed independence",
+      "claim": "If the Fed fails to hike, markets will question whether it was due to Trump or the chair being out of step, which could get messy for the Fed's credibility.",
+      "quote": "things could get really messy because if they don't hike then people start saying was that because of trump",
+      "kind": "forecast",
+      "horizon": "coming FOMC meetings",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Adam Posen",
+      "speaker_role": "guest",
+      "theme": "fed_policy",
+      "subject": "Fed chair / Fed independence",
+      "claim": "Warsh's biggest flaw is that he reserves the right to decide at the last minute without pre-committing to the indicators he watches, which is dangerously personalized discretion.",
+      "quote": "he's sort of reserving the right to make up his mind at the last minute, before every meeting, without pre-committing what things he's looking at.",
+      "kind": "thesis",
+      "horizon": "",
+      "specificity": "vague",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Adam Posen",
+      "speaker_role": "guest",
+      "theme": "fed_policy",
+      "subject": "Fed communications task force",
+      "claim": "The communications task force led by Mervyn King is the one most likely to surprise by being radical, likely skeptical of forecasts and forward guidance.",
+      "quote": "I think this is the committee that has the biggest chance of a surprise to being radical.",
+      "kind": "forecast",
+      "horizon": "when task forces report",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Adam Posen",
+      "speaker_role": "guest",
+      "theme": "fed_policy",
+      "subject": "Powell Fed record",
+      "claim": "Powell was late hiking in 2022, mistaken to cut multiple times last year, and the Fed is behind the curve again; US inflation compares poorly with the ECB and SNB after controlling for energy, starting point and fiscal stance.",
+      "quote": "was early, if not, in my view, profoundly mistaken to cut multiple times last year, and is behind the curve again.",
+      "kind": "thesis",
+      "horizon": "",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Adam Posen",
+      "speaker_role": "guest",
+      "theme": "ai_jobs_economy",
+      "subject": "AI and white-collar jobs",
+      "claim": "The data show no AI job displacement yet even among coders and truckers; any effect is showing up as less hiring of younger workers, and widespread losses are unlikely for roughly five years.",
+      "quote": "if you had to pick the two jobs where you most thought they're toast would be long-haul truckers and coders, and lower-level coders. And we're just not seeing it.",
+      "kind": "thesis",
+      "horizon": "next five years or so",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Adam Posen",
+      "speaker_role": "guest",
+      "theme": "ai_jobs_economy",
+      "subject": "AI and US productivity growth",
+      "claim": "The big AI productivity gains will arrive only when businesses transform, and extreme claims of huge productivity growth are not yet supported.",
+      "quote": "I think the extreme calls about huge amounts of productivity growth as my grandmother used to say we should be so lucky.",
+      "kind": "thesis",
+      "horizon": "",
+      "specificity": "vague",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Adam Posen",
+      "speaker_role": "guest",
+      "theme": "chips_compute",
+      "subject": "Nvidia chips mismeasured in GDP",
+      "claim": "Possible mismeasurement of Nvidia's chip output in GDP (about 0.3% per year) is worth worrying about but not a major distortion.",
+      "quote": "this is worth worrying about, but this is not a major distortion.",
+      "kind": "thesis",
+      "horizon": "",
+      "specificity": "vague",
+      "checkable_by_dec_2026": true
+    }
+  ],
+  "best_analogy": {"speaker": "Adam Posen", "quote": "you had the weekend at Bernie's problem, which is if, if Greenspan, God forbid drops dead"},
+  "funny_moment": {"quote": "I thought it was don't seat me next to you. Oh, we spend enough time together.", "context": "Banter after Posen's example of asking an AI for a plane ticket not next to a baby."}
+}

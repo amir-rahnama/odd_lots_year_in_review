@@ -1,0 +1,108 @@
+{
+  "slug": "2026-06-08_450514c3",
+  "date": "2026-06-08",
+  "title": "How CoreWeave Sees the Market for Compute Right Now",
+  "guests": [{"name": "Brannin McBee", "affiliation": "CoreWeave (co-founder, chief development officer)"}],
+  "summary": "McBee argues AI inference demand is unrelenting with no pullback despite CFO sticker shock, that the binding constraint is now powered data-center shells (electricity, transformers, electricians) rather than chips or financing, and that older GPUs keep their value for six to eight years. He says GPU compute is not fungible enough to become a commodity soon, and that customers still demand only Nvidia.",
+  "themes": ["chips_compute", "ai_industry", "private_credit"],
+  "claims": [
+    {
+      "speaker": "Brannin McBee",
+      "speaker_role": "guest",
+      "theme": "chips_compute",
+      "subject": "GPU depreciable life",
+      "claim": "Because not every workload needs the latest chip, H100s can last six to eight years and A100s longer, contradicting the 2025 argument that GPUs are worthless after two years.",
+      "quote": "my God, H100s could last six, seven, eight years.",
+      "kind": "thesis",
+      "horizon": "next several years",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Brannin McBee",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "AI compute demand",
+      "claim": "Demand for AI compute cannot be satisfied in the near or medium term, with no pullback in inference spending.",
+      "quote": "There's no path to solving demand in the near term or even the medium term, frankly.",
+      "kind": "forecast",
+      "horizon": "near and medium term",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Brannin McBee",
+      "speaker_role": "guest",
+      "theme": "chips_compute",
+      "subject": "data center power and powered shells",
+      "claim": "The key bottleneck for AI build-outs is now powered shells, constrained by transformers, backup batteries and electricians, rather than GPU access or financing.",
+      "quote": "Having a powered shell is the bottleneck today.",
+      "kind": "thesis",
+      "horizon": "as of mid-2026",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Brannin McBee",
+      "speaker_role": "guest",
+      "theme": "chips_compute",
+      "subject": "Nvidia dominance in inference",
+      "claim": "CoreWeave clients, including for inference, still ask only for Nvidia compute, with custom chips tried only at small scale.",
+      "quote": "We really don't see demand on a material basis for anything but that NVIDIA compute.",
+      "kind": "thesis",
+      "horizon": "as of mid-2026",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Brannin McBee",
+      "speaker_role": "guest",
+      "theme": "chips_compute",
+      "subject": "compute futures and commoditization",
+      "claim": "GPU compute will not become a fungible commodity with a liquid futures market in the near term because each cloud's performance differs and systems are getting harder to operate.",
+      "quote": "I think until it starts becoming easier, you don't really have a path to commoditization.",
+      "kind": "forecast",
+      "horizon": "short term no, possibly long term",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Brannin McBee",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "AI scaling laws",
+      "claim": "Scaling laws still hold: more infrastructure at scale keeps advancing frontier models, through Nvidia's Vera Rubin generation.",
+      "quote": "your ability to advance your frontier model through accessing more infrastructure at scale holds. And that will hold through Vera Rubin, we expect.",
+      "kind": "forecast",
+      "horizon": "through the Vera Rubin generation",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Brannin McBee",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "AI inference demand",
+      "claim": "Despite headlines about CFO sticker shock, CoreWeave sees no pullback in inference by its AI lab customers.",
+      "quote": "we're not seeing any pullback on, on what they're doing on, on inference today.",
+      "kind": "thesis",
+      "horizon": "as of June 2026",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Joe Weisenthal",
+      "speaker_role": "host",
+      "theme": "ai_industry",
+      "subject": "AI model routing",
+      "claim": "Companies will invest heavily in routing queries to the cheapest adequate model, since small models can cost a hundredth of a frontier model per query.",
+      "quote": "And so actually routing the query to the sort of most efficient model, I have a feeling we're going to see a lot of investment in that area specifically.",
+      "kind": "forecast",
+      "horizon": "coming year",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    }
+  ],
+  "best_analogy": {"speaker": "Joe Weisenthal", "quote": "there really are a lot of analogies between the business of data centers and the business of banking."},
+  "funny_moment": {"quote": "Mentioning boxes is dangerous on this show.", "context": "A host jokes while McBee explains CoreWeave putting its GPU financings into SPVs, which he calls 'a box'."}
+}

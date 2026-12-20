@@ -1,0 +1,72 @@
+{
+  "slug": "2026-01-12_525659ba",
+  "date": "2026-01-12",
+  "title": "The Fight Over Fed Independence Just Got Taken To a Whole New Level",
+  "guests": [{"name": "Lev Menand", "affiliation": "Columbia Law School"}],
+  "summary": "Menand argues the DOJ subpoena of Powell is a different-in-kind escalation: an attempt to bully a perceived political opponent out of office, with criminal jeopardy as the lever, rather than a normal Fed-independence dispute. Markets will only price regime change once Trump appointees control the Board, and the Supreme Court will probably rule in June on Cook and carve the Fed out of its removal-power ruling.",
+  "themes": ["fed_policy", "us_politics", "rates_bonds_fiscal"],
+  "claims": [
+    {
+      "speaker": "Lev Menand",
+      "speaker_role": "guest",
+      "theme": "fed_policy",
+      "subject": "Fed chair / Fed independence",
+      "claim": "The DOJ subpoena is an unprecedented attempt to bully Powell out of office, possibly to force him off the Board as governor too, and to make an example for other officials.",
+      "quote": "This is an attempt to basically bully him out of office using the Department of Justice, which is a very different thing.",
+      "kind": "thesis",
+      "horizon": "Powell chair term ends May 2026",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Lev Menand",
+      "speaker_role": "guest",
+      "theme": "fed_policy",
+      "subject": "Supreme Court ruling on Lisa Cook firing",
+      "claim": "The Court will likely issue its decision on the Cook case at the end of its term in June.",
+      "quote": "I wouldn't be shocked if this case was, you know, resolved in June.",
+      "kind": "forecast",
+      "horizon": "by end of June 2026",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Lev Menand",
+      "speaker_role": "guest",
+      "theme": "fed_policy",
+      "subject": "Supreme Court removal power and the Fed",
+      "claim": "The Court's expected ruling in the Slaughter case, invalidating for-cause removal protections, is expected to carve out the Federal Reserve.",
+      "quote": "it's expected that the Fed is going to be carved out from a decision that would invalidate those provisions in other statutes.",
+      "kind": "forecast",
+      "horizon": "by end of June 2026",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Lev Menand",
+      "speaker_role": "guest",
+      "theme": "rates_bonds_fiscal",
+      "subject": "Market pricing of Fed independence risk",
+      "claim": "Markets won't price a loss of Fed independence until Trump appointees control the Board; a tipping point could then cause a sudden, sharp negative reaction.",
+      "quote": "as long as the board continues to, in fact, be controlled by non-Trump appointees, you're not going to see a lot of market pricing reaction.",
+      "kind": "forecast",
+      "horizon": "conditional on Board control",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Lev Menand",
+      "speaker_role": "guest",
+      "theme": "fed_policy",
+      "subject": "Fed monetary policy and bank regulation",
+      "claim": "Monetary policy and bank regulation cannot be cleanly separated because the money supply is created by banks, so handing supervision to the White House would undermine insulated rate-setting.",
+      "quote": "the money supply is bank issued. So bank regulators are fundamentally involved in monetary policy broadly construed",
+      "kind": "thesis",
+      "horizon": "structural",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    }
+  ],
+  "best_analogy": {"speaker": "Lev Menand", "quote": "it's a bit like what they say about bankruptcy. It happened gradually and then suddenly."},
+  "funny_moment": {"quote": "Just like no one I know who has two brain cells.", "context": "Joe, on who in their right mind would run for public office in the current environment."}
+}

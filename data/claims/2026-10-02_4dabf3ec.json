@@ -1,0 +1,60 @@
+{
+  "slug": "2026-10-02_4dabf3ec",
+  "date": "2026-10-02",
+  "title": "How Airlines Actually Hedge Higher Fuel Prices",
+  "guests": [{"name": "David Kang", "affiliation": "Former group treasurer, Qatar Airways"}],
+  "summary": "Kang explains that airlines are structurally long oil through fuel surcharges as well as short it through consumption, so a thoughtful treasurer can hedge the revenue side (his strangle earned Qatar Airways about $130 million). He says that with jet fuel's thin market forcing proxy hedges on Brent or heating oil, and after big hedging losses in 2020, most airlines are now simply passing costs to customers.",
+  "themes": ["oil_energy", "real_economy_labor"],
+  "claims": [
+    {
+      "speaker": "David Kang",
+      "speaker_role": "guest",
+      "theme": "oil_energy",
+      "subject": "Airline fuel hedging",
+      "claim": "After large hedging losses in 2020, airlines are wary of consumption hedging in the current Iran-war oil spike and are mostly passing fuel costs through to customers.",
+      "quote": "I think they're very wary of the consumption hedging. And they're mainly passing it through to the customer right now because they don't know what to do.",
+      "kind": "thesis",
+      "horizon": "autumn 2026",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "David Kang",
+      "speaker_role": "guest",
+      "theme": "oil_energy",
+      "subject": "Singapore jet fuel market",
+      "claim": "Singapore jet fuel pricing is subjective and controlled by a few trading houses, so airlines cannot hedge it and Brent hedges can leave them exposed to large basis moves.",
+      "quote": "it's not a very objective market it's a very subjective market",
+      "kind": "thesis",
+      "horizon": "current",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "David Kang",
+      "speaker_role": "guest",
+      "theme": "oil_energy",
+      "subject": "US diesel export ban",
+      "claim": "Talk of a US diesel export ban was largely rhetoric; it pushed US heating oil down rather than up, while Europe remains short of diesel.",
+      "quote": "Also, this expo ban, a lot of it was rhetoric.",
+      "kind": "thesis",
+      "horizon": "autumn 2026",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Tracy Alloway",
+      "speaker_role": "host",
+      "theme": "real_economy_labor",
+      "subject": "US recession",
+      "claim": "Record air travel despite rising fares and oil costs shows the economy is hot and demand has not been dented.",
+      "quote": "It does not seem to have dented activity at all. This is a hot economy.",
+      "kind": "thesis",
+      "horizon": "autumn 2026",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    }
+  ],
+  "best_analogy": {"speaker": "Tracy Alloway", "quote": "it's very much like running a grocery business in the sense that you have these fixed, perishable costs."},
+  "funny_moment": {"quote": "We were flying there on fumes and literally, we cannot circle Dubai Airport once. We have to land straight away.", "context": "Kang on flying new Dreamliners to Dubai nearly empty to tanker in cheaper jet fuel back to Doha."}
+}

@@ -1,0 +1,120 @@
+{
+  "slug": "2026-08-28_5d168bda",
+  "date": "2026-08-28",
+  "title": "Austan Goolsbee Is Worried the Economy Is Overheating",
+  "guests": [{"name": "Austan Goolsbee", "affiliation": "Federal Reserve Bank of Chicago"}],
+  "summary": "Goolsbee says inflation has stalled and turned the wrong way over six months, that services inflation is a deeper concern than tariff and oil effects, and that if AI-driven investment spreads overheating beyond its own lane, policy is not restrictive enough. He dismisses r-star as unobservable, favors less forward guidance while keeping a clear reaction function, and wants evidence inflation is not persistent.",
+  "themes": ["fed_policy", "inflation", "ai_jobs_economy", "rates_bonds_fiscal"],
+  "claims": [
+    {
+      "speaker": "Austan Goolsbee",
+      "speaker_role": "guest",
+      "theme": "fed_policy",
+      "subject": "Fed funds rate",
+      "claim": "Goolsbee loosely sees an eventual landing spot of 3% rates with 2% inflation and a 1% real rate.",
+      "quote": "I loosely think 3% rates with 2% inflation and 1% real is kind of an eventual landing spot.",
+      "kind": "forecast",
+      "horizon": "eventual long-run landing spot",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Austan Goolsbee",
+      "speaker_role": "guest",
+      "theme": "inflation",
+      "subject": "US CPI inflation",
+      "claim": "Inflation has been going the wrong way over the past six months, and if services inflation keeps running high the Fed will need to get nervous and act.",
+      "quote": "I'm a little nervous that the inflation side has, over the last six months, not been looking great.",
+      "kind": "thesis",
+      "horizon": "next few meetings",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Austan Goolsbee",
+      "speaker_role": "guest",
+      "theme": "ai_jobs_economy",
+      "subject": "AI capex",
+      "claim": "If AI-driven investment starts pushing up wages and prices beyond its own sector, overheating would show that policy is not restrictive enough.",
+      "quote": "if inflation starts going the wrong way, driven by just old-fashioned investment is so high and growth is so high that we're getting that impulse, then I think it's not restrictive enough.",
+      "kind": "forecast",
+      "horizon": "conditional on aggregate overheating",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Austan Goolsbee",
+      "speaker_role": "guest",
+      "theme": "fed_policy",
+      "subject": "Neutral interest rate (r-star)",
+      "claim": "Higher productivity growth from AI would raise r-star in the long run, though if it arrives unexpectedly inflation falls, and if hyped in advance the economy overheats and rates must rise.",
+      "quote": "if you think AI is increasing productivity, it makes a big difference to what that means for the here and now R-star.",
+      "kind": "thesis",
+      "horizon": "long run",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Austan Goolsbee",
+      "speaker_role": "guest",
+      "theme": "ai_jobs_economy",
+      "subject": "AI and US productivity growth",
+      "claim": "Productivity growth has been crummy for six straight months, so it is premature to conclude AI has already produced a change of era.",
+      "quote": "we've now gotten six months in a row of pretty crummy productivity growth. So let's not all conclude before it's actually manifested that we've had a change of era.",
+      "kind": "thesis",
+      "horizon": "",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Austan Goolsbee",
+      "speaker_role": "guest",
+      "theme": "rates_bonds_fiscal",
+      "subject": "30-year Treasury yield",
+      "claim": "The rise in long yields is likely a mix of inflation expectations, expected Fed path and heavier issuance, not a general panic over US creditworthiness, since 5.25% is a historically normal rate.",
+      "quote": "I don't put that much credence on the argument that there's a general freak out about the credit worthiness of the United States.",
+      "kind": "thesis",
+      "horizon": "",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Austan Goolsbee",
+      "speaker_role": "guest",
+      "theme": "fed_policy",
+      "subject": "Fed forward guidance and SEP dot plot",
+      "claim": "Less forward guidance is healthy because pre-committing to rate moves ties the Fed's hands and adds volatility, and the dot plot and SEP are due for rethinking.",
+      "quote": "I think that adds to volatility and threatens to get us into a tying of our hands that I don't think is healthy.",
+      "kind": "thesis",
+      "horizon": "",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Austan Goolsbee",
+      "speaker_role": "guest",
+      "theme": "inflation",
+      "subject": "US CPI inflation",
+      "claim": "Goolsbee hopes the tariff and oil-war shocks are transitory and will fade, but services inflation is not caused by those and is a deeper concern.",
+      "quote": "if you look at services that's not really caused from tariffs that's not really caused from oil prices, that's a deeper level of concern.",
+      "kind": "thesis",
+      "horizon": "next few quarters",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Joe Weisenthal",
+      "speaker_role": "host",
+      "theme": "fed_policy",
+      "subject": "Fed funds rate",
+      "claim": "Weisenthal says that with inflation the burden of improvement, the current stance would probably call for higher rates if inflation does not improve.",
+      "quote": "That's the sort of the burden is on the inflation side to improve. And otherwise, that would probably call for higher rates.",
+      "kind": "forecast",
+      "horizon": "if inflation does not improve",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    }
+  ],
+  "best_analogy": {"speaker": "Austan Goolsbee", "quote": "I always called our star, our Sasquatch. And, you know, somehow it feels with this as a backdrop because you can never see it until after it was left. And, you know, here was a footprint."},
+  "funny_moment": {"quote": "I'm not going to tell you what the chairman's reaction function is. Go ask him what his reaction function is. I'm telling you mine.", "context": "Goolsbee deflects the hosts' repeated attempts to get him to characterize Warsh's reaction function."}
+}

@@ -1,0 +1,84 @@
+{
+  "slug": "2026-12-07_286e821c",
+  "date": "2026-12-07",
+  "title": "Why Everyone Is Sounding the Alarm About Post-Quantum Cryptography",
+  "guests": [{"name": "Gorjan Alagic", "affiliation": "University of Maryland"}],
+  "summary": "Alagic explains that public-key cryptography (RSA, elliptic curves, digital signatures) rests on problems quantum computers could solve, and that no cryptographically relevant quantum computer exists yet but is expected in coming years, making migration and harvest-now-decrypt-later urgent. He argues cryptography itself will survive, but AI is changing theoretical computer science so fast that even P vs NP could fall, and that Bitcoin is uniquely hard to upgrade.",
+  "themes": ["crypto_tokenization", "ai_industry", "chips_compute"],
+  "claims": [
+    {
+      "speaker": "Gorjan Alagic",
+      "speaker_role": "guest",
+      "theme": "chips_compute",
+      "subject": "quantum computing and cryptography",
+      "claim": "No quantum computer today can threaten cryptography, but one is expected in the coming years, so defenders should hedge toward it arriving sooner rather than later.",
+      "quote": "at the moment, we do not have quantum computers that can threaten cryptography. That's kind of the main question that I guess is relevant to what we're talking about. But we're pretty sure we'll have them in the coming years.",
+      "kind": "forecast",
+      "horizon": "coming years",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Gorjan Alagic",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "AI and P vs NP",
+      "claim": "Alagic believes P does not equal NP and thinks AI progress means the question could be resolved soon, possibly within months, though he would have said not in his lifetime a year ago.",
+      "quote": "I think P is not equal to NP, absolutely. And I think, you know, with the amazing progress that AI is making, it's entirely possible that this will be resolved, maybe even soon.",
+      "kind": "forecast",
+      "horizon": "soon, possibly within months",
+      "specificity": "vague",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Gorjan Alagic",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "AI and cryptography",
+      "claim": "Even in the face of AI, cryptography will survive: advanced post-quantum and information-theoretic methods exist and we will be able to use them, though he worries about it.",
+      "quote": "Now, do I think we're going to have to do that? No, I don't think so. I think fundamentally these advanced methods of cryptography exist and we'll be able to use them.",
+      "kind": "forecast",
+      "horizon": "long run",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Gorjan Alagic",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "AI and theoretical research",
+      "claim": "Pure math, theoretical computer science and cryptography are the fields most heavily affected by AI, because their work is almost entirely complex reasoning, and AI can now prove surprising lower bounds.",
+      "quote": "pure mathematics, theoretical computer science and in particular cryptography are kind of really heavily affected by AI because they are fields where most of what we do is kind of just basically complex reasoning.",
+      "kind": "thesis",
+      "horizon": "",
+      "specificity": "vague",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Gorjan Alagic",
+      "speaker_role": "guest",
+      "theme": "crypto_tokenization",
+      "subject": "Bitcoin quantum vulnerability",
+      "claim": "Bitcoin's signature scheme is ultimately vulnerable to a large quantum computer, and upgrading is hard because a significant fraction of the decentralized network must agree, unlike banks which can add human verification.",
+      "quote": "in order to kind of replace Bitcoin with that kind of new protocol, you kind of have to get a significant fraction of the actual network to agree and start using that.",
+      "kind": "thesis",
+      "horizon": "",
+      "specificity": "vague",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Tracy Alloway",
+      "speaker_role": "host",
+      "theme": "crypto_tokenization",
+      "subject": "Bitcoin price",
+      "claim": "Bitcoin's decentralization, long seen as its main strength, may become its biggest weakness because no one can unilaterally upgrade it to post-quantum security.",
+      "quote": "Almost Bitcoin's biggest strength may eventually be its biggest weakness here.",
+      "kind": "thesis",
+      "horizon": "",
+      "specificity": "vague",
+      "checkable_by_dec_2026": false
+    }
+  ],
+  "best_analogy": {"speaker": "Gorjan Alagic", "quote": "what cryptography does is it allows me to replace that kind of trust in the courier with mathematics."},
+  "funny_moment": {"quote": "can God create a rock that's too heavy for him to lift? I sort of feel like we have to update it to, can Claude create a lock that's too complicated for Claude to pick?", "context": "Joe's closing riff updating the omnipotence paradox for AI and cryptography."}
+}

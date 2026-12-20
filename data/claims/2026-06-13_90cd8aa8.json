@@ -1,0 +1,108 @@
+{
+  "slug": "2026-06-13_90cd8aa8",
+  "date": "2026-06-13",
+  "title": "Anjney Midha's Plan to Radically Lower the Price of Compute",
+  "guests": [{"name": "Anjney Midha", "affiliation": "AMP PBC (formerly a16z)"}],
+  "summary": "Midha argues compute is wasted because labs sign long-term leases and over-provision for spiky research, so effective GPU-hour prices run about 10x the marketed rate; a software layer that standardizes and pools compute (a 'grid') can lift utilization from roughly 50-60% to mid-90s. He also argues there are many AI frontiers rather than one winner, and that progress will be fastest where outputs are verifiable.",
+  "themes": ["chips_compute", "ai_industry", "ai_jobs_economy"],
+  "claims": [
+    {
+      "speaker": "Anjney Midha",
+      "speaker_role": "guest",
+      "theme": "chips_compute",
+      "subject": "GPU compute rental prices",
+      "claim": "Long-term compute rental prices roughly doubled between January and June 2026, and demand growth is extremely steep.",
+      "quote": "If you look at the compute prices of long-term rentals over the last six months, between January and now, they're trading up 2x.",
+      "kind": "thesis",
+      "horizon": "January to June 2026",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Anjney Midha",
+      "speaker_role": "guest",
+      "theme": "chips_compute",
+      "subject": "GPU utilization and effective compute cost",
+      "claim": "Because research demand is spiky and labs over-provision for peak, the effective cost of leased GPU hours is about $25-28 versus the marketed $2.50.",
+      "quote": "the effective price per hour that you're paying is closer to $25 to $28, whereas the marketed rate that you think you're paying is $2.50.",
+      "kind": "thesis",
+      "horizon": "",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Anjney Midha",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "frontier AI model competition",
+      "claim": "No single set of three frontier labs will win; there are many frontiers and the market will be an ecosystem of models.",
+      "quote": "that's why I just don't think there's only three frontier models that are going to win. It's going to be an ecosystem.",
+      "kind": "forecast",
+      "horizon": "next few years",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Anjney Midha",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "AI model commodification",
+      "claim": "Enterprises will not care which underlying model they use; the specific model will be abstracted behind a trusted brand that orchestrates many models.",
+      "quote": "increasingly what you'll find is that which particular model is helping you out in a particular task will just be abstracted.",
+      "kind": "forecast",
+      "horizon": "coming years",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Joe Weisenthal",
+      "speaker_role": "host",
+      "theme": "ai_industry",
+      "subject": "AI model commodification",
+      "claim": "Joe sides with the view that frontier AI models will commodify rather than one lab establishing a permanent edge.",
+      "quote": "I am personally on the side of commodification and everything just becomes kind of basic.",
+      "kind": "forecast",
+      "horizon": "",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Anjney Midha",
+      "speaker_role": "guest",
+      "theme": "ai_jobs_economy",
+      "subject": "AI and white-collar jobs",
+      "claim": "AI progress will be most predictable in knowledge-work tasks that are verifiable, such as structured spreadsheet entry, over the next few years.",
+      "quote": "wherever parts of workflows that are verifiable factually will essentially, you'll see progress there very predictably over the next few years.",
+      "kind": "forecast",
+      "horizon": "next few years",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Anjney Midha",
+      "speaker_role": "guest",
+      "theme": "ai_jobs_economy",
+      "subject": "AI and wages",
+      "claim": "Wages will rise sharply for people whose creative and craft work is not verifiable by objective means.",
+      "quote": "you're going to see extraordinary gains in the wages of humans who have creativity and craft that are not typically verifiable through traditional objective means.",
+      "kind": "forecast",
+      "horizon": "",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Anjney Midha",
+      "speaker_role": "guest",
+      "theme": "chips_compute",
+      "subject": "compute financialization",
+      "claim": "Financializing compute through speculation would create a different kind of scarcity and harm research teams.",
+      "quote": "when you add speculation to production goods, it creates scarcity of a different kind.",
+      "kind": "thesis",
+      "horizon": "",
+      "specificity": "vague",
+      "checkable_by_dec_2026": false
+    }
+  ],
+  "best_analogy": {"speaker": "Anjney Midha", "quote": "It's like leasing an apartment. And whether you use it or not, that's your problem, but it's $2.50 per hour, $3 an hour."},
+  "funny_moment": {"quote": "Is this based on your traumatic fear of Clippy from Microsoft Word?", "context": "Joe teases Tracy about her paperclip-maximizer AI thought experiment in the cold open."}
+}

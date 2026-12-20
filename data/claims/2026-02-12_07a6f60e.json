@@ -1,0 +1,96 @@
+{
+  "slug": "2026-02-12_07a6f60e",
+  "date": "2026-02-12",
+  "title": "New CFTC Chairman Michael Selig on How to Regulate Prediction Markets",
+  "guests": [{"name": "Michael Selig", "affiliation": "CFTC Chairman"}],
+  "summary": "Selig argues prediction markets are legitimately regulated by the CFTC as derivatives because the Commodity Exchange Act defines commodities almost without limit, and exchanges, clearinghouses and self-certification differentiate them from betting against the house. He says the CFTC will coordinate with the SEC via an MOU, expects the Clarity Act to pass, and expects tokenization of equities to accelerate. The hosts push back that sports contracts undercut states' age and gambling rules.",
+  "themes": ["prediction_markets", "crypto_tokenization", "us_politics"],
+  "claims": [
+    {
+      "speaker": "Michael Selig",
+      "speaker_role": "guest",
+      "theme": "crypto_tokenization",
+      "subject": "Clarity Act crypto market structure bill",
+      "claim": "The Clarity Act crypto market structure bill is almost at the finish line and should pass Congress, providing a durable framework; otherwise agencies lack enough statutory authority after Loper Bright.",
+      "quote": "I think we've got a really great bill that's almost at the finish line.",
+      "kind": "forecast",
+      "horizon": "2026",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Michael Selig",
+      "speaker_role": "guest",
+      "theme": "us_politics",
+      "subject": "SEC-CFTC coordination",
+      "claim": "The CFTC and SEC will soon sign a memorandum of understanding for information sharing and substituted compliance; the answer to overlap is coordination, not consolidation.",
+      "quote": "a memorandum of understanding is something that we've committed to execute and we're looking to execute very soon.",
+      "kind": "forecast",
+      "horizon": "very soon after Feb 2026",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Michael Selig",
+      "speaker_role": "guest",
+      "theme": "crypto_tokenization",
+      "subject": "tokenized equities",
+      "claim": "With DTC clearing the way, tokenization of public equities will accelerate, and tokenized stocks and crypto assets trading on chain will collide, requiring joint SEC-CFTC rules.",
+      "quote": "now with the DTC, we're going to start seeing a lot more of the tokenization of public equities.",
+      "kind": "forecast",
+      "horizon": "2026 onward",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Michael Selig",
+      "speaker_role": "guest",
+      "theme": "crypto_tokenization",
+      "subject": "blockchain in exchanges and settlement",
+      "claim": "Blockchain will materially change how existing exchanges operate and settle transactions.",
+      "quote": "blockchain is going to really change in particular how some of these existing exchanges operate, how they settle transactions and so forth.",
+      "kind": "forecast",
+      "horizon": "coming years",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Michael Selig",
+      "speaker_role": "guest",
+      "theme": "prediction_markets",
+      "subject": "prediction market contract limits",
+      "claim": "The CFTC will use its statutory authority to bar contracts on categories such as assassination and manipulation-prone events, while not being a merit regulator on sports or politics.",
+      "quote": "I think with other categories, assassination and the like, there is authority within our statute to prohibit. So we would exercise that authority.",
+      "kind": "forecast",
+      "horizon": "ongoing",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Michael Selig",
+      "speaker_role": "guest",
+      "theme": "prediction_markets",
+      "subject": "prediction market insider trading",
+      "claim": "The CFTC has authority over insider trading in commodity markets under its anti-fraud and anti-manipulation rules and will police prediction markets as a cop on the beat.",
+      "quote": "Under our anti-fraud, anti-manipulation rule, we do have authority to police insider trading in the commodities markets.",
+      "kind": "thesis",
+      "horizon": "current",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Tracy Alloway",
+      "speaker_role": "host",
+      "theme": "prediction_markets",
+      "subject": "prediction market regulation and gambling risk",
+      "claim": "By legitimizing and growing prediction markets, the CFTC may introduce a new societal risk as people gamble away savings, and it undercuts state choices on who may bet.",
+      "quote": "by legitimizing prediction markets and helping them to grow, you are, in fact, introducing a new risk into the system",
+      "kind": "thesis",
+      "horizon": "ongoing",
+      "specificity": "vague",
+      "checkable_by_dec_2026": false
+    }
+  ],
+  "best_analogy": {"speaker": "Michael Selig", "quote": "this no man's land between the two agencies where you've got the bodies of all these dead products and services that otherwise could have been"},
+  "funny_moment": {"quote": "Well, of course, we're spending a lot of resources investigating whether Cardi B performed out.", "context": "Selig's deadpan reply when asked if the CFTC has a view on Cardi B's Super Bowl status, which Kalshi and Polymarket resolved differently."}
+}

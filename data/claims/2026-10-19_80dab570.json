@@ -1,0 +1,96 @@
+{
+  "slug": "2026-10-19_80dab570",
+  "date": "2026-10-19",
+  "title": "Don Wilson on the GPU Market's Trillion Dollar Question",
+  "guests": [{"name": "Don Wilson", "affiliation": "DRW"}],
+  "summary": "Wilson argues the recent AI-trade jitters (CoreWeave bonds near 15%, Anthropic growth wobble) are normal volatility and highlight the need for GPU hedging products that would lower neocloud cost of capital. GPU futures could list on November 9 if the CFTC does nothing, and DRW is working on token futures and a 'crunch spread'. He defends perpetual futures as a useful, more efficient instrument.",
+  "themes": ["chips_compute", "ai_industry", "crypto_tokenization"],
+  "claims": [
+    {
+      "speaker": "Don Wilson",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "AI demand growth slowdown",
+      "claim": "The recent wobble in AI growth and CoreWeave credit is ordinary volatility, not a sign of a structural slowdown, since nothing growing this fast grows at a constant rate.",
+      "quote": "So to me, this is just kind of expected volatility.",
+      "kind": "thesis",
+      "horizon": "autumn 2026",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Don Wilson",
+      "speaker_role": "guest",
+      "theme": "chips_compute",
+      "subject": "GPU futures listing",
+      "claim": "If the CFTC does nothing during the extended comment period, GPU/compute futures can be listed on November 9.",
+      "quote": "if they don't do anything then the futures can get listed November 9th.",
+      "kind": "forecast",
+      "horizon": "November 9, 2026",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Don Wilson",
+      "speaker_role": "guest",
+      "theme": "private_credit",
+      "subject": "Neocloud cost of capital",
+      "claim": "Once GPU futures exist, neoclouds that hedge via a giant basis trade will be rewarded by markets with a much lower cost of capital.",
+      "quote": "Their cost of capital is going to be much lower.",
+      "kind": "forecast",
+      "horizon": "once GPU futures exist",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Don Wilson",
+      "speaker_role": "guest",
+      "theme": "chips_compute",
+      "subject": "GPU forward prices",
+      "claim": "GPU forward contracts will price below spot because of heavy hedging demand to sell in the forward space.",
+      "quote": "I think what we'll see is that those forward contracts are going to be, are in fact, going to be at lower prices.",
+      "kind": "forecast",
+      "horizon": "once GPU futures trade",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Don Wilson",
+      "speaker_role": "guest",
+      "theme": "chips_compute",
+      "subject": "AI token futures",
+      "claim": "Futures on inference tokens themselves will become tradable soon, enabling a 'crunch spread' between GPU rental cost and token revenue.",
+      "quote": "eventually, and we may be getting close, you'll be able to trade futures contracts on the output, on the tokens themselves.",
+      "kind": "forecast",
+      "horizon": "near future",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Don Wilson",
+      "speaker_role": "guest",
+      "theme": "chips_compute",
+      "subject": "Nvidia market share",
+      "claim": "Nvidia will lose some market share but keep growing as a company as the overall market expands.",
+      "quote": "it's unlikely that NVIDIA will be able to maintain the market share that they have maintained. But I'm pretty confident that NVIDIA will continue to grow as a company.",
+      "kind": "forecast",
+      "horizon": "coming years",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Don Wilson",
+      "speaker_role": "guest",
+      "theme": "crypto_tokenization",
+      "subject": "Perpetual futures",
+      "claim": "Perps are futures contracts that serve a useful economic purpose, for example giving ETFs a more efficient roll and letting retail holders capture hard-to-borrow fees, and can be listed with reasonable leverage.",
+      "quote": "my view is that perps serve a useful economic purpose. Um, they are futures contracts.",
+      "kind": "thesis",
+      "horizon": "ongoing",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    }
+  ],
+  "best_analogy": {"speaker": "Don Wilson", "quote": "that profit margin that you can generate is akin to what an oil refinery does or what a soybean crush plant does."},
+  "funny_moment": {"quote": "Maybe people went on vacation in August so they didn't consume as many antropic tokens.", "context": "Wilson jokingly explains away the reported Anthropic growth wobble."}
+}

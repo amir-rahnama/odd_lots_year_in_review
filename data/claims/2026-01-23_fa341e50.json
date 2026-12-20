@@ -1,0 +1,120 @@
+{
+  "slug": "2026-01-23_fa341e50",
+  "date": "2026-01-23",
+  "title": "Blackstone's Michael Zawadzki on How Private Credit Got so Big",
+  "guests": [{"name": "Michael Zawadzki", "affiliation": "Blackstone Credit and Insurance"}],
+  "summary": "Blackstone's credit CIO argues private credit is a structural, scale-driven innovation (the Amazon of lending) rather than a product of excess risk-taking, and that the late-2025 blowups were really bank-syndicated public credit. He expects continued growth with more manager dispersion, no recession, and says AI data-center lending is safe when it rests on investment-grade triple-net leases.",
+  "themes": ["private_credit", "ai_industry", "rates_bonds_fiscal"],
+  "claims": [
+    {
+      "speaker": "Michael Zawadzki",
+      "speaker_role": "guest",
+      "theme": "private_credit",
+      "subject": "private credit market growth",
+      "claim": "Private credit will keep growing and keep performing strongly, with its long-term thesis intact.",
+      "quote": "what I think will happen in the market is that you will continue to see private credit grow and you will continue to see strong private credit performance.",
+      "kind": "forecast",
+      "horizon": "2026 onward",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Michael Zawadzki",
+      "speaker_role": "guest",
+      "theme": "private_credit",
+      "subject": "private credit defaults",
+      "claim": "Looking forward there will be more dispersion in private credit, with some managers underperforming and taking higher losses, but not an asset-class-wide problem.",
+      "quote": "I think it's reasonable to believe that you will see more dispersion in the asset class. You will see some players underperform. You will see some players have higher losses.",
+      "kind": "forecast",
+      "horizon": "coming years",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Michael Zawadzki",
+      "speaker_role": "guest",
+      "theme": "real_economy_labor",
+      "subject": "US recession",
+      "claim": "The US is not headed into a recession, so there will be no massive wave of private credit defaults.",
+      "quote": "you don't see massive waves of defaults outside of recessions. And it doesn't feel like, to me, we're headed into a recession.",
+      "kind": "forecast",
+      "horizon": "2026",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Michael Zawadzki",
+      "speaker_role": "guest",
+      "theme": "private_credit",
+      "subject": "direct lending spreads",
+      "claim": "Direct lending spreads are pretty stable, and the roughly 200bp excess spread over liquid markets is durable, supported by large PE dry powder and rising M&A supply.",
+      "quote": "I think spreads today are pretty stable.",
+      "kind": "forecast",
+      "horizon": "2026",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Michael Zawadzki",
+      "speaker_role": "guest",
+      "theme": "equities_valuation",
+      "subject": "M&A and deal activity",
+      "claim": "Blackstone expects a strong recovery in deal activity, citing a Q4 pipeline up 25% year on year.",
+      "quote": "we are optimistic about a strong recovery in deal activity.",
+      "kind": "forecast",
+      "horizon": "2026",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Michael Zawadzki",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "AI capex financing",
+      "claim": "Morgan Stanley estimates $800 billion of private credit will be needed to finance the digital infrastructure build-out over five years; Zawadzki cites this approvingly.",
+      "quote": "Morgan Stanley put out a piece late last year that estimated that $800 billion of private credit alone is needed to finance the digital infrastructure build out over the next five years.",
+      "kind": "forecast",
+      "horizon": "next five years",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Michael Zawadzki",
+      "speaker_role": "guest",
+      "theme": "private_credit",
+      "subject": "private credit defaults",
+      "claim": "The Tricolor and First Brands blowups were bank-led, bank-syndicated public credit that was wrongly lumped in with private credit; private credit's tighter documents mean fewer aggressive liability management exercises.",
+      "quote": "all of those examples were bank-led, bank-syndicated, bank-underwritten deals that somehow got confused with private credit.",
+      "kind": "thesis",
+      "horizon": "",
+      "specificity": "vague",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Michael Zawadzki",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "data center financing risk",
+      "claim": "Lending against hyperscaler triple-net data-center leases is good risk because the debt is repaid within the contract and Blackstone takes no residual value risk on chips or buildings.",
+      "quote": "I don't care what that data center's worth in year 25. I don't care what those chips are worth in year seven. That's really good risk.",
+      "kind": "thesis",
+      "horizon": "",
+      "specificity": "vague",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Tracy Alloway",
+      "speaker_role": "host",
+      "theme": "private_credit",
+      "subject": "private credit underwriting standards",
+      "claim": "Tracy argues that falling documentation protections, rising leverage and growing supply in private credit looks like a worrying combination.",
+      "quote": "if you're seeing documentation go down and leverage go up and supply increasing. That seems kind of bad.",
+      "kind": "thesis",
+      "horizon": "",
+      "specificity": "vague",
+      "checkable_by_dec_2026": true
+    }
+  ],
+  "best_analogy": {"speaker": "Michael Zawadzki", "quote": "Before Amazon, if you wanted to go buy something, you had to go to the store. But Amazon kind of took out that middleman and brought you, the consumer, directly to the manufacturer."},
+  "funny_moment": {"quote": "What if you found a house that just had one cockroach? That would be, could you imagine? There's never one cockroach. That's the point.", "context": "Joe and Tracy riff on Jamie Dimon's cockroach line before Tracy details her hatred of cockroaches."}
+}

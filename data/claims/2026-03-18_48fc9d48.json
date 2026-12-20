@@ -1,0 +1,108 @@
+{
+  "slug": "2026-03-18_48fc9d48",
+  "date": "2026-03-18",
+  "title": "War in Iran Is Redrawing the Map for Natural Gas",
+  "guests": [{"name": "Bob Brackett", "affiliation": "Bernstein Research"}],
+  "summary": "Brackett argues the Qatar LNG cutoff hits a market with zero spare capacity (LNG plants take four years to build and run full), which will push Asia toward coal, while US Henry Hub gas at about $3 is the unloved molecule with strong structural demand and a supply side that is now disciplined. He also uses oil-plus-crack-spread as a share of global GDP as a signpost for when demand destruction kicks in.",
+  "themes": ["oil_energy", "iran_war", "commodities_metals", "geopolitics_other"],
+  "claims": [
+    {
+      "speaker": "Bob Brackett",
+      "speaker_role": "guest",
+      "theme": "oil_energy",
+      "subject": "Henry Hub natural gas price",
+      "claim": "US natural gas at about $3 per MCF is the unloved, forgotten molecule, with strong underlying US demand drivers and disciplined supply, making it a more attractive place than the commodities already at the top of the screen.",
+      "quote": "Henry Hub is unloved, sitting at $3 an MCF, while we have all of these underlying demand drivers in the US. So it's the forgotten molecule today.",
+      "kind": "thesis",
+      "horizon": "2026 and beyond",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Bob Brackett",
+      "speaker_role": "guest",
+      "theme": "oil_energy",
+      "subject": "Global LNG supply and glut",
+      "claim": "The widely expected 2026-27 LNG glut is now off the table because LNG plants run full with no spare capacity, unlike OPEC, so there is no flex in the system.",
+      "quote": "LNG facilities once built run full right there's an ability to de-bottleneck and run above nameplate but basically there is no spare capacity",
+      "kind": "thesis",
+      "horizon": "2026-2027",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Bob Brackett",
+      "speaker_role": "guest",
+      "theme": "commodities_metals",
+      "subject": "thermal coal price",
+      "claim": "Asia, short of Qatari LNG, will burn more coal, and global thermal coal prices, already up 30% year to date from $100 to $130 a ton, are the obvious substitute and demand-destruction valve.",
+      "quote": "global thermal coal prices are starting to take off. They're up 30% year to date.",
+      "kind": "forecast",
+      "horizon": "2026 while Qatar LNG is offline",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Bob Brackett",
+      "speaker_role": "guest",
+      "theme": "oil_energy",
+      "subject": "Brent oil price",
+      "claim": "Oil has never worked a year forward when oil plus crack spread reaches about 6-7% of global GDP, equivalent to roughly $180 crude plus a $40 crack spread now; at about $140 combined the world is not there yet, but an exit alarm would ring at that level.",
+      "quote": "there would be an exit alarm ringing if we did get to kind of 180 crude plus crack spreads.",
+      "kind": "forecast",
+      "horizon": "if oil plus cracks reach about $180 plus",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Bob Brackett",
+      "speaker_role": "guest",
+      "theme": "oil_energy",
+      "subject": "US LNG exports",
+      "claim": "US LNG exports, now close to 20% of US gas demand (up from 10%), will add multiple BCF/d out to 2030, the fastest-growing part of US demand, without yet having moved domestic prices.",
+      "quote": "over the next, out to 2030, we'll just be adding multiple BCF a day. And so it is the fastest growing part of US gas demand.",
+      "kind": "forecast",
+      "horizon": "through 2030",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Bob Brackett",
+      "speaker_role": "guest",
+      "theme": "oil_energy",
+      "subject": "Qatar LNG outage duration",
+      "claim": "If the disruption lasts months, about 20% of global LNG supply is knocked out, requiring lots of coal or demand destruction; if it lasts weeks, it is a month of chaos that filters through.",
+      "quote": "something like 20% of the LNG would be knocked out. And that needs a lot of coal to replace or a lot of demand destruction.",
+      "kind": "forecast",
+      "horizon": "if disruption goes on for months",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Bob Brackett",
+      "speaker_role": "guest",
+      "theme": "geopolitics_other",
+      "subject": "deglobalization and commodity supply chains",
+      "claim": "The next phase is a recapitalization of duplicate regional supply chains (smelters, rare earths) that will be capital intensive, inefficient and inflationary, ending the post-Soviet capacity glut that fed China's boom.",
+      "quote": "It's very capital intensive. It's inefficient. It would be powerful. It's inflationary.",
+      "kind": "thesis",
+      "horizon": "multi-year",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Bob Brackett",
+      "speaker_role": "guest",
+      "theme": "commodities_metals",
+      "subject": "aluminum price",
+      "claim": "Aluminum prices have taken off because Gulf aluminum smelters like Bahrain's depend on cheap local gas and are impaired by the war; zinc smelters similarly.",
+      "quote": "you've seen aluminum price take off as a result.",
+      "kind": "thesis",
+      "horizon": "during Gulf disruption",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    }
+  ],
+  "best_analogy": {"speaker": "Bob Brackett", "quote": "The beauty of LNG is you don't have to get married. You can kind of have lots of customers with benefits."},
+  "funny_moment": {"quote": "Landman is the Moby Dick of our times.", "context": "Joe, asked about his Landman obsession, declares the TV show the Moby Dick of the era."}
+}

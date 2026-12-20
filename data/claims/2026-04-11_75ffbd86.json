@@ -1,0 +1,84 @@
+{
+  "slug": "2026-04-11_75ffbd86",
+  "date": "2026-04-11",
+  "title": "The Big Macro Force That's Been Driving Stocks Higher for Years",
+  "guests": [{"name": "Jonathan Heathcote", "affiliation": "Federal Reserve Bank of Minneapolis"}],
+  "summary": "Heathcote's paper argues US stocks look rich on price-to-earnings but not on price-to-free-cash-flow, because labor's share fell about 8 points since 1980 and firms needed little capex, so cash flow grew faster than earnings. The open question is whether the AI capex boom erodes free cash flow, though AI could also cut labor share further; the hosts see it as a potential turning point for valuations.",
+  "themes": ["equities_valuation", "ai_jobs_economy", "real_economy_labor"],
+  "claims": [
+    {
+      "speaker": "Jonathan Heathcote",
+      "speaker_role": "guest",
+      "theme": "equities_valuation",
+      "subject": "US stock market valuation",
+      "claim": "Measured against free cash flow instead of earnings, US equities are only modestly above their historical average and not wildly overvalued.",
+      "quote": "So if you look at that ratio, you'd say maybe the market's not so overvalued today.",
+      "kind": "thesis",
+      "horizon": "",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Jonathan Heathcote",
+      "speaker_role": "guest",
+      "theme": "ai_jobs_economy",
+      "subject": "AI and labor share of income",
+      "claim": "AI could plausibly reduce labor's share of income further, which would be a plus for stock values.",
+      "quote": "I think you can make a case that this AI is going to reduce labor share of income further.",
+      "kind": "forecast",
+      "horizon": "coming years",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Jonathan Heathcote",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "AI capex and free cash flow",
+      "claim": "AI is not a free lunch: big tech and average firms alike will have to make big investments to adopt it, so higher profits will not come without capex.",
+      "quote": "I think this idea that AI is kind of there for free, that you can just adopt it and get these bigger profits without any investments, I think that's not going to be quite right.",
+      "kind": "thesis",
+      "horizon": "",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Jonathan Heathcote",
+      "speaker_role": "guest",
+      "theme": "ai_jobs_economy",
+      "subject": "AI and white-collar jobs",
+      "claim": "AI risk to jobs is shifting from low-skill manual work toward knowledge workers, which could compress inequality.",
+      "quote": "maybe it's going to be some of the knowledge workers that are going to get replaced.",
+      "kind": "thesis",
+      "horizon": "",
+      "specificity": "vague",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Joe Weisenthal",
+      "speaker_role": "host",
+      "theme": "equities_valuation",
+      "subject": "AI capex and free cash flow",
+      "claim": "Joe says investors should take seriously that the flip from free cash flow to heavy AI spending could be a turning point for valuations.",
+      "quote": "I think investors have to take this pretty seriously as a potential turning point here.",
+      "kind": "forecast",
+      "horizon": "",
+      "specificity": "vague",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Joe Weisenthal",
+      "speaker_role": "host",
+      "theme": "equities_valuation",
+      "subject": "US versus global equity performance",
+      "claim": "Joe notes the US market is underperforming the rest of the world in 2026, perhaps because AI productivity gains accrue to adopters elsewhere rather than model builders spending heavily.",
+      "quote": "maybe if you look at the stock market this year, you could sort of tell that story in the specific sense that the US is underperforming.",
+      "kind": "thesis",
+      "horizon": "2026",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    }
+  ],
+  "best_analogy": {"speaker": "Jonathan Heathcote", "quote": "what companies would like is just sort of like a magic tree that just drops fruit and you just keep generating cash flow without doing any investment."},
+  "funny_moment": {"quote": "Mean reversion is always around the corner, Joe. It's always coming. It's always waiting.", "context": "Tracy on how the Shiller CAPE has been predicting a valuation reversion for years."}
+}

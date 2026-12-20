@@ -1,0 +1,108 @@
+{
+  "slug": "2026-03-26_1a294fa6",
+  "date": "2026-03-26",
+  "title": "This Is How Big Money Is Trading the War in Iran",
+  "guests": [{"name": "Ozan Tarman", "affiliation": "Deutsche Bank"}],
+  "summary": "Tarman argues clients are positioned for an equity-up, oil-down squeeze on any ceasefire headline, but the tail risk is very fat, with physical oil and LNG supply and Marines near Hormuz as the downside. He sees warflation and rationing pushing rate-hike pricing for the ECB and BoE, gold and EM being liquidated as winners, and private credit stress being underplayed as not systemic.",
+  "themes": ["iran_war", "equities_valuation", "rates_bonds_fiscal", "private_credit"],
+  "claims": [
+    {
+      "speaker": "Ozan Tarman",
+      "speaker_role": "guest",
+      "theme": "equities_valuation",
+      "subject": "S&P 500",
+      "claim": "There is room for a positioning-driven squeeze higher in equities and lower in oil on a ceasefire or victory headline, though the tail risk is very fat.",
+      "quote": "there is room for a squeeze here in equity sire, oil lower, but the tail risk is very, very fat.",
+      "kind": "forecast",
+      "horizon": "near term, spring 2026",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Ozan Tarman",
+      "speaker_role": "guest",
+      "theme": "oil_energy",
+      "subject": "Brent oil price",
+      "claim": "Brent below $100 understates risk since physical supply disruption (10 mb/d shut-in, Qatar LNG months to restart) and a Marines operation on Hormuz could go wrong quickly, so oil analysts warning about physical shortages may be more right.",
+      "quote": "I do fear that these guys warning us about physical delivery may be more right.",
+      "kind": "forecast",
+      "horizon": "if Hormuz stays closed",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Ozan Tarman",
+      "speaker_role": "guest",
+      "theme": "private_credit",
+      "subject": "private credit defaults",
+      "claim": "Private credit stress is being dismissed as not systemic, but it is between 2001 and 2008 in severity and could spread to public credit, equities, banks and insurers if redemptions get gated.",
+      "quote": "maybe it's not 2008, but it's something between this 2001 to 2008.",
+      "kind": "thesis",
+      "horizon": "2026",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Ozan Tarman",
+      "speaker_role": "guest",
+      "theme": "inflation",
+      "subject": "stagflation and rationing",
+      "claim": "Energy rationing in Asia and Europe will hurt growth while demanding more fiscal support and lifting inflation expectations, resembling stagflation.",
+      "quote": "All of this stuff will hurt growth. At the same time, it will need rationing means, more fiscal measures means, more inflation expectations.",
+      "kind": "forecast",
+      "horizon": "if war and Hormuz closure continue",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Ozan Tarman",
+      "speaker_role": "guest",
+      "theme": "dollar_fx",
+      "subject": "US dollar index",
+      "claim": "The under-discussed pain trade is a dollar squeeze higher toward 110-111 as people sell winners and flee to safe havens, which would shake EM and Korea.",
+      "quote": "if we trade towards the 110 111 before 121 21 that's a much less talked about pain trade",
+      "kind": "forecast",
+      "horizon": "2026",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Ozan Tarman",
+      "speaker_role": "guest",
+      "theme": "europe",
+      "subject": "European equities and credit",
+      "claim": "Structurally higher energy prices will hurt Europe, and the pessimism on European equities and credit is not yet reflected in prices; watch the Europe equity and credit angle.",
+      "quote": "it's becoming a bit fashionable to start questioning the European equities, European credits.",
+      "kind": "forecast",
+      "horizon": "2026",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Ozan Tarman",
+      "speaker_role": "guest",
+      "theme": "fed_policy",
+      "subject": "ECB and BoE rate hikes",
+      "claim": "Markets have swung from pricing cuts to pricing about four hikes for the Bank of England and just under three for the ECB, forcing position closures.",
+      "quote": "we've priced in four hikes for Bank of England and ECB. We're right below three now for both.",
+      "kind": "thesis",
+      "horizon": "as of March 25, 2026",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Ozan Tarman",
+      "speaker_role": "guest",
+      "theme": "commodities_metals",
+      "subject": "gold price",
+      "claim": "Gold's 10-day sell-off from over $5,500 reflects liquidation of winning positions and strong hands such as China, Turkey and India selling reserves to build defenses.",
+      "quote": "people look and nobody cares. The repercussions on the position is just like you said, led people to get out of all winners. And gold was a big winner.",
+      "kind": "thesis",
+      "horizon": "March 2026",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    }
+  ],
+  "best_analogy": {"speaker": "Ozan Tarman", "quote": "Today reminds me of early February 2020. While we all saw people falling over in China, it became clear by the day that we're about to see a pandemic. The S&P made new all-time high."},
+  "funny_moment": {"quote": "I feel I can say with some certainty that Dubai is more fun than Jersey.", "context": "Tracy jokes about hedge fund Millennium moving traders from Dubai to Jersey."}
+}

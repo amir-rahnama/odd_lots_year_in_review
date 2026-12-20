@@ -1,0 +1,96 @@
+{
+  "slug": "2026-04-30_4cec22d8",
+  "date": "2026-04-30",
+  "title": "BlackRock's Rob Goldstein on the Next Megatrends in Finance",
+  "guests": [{"name": "Rob Goldstein", "affiliation": "BlackRock"}],
+  "summary": "Goldstein argues AI will multiply the amount of code in the world and make regulated, proprietary-data enterprise platforms like Aladdin more valuable, while convenience-layer SaaS that merely collates public information is in trouble. He says enterprise AI implementation has not truly started, token consumption is multiples higher but unoptimized, and private markets will become steadily more transparent, blurring the public-private line.",
+  "themes": ["software_saas", "ai_industry", "equities_valuation"],
+  "claims": [
+    {
+      "speaker": "Rob Goldstein",
+      "speaker_role": "guest",
+      "theme": "software_saas",
+      "subject": "SaaSpocalypse and enterprise software",
+      "claim": "Enterprise platforms embedded in regulated workflows with proprietary data will do more, not less, over 10 years, but convenience-layer SaaS that collates public information is in trouble.",
+      "quote": "I think those convenience technologies are in trouble.",
+      "kind": "thesis",
+      "horizon": "next 10 years",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Rob Goldstein",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "Amount of code written with AI",
+      "claim": "A BlackRock tech PM predicts the amount of code in the world will go up by a multiple every year, reaching roughly a million lines by 2030 for every hundred today.",
+      "quote": "if today there are a hundred lines of code in the world, in 2030, how many are there? And he said a million.",
+      "kind": "forecast",
+      "horizon": "by 2030",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Rob Goldstein",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "Enterprise AI adoption",
+      "claim": "Enterprise-level implementation of AI has not truly begun; individual productivity is up but organizational redesign has barely started.",
+      "quote": "it's not clear to me we've entered the first inning of the actual enterprise implementation.",
+      "kind": "thesis",
+      "horizon": "2026",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Rob Goldstein",
+      "speaker_role": "guest",
+      "theme": "chips_compute",
+      "subject": "AI token consumption and compute constraints",
+      "claim": "Token consumption at BlackRock is multiples higher than a year ago, no one has started optimizing it, and efficiency will become the next pivot after the quest for intelligence and enterprise use cases.",
+      "quote": "I don't know offhand the number of tokens we're consuming today relative to a year, but it's multiples higher.",
+      "kind": "forecast",
+      "horizon": "coming years",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Rob Goldstein",
+      "speaker_role": "guest",
+      "theme": "private_credit",
+      "subject": "Private market transparency",
+      "claim": "Private markets will become more transparent and standardized over the next decade, so the public-private line will blur into a spectrum.",
+      "quote": "if you say in 10 years are the private markets more or less transparent, they're certainly more transparent.",
+      "kind": "forecast",
+      "horizon": "next 10 years",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Rob Goldstein",
+      "speaker_role": "guest",
+      "theme": "equities_valuation",
+      "subject": "OpenAI and Anthropic IPOs",
+      "claim": "After years of 'private for longer', frontier AI companies like OpenAI, Anthropic and SpaceX are racing to go public because public markets offer value propositions private markets cannot.",
+      "quote": "you see for these companies like OpenAI, Anthropic, SpaceSense, their race to go public",
+      "kind": "thesis",
+      "horizon": "2026",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Rob Goldstein",
+      "speaker_role": "guest",
+      "theme": "ai_jobs_economy",
+      "subject": "AI and white-collar jobs",
+      "claim": "Almost every great company will be fundamentally different by 2030, and the reimagination will take longer than overnight but shorter than five years.",
+      "quote": "Almost every great company, if you walk in in the year 2030, is going to be fundamentally different than today.",
+      "kind": "forecast",
+      "horizon": "by 2030",
+      "specificity": "vague",
+      "checkable_by_dec_2026": false
+    }
+  ],
+  "best_analogy": {"speaker": "Rob Goldstein", "quote": "This is like alien technology has been found on the planet Earth, and now we're figuring out how to use it."},
+  "funny_moment": {"quote": "Okay, Larry is a Joe and I'm a Rob, I guess.", "context": "After Goldstein says Larry Fink is a 'tomorrow person' while he sees the work still to do, Joe maps it onto himself and Tracy."}
+}

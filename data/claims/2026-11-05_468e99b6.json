@@ -1,0 +1,132 @@
+{
+  "slug": "2026-11-05_468e99b6",
+  "date": "2026-11-05",
+  "title": "James Bosworth on What Comes After Lula's Stunning Win",
+  "guests": [{"name": "James Bosworth", "affiliation": "Stimson Center / Latin America Risk Report"}],
+  "summary": "Bosworth argues Lula beat Flavio Bolsonaro because Flavio was a weak candidate and the runoff turned from a referendum on Lula into one on Bolsonaro, a result prediction markets badly missed. He sees the 'orange wave' as more anti-incumbent pendulum than ideology, with every Latin American leader still having to respond to Trump, and expects Venezuelan elections only in 2027.",
+  "themes": ["latam", "prediction_markets", "geopolitics_other", "us_politics"],
+  "claims": [
+    {
+      "speaker": "James Bosworth",
+      "speaker_role": "guest",
+      "theme": "us_politics",
+      "subject": "2026 midterm House control",
+      "claim": "He is 96% sure Democrats take the House of Representatives in the November 3 midterms.",
+      "quote": "I am 96% certain the Democrats are going to take the House of Representatives.",
+      "kind": "forecast",
+      "horizon": "November 3, 2026 midterms",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "James Bosworth",
+      "speaker_role": "guest",
+      "theme": "us_politics",
+      "subject": "2026 midterm Senate control",
+      "claim": "The Senate is closer to a coin flip than Nate Silver's model suggests, though a blue wave is possible.",
+      "quote": "The Senate is closer to a coin flip than Nate Silver, who you had on last week.",
+      "kind": "forecast",
+      "horizon": "November 3, 2026 midterms",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "James Bosworth",
+      "speaker_role": "guest",
+      "theme": "latam",
+      "subject": "Venezuela election timing",
+      "claim": "There will be no Venezuelan presidential election in 2026, since the process needs a six to nine month run-up (Polymarket priced about 8%).",
+      "quote": "This year, there's not going to be an election.",
+      "kind": "forecast",
+      "horizon": "by end of 2026",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "James Bosworth",
+      "speaker_role": "guest",
+      "theme": "latam",
+      "subject": "Venezuela election timing",
+      "claim": "Under Rubio's plan, elections would ideally be held around July 2027 but may slip to September or November 2027, while Delcy Rodriguez would prefer 2028-29.",
+      "quote": "Elections would ideally happen in July of next year, but maybe they get pushed to September or November of next year.",
+      "kind": "forecast",
+      "horizon": "2027",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "James Bosworth",
+      "speaker_role": "guest",
+      "theme": "latam",
+      "subject": "Venezuela opposition leader Machado",
+      "claim": "In a free and fair election Maria Corina Machado would beat Delcy Rodriguez with better than 90% probability.",
+      "quote": "better than 90%, assuming everything was free and fair, Maria Karina Machado wins.",
+      "kind": "forecast",
+      "horizon": "conditional on a free and fair election",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "James Bosworth",
+      "speaker_role": "guest",
+      "theme": "oil_energy",
+      "subject": "Venezuela oil investment",
+      "claim": "The large oil majors won't commit to Venezuela until they have rule-of-law certainty that contracts will be respected, leaving only small firms for now.",
+      "quote": "none of the larger firms want to go into Venezuela prior to some sort of certainty that their contracts will be respected.",
+      "kind": "thesis",
+      "horizon": "until contracts are guaranteed / democratic transition",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "James Bosworth",
+      "speaker_role": "guest",
+      "theme": "latam",
+      "subject": "Latin America politics under Trump",
+      "claim": "Whatever their politics, Latin American leaders must respond to Trump, and this shift will define the region until he leaves office in January 2029; the right-wing wave owes more to anti-incumbent pendulum swings than ideology.",
+      "quote": "Everyone has to respond to Trump whether or not they agree with him. And that's still going to define the following two years until Trump leaves office in January 2029.",
+      "kind": "thesis",
+      "horizon": "through January 2029",
+      "specificity": "vague",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "James Bosworth",
+      "speaker_role": "guest",
+      "theme": "iran_war",
+      "subject": "Iran war and Latin American incumbents",
+      "claim": "The Iran war has raised oil and fuel costs across Latin America, which hurts incumbents there regardless of their stance on Trump.",
+      "quote": "the Iran war has driven up oil prices and fuel costs around the region, which is just bad for incumbents generally.",
+      "kind": "thesis",
+      "horizon": "current",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "James Bosworth",
+      "speaker_role": "guest",
+      "theme": "prediction_markets",
+      "subject": "Prediction market accuracy on elections",
+      "claim": "Prediction markets, which put Bolsonaro at up to 87%, were overconfident and genuinely missed Lula's win rather than just hitting a 20% tail.",
+      "quote": "I will tell you, they missed. They were overconfident on this election.",
+      "kind": "thesis",
+      "horizon": "Brazil 2026 election",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Joe Weisenthal",
+      "speaker_role": "host",
+      "theme": "geopolitics_other",
+      "subject": "Trump alignment and electoral penalty",
+      "claim": "Joe doubts that leaders face no electoral penalty for being seen as too close to Trump while his Iran war raises costs worldwide.",
+      "quote": "I still find it hard to believe that there isn't a penalty in much of the world for being seen as too chummy with Trump",
+      "kind": "thesis",
+      "horizon": "upcoming elections",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    }
+  ],
+  "best_analogy": {"speaker": "James Bosworth", "quote": "Trump is treating Venezuela like a proxy colony in some ways."},
+  "funny_moment": {"quote": "And I said, change his last name.", "context": "Bosworth recalls telling an audience that the best thing Flavio Bolsonaro could do for his campaign was change his surname."}
+}

@@ -1,0 +1,72 @@
+{
+  "slug": "2026-01-16_64b23f78",
+  "date": "2026-01-16",
+  "title": "Lots More on the Protests and Financial Crisis in Iran",
+  "guests": [{"name": "Maciej Wojtal", "affiliation": "Amtelon Capital"}],
+  "summary": "Wojtal argues the January 2026 Iran protests differ from earlier waves because they are driven by an economic collapse (a rial near 1.5 million per dollar, sanctions-starved hard currency, a failed bank) hitting every household, plus a young, educated demographic. He expects change to come over months, not days, and says Iranian equities remain priced for war.",
+  "themes": ["iran_war", "equities_valuation", "geopolitics_other"],
+  "claims": [
+    {
+      "speaker": "Maciej Wojtal",
+      "speaker_role": "guest",
+      "theme": "iran_war",
+      "subject": "Iran regime stability",
+      "claim": "These protests feel different because of their scale and economic causes, and some political changes in Iran are likely, though probably over months rather than days.",
+      "quote": "So there are some changes that are likely.",
+      "kind": "forecast",
+      "horizon": "over the coming months",
+      "specificity": "vague",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Maciej Wojtal",
+      "speaker_role": "guest",
+      "theme": "iran_war",
+      "subject": "Iran internet blackout",
+      "claim": "The government cannot sustain a total internet blackout for long because the economy and state administration depend on connectivity.",
+      "quote": "it's not possible for the country to keep the blackout at this scale and intensity for too long",
+      "kind": "forecast",
+      "horizon": "short term, weeks",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Maciej Wojtal",
+      "speaker_role": "guest",
+      "theme": "iran_war",
+      "subject": "Iran economic crisis as driver of protests",
+      "claim": "The unrest is rooted in economic hardship (currency collapse, sanctions, inflation, bank failure), not social freedoms, and the government cannot spend its way out.",
+      "quote": "the government just can't spend their way out of the problem.",
+      "kind": "thesis",
+      "horizon": "current",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Maciej Wojtal",
+      "speaker_role": "guest",
+      "theme": "equities_valuation",
+      "subject": "Iranian stock market valuations",
+      "claim": "Iranian equities, at about 3.5x earnings, remain priced for war because sentiment never recovered after the June 2025 conflict.",
+      "quote": "So everything is priced for war, right?",
+      "kind": "thesis",
+      "horizon": "current",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Maciej Wojtal",
+      "speaker_role": "guest",
+      "theme": "dollar_fx",
+      "subject": "Iranian rial exchange rate",
+      "claim": "The rial is falling fast, at about 1.5 million per dollar, down roughly 50 percent in seven months.",
+      "quote": "it's really it's really falling fast.",
+      "kind": "thesis",
+      "horizon": "current trend",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": true
+    }
+  ],
+  "best_analogy": {"speaker": "Maciej Wojtal", "quote": "It's like this massive shopping mall with tens of thousands of, you know, smaller or bigger traders there."},
+  "funny_moment": {"quote": "This is my idea for a restaurant, which is just like make food and then put it in the fridge for overnight and then serve it cold.", "context": "Cold open banter about Persian stew that tastes better after a night in the fridge."}
+}

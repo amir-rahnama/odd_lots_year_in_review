@@ -1,0 +1,84 @@
+{
+  "slug": "2026-01-01_c7a92df2",
+  "date": "2026-01-01",
+  "title": "Tracy and Joe Answer All Your Questions",
+  "guests": [],
+  "summary": "The annual listener Q&A episode, mostly about the hosts' reading, process and hobbies. On markets, they argue AI is likely a marginal productivity gain rather than an 'AI god', that Bitcoin failed its safe-haven test in 2025, and that well-anchored inflation expectations look too complacent given Fed politicization.",
+  "themes": ["ai_industry", "crypto_tokenization", "inflation", "rates_bonds_fiscal"],
+  "claims": [
+    {
+      "speaker": "Tracy Alloway",
+      "speaker_role": "host",
+      "theme": "ai_industry",
+      "subject": "AI productivity impact",
+      "claim": "AI is likely to be a marginal productivity improvement for now rather than a god-like technology that solves all problems.",
+      "quote": "It seems to me like it's going to be a productivity improvement kind of at the margin for now.",
+      "kind": "thesis",
+      "horizon": "near term",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Tracy Alloway",
+      "speaker_role": "host",
+      "theme": "ai_industry",
+      "subject": "AI value capture / frontier lab business model",
+      "claim": "Tech firms building the most expensive, highest-end AI for the whole world may be pursuing a strategy that does not work, versus cheaper standardized approaches.",
+      "quote": "I keep describing this as the coffee pod theory of AI, which is some tech companies are choosing to basically produce the world's most expensive, sophisticated cappuccino machine.",
+      "kind": "thesis",
+      "horizon": "unspecified",
+      "specificity": "vague",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Joe Weisenthal",
+      "speaker_role": "host",
+      "theme": "crypto_tokenization",
+      "subject": "Bitcoin as safe haven",
+      "claim": "Bitcoin failed the digital-gold / safe-haven test in 2025, with investors choosing gold and Treasuries instead, which should be a concern for the Bitcoin narrative.",
+      "quote": "Maybe they do, but they're choosing for gold. They're choosing the actual safe haven.",
+      "kind": "thesis",
+      "horizon": "2025 performance, implications for 2026",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Joe Weisenthal",
+      "speaker_role": "host",
+      "theme": "crypto_tokenization",
+      "subject": "Bitcoin price",
+      "claim": "Joe declines to give a 2026 Bitcoin price target and says he has no idea whether Bitcoin will outperform again, noting it has been declared dead many times.",
+      "quote": "I really have no idea. I don't have any idea if it'll outperform again.",
+      "kind": "forecast",
+      "horizon": "2026",
+      "specificity": "vague",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Joe Weisenthal",
+      "speaker_role": "host",
+      "theme": "inflation",
+      "subject": "Inflation expectations / breakevens",
+      "claim": "Market-based inflation expectations look too well anchored because politicization will reduce the Fed's future capacity to hit its inflation target.",
+      "quote": "the Fed will not have the same capacity to target stable prices the way it used to due to politicization",
+      "kind": "thesis",
+      "horizon": "future years",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Joe Weisenthal",
+      "speaker_role": "host",
+      "theme": "rates_bonds_fiscal",
+      "subject": "Treasury term premium",
+      "claim": "The term premium is an unobservable model construct, and the yield curve should be seen simply as the market's expected path of overnight rates.",
+      "quote": "I don't really understand why we can't just say that the yield curve is the market's expectation of overnight rates for the next 10 years.",
+      "kind": "thesis",
+      "horizon": "n/a",
+      "specificity": "vague",
+      "checkable_by_dec_2026": false
+    }
+  ],
+  "best_analogy": {"speaker": "Tracy Alloway", "quote": "some tech companies are choosing to basically produce the world's most expensive, sophisticated cappuccino machine."},
+  "funny_moment": {"quote": "Is there like an antiques roadshow style show for Magic the Gathering cards?", "context": "Joe, after Tracy reveals her recovered Magic cards are nearly worthless, floats a Magic antiques roadshow episode."}
+}

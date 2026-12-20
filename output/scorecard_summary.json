@@ -1,0 +1,1040 @@
+{
+ "total_graded": 597,
+ "verdicts": {
+  "wrong": 19,
+  "mostly_right": 207,
+  "mixed": 95,
+  "right": 152,
+  "mostly_wrong": 28,
+  "too_early": 46,
+  "condition_not_met": 19,
+  "unverifiable": 31
+ },
+ "overall_score": [
+  0.72,
+  501
+ ],
+ "by_role": {
+  "guest": [
+   0.72,
+   465
+  ],
+  "host": [
+   0.71,
+   34
+  ],
+  "unclear": [
+   0.88,
+   2
+  ]
+ },
+ "by_kind": {
+  "forecast/quantitative": [
+   0.68,
+   56
+  ],
+  "forecast/directional": [
+   0.71,
+   188
+  ],
+  "thesis/quantitative": [
+   0.71,
+   68
+  ],
+  "thesis/directional": [
+   0.75,
+   189
+  ]
+ },
+ "storylines": [
+  {
+   "storyline": "Which non-oil shortages would Hormuz trigger (helium, aluminum, plastics)?",
+   "score": 0.91,
+   "n_scored": 11,
+   "n": 13,
+   "verdicts": {
+    "right": 8,
+    "unverifiable": 1,
+    "mixed": 1,
+    "mostly_right": 2,
+    "condition_not_met": 1
+   },
+   "first": "2026-03-06",
+   "last": "2026-06-16"
+  },
+  {
+   "storyline": "How long would the AI-driven memory shortage last and hit consumer electronics?",
+   "score": 0.89,
+   "n_scored": 7,
+   "n": 8,
+   "verdicts": {
+    "right": 5,
+    "mostly_right": 1,
+    "mixed": 1,
+    "too_early": 1
+   },
+   "first": "2026-02-16",
+   "last": "2026-12-10"
+  },
+  {
+   "storyline": "Is Bitcoin still digital gold?",
+   "score": 0.88,
+   "n_scored": 2,
+   "n": 2,
+   "verdicts": {
+    "right": 1,
+    "mostly_right": 1
+   },
+   "first": "2026-01-01",
+   "last": "2026-02-06"
+  },
+  {
+   "storyline": "Is China's economy Japanifying, and will Beijing pivot to consumption?",
+   "score": 0.88,
+   "n_scored": 8,
+   "n": 9,
+   "verdicts": {
+    "mostly_right": 4,
+    "right": 4,
+    "too_early": 1
+   },
+   "first": "2026-05-29",
+   "last": "2026-11-30"
+  },
+  {
+   "storyline": "When would the Strait of Hormuz reopen to normal shipping?",
+   "score": 0.83,
+   "n_scored": 15,
+   "n": 17,
+   "verdicts": {
+    "mostly_right": 6,
+    "wrong": 1,
+    "right": 8,
+    "condition_not_met": 1,
+    "unverifiable": 1
+   },
+   "first": "2026-03-06",
+   "last": "2026-09-12"
+  },
+  {
+   "storyline": "Can OpenAI and Anthropic fund themselves, and will the mega IPOs happen?",
+   "score": 0.82,
+   "n_scored": 11,
+   "n": 12,
+   "verdicts": {
+    "right": 4,
+    "mostly_right": 6,
+    "too_early": 1,
+    "mixed": 1
+   },
+   "first": "2026-02-06",
+   "last": "2026-11-11"
+  },
+  {
+   "storyline": "How big would Democrats win the 2026 midterms, and what follows?",
+   "score": 0.81,
+   "n_scored": 8,
+   "n": 9,
+   "verdicts": {
+    "right": 5,
+    "unverifiable": 1,
+    "mixed": 1,
+    "mostly_right": 1,
+    "mostly_wrong": 1
+   },
+   "first": "2026-11-03",
+   "last": "2026-12-09"
+  },
+  {
+   "storyline": "Would AI capabilities keep improving exponentially?",
+   "score": 0.81,
+   "n_scored": 9,
+   "n": 15,
+   "verdicts": {
+    "mostly_right": 7,
+    "right": 2,
+    "too_early": 5,
+    "unverifiable": 1
+   },
+   "first": "2026-02-02",
+   "last": "2026-10-09"
+  },
+  {
+   "storyline": "Would the US run out of missiles and interceptors?",
+   "score": 0.8,
+   "n_scored": 5,
+   "n": 5,
+   "verdicts": {
+    "right": 1,
+    "mostly_right": 4
+   },
+   "first": "2026-03-16",
+   "last": "2026-09-04"
+  },
+  {
+   "storyline": "How would the Iran war end, and would the regime and the Gulf order survive it?",
+   "score": 0.77,
+   "n_scored": 31,
+   "n": 32,
+   "verdicts": {
+    "right": 12,
+    "mostly_right": 10,
+    "mixed": 8,
+    "condition_not_met": 1,
+    "mostly_wrong": 1
+   },
+   "first": "2026-01-07",
+   "last": "2026-07-30"
+  },
+  {
+   "storyline": "Would AI destroy white-collar jobs?",
+   "score": 0.77,
+   "n_scored": 15,
+   "n": 19,
+   "verdicts": {
+    "mixed": 4,
+    "mostly_right": 6,
+    "too_early": 2,
+    "unverifiable": 2,
+    "right": 5
+   },
+   "first": "2026-01-19",
+   "last": "2026-12-04"
+  },
+  {
+   "storyline": "Would US inflation reaccelerate toward 4%?",
+   "score": 0.77,
+   "n_scored": 16,
+   "n": 22,
+   "verdicts": {
+    "mostly_right": 10,
+    "condition_not_met": 1,
+    "mixed": 1,
+    "unverifiable": 2,
+    "right": 4,
+    "too_early": 3,
+    "mostly_wrong": 1
+   },
+   "first": "2026-02-06",
+   "last": "2026-12-10"
+  },
+  {
+   "storyline": "Can Nvidia hold its moat, especially after the Megaspeed scandal?",
+   "score": 0.75,
+   "n_scored": 9,
+   "n": 12,
+   "verdicts": {
+    "mixed": 3,
+    "mostly_right": 3,
+    "too_early": 3,
+    "right": 3
+   },
+   "first": "2026-05-21",
+   "last": "2026-11-19"
+  },
+  {
+   "storyline": "Is globalization giving way to state capitalism and nationalization?",
+   "score": 0.75,
+   "n_scored": 1,
+   "n": 1,
+   "verdicts": {
+    "mostly_right": 1
+   },
+   "first": "2026-12-11",
+   "last": "2026-12-11"
+  },
+  {
+   "storyline": "Would compute stay scarce, and would GPUs become a financialized commodity?",
+   "score": 0.75,
+   "n_scored": 16,
+   "n": 29,
+   "verdicts": {
+    "mostly_right": 9,
+    "right": 5,
+    "wrong": 1,
+    "condition_not_met": 2,
+    "unverifiable": 7,
+    "too_early": 4,
+    "mostly_wrong": 1
+   },
+   "first": "2026-06-01",
+   "last": "2026-12-17"
+  },
+  {
+   "storyline": "Is there a metals supercycle (gold, copper, critical minerals)?",
+   "score": 0.73,
+   "n_scored": 13,
+   "n": 17,
+   "verdicts": {
+    "mostly_right": 4,
+    "right": 4,
+    "mixed": 5,
+    "too_early": 1,
+    "condition_not_met": 2,
+    "unverifiable": 1
+   },
+   "first": "2026-01-12",
+   "last": "2026-09-12"
+  },
+  {
+   "storyline": "Will prediction markets go mainstream, and can insider trading be controlled?",
+   "score": 0.73,
+   "n_scored": 12,
+   "n": 17,
+   "verdicts": {
+    "mixed": 3,
+    "right": 2,
+    "too_early": 2,
+    "mostly_right": 7,
+    "unverifiable": 3
+   },
+   "first": "2026-02-12",
+   "last": "2026-11-05"
+  },
+  {
+   "storyline": "Would AI coding kill the SaaS industry?",
+   "score": 0.73,
+   "n_scored": 13,
+   "n": 17,
+   "verdicts": {
+    "too_early": 3,
+    "mostly_right": 8,
+    "mixed": 3,
+    "right": 2,
+    "unverifiable": 1
+   },
+   "first": "2026-01-19",
+   "last": "2026-07-20"
+  },
+  {
+   "storyline": "Would the Fed keep its independence under Warsh, and how would he remake it?",
+   "score": 0.73,
+   "n_scored": 16,
+   "n": 21,
+   "verdicts": {
+    "mostly_right": 3,
+    "right": 8,
+    "condition_not_met": 3,
+    "mixed": 3,
+    "wrong": 2,
+    "too_early": 2
+   },
+   "first": "2026-01-12",
+   "last": "2026-09-03"
+  },
+  {
+   "storyline": "Is AI becoming dangerous, and will governments regulate it?",
+   "score": 0.72,
+   "n_scored": 19,
+   "n": 20,
+   "verdicts": {
+    "mostly_right": 11,
+    "right": 3,
+    "mixed": 5,
+    "too_early": 1
+   },
+   "first": "2026-03-12",
+   "last": "2026-12-17"
+  },
+  {
+   "storyline": "Is the AI capex boom a bubble, and how will it be financed?",
+   "score": 0.72,
+   "n_scored": 23,
+   "n": 24,
+   "verdicts": {
+    "mixed": 6,
+    "mostly_right": 10,
+    "right": 6,
+    "wrong": 1,
+    "too_early": 1
+   },
+   "first": "2026-01-22",
+   "last": "2026-11-24"
+  },
+  {
+   "storyline": "Would corporate AI token bills explode even as token prices collapse?",
+   "score": 0.72,
+   "n_scored": 8,
+   "n": 8,
+   "verdicts": {
+    "mixed": 1,
+    "mostly_right": 4,
+    "right": 2,
+    "mostly_wrong": 1
+   },
+   "first": "2026-01-19",
+   "last": "2026-07-13"
+  },
+  {
+   "storyline": "Private credit: is a default wave coming?",
+   "score": 0.7,
+   "n_scored": 16,
+   "n": 18,
+   "verdicts": {
+    "mixed": 3,
+    "mostly_right": 10,
+    "right": 2,
+    "mostly_wrong": 1,
+    "too_early": 1,
+    "unverifiable": 1
+   },
+   "first": "2026-01-23",
+   "last": "2026-07-31"
+  },
+  {
+   "storyline": "How high would oil go during the Iran war, and where would it settle?",
+   "score": 0.69,
+   "n_scored": 40,
+   "n": 45,
+   "verdicts": {
+    "wrong": 4,
+    "mostly_wrong": 3,
+    "right": 15,
+    "mostly_right": 12,
+    "condition_not_met": 4,
+    "mixed": 6,
+    "unverifiable": 1
+   },
+   "first": "2026-01-07",
+   "last": "2026-11-11"
+  },
+  {
+   "storyline": "Is de-dollarization real, or will the dollar's reserve role hold?",
+   "score": 0.69,
+   "n_scored": 4,
+   "n": 5,
+   "verdicts": {
+    "too_early": 1,
+    "mostly_wrong": 1,
+    "mostly_right": 2,
+    "right": 1
+   },
+   "first": "2026-01-22",
+   "last": "2026-04-16"
+  },
+  {
+   "storyline": "Would frontier AI models commoditize, with open-weight and cheap models winning?",
+   "score": 0.69,
+   "n_scored": 8,
+   "n": 8,
+   "verdicts": {
+    "mostly_right": 4,
+    "mixed": 3,
+    "right": 1
+   },
+   "first": "2026-01-19",
+   "last": "2026-10-29"
+  },
+  {
+   "storyline": "Would the fertilizer shock and supply problems push food prices sharply higher?",
+   "score": 0.69,
+   "n_scored": 26,
+   "n": 29,
+   "verdicts": {
+    "mostly_right": 14,
+    "right": 4,
+    "unverifiable": 2,
+    "mixed": 6,
+    "mostly_wrong": 2,
+    "too_early": 1
+   },
+   "first": "2026-03-11",
+   "last": "2026-10-24"
+  },
+  {
+   "storyline": "What happens to tariffs and refunds after the IEEPA ruling?",
+   "score": 0.68,
+   "n_scored": 7,
+   "n": 9,
+   "verdicts": {
+    "mostly_wrong": 1,
+    "right": 3,
+    "wrong": 1,
+    "unverifiable": 2,
+    "mostly_right": 2
+   },
+   "first": "2026-02-13",
+   "last": "2026-12-10"
+  },
+  {
+   "storyline": "Will tokenization, stablecoins and perps remake market structure?",
+   "score": 0.68,
+   "n_scored": 7,
+   "n": 11,
+   "verdicts": {
+    "wrong": 1,
+    "right": 3,
+    "mostly_right": 2,
+    "too_early": 2,
+    "mostly_wrong": 1,
+    "unverifiable": 2
+   },
+   "first": "2026-02-12",
+   "last": "2026-10-20"
+  },
+  {
+   "storyline": "Would Latin America's Trump-aligned right turn hold (Cuba, Argentina, Brazil)?",
+   "score": 0.68,
+   "n_scored": 7,
+   "n": 8,
+   "verdicts": {
+    "right": 2,
+    "too_early": 1,
+    "mostly_wrong": 1,
+    "mostly_right": 2,
+    "mixed": 2
+   },
+   "first": "2026-01-07",
+   "last": "2026-11-05"
+  },
+  {
+   "storyline": "Would the energy shock reshape gas, coal and nuclear for good?",
+   "score": 0.68,
+   "n_scored": 15,
+   "n": 16,
+   "verdicts": {
+    "mixed": 3,
+    "mostly_right": 3,
+    "right": 6,
+    "mostly_wrong": 2,
+    "too_early": 1,
+    "wrong": 1
+   },
+   "first": "2026-02-02",
+   "last": "2026-07-15"
+  },
+  {
+   "storyline": "Would AI show up in productivity and GDP statistics?",
+   "score": 0.67,
+   "n_scored": 6,
+   "n": 6,
+   "verdicts": {
+    "mixed": 3,
+    "right": 1,
+    "mostly_right": 2
+   },
+   "first": "2026-04-30",
+   "last": "2026-12-18"
+  },
+  {
+   "storyline": "Would the Fed cut under Warsh, or be forced to hike?",
+   "score": 0.67,
+   "n_scored": 12,
+   "n": 14,
+   "verdicts": {
+    "wrong": 2,
+    "condition_not_met": 1,
+    "mostly_right": 4,
+    "mixed": 2,
+    "right": 4,
+    "too_early": 1
+   },
+   "first": "2026-01-30",
+   "last": "2026-12-10"
+  },
+  {
+   "storyline": "Would the stock market keep shrugging off the war and other shocks?",
+   "score": 0.67,
+   "n_scored": 9,
+   "n": 11,
+   "verdicts": {
+    "right": 1,
+    "unverifiable": 2,
+    "mixed": 4,
+    "mostly_right": 4
+   },
+   "first": "2026-03-26",
+   "last": "2026-11-30"
+  },
+  {
+   "storyline": "Can Europe break free of US dependence and fend off China and its own debt risks?",
+   "score": 0.65,
+   "n_scored": 5,
+   "n": 6,
+   "verdicts": {
+    "mostly_right": 2,
+    "mostly_wrong": 1,
+    "mixed": 1,
+    "right": 1,
+    "too_early": 1
+   },
+   "first": "2026-10-08",
+   "last": "2026-10-16"
+  },
+  {
+   "storyline": "How far behind is China in AI and chips, and do export controls work?",
+   "score": 0.65,
+   "n_scored": 13,
+   "n": 14,
+   "verdicts": {
+    "mostly_wrong": 3,
+    "mostly_right": 5,
+    "too_early": 1,
+    "mixed": 2,
+    "right": 3
+   },
+   "first": "2026-04-25",
+   "last": "2026-11-21"
+  },
+  {
+   "storyline": "Would long-term yields keep rising on debt, deficits and fiscal dominance?",
+   "score": 0.65,
+   "n_scored": 12,
+   "n": 12,
+   "verdicts": {
+    "mostly_wrong": 2,
+    "right": 2,
+    "mostly_right": 5,
+    "mixed": 3
+   },
+   "first": "2026-01-22",
+   "last": "2026-11-24"
+  },
+  {
+   "storyline": "Would the US economy avoid recession?",
+   "score": 0.65,
+   "n_scored": 12,
+   "n": 13,
+   "verdicts": {
+    "mostly_right": 6,
+    "wrong": 1,
+    "mixed": 2,
+    "mostly_wrong": 1,
+    "condition_not_met": 1,
+    "right": 2
+   },
+   "first": "2026-01-23",
+   "last": "2026-10-02"
+  },
+  {
+   "storyline": "(standalone forecast)",
+   "score": 0.62,
+   "n_scored": 10,
+   "n": 10,
+   "verdicts": {
+    "wrong": 2,
+    "mostly_right": 5,
+    "mixed": 1,
+    "right": 2
+   },
+   "first": "2026-02-13",
+   "last": "2026-11-18"
+  },
+  {
+   "storyline": "Would power constraints and local backlash slow the data center build-out?",
+   "score": 0.61,
+   "n_scored": 7,
+   "n": 11,
+   "verdicts": {
+    "too_early": 4,
+    "mixed": 3,
+    "mostly_wrong": 1,
+    "mostly_right": 2,
+    "right": 1
+   },
+   "first": "2026-01-15",
+   "last": "2026-11-06"
+  },
+  {
+   "storyline": "Would the US housing market and affordability unfreeze?",
+   "score": 0.6,
+   "n_scored": 5,
+   "n": 7,
+   "verdicts": {
+    "right": 2,
+    "mostly_wrong": 1,
+    "mostly_right": 1,
+    "wrong": 1,
+    "too_early": 1,
+    "condition_not_met": 1
+   },
+   "first": "2026-01-12",
+   "last": "2026-04-21"
+  },
+  {
+   "storyline": "Could Venezuela's oil, debt and politics be rebuilt after Maduro's removal?",
+   "score": 0.54,
+   "n_scored": 12,
+   "n": 15,
+   "verdicts": {
+    "mixed": 5,
+    "right": 2,
+    "too_early": 1,
+    "mostly_right": 2,
+    "mostly_wrong": 2,
+    "wrong": 1,
+    "condition_not_met": 1,
+    "unverifiable": 1
+   },
+   "first": "2026-01-07",
+   "last": "2026-11-05"
+  }
+ ],
+ "speakers_3plus": [
+  {
+   "speaker": "Ray Wang",
+   "score": 1.0,
+   "n_scored": 3
+  },
+  {
+   "speaker": "Ryan Petersen",
+   "score": 1.0,
+   "n_scored": 3
+  },
+  {
+   "speaker": "Nicholas Snyder",
+   "score": 1.0,
+   "n_scored": 4
+  },
+  {
+   "speaker": "Ziad Daoud",
+   "score": 0.95,
+   "n_scored": 5
+  },
+  {
+   "speaker": "Dan Wang",
+   "score": 0.92,
+   "n_scored": 3
+  },
+  {
+   "speaker": "Lewis Hart",
+   "score": 0.92,
+   "n_scored": 3
+  },
+  {
+   "speaker": "Lev Menand",
+   "score": 0.92,
+   "n_scored": 3
+  },
+  {
+   "speaker": "Stacy Rasgon",
+   "score": 0.9,
+   "n_scored": 5
+  },
+  {
+   "speaker": "Jack McClendon",
+   "score": 0.88,
+   "n_scored": 4
+  },
+  {
+   "speaker": "Greg Brockman",
+   "score": 0.88,
+   "n_scored": 4
+  },
+  {
+   "speaker": "Darrell Duffie",
+   "score": 0.88,
+   "n_scored": 6
+  },
+  {
+   "speaker": "Nate Silver",
+   "score": 0.85,
+   "n_scored": 5
+  },
+  {
+   "speaker": "Bob Brackett",
+   "score": 0.85,
+   "n_scored": 5
+  },
+  {
+   "speaker": "Brannin McBee",
+   "score": 0.83,
+   "n_scored": 6
+  },
+  {
+   "speaker": "David Solomon",
+   "score": 0.83,
+   "n_scored": 3
+  },
+  {
+   "speaker": "Jack Clark",
+   "score": 0.83,
+   "n_scored": 3
+  },
+  {
+   "speaker": "Luke Kawa",
+   "score": 0.83,
+   "n_scored": 3
+  },
+  {
+   "speaker": "Philip Geurts",
+   "score": 0.83,
+   "n_scored": 6
+  },
+  {
+   "speaker": "Charlie McElligott",
+   "score": 0.82,
+   "n_scored": 7
+  },
+  {
+   "speaker": "Erica Downs",
+   "score": 0.81,
+   "n_scored": 4
+  },
+  {
+   "speaker": "Anna Wong",
+   "score": 0.81,
+   "n_scored": 4
+  },
+  {
+   "speaker": "Maciej Wojtal",
+   "score": 0.81,
+   "n_scored": 4
+  },
+  {
+   "speaker": "Thai Duong",
+   "score": 0.81,
+   "n_scored": 4
+  },
+  {
+   "speaker": "John Sheehan",
+   "score": 0.81,
+   "n_scored": 4
+  },
+  {
+   "speaker": "Marco Argenti",
+   "score": 0.81,
+   "n_scored": 4
+  },
+  {
+   "speaker": "Tom Barkin",
+   "score": 0.8,
+   "n_scored": 5
+  },
+  {
+   "speaker": "Tom Karako",
+   "score": 0.79,
+   "n_scored": 6
+  },
+  {
+   "speaker": "Tracy Alloway",
+   "score": 0.75,
+   "n_scored": 14
+  },
+  {
+   "speaker": "Shahin Vallee",
+   "score": 0.75,
+   "n_scored": 3
+  },
+  {
+   "speaker": "Greg Jensen",
+   "score": 0.75,
+   "n_scored": 3
+  },
+  {
+   "speaker": "Kyle Chan",
+   "score": 0.75,
+   "n_scored": 3
+  },
+  {
+   "speaker": "Gita Gopinath",
+   "score": 0.75,
+   "n_scored": 4
+  },
+  {
+   "speaker": "Bozorgmehr Sharafedin",
+   "score": 0.75,
+   "n_scored": 3
+  },
+  {
+   "speaker": "Louis-Vincent Gave",
+   "score": 0.75,
+   "n_scored": 3
+  },
+  {
+   "speaker": "Fahmi Quadir",
+   "score": 0.75,
+   "n_scored": 3
+  },
+  {
+   "speaker": "Robert Friedland",
+   "score": 0.75,
+   "n_scored": 3
+  },
+  {
+   "speaker": "Alex Turnbull",
+   "score": 0.75,
+   "n_scored": 5
+  },
+  {
+   "speaker": "Jeremy Maletz",
+   "score": 0.75,
+   "n_scored": 4
+  },
+  {
+   "speaker": "Jared Sleeper",
+   "score": 0.75,
+   "n_scored": 4
+  },
+  {
+   "speaker": "Alexis Maxwell",
+   "score": 0.75,
+   "n_scored": 5
+  },
+  {
+   "speaker": "Javier Blas",
+   "score": 0.73,
+   "n_scored": 11
+  },
+  {
+   "speaker": "Brad Setser",
+   "score": 0.72,
+   "n_scored": 8
+  },
+  {
+   "speaker": "Joe Weisenthal",
+   "score": 0.71,
+   "n_scored": 18
+  },
+  {
+   "speaker": "Martin Wolf",
+   "score": 0.71,
+   "n_scored": 6
+  },
+  {
+   "speaker": "Hiten Samtani",
+   "score": 0.71,
+   "n_scored": 6
+  },
+  {
+   "speaker": "Jeff Currie",
+   "score": 0.71,
+   "n_scored": 6
+  },
+  {
+   "speaker": "Austan Goolsbee",
+   "score": 0.71,
+   "n_scored": 6
+  },
+  {
+   "speaker": "Henry Blodget",
+   "score": 0.7,
+   "n_scored": 5
+  },
+  {
+   "speaker": "Gregory Brew",
+   "score": 0.7,
+   "n_scored": 15
+  },
+  {
+   "speaker": "Grace Shao",
+   "score": 0.69,
+   "n_scored": 4
+  },
+  {
+   "speaker": "Adam Posen",
+   "score": 0.67,
+   "n_scored": 9
+  },
+  {
+   "speaker": "Matt Suiche",
+   "score": 0.67,
+   "n_scored": 3
+  },
+  {
+   "speaker": "David George",
+   "score": 0.67,
+   "n_scored": 3
+  },
+  {
+   "speaker": "Jeffrey Schmid",
+   "score": 0.67,
+   "n_scored": 3
+  },
+  {
+   "speaker": "Alexander Altmann",
+   "score": 0.66,
+   "n_scored": 16
+  },
+  {
+   "speaker": "James Bosworth",
+   "score": 0.65,
+   "n_scored": 10
+  },
+  {
+   "speaker": "Michael Selig",
+   "score": 0.65,
+   "n_scored": 5
+  },
+  {
+   "speaker": "Jacob Krempel",
+   "score": 0.65,
+   "n_scored": 5
+  },
+  {
+   "speaker": "Rory Johnston",
+   "score": 0.62,
+   "n_scored": 13
+  },
+  {
+   "speaker": "Michael Zawadzki",
+   "score": 0.62,
+   "n_scored": 4
+  },
+  {
+   "speaker": "Noah Brier",
+   "score": 0.62,
+   "n_scored": 4
+  },
+  {
+   "speaker": "Jasmine Sun",
+   "score": 0.62,
+   "n_scored": 4
+  },
+  {
+   "speaker": "Carmen Li",
+   "score": 0.62,
+   "n_scored": 4
+  },
+  {
+   "speaker": "Manny Roman",
+   "score": 0.6,
+   "n_scored": 5
+  },
+  {
+   "speaker": "Albert Edwards",
+   "score": 0.6,
+   "n_scored": 5
+  },
+  {
+   "speaker": "Vlad Tenev",
+   "score": 0.58,
+   "n_scored": 3
+  },
+  {
+   "speaker": "Richard Clarida",
+   "score": 0.57,
+   "n_scored": 7
+  },
+  {
+   "speaker": "Andy DeVries",
+   "score": 0.56,
+   "n_scored": 4
+  },
+  {
+   "speaker": "Skanda Amarnath",
+   "score": 0.54,
+   "n_scored": 6
+  },
+  {
+   "speaker": "Ozan Tarman",
+   "score": 0.53,
+   "n_scored": 8
+  },
+  {
+   "speaker": "James van Geelen",
+   "score": 0.5,
+   "n_scored": 4
+  },
+  {
+   "speaker": "Andrew Feldman",
+   "score": 0.5,
+   "n_scored": 3
+  },
+  {
+   "speaker": "Ricardo Hausmann",
+   "score": 0.25,
+   "n_scored": 4
+  }
+ ]
+}

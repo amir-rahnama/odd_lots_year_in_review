@@ -1,0 +1,99 @@
+{
+  "slug": "2026-09-21_8d30821d",
+  "date": "2026-09-21",
+  "title": "How LA Is Quietly Becoming America's New Industrial Tech Hub",
+  "guests": [
+    {"name": "Chris Power", "affiliation": "Hadrian"},
+    {"name": "Tom Mueller", "affiliation": "Impulse Space"}
+  ],
+  "summary": "Power argues the US is repeating the historical pattern in which great powers offshore industry, financialize, and lose reserve-currency status, and that China's subsidized manufacturing is a national-security problem tariffs only partly address. Mueller counters with SpaceX's record as proof America can still build, while both see Los Angeles as the hardware hub and robots and AI as decisive for the next industrial and military contest.",
+  "themes": ["tariffs_trade", "china", "geopolitics_other", "dollar_fx"],
+  "claims": [
+    {
+      "speaker": "Chris Power",
+      "speaker_role": "guest",
+      "theme": "dollar_fx",
+      "subject": "US dollar reserve currency status",
+      "claim": "Reserve currency status follows industrial capacity and flips roughly every 150 years, with the US now being the declining power ceding ground to the CCP.",
+      "quote": "if you track these things, roughly every 150 years the reserve currency of the world changes.",
+      "kind": "thesis",
+      "horizon": "long run",
+      "specificity": "vague",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Chris Power",
+      "speaker_role": "guest",
+      "theme": "tariffs_trade",
+      "subject": "Chinese manufacturing cost advantage",
+      "claim": "Chinese state subsidies mean Chinese-made components still cost roughly three times less than US-made ones even if US labor and energy costs were zero.",
+      "quote": "if you dial our factory down to 0% labor cost, 0% energy, whatever, Chinese imports are still three.",
+      "kind": "thesis",
+      "horizon": "current",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Chris Power",
+      "speaker_role": "guest",
+      "theme": "geopolitics_other",
+      "subject": "US munitions production capacity",
+      "claim": "In any war game the US would exhaust its missile inventory in about a week, making production capacity the decisive factor in a conflict with China.",
+      "quote": "We have our current missile inventory in any war game we expend everything in the warehouse and we run out in seven days.",
+      "kind": "thesis",
+      "horizon": "current",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Chris Power",
+      "speaker_role": "guest",
+      "theme": "chips_compute",
+      "subject": "Autonomous advanced manufacturing",
+      "claim": "Advanced manufacturing is mostly a software problem of smart humans steering dumb machines, not a humanoid-robot problem, so software-driven factories can scale without humanoids.",
+      "quote": "there's an incredible amount of smart humans, either at a desktop doing digital engineering or they're at the factory floor driving an incredibly dumb computer. And that's 90% of advanced manufacturing.",
+      "kind": "thesis",
+      "horizon": "ongoing",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Tom Mueller",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "US versus China AI race",
+      "claim": "The US is ahead of China in AI but cannot slow down much, because whoever has superintelligent AI could rule the world.",
+      "quote": "I think we're ahead of China so we can slow down, but we can't slow down too much and let them get ahead because whoever has the super intelligent AI could possibly rule the world.",
+      "kind": "thesis",
+      "horizon": "coming years",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Tom Mueller",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "Humanoid robots",
+      "claim": "Robots with human-like dexterity, vision and AI brains are close to ready and will be used to build on the moon and Mars rather than people.",
+      "quote": "we don't need to do it because robots are on the cusp of being ready.",
+      "kind": "forecast",
+      "horizon": "coming years",
+      "specificity": "vague",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Tom Mueller",
+      "speaker_role": "guest",
+      "theme": "other",
+      "subject": "SpaceX Starship",
+      "claim": "Starship is about to become operational in an aircraft-like way, and Elon Musk will solve whatever remains even if it takes longer than he says.",
+      "quote": "It's flying. It's about ready to become aircraft-like operational.",
+      "kind": "forecast",
+      "horizon": "near term",
+      "specificity": "vague",
+      "checkable_by_dec_2026": true
+    }
+  ],
+  "best_analogy": {"speaker": "Tom Mueller", "quote": "The port being a certain orbit. And all that cargo needs to go to different places. So we provide the sprinter vans and the trucks to move that cargo to other places."},
+  "funny_moment": {"quote": "I'd take a roided up midwesterner versus a communist robot every day of the week.", "context": "Asked whether Americans will ever medal in a humanoid robot Olympics."}
+}

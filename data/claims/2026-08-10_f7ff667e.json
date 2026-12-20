@@ -1,0 +1,96 @@
+{
+  "slug": "2026-08-10_f7ff667e",
+  "date": "2026-08-10",
+  "title": "NYT CEO Meredith Kopit Levien on Running a Media Brand in the Age of AI",
+  "guests": [{"name": "Meredith Kopit Levien", "affiliation": "The New York Times Company"}],
+  "summary": "The NYT CEO argues the paper's success rests on putting the first dollar into independent news journalism rather than treating it as a loss leader, with games, sports, and video as additional engaged-audience bundles. She says AI should be human-led in creative work, that the Times is suing AI firms that took its content without permission while open to fair-value deals, and that video is a new audience rather than a replacement for reading.",
+  "themes": ["ai_industry", "other"],
+  "claims": [
+    {
+      "speaker": "Meredith Kopit Levien",
+      "speaker_role": "guest",
+      "theme": "other",
+      "subject": "news business model",
+      "claim": "Independent hard-news journalism is the most economically value-creating thing the Times does, not a loss leader subsidized by games or sports.",
+      "quote": "the first dollar in the place goes to the high quality independent news journalism, period, hard stop.",
+      "kind": "thesis",
+      "horizon": "ongoing",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Meredith Kopit Levien",
+      "speaker_role": "guest",
+      "theme": "other",
+      "subject": "New York Times growth and profit",
+      "claim": "The Times will keep growing subscribers, revenue and profit, despite recent post-earnings stock selloffs driven by video investment concerns.",
+      "quote": "And I believe strongly we will continue to do that with more subscribers and more revenue and more profit.",
+      "kind": "forecast",
+      "horizon": "coming quarters",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Meredith Kopit Levien",
+      "speaker_role": "guest",
+      "theme": "other",
+      "subject": "news video strategy",
+      "claim": "The Times sees a large opportunity to take share from both TV news viewers and passive social/YouTube video scrollers, with video reaching a new audience rather than replacing reading and listening.",
+      "quote": "And we see a huge opportunity to take share in both of those places.",
+      "kind": "forecast",
+      "horizon": "next few years",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Meredith Kopit Levien",
+      "speaker_role": "guest",
+      "theme": "ai_jobs_economy",
+      "subject": "AI and journalism jobs",
+      "claim": "Despite AI tools, the Times' newsroom and content headcount will keep growing as long as the company succeeds.",
+      "quote": "my guess is that keeps growing, right?",
+      "kind": "forecast",
+      "horizon": "coming years",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Meredith Kopit Levien",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "AI copyright and media licensing",
+      "claim": "AI companies have used Times content without permission to build competing products, which the Times pursues via lawsuits against OpenAI, Microsoft and Perplexity alongside licensing deals on fair-value terms.",
+      "quote": "these companies have stolen our stuff, they've used it without our permission or any kind of control, and they've built products that can compete with us.",
+      "kind": "thesis",
+      "horizon": "ongoing litigation",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Meredith Kopit Levien",
+      "speaker_role": "guest",
+      "theme": "other",
+      "subject": "news subscription pricing",
+      "claim": "The Times is still early in penetrating a huge market in news and lifestyle products, and tiered pricing that steps customers up as they find value will keep working.",
+      "quote": "We think there's a huge market in news and in every one of our lifestyle products, huge market.",
+      "kind": "thesis",
+      "horizon": "ongoing",
+      "specificity": "vague",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "unclear",
+      "speaker_role": "host",
+      "theme": "other",
+      "subject": "media one-stop-shop model",
+      "claim": "The Times' bundle success may not generalize; there may be room for only one such English-language one-stop news shop.",
+      "quote": "the New York Times has proven that the New York Times can do it.",
+      "kind": "thesis",
+      "horizon": "long-run",
+      "specificity": "vague",
+      "checkable_by_dec_2026": false
+    }
+  ],
+  "best_analogy": {"speaker": "Meredith Kopit Levien", "quote": "really talented people who are obsessed with both the name on the front of the jersey and the one on the back of the jersey and understand the benefit of both."},
+  "funny_moment": {"quote": "why would I want to board the Titanic? The stock was at $6 a share, old print media.", "context": "Joe recalls why he turned down a 2009 interview at the New York Times DealBook."}
+}

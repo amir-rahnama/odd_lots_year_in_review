@@ -1,0 +1,96 @@
+{
+  "slug": "2026-01-15_e2eb0241",
+  "date": "2026-01-15",
+  "title": "How to Make Money From the Booming Demand for Energy",
+  "guests": [{"name": "Tyler Rosenlicht", "affiliation": "Cohen & Steers"}],
+  "summary": "Rosenlicht argues we have moved from an era of abundance to scarcity in energy and natural resources, with US electricity demand growth accelerating from near zero to ~2.5 percent a year. He says new supply (nuclear, copper, uranium) will not come from market forces alone because shareholders demand capex discipline, so government backstops will be needed, and utility winners will separate from losers on affordability and regulation.",
+  "themes": ["oil_energy", "commodities_metals", "equities_valuation", "ai_industry"],
+  "claims": [
+    {
+      "speaker": "Tyler Rosenlicht",
+      "speaker_role": "guest",
+      "theme": "oil_energy",
+      "subject": "US electricity demand growth",
+      "claim": "US electricity demand growth will accelerate from about 1-1.5 percent recently to about 2.5 percent a year, only half of it from data centers.",
+      "quote": "We think it's going to go to two and a half percent per year.",
+      "kind": "forecast",
+      "horizon": "coming years",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Tyler Rosenlicht",
+      "speaker_role": "guest",
+      "theme": "commodities_metals",
+      "subject": "Era of resource scarcity",
+      "claim": "The world has left an era of abundance and entered an era of scarcity in natural resources, and consolidated producers will earn above-average, more predictable returns.",
+      "quote": "we've exited what we talked about as the era of abundance, and we've entered the era of scarcity.",
+      "kind": "thesis",
+      "horizon": "multi-year",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Tyler Rosenlicht",
+      "speaker_role": "guest",
+      "theme": "oil_energy",
+      "subject": "Government backstops for nuclear and critical minerals",
+      "claim": "Supply chains for nuclear, copper and uranium will not emerge from market forces because investors punish capex, so direct government catalysts and backstops will be needed.",
+      "quote": "These supply chains are not going to come about because of market forces.",
+      "kind": "thesis",
+      "horizon": "coming years",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Tyler Rosenlicht",
+      "speaker_role": "guest",
+      "theme": "oil_energy",
+      "subject": "US nuclear new-build",
+      "claim": "The US will build a new large nuclear plant by 2040, but only with the government covering cost-overrun risk.",
+      "quote": "So again, to answer your question, I think it's going to happen.",
+      "kind": "forecast",
+      "horizon": "by 2040",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "unclear",
+      "speaker_role": "host",
+      "theme": "oil_energy",
+      "subject": "US nuclear new-build",
+      "claim": "A host is skeptical of a US nuclear renaissance and doubts another Vogtle-type plant will be built within 20 years.",
+      "quote": "I don't think there's going to be another Vogel in the next 20 years.",
+      "kind": "forecast",
+      "horizon": "next 20 years",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Tyler Rosenlicht",
+      "speaker_role": "guest",
+      "theme": "oil_energy",
+      "subject": "Global coal use",
+      "claim": "Global coal generation will be roughly halved by 2040, but eliminating it entirely is highly unlikely.",
+      "quote": "the idea of zero coal around the world by 2040, I think is highly unlikely.",
+      "kind": "forecast",
+      "horizon": "by 2040",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Tyler Rosenlicht",
+      "speaker_role": "guest",
+      "theme": "equities_valuation",
+      "subject": "US utility stocks",
+      "claim": "Utility stocks will bifurcate, with best-in-class growth utilities being rewarded versus average utilities hit by affordability and regulatory pressure.",
+      "quote": "what you're going to see is the pack will separate over the next three years.",
+      "kind": "forecast",
+      "horizon": "next three years",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    }
+  ],
+  "best_analogy": {"speaker": "Tyler Rosenlicht", "quote": "Who made all the money in the gold rush? It was the Levi's and the picks and shovels companies."},
+  "funny_moment": {"quote": "We go from we have no bananas to yes, we have no bananas.", "context": "Host quip after the guest explains the 'bananas' (build absolutely nothing anywhere near anything) era of infrastructure opposition."}
+}

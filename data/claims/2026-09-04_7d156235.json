@@ -1,0 +1,120 @@
+{
+  "slug": "2026-09-04_7d156235",
+  "date": "2026-09-04",
+  "title": "Why Laser Beams Are the Hottest New Tech in Defense",
+  "guests": [{"name": "Wayne Sanders", "affiliation": "Bloomberg Intelligence; retired US Army colonel"}],
+  "summary": "Sanders argues directed-energy weapons are moving from R&D into procurement, driven by the economics of defending against cheap drones with multimillion-dollar interceptors, but that they complement rather than replace exquisite missiles in a layered air defense. He says power generation, size, weight and power, and critical-mineral supply chains are the binding constraints, and that the Iran war has exposed the munitions-depletion problem.",
+  "themes": ["geopolitics_other", "iran_war", "commodities_metals"],
+  "claims": [
+    {
+      "speaker": "Wayne Sanders",
+      "speaker_role": "guest",
+      "theme": "geopolitics_other",
+      "subject": "Directed energy weapons market",
+      "claim": "The directed energy market, currently about 6 to 8 billion dollars, will grow two to three times over the next decade as spending shifts from over 15 billion dollars of cumulative R&D into procurement.",
+      "quote": "you talk about the directed energy market growing two to three times from where it's at currently, which is six to eight billion. And that's over the next decade.",
+      "kind": "forecast",
+      "horizon": "next decade",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Wayne Sanders",
+      "speaker_role": "guest",
+      "theme": "geopolitics_other",
+      "subject": "High-energy laser power levels",
+      "claim": "The Pentagon's research office is seeking a one-megawatt laser by 2030, up from today's 50-kilowatt US and roughly 150-kilowatt Israeli systems, able in principle to counter hypersonic threats.",
+      "quote": "they're looking for a one megawatt laser by 2030.",
+      "kind": "forecast",
+      "horizon": "by 2030",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Wayne Sanders",
+      "speaker_role": "guest",
+      "theme": "geopolitics_other",
+      "subject": "Laser weapon bottlenecks",
+      "claim": "The main bottleneck to a sci-fi style handheld laser gun is power generation and compression, not the beam itself.",
+      "quote": "I would say it's power generation and compression.",
+      "kind": "thesis",
+      "horizon": "",
+      "specificity": "vague",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Wayne Sanders",
+      "speaker_role": "guest",
+      "theme": "iran_war",
+      "subject": "Munitions depletion in Iran war",
+      "claim": "The US can win every defensive engagement and still lose economically, as Iran runs it out of exquisite interceptors with cheap drones and missiles.",
+      "quote": "You can win every engagement defensively and still lose economically. And that's what we're seeing a lot in Iran right now is they're just starting to just run us out of some of these exquisite interceptors and munitions.",
+      "kind": "thesis",
+      "horizon": "",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Wayne Sanders",
+      "speaker_role": "guest",
+      "theme": "geopolitics_other",
+      "subject": "US interceptor production ramp",
+      "claim": "Multi-year framework agreements push PAC-3 interceptor output from about 620 to 2,000 per year (3.3x) and THAAD and precision strike munitions up about 4x.",
+      "quote": "PAC-3 interceptors going from $620 a year to $2,000 per year, right? That is what they're pushing for. That's a 3.3x increase on what they're doing.",
+      "kind": "forecast",
+      "horizon": "multi-year contracts",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Wayne Sanders",
+      "speaker_role": "guest",
+      "theme": "geopolitics_other",
+      "subject": "Defense primes vs defense startups",
+      "claim": "In the short term the primes win the munitions ramp because they have production lines, but in three to five years startups like Anduril and Castelion can capture the mid-tier low-cost interceptor market.",
+      "quote": "the short term, the primes are winning because they already have the production lines.",
+      "kind": "forecast",
+      "horizon": "three to five years",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Wayne Sanders",
+      "speaker_role": "guest",
+      "theme": "geopolitics_other",
+      "subject": "Directed energy versus exquisite interceptors",
+      "claim": "Lasers and microwaves are additive, not replacements, for exquisite missiles like PAC-3 and SM-6, which remain necessary against hypersonic threats.",
+      "quote": "You cannot get rid of those because you have adversaries who have hypersonic weapons.",
+      "kind": "thesis",
+      "horizon": "",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Wayne Sanders",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "AI in military targeting",
+      "claim": "Military AI will stay human-in-the-loop for lethal targeting for a long time, used for staff work and imagery analysis rather than autonomous strike decisions.",
+      "quote": "Those are human in the loop AI problems.",
+      "kind": "forecast",
+      "horizon": "for the foreseeable future",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Wayne Sanders",
+      "speaker_role": "guest",
+      "theme": "commodities_metals",
+      "subject": "Critical minerals for defense",
+      "claim": "China controls 85 to 90 percent of supply chains for several critical minerals used in lasers and magnets, which constrains scaling production of directed energy and other defense systems.",
+      "quote": "They have, you know, sometimes 85, even 90 percent of the supply chain.",
+      "kind": "thesis",
+      "horizon": "",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": true
+    }
+  ],
+  "best_analogy": {"speaker": "Wayne Sanders", "quote": "a laser is a sniper rifle. And a microwave is the electronic shotgun."},
+  "funny_moment": {"quote": "he always claimed he was under promoted because people found it funny to have major tom in the air force", "context": "Tracy on her father, Tom, who topped out as Major in the Air Force, while introducing guest Colonel Sanders."}
+}

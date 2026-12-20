@@ -1,0 +1,108 @@
+{
+  "slug": "2026-10-08_201de292",
+  "date": "2026-10-08",
+  "title": "What Everyone Gets Wrong About the Economic Problems in Europe",
+  "guests": [{"name": "Dominik Leusder", "affiliation": "Economist and policy analyst; Leusder of Last Resort Substack"}],
+  "summary": "Leusder argues that the headline claim of European decline relative to the US is a measurement artifact of fixed-price PPP series and differing quality adjustments, and that on consumption and ex-top-decile measures Europe is not poorer. The real problem is a disorderly German industrial decline from a second China shock, to which the EU will respond too little and too slowly.",
+  "themes": ["europe", "china", "tariffs_trade", "ai_industry"],
+  "claims": [
+    {
+      "speaker": "Dominik Leusder",
+      "speaker_role": "guest",
+      "theme": "europe",
+      "subject": "European competitiveness and the Draghi report",
+      "claim": "The Draghi report's finding that European productivity has fallen from about 90 percent to 70 percent of the US is an artifact of a flawed fixed-price PPP measure and differing US quality adjustments, so no robust trend decline has been shown.",
+      "quote": "The problem is with the Draghi measure, which is a frighteningly common measure, but I think it's well documented to be the wrong measure.",
+      "kind": "thesis",
+      "horizon": "1995 to 2024",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Dominik Leusder",
+      "speaker_role": "guest",
+      "theme": "europe",
+      "subject": "US versus European living standards",
+      "claim": "The US advantage in GDP per hour is slight and disappears when the top 10 percent of the income distribution is excluded, so the US is richer only in a top-heavy way.",
+      "quote": "I also show that if you actually then exclude the top 10% of the income distribution, that advantage goes away entirely.",
+      "kind": "thesis",
+      "horizon": "2024 snapshot",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Dominik Leusder",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "European frontier AI model",
+      "claim": "Europe will not create a frontier AI model anytime soon and should not try, instead focusing on technological sovereignty and near-frontier models like Mistral that are enough for European business needs.",
+      "quote": "I think it's probably true that Europe will not be able to create a frontier model anytime soon. And I think it's a good case that it shouldn't try to do so",
+      "kind": "forecast",
+      "horizon": "near future",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Dominik Leusder",
+      "speaker_role": "guest",
+      "theme": "real_economy_labor",
+      "subject": "US healthcare spending",
+      "claim": "The US spends about 50 percent more per person on healthcare than its income level predicts, roughly $1.7-1.9 trillion a year in excess, due to rent extraction and high prices.",
+      "quote": "the US spends around 50% more on healthcare per person than you would expect",
+      "kind": "thesis",
+      "horizon": "current",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Dominik Leusder",
+      "speaker_role": "guest",
+      "theme": "china",
+      "subject": "German manufacturing and China trade shock",
+      "claim": "Germany has lost over a million manufacturing jobs since 2021, and official employment figures understate the shock from Chinese competition because sectors like chemicals are hoarding labor.",
+      "quote": "Germany alone has had over a million jobs in the manufacturing sector since 2021.",
+      "kind": "thesis",
+      "horizon": "2021 to 2026",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Dominik Leusder",
+      "speaker_role": "guest",
+      "theme": "tariffs_trade",
+      "subject": "EU response to Chinese trade imbalances",
+      "claim": "The EU will eventually act against China next year but too little, China will make a vague concession the EU accepts, and the industrial shift will continue; a full trade war is the worst case.",
+      "quote": "And I think a likely scenario is that the EU does something eventually next year that because of these problems in finding decisions, it will be too little.",
+      "kind": "forecast",
+      "horizon": "2027",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Tracy Alloway",
+      "speaker_role": "host",
+      "theme": "ai_jobs_economy",
+      "subject": "AI productivity and Europe",
+      "claim": "Anyone bullish on AI-driven productivity gains should be bullish on Europe, because Europe is the region most motivated to squeeze more output per work hour.",
+      "quote": "if you are bullish on AI and its ability to boost productivity across the board, in my mind, you have to be bullish on Europe",
+      "kind": "thesis",
+      "horizon": "AI diffusion era",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Joe Weisenthal",
+      "speaker_role": "host",
+      "theme": "tariffs_trade",
+      "subject": "China trade consensus in US and Europe",
+      "claim": "Policy elites in both the US and Europe have converged on a Navarro-style view of the China trade shock that was dismissed as crankish in 2016.",
+      "quote": "it feels like in both Europe and the US, everyone has become a Navarroist.",
+      "kind": "thesis",
+      "horizon": "current",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    }
+  ],
+  "best_analogy": {"speaker": "Dominik Leusder", "quote": "we shouldn't care, for instance, that Michigan in the US, you wouldn't care that Michigan has been outgrown by California for 20 years"},
+  "funny_moment": {"quote": "The Europeans are the Taliban of neoliberalism, at least with regard to their attitudes towards trade", "context": "Leusder quotes Adam Tooze on Europe's rigid free-trade orthodoxy."}
+}

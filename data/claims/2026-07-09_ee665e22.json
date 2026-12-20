@@ -1,0 +1,123 @@
+{
+  "slug": "2026-07-09_ee665e22",
+  "date": "2026-07-09",
+  "title": "One of the World's Largest Hedge Funds on Its 86x Growth in Token Spending",
+  "guests": [
+    {"name": "Gary Collier", "affiliation": "Man Group (CTO)"},
+    {"name": "Tushara Fernando", "affiliation": "Man Group (Head of Data and AI)"}
+  ],
+  "summary": "Man Group says AI now touches every role at the firm, from agents that ideate and validate quant signals (15-20 already trading client money) to PM research synthesis, with token use up 86x since January. They argue alpha comes from proprietary data, market access and organizational change rather than frontier models alone, and that the real bottleneck is safe deployment, not compute.",
+  "themes": ["ai_industry", "ai_jobs_economy", "equities_valuation"],
+  "claims": [
+    {
+      "speaker": "Tracy Alloway",
+      "speaker_role": "host",
+      "theme": "ai_industry",
+      "subject": "AI token spending",
+      "claim": "Alloway argues that 86x growth in token usage must eventually show up as a concrete expense reduction or revenue gain.",
+      "quote": "86 times growth in token usage, like at some point that needs to show up in another concrete number",
+      "kind": "forecast",
+      "horizon": "at some point",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Joe Weisenthal",
+      "speaker_role": "host",
+      "theme": "ai_industry",
+      "subject": "AI token spending",
+      "claim": "Weisenthal reads Man Group's unconstrained, experiment-friendly token budgets as bullish for token demand, since 86x growth has not yet forced any firm to clamp down.",
+      "quote": "you can grow 86X and it still doesn't get you to the point where like, oh, we got to really like clamp down on this.",
+      "kind": "thesis",
+      "horizon": "near term; firms eventually impose 'token austerity'",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Tushara Fernando",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "AI agent task length (METR)",
+      "claim": "Fernando says the length of tasks agentic workflows can complete is doubling about every seven months, now reaching tasks that take a human around 16 hours.",
+      "quote": "every seven months or so the amount of time that an agentic workflow can go away and do a task is doubling",
+      "kind": "thesis",
+      "horizon": "ongoing trend",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Gary Collier",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "AI-generated quant strategies",
+      "claim": "Collier says 15-20 models ideated by AI agents have gone through validation by a human investment committee and are trading client assets.",
+      "quote": "There have been a bunch, I think, 15, 20 models at the last count that had gone all the way through.",
+      "kind": "thesis",
+      "horizon": "as of July 2026",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Tushara Fernando",
+      "speaker_role": "guest",
+      "theme": "equities_valuation",
+      "subject": "AI-driven alpha decay",
+      "claim": "Fernando says that AI will turn some data-set signals into table stakes (a risk factor rather than alpha), but that Man's market access, relationships and integrated systems keep generating returns.",
+      "quote": "some features of data sets will become table stakes. They go from being alpha to being a risk factor",
+      "kind": "forecast",
+      "horizon": "ongoing",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Tushara Fernando",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "Proprietary data vs frontier models in quant research",
+      "claim": "Fernando argues that for quant research, well-tagged underlying data fuels alpha, and simply using a frontier model gets you nowhere.",
+      "quote": "for a quant research task, I think that looking at the underlying data is what fuels alpha research. Trying to just use a frontier model will get you nowhere.",
+      "kind": "thesis",
+      "horizon": "current",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Gary Collier",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "Enterprise AI adoption bottleneck",
+      "claim": "Collier says the bottleneck to AI adoption at a regulated asset manager is organizational change and safe deployment (evals, agent controls), not compute or data.",
+      "quote": "the level of organizational change that we need to get involved in to put all of this stuff into effect, I think that's the bottleneck.",
+      "kind": "thesis",
+      "horizon": "current",
+      "specificity": "vague",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Joe Weisenthal",
+      "speaker_role": "host",
+      "theme": "ai_industry",
+      "subject": "LLMs for investment picks",
+      "claim": "Weisenthal says asking a chatbot which stock or contract to buy is a dead end, though other AI uses in investing are interesting.",
+      "quote": "the most crude version of, quote, using AI for investing is obviously a dead end deal.",
+      "kind": "thesis",
+      "horizon": "current",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Tracy Alloway",
+      "speaker_role": "host",
+      "theme": "ai_jobs_economy",
+      "subject": "AI and white-collar jobs",
+      "claim": "Alloway says the AI conversation has shifted from disrupting software companies to targeting the market for human labor.",
+      "quote": "no, these companies are not going after the world of software. They're going after the world of labor.",
+      "kind": "thesis",
+      "horizon": "current",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    }
+  ],
+  "best_analogy": {"speaker": "Tushara Fernando", "quote": "you want to level up. You want to be a kind of a conductor of these agents."},
+  "funny_moment": {"quote": "Asking Fable what the weather will be tomorrow.", "context": "Riffing on people mixing an investment thesis and lunch plans in the same AI context window."}
+}

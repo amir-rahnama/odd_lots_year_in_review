@@ -1,0 +1,48 @@
+{
+  "slug": "2026-10-23_99473588",
+  "date": "2026-10-23",
+  "title": "The Forgotten Godmother of Economic Literature",
+  "guests": [{"name": "Jeanna Smialek", "affiliation": "The New York Times (Brussels bureau chief)"}],
+  "summary": "Smialek argues Maria Edgeworth, a Regency novelist who outsold Jane Austen, popularized Adam Smith's ideas through fiction and anticipated utility theory and later Keynesian views after the Irish famine, but was forgotten partly because her economics made her novels pedagogical. She says the present AI moment resembles 1800, the dawn of the Industrial Revolution, and that economics should be remembered as philosophy, not physics.",
+  "themes": ["other", "ai_jobs_economy"],
+  "claims": [
+    {
+      "speaker": "Jeanna Smialek",
+      "speaker_role": "guest",
+      "theme": "ai_jobs_economy",
+      "subject": "AI and the Industrial Revolution analogy",
+      "claim": "The AI moment resembles 1800: a coming seismic economic shift that will disenfranchise many workers amid populist political ruptures, though it is not yet fully visible in the data.",
+      "quote": "it does feel kind of like the early 1800s right now. You know, it's like it feels a little bit like the dawn of the industrial revolution.",
+      "kind": "thesis",
+      "horizon": "coming years",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Jeanna Smialek",
+      "speaker_role": "guest",
+      "theme": "other",
+      "subject": "Economic models and rules",
+      "claim": "Economics is a philosophy rather than physics, and every few years a model supposed to work absolutely breaks down and forces a reappraisal.",
+      "quote": "I think there are rules in economics. They are not like physics.",
+      "kind": "thesis",
+      "horizon": "ongoing",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Joe Weisenthal",
+      "speaker_role": "host",
+      "theme": "real_economy_labor",
+      "subject": "Macro cycle versus structural questions",
+      "claim": "The big questions of the day (Europe, US-China, AI) are structural, and month-to-month data like CPI and the jobs report matter less than they used to.",
+      "quote": "the big questions of the day do not feel cyclical.",
+      "kind": "thesis",
+      "horizon": "ongoing",
+      "specificity": "vague",
+      "checkable_by_dec_2026": false
+    }
+  ],
+  "best_analogy": {"speaker": "Tracy Alloway", "quote": "it's been described as Bridgerton for nerds"},
+  "funny_moment": {"quote": "I always thought Bridgerton, like if there's one thing it could use, it's more discussion of agricultural productivity and rent-seeking behavior on the part of the wealthy class.", "context": "Tracy pitches Maria Edgeworth's book as an economics-heavy Regency drama."}
+}

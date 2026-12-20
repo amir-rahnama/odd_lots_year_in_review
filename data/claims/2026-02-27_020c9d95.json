@@ -1,0 +1,84 @@
+{
+  "slug": "2026-02-27_020c9d95",
+  "date": "2026-02-27",
+  "title": "The Scramble Is On for Businesses to Get Their Tariff Refund Checks",
+  "guests": [{"name": "Ryan Petersen", "affiliation": "Flexport"}],
+  "summary": "After the Supreme Court struck down the IEEPA tariffs, Petersen says he is near-certain importers will get refunds this year and that refund claims trading at about 52 cents on the dollar are underpriced. He expects Trump to rebuild tariffs via Section 122, 232 and 301, and describes how trade flows shifted via Chinese-run factories abroad and foreign importers of record.",
+  "themes": ["tariffs_trade", "us_politics"],
+  "claims": [
+    {
+      "speaker": "Ryan Petersen",
+      "speaker_role": "guest",
+      "theme": "tariffs_trade",
+      "subject": "IEEPA tariff refunds",
+      "claim": "Importers will receive refunds of the struck-down IEEPA tariffs, and he is staking his reputation that they will arrive in 2026.",
+      "quote": "I have a very high degree of certainty, like bordering on certainty, conviction, bordering on certainty that there will be refunds. And I don't think it's going to take that long. I think you're going to see refunds this year",
+      "kind": "forecast",
+      "horizon": "during 2026",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Ryan Petersen",
+      "speaker_role": "guest",
+      "theme": "tariffs_trade",
+      "subject": "Tariff refund claims secondary market",
+      "claim": "Tariff refund claims sold at about 52 cents (up from 25 cents) are underpriced because the full refund plus roughly 6% annualized interest should come back, so sellers at 60% leave money on the table.",
+      "quote": "I think if you sell it for 60%, you're probably leaving money on the table. Just wait a year.",
+      "kind": "forecast",
+      "horizon": "within about a year",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Ryan Petersen",
+      "speaker_role": "guest",
+      "theme": "tariffs_trade",
+      "subject": "Section 122 tariff replacement",
+      "claim": "Trump's 15% Section 122 tariff lasts only 150 days until July 20, after which he will rely on Section 301 and 232 tariffs; a re-extension of 122 would not hold up in court.",
+      "quote": "between now and July 20th, that he'll be using these other mechanisms of which there's Section 301.",
+      "kind": "forecast",
+      "horizon": "through July 20, 2026",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Tracy Alloway",
+      "speaker_role": "host",
+      "theme": "tariffs_trade",
+      "subject": "Section 122 tariff replacement",
+      "claim": "Tracy predicts that when the 150-day Section 122 tariff expires on July 20 there will be a brief 'tariff jubilee' before it is re-extended for another 120 days.",
+      "quote": "I imagine on July 20th, what's going to happen is we'll have like a one day tariff jubilee or a 15 minute tariff jubilee. And then they just get re-extended for another 120 days, right?",
+      "kind": "forecast",
+      "horizon": "July 20, 2026",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Ryan Petersen",
+      "speaker_role": "guest",
+      "theme": "tariffs_trade",
+      "subject": "Foreign importers of record share of US trade",
+      "claim": "Foreign companies acting as importer of record rose from about 9% to 20% of US trade since April 2025, largely to undervalue goods and cut duties, so about 20% of refunds will go to foreign firms.",
+      "quote": "Until April of last year, that was about 9% of US trade. Since April, it went to 20%.",
+      "kind": "thesis",
+      "horizon": "current",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Ryan Petersen",
+      "speaker_role": "guest",
+      "theme": "chips_compute",
+      "subject": "Air freight prices and AI data center build-out",
+      "claim": "Air freight prices stayed high rather than collapsing after the end of de minimis, because data center component shipments more than offset the lost Chinese e-commerce parcels.",
+      "quote": "price of air freight has stayed stable, stayed high, because there's so much, so many components for data center buildouts getting flown around the world.",
+      "kind": "thesis",
+      "horizon": "current",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    }
+  ],
+  "best_analogy": {"speaker": "Joe Weisenthal", "quote": "that always reminds me of, you know, the charts that you see of men's like self-reported heights where like no one is 5'8 or 5'9."},
+  "funny_moment": {"quote": "Fraud advice from Ryan Peters. It is illegal.", "context": "Tracy asks whether importers can relabel items to lower tariffs, and Joe jokes about the guest dispensing fraud advice."}
+}

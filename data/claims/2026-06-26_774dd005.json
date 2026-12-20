@@ -1,0 +1,96 @@
+{
+  "slug": "2026-06-26_774dd005",
+  "date": "2026-06-26",
+  "title": "Rory Johnston on Why His $200 Oil Prediction Didn't Turn Out Right",
+  "guests": [{"name": "Rory Johnston", "affiliation": "Commodity Context"}],
+  "summary": "Johnston explains why Brent peaked near $120 rather than $200 despite the largest supply disruption in history: a surprise collapse of roughly 5 million barrels a day in Chinese crude imports (silently absorbed by stock draws and implied demand cuts), plus Trump jawboning that crushed trader risk appetite. He now sees the market swimming in oil, with Brent just under $74 and in contango, while strategic stock rebuilds provide only a slow structural demand floor.",
+  "themes": ["oil_energy", "iran_war", "china"],
+  "claims": [
+    {
+      "speaker": "Rory Johnston",
+      "speaker_role": "guest",
+      "theme": "oil_energy",
+      "subject": "China crude oil imports",
+      "claim": "Chinese crude imports fell by upwards of 5 million barrels a day versus the pre-war average, equal to more than half the spot supply hit to Asia, which kept other importers supplied and capped prices.",
+      "quote": "crude oil imports into China, the world's largest crude oil importer, fell by upwards of 5 million barrels a day between the three-month average prior to the war through to June.",
+      "kind": "thesis",
+      "horizon": "March to June 2026",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Rory Johnston",
+      "speaker_role": "guest",
+      "theme": "oil_energy",
+      "subject": "Brent oil price",
+      "claim": "Trump administration jawboning injected so much downside volatility that it halted the normal price melt-up, and combined with Chinese import cuts it proved far more powerful than expected.",
+      "quote": "the potential power of Trump himself, more broadly, Trump administration to inject so much downside volatility that it kind of arrested the normal melt up process.",
+      "kind": "thesis",
+      "horizon": "March to June 2026",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Rory Johnston",
+      "speaker_role": "guest",
+      "theme": "oil_energy",
+      "subject": "global oil inventories",
+      "claim": "Commercial crude stockpiles are deeply underwater and need a period of market surplus to rebuild to normal levels, though not back to the abnormally high pre-crisis levels.",
+      "quote": "I think we need a period of surplus in order to get us back up to normal levels.",
+      "kind": "forecast",
+      "horizon": "next year or so",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Rory Johnston",
+      "speaker_role": "guest",
+      "theme": "oil_energy",
+      "subject": "strategic petroleum reserve refills",
+      "claim": "SPR rebuilding and new strategic stocks (India, Japan, US) will structurally support oil demand for a year or two, but only once the market is no longer tight.",
+      "quote": "I think that will structurally undergird demand for the next year or two, or maybe even three.",
+      "kind": "forecast",
+      "horizon": "next one to three years",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Rory Johnston",
+      "speaker_role": "guest",
+      "theme": "oil_energy",
+      "subject": "Brent oil price",
+      "claim": "Weak Chinese imports plus a surge of exits from Hormuz pushed Brent into contango; China's timing of re-entry is the key unknown for prices.",
+      "quote": "we have this rising surge of exiting transits out of Hormuz that are running up against a still relatively weak import market driven first and foremost by China.",
+      "kind": "thesis",
+      "horizon": "late June 2026",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Joe Weisenthal",
+      "speaker_role": "host",
+      "theme": "oil_energy",
+      "subject": "Brent oil price",
+      "claim": "Brent at about $74 versus $70 pre-war is not necessarily a floor since the world is swimming in oil, so it could fall further.",
+      "quote": "Not necessarily a reason to think that that's a floor given what we know about the world swimming in oil.",
+      "kind": "forecast",
+      "horizon": "after June 2026",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Rory Johnston",
+      "speaker_role": "guest",
+      "theme": "oil_energy",
+      "subject": "oil market resilience",
+      "claim": "The oil market proved far more resilient to a huge supply shock than he appreciated, because the world entered the crisis oversupplied.",
+      "quote": "going in, we were oversupplied. The future was looking even more oversupplied.",
+      "kind": "thesis",
+      "horizon": "",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    }
+  ],
+  "best_analogy": null,
+  "funny_moment": {"quote": "You don't think they have a secret stockpile of EVs. They have a strategic pork reserve.", "context": "Joe jokes that China may have swapped out everyone's cars from a secret reserve of EVs to explain its oil demand drop."}
+}

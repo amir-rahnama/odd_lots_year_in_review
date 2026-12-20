@@ -1,0 +1,408 @@
+[
+ {
+  "id": "36",
+  "verdict": "mostly_right",
+  "outcome": "Judge Boasberg quashed the DOJ grand jury subpoenas to the Fed on March 13, 2026, with the ruling reportedly finding the probe pretextual. DOJ dropped the Powell probe on April 24, 2026, and Powell stayed on the Board as a governor after Warsh took over May 22.",
+  "reasoning": "The characterization of the probe as an attempt to pressure Powell was borne out by the court and by DOJ's retreat; the speculation that it aimed to force him off the Board did not play out (he stayed).",
+  "sources": [
+   "https://www.cnbc.com/2026/04/24/fed-powell-doj-warsh-trump.html",
+   "https://www.bankingdive.com/news/fed-powell-subpoena-quash-judge-boasberg-trump-pirro-tillis-warsh-pretext-warren-pulte/814819/"
+  ]
+ },
+ {
+  "id": "37",
+  "verdict": "right",
+  "outcome": "The Supreme Court decided Trump v. Cook on June 29, 2026 (5-4), ruling Cook cannot be removed for now and that for-cause protections require notice and a hearing.",
+  "reasoning": "Decision landed in the last week of the term, matching the June guess.",
+  "sources": [
+   "https://www.cnbc.com/2026/06/29/supreme-court-lisa-cook-trump-federal-reserve.html",
+   "https://en.wikipedia.org/wiki/Trump_v._Slaughter"
+  ]
+ },
+ {
+  "id": "38",
+  "verdict": "right",
+  "outcome": "On June 29, 2026 the Court decided Trump v. Slaughter 6-3, overruling Humphrey's Executor for the FTC, and the same day in Trump v. Cook treated the Fed as a distinct exception grounded in its historical tradition.",
+  "reasoning": "Both parts held: Slaughter invalidated for-cause protections and the Fed was carved out, in the June window.",
+  "sources": [
+   "https://www.cnbc.com/2026/06/29/supreme-court-lisa-cook-trump-federal-reserve.html",
+   "https://en.wikipedia.org/wiki/Trump_v._Slaughter"
+  ]
+ },
+ {
+  "id": "39",
+  "verdict": "condition_not_met",
+  "outcome": "Trump appointees did not gain control of the Board in 2026: Cook stayed (Supreme Court, June 29), Powell stayed as governor, and a non-Trump-appointed majority remained. The Fed hiked in September and December rather than cutting, and no independence-driven market shock occurred.",
+  "reasoning": "The conditional trigger (Trump-appointee Board control) never occurred, so the predicted sharp repricing was not tested.",
+  "sources": [
+   "https://www.federalreserve.gov/newsevents/pressreleases/other20260522a.htm",
+   "https://www.brookings.edu/articles/who-has-to-leave-the-federal-reserve-next-2/",
+   "https://www.cnbc.com/2026/06/29/supreme-court-lisa-cook-trump-federal-reserve.html"
+  ]
+ },
+ {
+  "id": "68",
+  "verdict": "right",
+  "outcome": "Under Warsh the FOMC held in June and July, then hiked 25bp on Sept 16 (to 3.75-4%) and Dec 9 (to 4-4.25%), unanimously, amid stubborn inflation and despite Trump's push for lower rates; the Supreme Court also blocked Cook's firing.",
+  "reasoning": "Policy followed inflation data via committee votes rather than political preferences, consistent with the claim that independence would hold.",
+  "sources": [
+   "https://www.cnbc.com/2026/07/29/fed-rate-decision-july-2026.html",
+   "https://www.cnbc.com/2026/09/16/fed-rate-decision-september-2026.html",
+   "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+  ]
+ },
+ {
+  "id": "97",
+  "verdict": "mixed",
+  "outcome": "Warsh faced three hawkish dissents in July (9-3, most early dissents under a new chair since 1970) and two in October (Cook, Hammack), but both the September and December hikes were unanimous.",
+  "reasoning": "He did struggle to build consensus early, but later secured unanimity, so the persuasion difficulty was real yet not persistent; the 'suspicion about intentions' part is not clearly measurable.",
+  "sources": [
+   "https://www.cnbc.com/2026/07/29/fed-rate-decision-july-2026.html",
+   "https://www.cnbc.com/2026/09/16/fed-rate-decision-september-2026.html",
+   "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+  ]
+ },
+ {
+  "id": "98",
+  "verdict": "mostly_right",
+  "outcome": "The Fed paused reserve-management bill purchases in mid-August 2026, then after repo stress in late November (SRF usage $41.7B on Nov 30, SOFR above EFFR) the NY Fed restarted ~$10B bill purchases on Dec 11, two days after the December hike, with Warsh framing it as 'not QE'.",
+  "reasoning": "Direction was right (reserve tightness forced a return to gradual bill buying) but it took about seven months and he initially paused rather than supported expansion.",
+  "sources": [
+   "https://political.org/2026/12/11/new-york-fed-restarts-reserve-management-purchases-ending-four-month-pause-with-10-billion-in-treasury-bill-buying/",
+   "https://fattail.ai/standing-repo-facility-417bn-largest-2026/"
+  ]
+ },
+ {
+  "id": "99",
+  "verdict": "condition_not_met",
+  "outcome": "The Fed did not abruptly run down its balance sheet; it only paused bill purchases in August and restarted them in December. Repo pressure rose (SRF ~$41.7B Nov 30, SOFR above IORB briefly) but did not become a September-2019-style malfunction.",
+  "reasoning": "The conditional trigger of abrupt runoff did not occur; the mild repo stress that did appear is consistent with the mechanism but not a test of the claim.",
+  "sources": [
+   "https://political.org/2026/12/11/new-york-fed-restarts-reserve-management-purchases-ending-four-month-pause-with-10-billion-in-treasury-bill-buying/",
+   "https://fattail.ai/standing-repo-facility-417bn-largest-2026/"
+  ]
+ },
+ {
+  "id": "102",
+  "verdict": "right",
+  "outcome": "On June 29, 2026 the Supreme Court ruled 5-4 in Trump v. Cook that Cook stays in office pending litigation and that removal requires notice and a hearing; the Fed was treated as uniquely insulated.",
+  "reasoning": "Trump could not fire Fed governors at will, and Warsh has had to work with the existing committee.",
+  "sources": [
+   "https://www.cnbc.com/2026/06/29/supreme-court-lisa-cook-trump-federal-reserve.html",
+   "https://en.wikipedia.org/wiki/Trump_v._Slaughter"
+  ]
+ },
+ {
+  "id": "132",
+  "verdict": "mostly_right",
+  "outcome": "Rate volatility rose after Warsh cut forward guidance: MOVE jumped from ~79 on Sept 22 to ~105 on Sept 24 and stayed elevated through Oct-Nov (about 93 on Dec 3), though through August it was only marginally above start-of-year levels. S&P Global linked Fed officials' divergent guidance to higher bond volatility.",
+  "reasoning": "Direction matched, but the rise was concentrated in the fall and the 'pre-GFC levels' benchmark cannot be cleanly confirmed; causal attribution is partly confounded by inflation and hikes.",
+  "sources": [
+   "https://www.spglobal.com/market-intelligence/en/news-insights/articles/2026/11/fed-officials-disparate-rate-guidance-may-be-boosting-bond-market-volatility-107519478",
+   "https://streetstats.finance/markets/volatility"
+  ]
+ },
+ {
+  "id": "134",
+  "verdict": "wrong",
+  "outcome": "Powell stayed on the Board as a governor after Warsh was sworn in on May 22, 2026, saying he would remain until confident the investigation was 'well and truly over'; his governor term runs to January 2028.",
+  "reasoning": "Clarida said he would be surprised if Powell stayed; he did stay, the opposite of the call.",
+  "sources": [
+   "https://www.federalreserve.gov/newsevents/pressreleases/other20260522a.htm",
+   "https://www.brookings.edu/articles/who-has-to-leave-the-federal-reserve-next-2/"
+  ]
+ },
+ {
+  "id": "135",
+  "verdict": "right",
+  "outcome": "The Supreme Court ruled on June 29, 2026 that Cook cannot be removed without cause, notice and a hearing, and Slaughter carved out the Fed. Trump later announced a committee investigation of Cook (Oct 9), but she remained a voting member and dissented in October.",
+  "reasoning": "Courts backed Fed independence on both Cook and the carve-out, as predicted.",
+  "sources": [
+   "https://www.cnbc.com/2026/06/29/supreme-court-lisa-cook-trump-federal-reserve.html",
+   "https://en.wikipedia.org/wiki/Trump_v._Slaughter"
+  ]
+ },
+ {
+  "id": "136",
+  "verdict": "right",
+  "outcome": "No asset sales occurred. The Fed paused bill purchases in August and restarted them December 11; July minutes deferred balance sheet decisions to a task force, due to report in early Q1 2027, and Warsh proposed a Treasury-Fed accord giving Treasury more say.",
+  "reasoning": "Near-term balance sheet change was slow and Treasury/reserve-focused with no sales, as described.",
+  "sources": [
+   "https://www.cnbc.com/2026/08/20/bessent-warsh-fed-bond-market-treasury-yields.html",
+   "https://www.federalreserve.gov/monetarypolicy/balance-sheet-policy-task-force.htm",
+   "https://political.org/2026/12/11/new-york-fed-restarts-reserve-management-purchases-ending-four-month-pause-with-10-billion-in-treasury-bill-buying/"
+  ]
+ },
+ {
+  "id": "138",
+  "verdict": "mixed",
+  "outcome": "Bessent and Warsh are longtime friends and Bessent said they would work together on any balance sheet change, but their goals diverged: Treasury doubled buyback sizes in Aug 2026 to push yields down while Warsh wanted a smaller, shorter-dated balance sheet that would lift long yields, and the Fed hiked twice.",
+  "reasoning": "A cordial relationship held but substantive tension showed up on yields and balance sheet, so 'work very well together' is only partly borne out.",
+  "sources": [
+   "https://www.cnbc.com/2026/08/20/bessent-warsh-fed-bond-market-treasury-yields.html"
+  ]
+ },
+ {
+  "id": "139",
+  "verdict": "wrong",
+  "outcome": "Warsh kept post-meeting press conferences (June 17, July 29, Sept 16, Oct 28, Dec 9) but reformatted them: one question per reporter, no follow-ups, and shorter (about 30 minutes in September).",
+  "reasoning": "The host predicted scrapping the press conference; it was trimmed rather than eliminated, so the call missed.",
+  "sources": [
+   "https://www.axios.com/2026/09/17/feds-warsh-shakes-up-press-conference-format"
+  ]
+ },
+ {
+  "id": "970",
+  "verdict": "mixed",
+  "outcome": "Warsh has moved against forward guidance and the dot plot (CNBC, Dec 18: the dot plot could change in 2027; communications task force reports from January), and Goolsbee's rethinking happened. However, bond volatility rose after guidance was cut (MOVE ~105 in late September), cutting against the claim that guidance adds volatility.",
+  "reasoning": "The 'rethink the dot plot' part is playing out, but the empirical volatility claim was contradicted by 2026 bond market behavior; normative part is a judgment.",
+  "sources": [
+   "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260709a.htm",
+   "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html",
+   "https://www.spglobal.com/market-intelligence/en/news-insights/articles/2026/11/fed-officials-disparate-rate-guidance-may-be-boosting-bond-market-volatility-107519478"
+  ]
+ },
+ {
+  "id": "985",
+  "verdict": "condition_not_met",
+  "outcome": "The Fed did hike, by 25bp on Sept 16, 2026 (unanimously, to 3.75-4%) and again Dec 9 (to 4-4.25%), so the 'if they don't hike' scenario never arose.",
+  "reasoning": "The speaker framed it as the scenario where the Fed fails to hike; it hiked at the next meetings.",
+  "sources": [
+   "https://www.cnbc.com/2026/07/29/fed-rate-decision-july-2026.html",
+   "https://www.cnbc.com/2026/09/16/fed-rate-decision-september-2026.html",
+   "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+  ]
+ },
+ {
+  "id": "987",
+  "verdict": "too_early",
+  "outcome": "Warsh said the task forces begin reporting at FOMC meetings starting in January 2027; the communications task force (King, Fraga, Fisher) has not published recommendations as of Dec 20, 2026.",
+  "reasoning": "The horizon is when the task forces report, which has not yet happened.",
+  "sources": [
+   "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260709a.htm",
+   "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html"
+  ]
+ },
+ {
+  "id": "994",
+  "verdict": "too_early",
+  "outcome": "The balance-sheet task force (Dynan, Rajan, Stein) had not reported as of late December 2026; Warsh said findings would go to the FOMC in early Q1 2027.",
+  "reasoning": "No recommendations are public to compare against the bills-for-long-Treasuries prediction.",
+  "sources": [
+   "https://www.cnbc.com/2026/08/20/bessent-warsh-fed-bond-market-treasury-yields.html",
+   "https://www.federalreserve.gov/monetarypolicy/balance-sheet-policy-task-force.htm"
+  ]
+ },
+ {
+  "id": "995",
+  "verdict": "right",
+  "outcome": "The Fed balance sheet remained about $6.6-6.7 trillion in 2026; after pausing bill buying in August, repo stress emerged in Nov-Dec (SRF borrowing ~$99B over three sessions, SOFR above IORB) and the Fed restarted reserve management purchases on Dec 11.",
+  "reasoning": "The episode illustrates that banks' reserve demand under current liquidity rules makes shrinking hard; no new tools were deployed.",
+  "sources": [
+   "https://political.org/2026/12/11/new-york-fed-restarts-reserve-management-purchases-ending-four-month-pause-with-10-billion-in-treasury-bill-buying/",
+   "https://fattail.ai/standing-repo-facility-417bn-largest-2026/"
+  ]
+ },
+ {
+  "id": "996",
+  "verdict": "right",
+  "outcome": "The FOMC hiked in September and December 2026 despite Treasury's push to lower long yields (buyback expansion in August), with no yield curve control or Fed-Treasury coordination announced; Bessent said the Fed and Treasury would work together only on balance sheet changes.",
+  "reasoning": "The Fed acted independently of Treasury's yield preferences and did not entertain YCC.",
+  "sources": [
+   "https://www.cnbc.com/2026/08/20/bessent-warsh-fed-bond-market-treasury-yields.html",
+   "https://www.cnbc.com/2026/09/16/fed-rate-decision-september-2026.html"
+  ]
+ },
+ {
+  "id": "60",
+  "verdict": "mixed",
+  "outcome": "Challenger counted 142,393 announced job cuts attributed to AI from January to November 2026 (about 21% of the total), and AI was the top cited reason for months, but the Fed and Atlanta Fed research found little aggregate employment effect and no clear evidence specific to middle management.",
+  "reasoning": "AI-attributed layoffs are real and rising, but attribution is self-reported and evidence of median-worker substitution in management is thin.",
+  "sources": [
+   "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
+   "https://www.challengergray.com/wp-content/uploads/2026/12/Challenger-Report-November-2026.pdf",
+   "https://www.anthropic.com/research/economic-index-december-2026-report"
+  ]
+ },
+ {
+  "id": "240",
+  "verdict": "mostly_right",
+  "outcome": "US unemployment was 4.0% in November 2026 (payrolls -6,000), and Anthropic's December Economic Index found no unemployment effect from AI, though hiring of young workers in exposed occupations was reportedly 19% below trend and Challenger tallied 142k AI-cited cuts.",
+  "reasoning": "No broad job apocalypse emerged and aggregate unemployment stayed low, but AI is visibly cutting entry-level hiring, so over-hiring is not the whole story.",
+  "sources": [
+   "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
+   "https://www.challengergray.com/wp-content/uploads/2026/12/Challenger-Report-November-2026.pdf",
+   "https://www.anthropic.com/research/economic-index-december-2026-report"
+  ]
+ },
+ {
+  "id": "317",
+  "verdict": "too_early",
+  "outcome": "Autonomy doubling held: METR's Nov 20, 2026 update put time horizons doubling every ~3.6 months (~110 days). But US unemployment was 4.0% in Nov 2026 and there is no COVID-like job shock, while the 12-18 month window runs to roughly March-September 2027.",
+  "reasoning": "The capability premise is confirmed, but the economy-transforming outcome's horizon has not passed and there is no strong signal yet.",
+  "sources": [
+   "https://metr.org/blog/2026-11-20-q4-2026-capability-update/",
+   "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html"
+  ]
+ },
+ {
+  "id": "318",
+  "verdict": "unverifiable",
+  "outcome": "Quinnipiac (Mar 30, 2026) found about 7 in 10 Americans think AI will cut jobs, and other polls show roughly 53%-79% concerned, but the specific 70% for large-scale loss in five years and the issue-salience growth ranking come from private Blue Rose tracking that I could not verify.",
+  "reasoning": "The headline figure is in the plausible range of public polls, but the proprietary salience ranking cannot be confirmed.",
+  "sources": [
+   "https://poll.qu.edu/poll-release?releaseid=3955"
+  ]
+ },
+ {
+  "id": "319",
+  "verdict": "unverifiable",
+  "outcome": "The specific message-testing result (98% of Democratic professionals' clips, the $150,000 income guarantee) is from Shor's proprietary polling and could not be independently checked; qualitatively, AI/data-center backlash was a major midterm theme (NBC exit poll: 56% called AI and data centers a major factor).",
+  "reasoning": "The directional claim that AI populism resonates is supported, but the specific test numbers are not publicly verifiable.",
+  "sources": [
+   "https://time.com/article/2026/11/04/midterm-elections-results-ai-industry-data-centers/",
+   "https://www.nbcnews.com/tech/tech-news/democrats-won-big-election-day-can-agree-ai-rcna607414"
+  ]
+ },
+ {
+  "id": "320",
+  "verdict": "right",
+  "outcome": "Democrats swept the Nov 2026 midterms, running over $100M of ads tying Republicans to Big Tech and data centers (3-to-1 ad advantage), and likely voters trusted Democrats more on AI; Republicans were caught between their base and Trump's pro-industry stance.",
+  "reasoning": "Outcome and messaging dynamics matched the thesis, though AI was one factor among several.",
+  "sources": [
+   "https://time.com/article/2026/11/04/midterm-elections-results-ai-industry-data-centers/",
+   "https://www.nbcnews.com/tech/tech-news/democrats-won-big-election-day-can-agree-ai-rcna607414"
+  ]
+ },
+ {
+  "id": "357",
+  "verdict": "mixed",
+  "outcome": "AI-exposed junior hiring fell: Anthropic's own juniors dropped from 27% to 9% of technical hires, and the Economic Index estimated employment of 22-25 year-olds in exposed jobs 19% below trend; computing enrollment fell. But aggregate developer headcount declines are not documented in the data.",
+  "reasoning": "Total developer headcount has not clearly fallen, but entry-level developer hiring has, so the 'never reducing developers' claim is only partly right.",
+  "sources": [
+   "https://www.anthropic.com/research/economic-index-december-2026-report",
+   "https://www.anthropic.com/research/employment-at-anthropic",
+   "https://cra.org/crn/2026/05/cra-update-a-sneak-peek-at-computing-degree-enrollment-trends-from-the-2025-cra-taulbee-survey/"
+  ]
+ },
+ {
+  "id": "545",
+  "verdict": "mostly_right",
+  "outcome": "Bank Underground (Aug 2026) found the top third most AI-exposed UK occupations lost 15% of job adverts vs 6% for the least exposed, and the BoE DMP survey showed nearly 90% of firms reporting no material AI effect on employment; BoE economists did partly attribute weak youth hiring to AI alongside tax changes.",
+  "reasoning": "Evidence for fewer openings in exposed UK jobs was nascent as stated and attribution of youth unemployment to AI stayed contested, consistent with Greene's framing.",
+  "sources": [
+   "https://bankunderground.co.uk/2026/08/06/canaries-in-the-column-ai-exposure-and-the-uks-hiring-slowdown/",
+   "https://www.bankofengland.co.uk/monetary-policy-report/2026/july-2026"
+  ]
+ },
+ {
+  "id": "723",
+  "verdict": "mostly_right",
+  "outcome": "US unemployment was 4.0% in Nov 2026 (down from 4.1%), and Anthropic's December index found AI lifting productivity with no measurable unemployment effect, though young-worker hiring in exposed jobs fell and November payrolls were -6,000.",
+  "reasoning": "'Augmenting, not yet substituting' held for aggregates, but the labor market was soft and weakening for entry-level workers by late 2026.",
+  "sources": [
+   "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
+   "https://www.anthropic.com/research/economic-index-december-2026-report"
+  ]
+ },
+ {
+  "id": "724",
+  "verdict": "right",
+  "outcome": "Anthropic reported juniors fell from 27% to 9% of its technical hires and from 21% to 14% of technical staff, and its Economic Index linked AI exposure to reduced hiring of 22-25 year-olds.",
+  "reasoning": "Early-career hiring effects, including at Anthropic itself, were confirmed.",
+  "sources": [
+   "https://www.anthropic.com/research/economic-index-december-2026-report",
+   "https://www.anthropic.com/research/employment-at-anthropic"
+  ]
+ },
+ {
+  "id": "735",
+  "verdict": "mostly_right",
+  "outcome": "AI backlash shaped the Nov 2026 midterms, Democrats won Congress, and bills like the AI Tax and Work Protection Act (H.R. 10044) and calls for data-center moratoriums emerged, while measured net job losses stayed small (unemployment 4.0%).",
+  "reasoning": "Political backlash did occur with small measured net losses; the reskilling premise is a historical claim not tested here and backlash also stemmed from data centers and sentiment.",
+  "sources": [
+   "https://time.com/article/2026/11/04/midterm-elections-results-ai-industry-data-centers/",
+   "https://www.nbcnews.com/tech/tech-news/democrats-won-big-election-day-can-agree-ai-rcna607414",
+   "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html"
+  ]
+ },
+ {
+  "id": "813",
+  "verdict": "right",
+  "outcome": "Wells Fargo Legal Specialty Group data for H1 2026 showed standard billing rates up double digits again (realized rates +7.3%) with firm revenue +12.4%, even as AI adoption spread.",
+  "reasoning": "Rates kept rising at top firms through 2026; the claim about total solution prices falling is not directly tested but the rate call held.",
+  "sources": [
+   "https://www.abajournal.com/news/article/biglaw-firms-perform-well-across-the-board-but-see-challenges-with-collections-wells-fargo-data-shows"
+  ]
+ },
+ {
+  "id": "825",
+  "verdict": "mixed",
+  "outcome": "CS enrollment fell (NSC: computing programs -8.1%) and junior coding hiring weakened, supporting concern for coders, but Challenger cuts and the Anthropic index do not show women in STEM bearing disproportionate losses, and Posen found coders had not been displaced in aggregate data.",
+  "reasoning": "Entry-level tech roles are exposed, but evidence that STEM workers, especially women, are the most vulnerable group is not established.",
+  "sources": [
+   "https://cra.org/crn/2026/05/cra-update-a-sneak-peek-at-computing-degree-enrollment-trends-from-the-2025-cra-taulbee-survey/",
+   "https://builtin.com/articles/computer-science-degree-decline-ai",
+   "https://www.anthropic.com/research/economic-index-december-2026-report"
+  ]
+ },
+ {
+  "id": "977",
+  "verdict": "right",
+  "outcome": "Anthropic's Dec 2026 index found AI slowing hiring at two-thirds of 58 firms, mostly via freezes and contractor cuts, and the BoE UK agents reported firms slowing hiring or leaving vacancies unfilled due to AI.",
+  "reasoning": "The practice of trying AI before hiring is documented 'at some scale', matching Barkin's description.",
+  "sources": [
+   "https://www.anthropic.com/research/economic-index-december-2026-report",
+   "https://www.bankofengland.co.uk/monetary-policy-report/2026/july-2026"
+  ]
+ },
+ {
+  "id": "989",
+  "verdict": "mostly_right",
+  "outcome": "As of late 2026, aggregate data show no clear displacement (unemployment 4.0%; Anthropic finds no unemployment effect), with the effect concentrated in reduced hiring of young workers (about 19% below trend in exposed jobs). The five-year claim cannot yet be tested.",
+  "reasoning": "The current-state observations were borne out; the forward five-year view remains open.",
+  "sources": [
+   "https://www.anthropic.com/research/economic-index-december-2026-report",
+   "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html"
+  ]
+ },
+ {
+  "id": "1028",
+  "verdict": "too_early",
+  "outcome": "The AI Tax and Work Protection Act (H.R. 10044, Aug 2026) is sponsored by Democrats (Casar, Foushee, Jacobs) and has not advanced; the bipartisan Senate AI Workforce PREPARE Act addresses tracking and retraining, not a token tax, and Congress did not act in 2026.",
+  "reasoning": "The 'coming years' horizon hasn't passed, and the sponsor list so far is not bipartisan on the tax itself.",
+  "sources": [
+   "https://fortune.com/2026/09/01/bill-tax-ai-tokens-fund-jobs-technology-unemployment/",
+   "https://www.congress.gov/bill/119th-congress/house-bill/10044/text"
+  ]
+ },
+ {
+  "id": "1128",
+  "verdict": "right",
+  "outcome": "CRA data show 62% of units reporting declining undergraduate computing enrollment in 2025-26 and the National Student Clearinghouse shows computing programs -8.1%, the steepest of any field.",
+  "reasoning": "Enrollment in computer science fell for the first time in years, as claimed; the causal link to rarer programming jobs is plausible but contested.",
+  "sources": [
+   "https://cra.org/crn/2026/05/cra-update-a-sneak-peek-at-computing-degree-enrollment-trends-from-the-2025-cra-taulbee-survey/",
+   "https://builtin.com/articles/computer-science-degree-decline-ai"
+  ]
+ },
+ {
+  "id": "1362",
+  "verdict": "mixed",
+  "outcome": "Anthropic's December 2026 index estimated AI adding roughly 0.3-1 point to annual growth and AI-exposed industries showing much higher productivity growth than others, while unemployment was 4.0% and effects were concentrated in young-worker hiring.",
+  "reasoning": "Labor market change was subtle as stated, but evidence of productivity gains in exposed sectors contradicts 'no evident effect on productivity'.",
+  "sources": [
+   "https://www.anthropic.com/research/economic-index-december-2026-report",
+   "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html"
+  ]
+ },
+ {
+  "id": "1373",
+  "verdict": "mostly_right",
+  "outcome": "Duolingo published about 20,500 course units in Q1 2026 versus about 7,100 per quarter in 2025 (roughly 3x), and built 148 courses in under 12 months versus 100 in the prior 12 years (roughly 8-10x), with human experts curating output.",
+  "reasoning": "The 10x figure is consistent with Duolingo's course-launch numbers, though the per-human multiple is a company-sourced estimate and the Q1 2026 unit gain is nearer 3x.",
+  "sources": [
+   "https://www.leadwithai.co/ai-strategy/duolingo"
+  ]
+ }
+]

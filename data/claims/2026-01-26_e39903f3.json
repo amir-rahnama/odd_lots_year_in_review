@@ -1,0 +1,120 @@
+{
+  "slug": "2026-01-26_e39903f3",
+  "date": "2026-01-26",
+  "title": "What It Takes to Build One of the World's Biggest Banks",
+  "guests": [{"name": "Bill Demchak", "affiliation": "PNC Financial"}],
+  "summary": "PNC CEO Bill Demchak argues US retail banking is consolidating toward five or six national players and that physical branch density still decides who wins deposits. He says a 10% credit card rate cap would make card lending unprofitable, that private credit stats are untested through a cycle, and that AI is mostly workflow automation worth another ~30 points of efficiency.",
+  "themes": ["equities_valuation", "rates_bonds_fiscal", "private_credit", "ai_jobs_economy"],
+  "claims": [
+    {
+      "speaker": "Bill Demchak",
+      "speaker_role": "guest",
+      "theme": "equities_valuation",
+      "subject": "US bank consolidation",
+      "claim": "US retail banking will consolidate to about five or six dominant players, the Canada model, and PNC intends to be one of them.",
+      "quote": "at some point in the not too distant future, I suspect that there's going to be five or six players who control retail in the U.S.",
+      "kind": "forecast",
+      "horizon": "not too distant future",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Bill Demchak",
+      "speaker_role": "guest",
+      "theme": "equities_valuation",
+      "subject": "US bank M&A",
+      "claim": "With bank valuations high and PNC's own stock lagging, it is extremely unlikely PNC finds an acquisition that makes economic sense now, and reasonably sized banks do not want to sell in this environment.",
+      "quote": "it's extremely unlikely we find something that makes economic sense for us.",
+      "kind": "forecast",
+      "horizon": "near term, 2026",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Bill Demchak",
+      "speaker_role": "guest",
+      "theme": "us_politics",
+      "subject": "credit card interest rate cap",
+      "claim": "A 10% cap on credit card rates would make all card businesses lose money as currently run and is unlikely to actually happen; if it did, fees would rise, credit lines be cut and rewards disappear.",
+      "quote": "the only thing I know for sure if that happens is that all the credit card businesses in the country lose money if run exactly the way they are today.",
+      "kind": "forecast",
+      "horizon": "if a 10% cap were imposed",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Bill Demchak",
+      "speaker_role": "guest",
+      "theme": "us_politics",
+      "subject": "credit card interest rate cap",
+      "claim": "He thinks the 10% credit card rate cap proposal almost certainly cannot be implemented as proposed.",
+      "quote": "which is why I don't think this goes. Like, there's almost no way this can happen.",
+      "kind": "forecast",
+      "horizon": "2026",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Bill Demchak",
+      "speaker_role": "guest",
+      "theme": "private_credit",
+      "subject": "private credit defaults",
+      "claim": "Private credit's attractive track records are unreliable because the sector has not been through a real credit cycle with leverage; defaults will make it much less exciting.",
+      "quote": "we haven't had a credit cycle in 10 years. So those stats are all garbage.",
+      "kind": "thesis",
+      "horizon": "when the next credit cycle arrives",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Bill Demchak",
+      "speaker_role": "guest",
+      "theme": "private_credit",
+      "subject": "corporate credit cycle",
+      "claim": "Credit today is strong, and the stress that exists mostly involves decent businesses that are over-levered plus fraud, not a collapsing economy.",
+      "quote": "Most of it are decent enterprises, just over-levered.",
+      "kind": "thesis",
+      "horizon": "current credit conditions",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Bill Demchak",
+      "speaker_role": "guest",
+      "theme": "ai_jobs_economy",
+      "subject": "AI and bank productivity",
+      "claim": "AI is just the next stage of automation and will deliver another roughly 30 points of operating efficiency for PNC over time, after 30 points gained from prior automation.",
+      "quote": "AI is going to give us another 30. And it's going to come through time.",
+      "kind": "forecast",
+      "horizon": "over time, multi-year",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Bill Demchak",
+      "speaker_role": "guest",
+      "theme": "crypto_tokenization",
+      "subject": "yield-bearing stablecoins",
+      "claim": "He worries crypto has not finished blowing up, and argues interest-paying stablecoins are effectively money funds and should be regulated as such.",
+      "quote": "my uninformed worry is we're not done blowing up in crypto yet.",
+      "kind": "forecast",
+      "horizon": "unspecified",
+      "specificity": "vague",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Bill Demchak",
+      "speaker_role": "guest",
+      "theme": "us_politics",
+      "subject": "Basel III endgame",
+      "claim": "The re-proposed Basel endgame will be based on better math and give everyone something, but not give away the shop, leaving all parties somewhat disappointed.",
+      "quote": "my guess is there'll be something in there for everybody. and then everybody will collectively be disappointed about something.",
+      "kind": "forecast",
+      "horizon": "upcoming re-proposal",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    }
+  ],
+  "best_analogy": {"speaker": "Bill Demchak", "quote": "This is like a sunny day in August, man. You got, you know, rates are going the right way. The curve is steepening out. Credits great. Regulation's coming down."},
+  "funny_moment": {"quote": "Everybody knows when Copilot wrote my email because it's way too polite and the punctuation is correct.", "context": "Demchak mocking banks that bought Copilot licenses and call it an AI strategy."}
+}

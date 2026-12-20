@@ -1,0 +1,96 @@
+{
+  "slug": "2026-06-15_60472ab3",
+  "date": "2026-06-15",
+  "title": "Carmen Li's Plan to Build a Futures Market for Compute",
+  "guests": [{"name": "Carmen Li", "affiliation": "Silicon Data and Compute Exchange"}],
+  "summary": "Li argues GPU compute can become a hedgeable commodity: her Silicon Data indices normalize 150,000 daily traded prices into a settlement benchmark, and CME GPU futures are set to launch. She argues GPU prices have turned up after falling in late 2025, that used-GPU residual values hold up far better than the depreciation bears claimed, and that supply constraints make an overbuild-driven bust a conditional rather than base-case risk.",
+  "themes": ["chips_compute", "ai_industry", "commodities_metals"],
+  "claims": [
+    {
+      "speaker": "Carmen Li",
+      "speaker_role": "guest",
+      "theme": "chips_compute",
+      "subject": "GPU futures market",
+      "claim": "CME will launch financially settled GPU futures and options based on Silicon Data indices within a couple of months, pending regulatory approval.",
+      "quote": "we will be launching GPU future and options from CME in a couple of months, pending CPC approval, obviously.",
+      "kind": "forecast",
+      "horizon": "within a couple of months of June 2026",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Carmen Li",
+      "speaker_role": "guest",
+      "theme": "chips_compute",
+      "subject": "GPU rental prices",
+      "claim": "GPU rental prices reversed from falling in autumn 2025 to rising in 2026, with B200 now priced above its launch level, indicating a different supply-demand regime than past chip cycles.",
+      "quote": "now it's higher than the initial open, whatever you call that, right? Launch prices.",
+      "kind": "thesis",
+      "horizon": "H1 2026",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Carmen Li",
+      "speaker_role": "guest",
+      "theme": "chips_compute",
+      "subject": "used GPU residual values",
+      "claim": "Refurbished H100s retain high resale value (about 85 cents on the dollar after year two), contradicting the narrative that GPUs lose value quickly.",
+      "quote": "The second year H100 residual value, resale value for refurbished chips, about 85 cents on a dollar.",
+      "kind": "thesis",
+      "horizon": "",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Carmen Li",
+      "speaker_role": "guest",
+      "theme": "chips_compute",
+      "subject": "GPU fungibility",
+      "claim": "The same GPU model can vary substantially in real performance across chips and providers, so a benchmark needs normalization and verification.",
+      "quote": "We proved there's 38% performance variance for the same chip.",
+      "kind": "thesis",
+      "horizon": "",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Carmen Li",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "AI bubble and GPU overbuild",
+      "claim": "If GPU capacity is overbuilt, prices would fall, but bringing GPUs online is slow and hard, so announced data center spend does not translate immediately into supply.",
+      "quote": "If overbuilt, then by theory, then all your prices will calm down because it's oversupplied the market, right?",
+      "kind": "forecast",
+      "horizon": "if overbuilt",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Carmen Li",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "LLM token prices",
+      "claim": "A consumption-weighted index of open-source and closed model token prices has roughly doubled since December 2025.",
+      "quote": "the price actually doubled from our indices from now to from December 1st last year.",
+      "kind": "thesis",
+      "horizon": "Dec 2025 to Jun 2026",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Carmen Li",
+      "speaker_role": "guest",
+      "theme": "chips_compute",
+      "subject": "GPU price volatility",
+      "claim": "Normalized GPU indices show daily volatility of about 20-30, a healthy commodity range that makes hedging instruments viable.",
+      "quote": "The daily volatility for A100, H100 is around 20 to 30. It's a very healthy commodity volatility range.",
+      "kind": "thesis",
+      "horizon": "",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": true
+    }
+  ],
+  "best_analogy": {"speaker": "Carmen Li", "quote": "We have a PLATS for GPU, CARFACS for GPU, depends how you look at it."},
+  "funny_moment": {"quote": "Someone actually listed my product at Polymarket without my consent.", "context": "Li explains how Polymarket first listed contracts on her GPU index before she partnered with them for a test."}
+}

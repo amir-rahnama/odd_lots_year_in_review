@@ -1,0 +1,132 @@
+{
+  "slug": "2026-03-10_592a7424",
+  "date": "2026-03-10",
+  "title": "Rory Johnston on How Oil Could Surge to Over $200 a Barrel",
+  "guests": [{"name": "Rory Johnston", "affiliation": "Commodity Context"}],
+  "summary": "Johnston argues the effective closure of the Strait of Hormuz is the largest physical oil supply disruption ever and cannot be fixed by market adaptation, so if it persists prices must rise to $200 or more to force demand destruction, with product markets such as jet fuel leading. He also argues the Trump administration is unprepared (no SPR release, mulling export bans), that Russia is the big beneficiary, and that he expects Trump to back down because the market forces him to.",
+  "themes": ["iran_war", "oil_energy", "geopolitics_other"],
+  "claims": [
+    {
+      "speaker": "Rory Johnston",
+      "speaker_role": "guest",
+      "theme": "oil_energy",
+      "subject": "Brent oil price",
+      "claim": "If the Strait of Hormuz stays effectively closed, the market must reprice to at least $200 a barrel to force demand destruction, and the longer it lasts the higher prices go.",
+      "quote": "if the strait remains as it is today, we will need to forcibly kind of adjust the market to that level of demand, but without a pandemic, just via price signals. That's why 200 plus is at least, And the longer this goes on, the higher we go.",
+      "kind": "forecast",
+      "horizon": "if the Strait of Hormuz remains closed (weeks to months)",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Rory Johnston",
+      "speaker_role": "guest",
+      "theme": "iran_war",
+      "subject": "Strait of Hormuz shipping",
+      "claim": "He cannot see the closure continuing and expects Trump to back down (taco) because market reaction forces him to, which would be the most effective de-escalation.",
+      "quote": "I keep saying, like, Trump's going to taco because he has to taco.",
+      "kind": "forecast",
+      "horizon": "near term, weeks",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Rory Johnston",
+      "speaker_role": "guest",
+      "theme": "oil_energy",
+      "subject": "Strait of Hormuz shipping",
+      "claim": "Even if flow resumed immediately, the 200 million barrel air gap in global supply means supply chains would take at least two to three months to return to something like normal.",
+      "quote": "all of these different supply chains will probably end up taking two, three months minimum to get back to something resembling normal.",
+      "kind": "forecast",
+      "horizon": "even if flows resumed in March 2026",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Rory Johnston",
+      "speaker_role": "guest",
+      "theme": "ai_jobs_economy",
+      "subject": "US recession",
+      "claim": "If the Strait stays closed for a month or two more, the world faces a serious recession or even depression-like conditions as high prices crash the economy.",
+      "quote": "if the strait remains closed for a month plus two months. So that's the one angle.",
+      "kind": "forecast",
+      "horizon": "if the strait stays closed another one to two months",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Rory Johnston",
+      "speaker_role": "guest",
+      "theme": "oil_energy",
+      "subject": "Oil demand destruction in poor countries",
+      "claim": "In a prolonged closure, rich countries like the US and Canada would face very high pump prices but not shortages, while lower-income countries would face outright physical shortages.",
+      "quote": "other lower-income countries in the world, it's not going to be a price issue for them. It's going to be an outright shortage.",
+      "kind": "forecast",
+      "horizon": "if the strait stays closed (scenario up to 2027)",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Rory Johnston",
+      "speaker_role": "guest",
+      "theme": "oil_energy",
+      "subject": "Jet fuel price",
+      "claim": "Refined product markets, especially jet fuel in Asia, are leading the crude market because Asian refiners are preemptively cutting runs, and product prices will drive the demand destruction.",
+      "quote": "the product markets are the things that are actually going to drive that demand destruction, not crude itself.",
+      "kind": "thesis",
+      "horizon": "during the closure",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Rory Johnston",
+      "speaker_role": "guest",
+      "theme": "us_politics",
+      "subject": "US oil export ban",
+      "claim": "A US ban on crude and product exports, or price controls, would briefly cut pump prices but then force refinery run cuts and could create outright fuel shortages in North America.",
+      "quote": "These policies that the White House could impose could create a situation of outright scarcity and shortages in North America",
+      "kind": "forecast",
+      "horizon": "if the administration imposes export bans or price caps",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Rory Johnston",
+      "speaker_role": "guest",
+      "theme": "geopolitics_other",
+      "subject": "Russia oil exports",
+      "claim": "Russia is the single greatest beneficiary of the Hormuz closure, with India returning to Russian crude under a US waiver and Europeans clamoring to ease sanctions.",
+      "quote": "it's a mess that overwhelmingly serves the interests of the Kremlin above any kind of other single national actor in this oil market.",
+      "kind": "thesis",
+      "horizon": "during the crisis",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Rory Johnston",
+      "speaker_role": "guest",
+      "theme": "oil_energy",
+      "subject": "Strategic Petroleum Reserve release",
+      "claim": "SPR releases alone cannot fill the roughly 20 million barrel a day gap because the collective release rate is far too low, so releases should start earlier rather than later.",
+      "quote": "the collective release rate of the SPRs around the world is not 20 million barrels.",
+      "kind": "thesis",
+      "horizon": "March 2026",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Tracy Alloway",
+      "speaker_role": "host",
+      "theme": "geopolitics_other",
+      "subject": "Russia oil exports",
+      "claim": "Russia could become the new swing producer and make strategic, political decisions about who gets oil, especially if Europe softens on Russian energy.",
+      "quote": "this idea of Russia as the new swing producer. Right. And, you know, Russia, we all know, has strategic goals.",
+      "kind": "forecast",
+      "horizon": "during and after the crisis",
+      "specificity": "vague",
+      "checkable_by_dec_2026": true
+    }
+  ],
+  "best_analogy": {"speaker": "Rory Johnston", "quote": "you could think of it very simply as like the world's largest pipeline or like a big giant garden hose, you know, through which 20 million barrels of petroleum flows. When the strait was closed initially, for the first day, two, three days, it's kind of like a kink in the garden hose."},
+  "funny_moment": {"quote": "you don't actually typically consume crude oil. Only Tracy does. Only Tracy does. Tracy, Tracy does. Exactly. Unsuccessfully, but yeah.", "context": "Rory explains that consumers use refined products rather than crude, and Joe jokes that Tracy drinks crude oil."}
+}

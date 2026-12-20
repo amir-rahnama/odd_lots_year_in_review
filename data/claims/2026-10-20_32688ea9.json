@@ -1,0 +1,84 @@
+{
+  "slug": "2026-10-20_32688ea9",
+  "date": "2026-10-20",
+  "title": "CME's Terry Duffy on the Disconcerting State of Finance Regulation",
+  "guests": [{"name": "Terry Duffy", "affiliation": "CME Group"}],
+  "summary": "Duffy argues the CFTC is rubber-stamping new products (2,500 self-certifications, none denied), that perps are legally swaps rather than futures, and that prediction markets on manipulable events like hot-dog contests violate core principles. He says 24/7 trading is inevitable but constrained by the banking system, and that GPU futures are being held back for no sensible reason.",
+  "themes": ["prediction_markets", "crypto_tokenization", "us_politics"],
+  "claims": [
+    {
+      "speaker": "Terry Duffy",
+      "speaker_role": "guest",
+      "theme": "us_politics",
+      "subject": "CFTC regulation and product approvals",
+      "claim": "Current finance regulation is a ready-fire-aim approach where anything gets approved, and agency rules made by circumventing Congress can be wiped away by the next administration.",
+      "quote": "ready fire-aim strategy going on right now where anything can go",
+      "kind": "thesis",
+      "horizon": "ongoing",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Terry Duffy",
+      "speaker_role": "guest",
+      "theme": "prediction_markets",
+      "subject": "Sports prediction markets",
+      "claim": "Sports prediction contracts are gambling, and contracts susceptible to manipulation (hot dog eating, speech attendance) violate CFTC core principle three.",
+      "quote": "I believe sports predictions is gambling.",
+      "kind": "thesis",
+      "horizon": "ongoing",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Terry Duffy",
+      "speaker_role": "guest",
+      "theme": "crypto_tokenization",
+      "subject": "Perpetual futures legal status",
+      "claim": "Perps are swaps, not futures, because of the funding rate, which is the basis of CME's litigation against the CFTC.",
+      "quote": "perps are swaps. They're not futures.",
+      "kind": "thesis",
+      "horizon": "pending litigation",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Terry Duffy",
+      "speaker_role": "guest",
+      "theme": "crypto_tokenization",
+      "subject": "Hyperliquid and US perps leverage",
+      "claim": "Perps are being pushed into the US for leverage alone, and high-leverage products with auto-liquidation can cascade into market-moving events.",
+      "quote": "They're trying to be brought here for leverage and leverage only.",
+      "kind": "thesis",
+      "horizon": "ongoing",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Terry Duffy",
+      "speaker_role": "guest",
+      "theme": "chips_compute",
+      "subject": "GPU market size",
+      "claim": "The GPU market will be several times larger than the crypto asset class by 2030, so holding back GPU futures makes no sense.",
+      "quote": "The GPU market will be multiples of the size of crypto by 2030.",
+      "kind": "forecast",
+      "horizon": "2030",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Terry Duffy",
+      "speaker_role": "guest",
+      "theme": "equities_valuation",
+      "subject": "24/7 and 23/5 equity trading",
+      "claim": "24/7 trading is inevitable but limited by banking-system hours, and US cash equities will begin trading 23 hours a day, five days a week by year-end with Nasdaq getting ready.",
+      "quote": "We're going to see 23-5 on the equity markets coming up by the end of the year.",
+      "kind": "forecast",
+      "horizon": "by end of 2026",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": true
+    }
+  ],
+  "best_analogy": {"speaker": "Terry Duffy", "quote": "when you yell fire in a crowded theater, that's what it felt like to me"},
+  "funny_moment": {"quote": "I'm an unbiased journalist. I don't say things without the fact. I'm just an unbiased CEO.", "context": "Tracy and Terry Duffy trade mock-neutral lines when asked why Trump is courting Hyperliquid."}
+}

@@ -1,0 +1,99 @@
+{
+  "slug": "2026-05-19_747e9d28",
+  "date": "2026-05-19",
+  "title": "Deutsche Bank's Ozan Tarman and Aditya Singhal on Understanding the Macro Risks",
+  "guests": [
+    {"name": "Ozan Tarman", "affiliation": "Deutsche Bank (vice chair of global macro)"},
+    {"name": "Aditya Singhal", "affiliation": "Deutsche Bank (head of EM trading across rates, FX and credit)"}
+  ],
+  "summary": "Recorded live in London on May 7, the Deutsche Bank strategists argue the equity rally persists despite the Iran war because investors were under-positioned ('buses are empty') and Q1 earnings were strong, and that the AI run may last another one to two years. They frame the multi-year macro theme as the West being China's debtor, say China's AI stack is the real competitive risk, and expect UK financial repression rather than a second Truss moment.",
+  "themes": ["equities_valuation", "ai_industry", "rates_bonds_fiscal", "china"],
+  "claims": [
+    {
+      "speaker": "Ozan Tarman",
+      "speaker_role": "guest",
+      "theme": "equities_valuation",
+      "subject": "S&P 500",
+      "claim": "Equities keep rising despite the energy shock mainly because investors were under-positioned, in a repeat of the post-April 2025 tariff-shock rebound.",
+      "quote": "why we keep going higher despite everything that Javier and Lorcan said is because buses are empty.",
+      "kind": "thesis",
+      "horizon": "current",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Ozan Tarman",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "AI capex",
+      "claim": "The consensus view among clients is that the AI-led rally has another one to two years to run, with Paul Tudor Jones drawing a 1999 analogy.",
+      "quote": "the Kool-Aid is to believe that this AI run may have another one to two years",
+      "kind": "forecast",
+      "horizon": "one to two years from May 2026",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Ozan Tarman",
+      "speaker_role": "guest",
+      "theme": "rates_bonds_fiscal",
+      "subject": "UK gilt yields",
+      "claim": "Despite the local elections and fiscal worries, UK authorities will win via financial repression (shorter issuance, closer central bank cooperation) and avoid a second Truss moment, assuming Iran calms down.",
+      "quote": "my feel is for the moment, still this financial repression will win. We won't have the trust moment too",
+      "kind": "forecast",
+      "horizon": "near term, as of May 7",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "unclear",
+      "speaker_role": "guest",
+      "theme": "china",
+      "subject": "US-China trade balance",
+      "claim": "China and China-aligned countries are the West's creditors and the West is the debtor, a structural imbalance that is only increasing as China builds its own services stack.",
+      "quote": "They are the creditors of the West, and we are the debtor.",
+      "kind": "thesis",
+      "horizon": "next few years",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Aditya Singhal",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "Chinese vs US AI models",
+      "claim": "The real risk to Western AI capex is not what the West does but what China does with models like DeepSeek V4 and Huawei clusters, which cut costs and become true competition.",
+      "quote": "The key is not what the West is doing. The key is to understand what China is doing in it.",
+      "kind": "thesis",
+      "horizon": "current",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Aditya Singhal",
+      "speaker_role": "guest",
+      "theme": "chips_compute",
+      "subject": "Huawei AI chips vs Nvidia",
+      "claim": "China no longer depends on Nvidia chips because Huawei chips are roughly comparable to H100 processors.",
+      "quote": "In reality, now they have Huawei chips, which are pretty much parallel or comparable to H100 processors.",
+      "kind": "thesis",
+      "horizon": "current",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Ozan Tarman",
+      "speaker_role": "guest",
+      "theme": "china",
+      "subject": "Chinese equities and bonds",
+      "claim": "Global investor buying of Chinese assets started with FX and still has a long way to go in Chinese equities and bonds.",
+      "quote": "there is still a lot more room to go in Chinese equities and Chinese bonds. That bus is also not full.",
+      "kind": "forecast",
+      "horizon": "coming quarters",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    }
+  ],
+  "best_analogy": {"speaker": "Ozan Tarman", "quote": "why we keep going higher despite everything that Javier and Lorcan said is because buses are empty."},
+  "funny_moment": {"quote": "Lord, give me the confidence of an equity investor trading on an Axios headline.", "context": "A host's proposed motivational poster after the guests describe traders reacting to conflicting Iran headlines."}
+}

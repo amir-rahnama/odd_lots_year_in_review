@@ -1,0 +1,120 @@
+{
+  "slug": "2026-01-07_a44ec230",
+  "date": "2026-01-07",
+  "title": "This Is What Maduro's Arrest Means for the Oil Market",
+  "guests": [{"name": "Gregory Brew", "affiliation": "Eurasia Group"}],
+  "summary": "Brew argues Maduro's capture is about demonstrating US primacy in the Western Hemisphere, not oil: Venezuelan output is too costly and risky to restart with crude near $60, so oil companies and prices will barely react. He expects Cuba pressure, new Israeli strikes on Iran in H1 2026, and OPEC to tolerate ~$50s Brent in 2026 to retake share.",
+  "themes": ["oil_energy", "latam", "geopolitics_other", "iran_war"],
+  "claims": [
+    {
+      "speaker": "Gregory Brew",
+      "speaker_role": "guest",
+      "theme": "oil_energy",
+      "subject": "Venezuela oil production",
+      "claim": "Oil majors will not rush into Venezuela any time soon given sanctions, the blockade, infrastructure costs and $60 oil, so Venezuelan output will not rebound quickly.",
+      "quote": "I don't think companies are going to get interested or involved anytime soon.",
+      "kind": "forecast",
+      "horizon": "near term, 2026",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Gregory Brew",
+      "speaker_role": "guest",
+      "theme": "oil_energy",
+      "subject": "US gasoline prices",
+      "claim": "US gasoline prices will stay low for reasons unrelated to the Venezuela operation.",
+      "quote": "gasoline prices are going to remain low for reasons that have nothing to do with what the US is doing in Venezuela.",
+      "kind": "forecast",
+      "horizon": "2026",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Gregory Brew",
+      "speaker_role": "guest",
+      "theme": "oil_energy",
+      "subject": "Brent oil price",
+      "claim": "OPEC+ is comfortable with Brent falling as low as the $50s in 2026, betting on $80-90 crude by 2028-2030 once rivals are squeezed and spare capacity shrinks.",
+      "quote": "we'll have $50 crude in 2026 and then 80, maybe even $90 crude 2028, 2029, 2030.",
+      "kind": "forecast",
+      "horizon": "2026 for $50s Brent; 2028-2030 for $80-90",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Gregory Brew",
+      "speaker_role": "guest",
+      "theme": "oil_energy",
+      "subject": "Brent oil price",
+      "claim": "With oil around $60, prices are likely to fall further in the first half of 2026.",
+      "quote": "It's likely to fall even more in the first half of the year.",
+      "kind": "forecast",
+      "horizon": "first half of 2026",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Gregory Brew",
+      "speaker_role": "guest",
+      "theme": "iran_war",
+      "subject": "Israeli strikes on Iran",
+      "claim": "Israel will almost certainly strike Iran again in the first half of 2026.",
+      "quote": "I would say almost certainly in the first half of 2026, I think we're going to see new strikes by Israel on Iran.",
+      "kind": "forecast",
+      "horizon": "first half of 2026",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Gregory Brew",
+      "speaker_role": "guest",
+      "theme": "iran_war",
+      "subject": "US military action on Iran",
+      "claim": "Direct US military action against Iran in the next month is unlikely (below 50 percent for public action), since Trump does not want a quagmire.",
+      "quote": "I don't think the U.S. is going to start bombing Iran or sending troops in or anything like that for a couple of reasons.",
+      "kind": "forecast",
+      "horizon": "next month (to early Feb 2026)",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Gregory Brew",
+      "speaker_role": "guest",
+      "theme": "latam",
+      "subject": "US policy on Cuba",
+      "claim": "Cuba is the next target of US pressure after Venezuela, though near-term military action is not likely.",
+      "quote": "I think Cuba is very much on the menu, so to speak.",
+      "kind": "forecast",
+      "horizon": "2026",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Gregory Brew",
+      "speaker_role": "guest",
+      "theme": "latam",
+      "subject": "Venezuela political regime",
+      "claim": "The Maduro raid was removal, not regime change; the chavista government under Delcy Rodriguez remains in control and Washington is fine with that.",
+      "quote": "It's not regime change. It isn't even regime decapitation, because Maduro was replaceable, and they filled his shoes with somebody else.",
+      "kind": "thesis",
+      "horizon": "short to medium term",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Gregory Brew",
+      "speaker_role": "guest",
+      "theme": "geopolitics_other",
+      "subject": "US annexation of Greenland",
+      "claim": "The administration likes to threaten Greenland to extract concessions but actually annexing it is not on the cards.",
+      "quote": "even if, you know, actually annexing Greenland is really not on the cards.",
+      "kind": "forecast",
+      "horizon": "2026",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    }
+  ],
+  "best_analogy": {"speaker": "Gregory Brew", "quote": "PDVSA is turning from a pretty well-run oil company into basically a piggy bank for Chavez and his government."},
+  "funny_moment": {"quote": "start a rival band called heavy sour crude", "context": "Tracy, after Greg's heavy sour crude explanation, jokes about starting a band with that name."}
+}

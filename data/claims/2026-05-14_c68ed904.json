@@ -1,0 +1,120 @@
+{
+  "slug": "2026-05-14_c68ed904",
+  "date": "2026-05-14",
+  "title": "Martin Wolf on the 'Terrifying' Superpower That the US Wields",
+  "guests": [{"name": "Martin Wolf", "affiliation": "Financial Times"}],
+  "summary": "Wolf argues the world economy is so resilient (it has shrunk in only two years since 1950) that even the Iran war and porous Trump tariffs will slow growth to perhaps 1 to 1.5 percent rather than derail it, which explains record equity prices. His deeper worry is political: a bewildering, incoherent US superpower, a divided and dependent Europe, and AI as a Faustian bargain.",
+  "themes": ["iran_war", "geopolitics_other", "europe", "ai_industry"],
+  "claims": [
+    {
+      "speaker": "Martin Wolf",
+      "speaker_role": "guest",
+      "theme": "iran_war",
+      "subject": "Iran war outcome",
+      "claim": "Trump will likely find an exit from the Iran war, declare victory and stop, though it depends on whether the other side plays ball.",
+      "quote": "It will declare victory and stop. And I think that's still perfectly plausible, a perfectly reasonable view",
+      "kind": "forecast",
+      "horizon": "coming weeks to months",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Martin Wolf",
+      "speaker_role": "guest",
+      "theme": "iran_war",
+      "subject": "global economy and oil shock",
+      "claim": "Even if Gulf oil were lost for good, the world would adjust through pipelines and lower demand; growth would be lower but the shock would not derail the world economy.",
+      "quote": "But it's not enough to derail the world economy.",
+      "kind": "thesis",
+      "horizon": "next few years",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Martin Wolf",
+      "speaker_role": "guest",
+      "theme": "real_economy_labor",
+      "subject": "global GDP growth",
+      "claim": "The oil shock will slow the world economy, perhaps to 1 to 1.5 percent growth in a bad case, but not into catastrophe.",
+      "quote": "Maybe the world economy grows at 1, 1.5%. But it's not a catastrophe.",
+      "kind": "forecast",
+      "horizon": "2026, bad case",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Martin Wolf",
+      "speaker_role": "guest",
+      "theme": "iran_war",
+      "subject": "Iran war winners and losers",
+      "claim": "The US will be the least damaged major economy from the Hormuz disruption, while Europe and China are the losers.",
+      "quote": "the country that is likely to be the least damaged of the major ones is the US, which is not a coincidence.",
+      "kind": "forecast",
+      "horizon": "duration of the war and aftermath",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Martin Wolf",
+      "speaker_role": "guest",
+      "theme": "equities_valuation",
+      "subject": "S&P 500",
+      "claim": "Equity markets are right to shrug off the war because profits are robust, with labor weak and tech colossi unaffected by the shock.",
+      "quote": "the colossi that are generating most of the profits, particularly the tech colossi, they're not affected by this.",
+      "kind": "thesis",
+      "horizon": "2026",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Martin Wolf",
+      "speaker_role": "guest",
+      "theme": "tariffs_trade",
+      "subject": "US tariffs",
+      "claim": "Trump's uneven, exemption-ridden tariffs are porous by design, so trade diversion through Vietnam and Mexico has blunted their economic damage.",
+      "quote": "the trade diversion has been phenomenal.",
+      "kind": "thesis",
+      "horizon": "current",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Martin Wolf",
+      "speaker_role": "guest",
+      "theme": "geopolitics_other",
+      "subject": "US foreign policy credibility",
+      "claim": "A bewildering, incoherent US superpower is more frightening than a predictable China, and one election defeat will not restore global confidence.",
+      "quote": "a completely bewildering superpower is absolutely terrifying.",
+      "kind": "thesis",
+      "horizon": "ongoing",
+      "specificity": "vague",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Martin Wolf",
+      "speaker_role": "guest",
+      "theme": "europe",
+      "subject": "European strategic autonomy",
+      "claim": "Europe is dependent on the US across defense, tech and trade and is far from deciding what to do; how it plays out is unknowable, though American pressure may help unity.",
+      "quote": "The vulnerability of Europe is staggering.",
+      "kind": "thesis",
+      "horizon": "ongoing",
+      "specificity": "vague",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Martin Wolf",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "AI regulation and risk",
+      "claim": "AI is a Faustian bargain that will prove completely unregulatable and could be the most important invention in history, potentially replacing even his own job within 10 years.",
+      "quote": "it was going to prove completely unregulatable.",
+      "kind": "forecast",
+      "horizon": "multi-year",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    }
+  ],
+  "best_analogy": {"speaker": "Martin Wolf", "quote": "your trusted spouse, as it were, very much the relationship, turns around and becomes a violent bully"},
+  "funny_moment": {"quote": "We really need like an episode with an old guy with a British accent.", "context": "Joe reveals the Odd Lots booking process of turning to Tracy for an old British guest whenever history feels pivotal."}
+}

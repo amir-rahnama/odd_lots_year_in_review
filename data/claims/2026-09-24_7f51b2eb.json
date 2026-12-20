@@ -1,0 +1,99 @@
+{
+  "slug": "2026-09-24_7f51b2eb",
+  "date": "2026-09-24",
+  "title": "AI Is Upending the Lives of People Who Do Social Media Professionally",
+  "guests": [
+    {"name": "Taylor Lorenz", "affiliation": "User Mag"},
+    {"name": "Rachel Karten", "affiliation": "Link in Bio newsletter"}
+  ],
+  "summary": "Lorenz and Karten argue that audiences say they hate AI content but happily consume AI slop when the stakes are low, and that the real damage is bosses outsourcing creative judgment to chatbots. They disagree on whether chatbots and wearables will pull people off feeds, but agree that how-to creators and lifestyle influencers are most exposed and that serialized, show-like content is winning.",
+  "themes": ["ai_industry", "ai_jobs_economy", "us_politics"],
+  "claims": [
+    {
+      "speaker": "Taylor Lorenz",
+      "speaker_role": "guest",
+      "theme": "us_politics",
+      "subject": "Data centers as a political issue",
+      "claim": "Data center backlash is a 2026 midterm issue that will be replaced by something else by 2028.",
+      "quote": "It's actually a very 2026 election cycle issue. And probably by 2028, we will have something new to get mad about.",
+      "kind": "forecast",
+      "horizon": "2026 midterms versus 2028 cycle",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Taylor Lorenz",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "AI existential risk",
+      "claim": "AI is not going to kill humanity, in part because wiping out all humans is very hard, and we should resist anthropomorphizing AI when debating liability.",
+      "quote": "it's actually so hard to kill all humans on earth, like even if we wanted to. So we're probably going to be fine.",
+      "kind": "thesis",
+      "horizon": "ongoing",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Taylor Lorenz",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "Smartphone screen time and wearables",
+      "claim": "The smartphone form factor will die quite soon as wearables and ambient interfaces replace screens.",
+      "quote": "this form factor of this type of phone is going to die quite soon.",
+      "kind": "forecast",
+      "horizon": "quite soon",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Taylor Lorenz",
+      "speaker_role": "guest",
+      "theme": "equities_valuation",
+      "subject": "Meta Platforms",
+      "claim": "Meta is a 2010s-style social media dinosaur on its back foot in the AI era and will not regain its former influence.",
+      "quote": "I don't see Meta like having the same level of influences. I think it kind of peaked in the 2010s.",
+      "kind": "thesis",
+      "horizon": "coming years",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Rachel Karten",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "Chatbots versus social media feeds",
+      "claim": "As AI slop floods feeds and monetizes confusion, people will retreat to simpler chat interfaces that make them feel less lonely.",
+      "quote": "I think people are going to retreat towards these more these chat interfaces that are simpler and not so overwhelming",
+      "kind": "forecast",
+      "horizon": "coming years",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "unclear",
+      "speaker_role": "unclear",
+      "theme": "ai_jobs_economy",
+      "subject": "AI and creator jobs",
+      "claim": "How-to content creators will struggle because people will turn to AI for tutorials like fixing a dishwasher.",
+      "quote": "people will turn to AI for how to fix your dishwasher. Like it's much easier to get that. So I think those creators are going to struggle.",
+      "kind": "forecast",
+      "horizon": "coming years",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Taylor Lorenz",
+      "speaker_role": "guest",
+      "theme": "other",
+      "subject": "Influencer content trends",
+      "claim": "Sharing your life is a declining content format, and serialized show-like content is what is growing.",
+      "quote": "the era of like sharing your life is like very declining nobody cares",
+      "kind": "thesis",
+      "horizon": "2026",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    }
+  ],
+  "best_analogy": {"speaker": "Rachel Karten", "quote": "They're just like pulling the slot machine of Instagram and they're going to get a hit."},
+  "funny_moment": {"quote": "This is why I don't think it's going to kill us just yet. It cannot even edit a podcast.", "context": "Lorenz on why AI is not an extinction threat, after failing to get AI editing tools to work."}
+}

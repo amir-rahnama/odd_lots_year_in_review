@@ -1,0 +1,132 @@
+{
+  "slug": "2026-12-03_4a732a07",
+  "date": "2026-12-03",
+  "title": "Ezra Klein on Bottlenecks and the AI Boom",
+  "guests": [{"name": "Ezra Klein", "affiliation": "New York Times / The Ezra Klein Show"}],
+  "summary": "Klein argues we may get extremely capable AI (solving the Riemann hypothesis) with little visible productivity gain, because most human welfare depends on changing a physical world that is bottlenecked by permitting, litigation and cost. He says the AI labs sincerely believe their own warnings, that Anthropic is a Greek tragedy, and that the abundance agenda and AI safety both call for focusing on diffusion rather than racing on frontier capabilities.",
+  "themes": ["ai_jobs_economy", "ai_industry", "housing_cities"],
+  "claims": [
+    {
+      "speaker": "Ezra Klein",
+      "speaker_role": "guest",
+      "theme": "ai_jobs_economy",
+      "subject": "AI and productivity growth",
+      "claim": "We may get AGI-level capability, including takeover risk, without productivity increases or material abundance, because physical-world bottlenecks limit what intelligence alone can do.",
+      "quote": "So maybe you have takeover risk, but you don't have productivity increases or material abundance. Seems increasingly plausible to me.",
+      "kind": "forecast",
+      "horizon": "coming years",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Ezra Klein",
+      "speaker_role": "guest",
+      "theme": "ai_jobs_economy",
+      "subject": "AI and white-collar jobs",
+      "claim": "Despite AI that can solve famous math problems, there is no evident effect on productivity and little visible change in the labor market.",
+      "quote": "At the same time, there's no evident effect on productivity. You really have to squint to see anything happening in the labor market.",
+      "kind": "thesis",
+      "horizon": "as of Dec 2026",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Ezra Klein",
+      "speaker_role": "guest",
+      "theme": "ai_jobs_economy",
+      "subject": "AI and white-collar jobs",
+      "claim": "Klein does not expect AI to cause large-scale job loss, in contrast to the framing of AI investors and lab heads.",
+      "quote": "Remember that I actually don't think we're going to get the job loss.",
+      "kind": "forecast",
+      "horizon": "no timeframe given",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Ezra Klein",
+      "speaker_role": "guest",
+      "theme": "ai_jobs_economy",
+      "subject": "AI and GDP growth",
+      "claim": "Following Anthropic economist Chad Jones, even revolutionary technologies only raise growth slowly over decades because the weakest links in the chain cap the pace, and AI in the physical world will behave the same way.",
+      "quote": "you have things that really do revolutionize the economy, but they can only do so over 20 years or 30 years or 40 years because it takes that long",
+      "kind": "thesis",
+      "horizon": "20 to 40 years",
+      "specificity": "vague",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Ezra Klein",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "AI lab leaders sincerity",
+      "claim": "The engineers and scientists at the frontier labs genuinely believe in AI takeover risk, and those who believe it most have been the most right about AI's trajectory.",
+      "quote": "I think you should be very unnerved by the fact that it is the people who believe it most who have been the most right about the trajectory of AI.",
+      "kind": "thesis",
+      "horizon": "",
+      "specificity": "vague",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Ezra Klein",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "Anthropic",
+      "claim": "Anthropic is an AI safety company trapped in a Greek tragedy, relentlessly bringing into existence the thing it most fears, and safetyists have soured on it.",
+      "quote": "Anthropic is an AI safety company that exists in the kind of state of Greek tragedy.",
+      "kind": "thesis",
+      "horizon": "",
+      "specificity": "vague",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Ezra Klein",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "AI-discovered drugs",
+      "claim": "AI could break cryptography long before it produces a meaningful number of cures, because drug development bottlenecks (trials, regulation) remain; AlphaFold has yielded essentially no drugs in testing so far.",
+      "quote": "AI might destroy cryptography way before we start getting any significant number of cures.",
+      "kind": "forecast",
+      "horizon": "coming years",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Ezra Klein",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "AI takeoff speed",
+      "claim": "Klein rejects a fast-takeoff scenario but warns that without auditing and monitoring, AI can get out of control and weird very quickly.",
+      "quote": "I'm not a believer in fast takeoff where it's like one night you go to sleep and the next day you have like AI that has released, that has become super intelligent",
+      "kind": "forecast",
+      "horizon": "no timeframe given",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Ezra Klein",
+      "speaker_role": "guest",
+      "theme": "us_politics",
+      "subject": "US permitting reform",
+      "claim": "Klein thinks green energy will win out in a competition if the bipartisan permitting bill passes, despite environmentalist worries it does not pick which energy gets built.",
+      "quote": "whether green energy will actually win out in this competition. I think it will, but I understand why people are nervous about that.",
+      "kind": "forecast",
+      "horizon": "after permitting bill passage",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Ezra Klein",
+      "speaker_role": "guest",
+      "theme": "ai_jobs_economy",
+      "subject": "AI and consumer preference for human service",
+      "claim": "People dislike hyper-efficient automated experiences and, as societies get richer, they may move back toward human-staffed services rather than forward into a world without human contact.",
+      "quote": "People don't want things to be efficient in an alienating fashion. And actually, the richer we get, the more we might go backwards on that kind of thing",
+      "kind": "forecast",
+      "horizon": "long run",
+      "specificity": "vague",
+      "checkable_by_dec_2026": false
+    }
+  ],
+  "best_analogy": {"speaker": "Ezra Klein", "quote": "You have oriented your life to stop the thing from happening. And then every single thing you do, if you use this language from Circe, the great book by Madeline Miller, tightens the noose further around your neck."},
+  "funny_moment": {"quote": "Have you considered using NEPA to veto the bar replacement? We're looking into everything.", "context": "Joe's escalating campaign to save the Tompkins Square Park exercise bars, as Ezra tests the NEPA argument on him."}
+}

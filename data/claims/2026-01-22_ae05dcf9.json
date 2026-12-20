@@ -1,0 +1,108 @@
+{
+  "slug": "2026-01-22_ae05dcf9",
+  "date": "2026-01-22",
+  "title": "Pimco CEO Manny Roman on Japanese Bonds and the Sell America Trade",
+  "guests": [{"name": "Emmanuel (Manny) Roman", "affiliation": "Pimco"}],
+  "summary": "Roman argues the January 2026 'Sell America' scare was modest noise: a 2 percent stock drop, tiny currency moves, and a dollar that remains the reserve currency, with US long yields bounded because investors see equity-like returns in fixed income. He sees Japan as a genuine reflation story, backs Fed independence, and says Pimco does not trade geopolitics because everyone sees the same headlines at the same time.",
+  "themes": ["rates_bonds_fiscal", "dollar_fx", "fed_policy", "ai_industry"],
+  "claims": [
+    {
+      "speaker": "Manny Roman",
+      "speaker_role": "guest",
+      "theme": "rates_bonds_fiscal",
+      "subject": "10-year Treasury yield",
+      "claim": "US long-end yields are bounded because investors see equity-like returns of 6-7 percent in fixed income and buy every back-up in yields.",
+      "quote": "I think the rates are very bounded in terms of where they're going to go.",
+      "kind": "forecast",
+      "horizon": "next 12 to 24 months",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Manny Roman",
+      "speaker_role": "guest",
+      "theme": "dollar_fx",
+      "subject": "US dollar reserve currency status",
+      "claim": "Diversification away from the dollar is a secular trend, but the dollar remains the real reserve currency and the Sell America scare is overblown.",
+      "quote": "But the dollar remains the real reserve currency of the world.",
+      "kind": "thesis",
+      "horizon": "ongoing",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Manny Roman",
+      "speaker_role": "guest",
+      "theme": "rates_bonds_fiscal",
+      "subject": "Japanese government bond yields",
+      "claim": "With inflation finally present in Japan, the JGB curve's long end is probably going to go higher, which he sees as overall a good thing.",
+      "quote": "there is for the first time inflation and the longer the curve is probably going to go higher.",
+      "kind": "forecast",
+      "horizon": "coming year",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Manny Roman",
+      "speaker_role": "guest",
+      "theme": "fed_policy",
+      "subject": "Fed chair / Fed independence",
+      "claim": "Fed independence will hold because the weight of the job and committee voting make politically driven bad decisions very hard, and bond markets punish credibility loss.",
+      "quote": "you're not going to see a situation where with a reading of inflation, they make totally suboptimal decision for political reason.",
+      "kind": "forecast",
+      "horizon": "ongoing",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Manny Roman",
+      "speaker_role": "guest",
+      "theme": "housing_cities",
+      "subject": "Agency mortgage-backed securities",
+      "claim": "30-year mortgages and the mortgage ecosystem look cheap and attractive, and Fannie/Freddie purchases should help valuations.",
+      "quote": "The 30-year mortgages and the whole mortgage ecosystem looks cheap and there's plenty to buy and it looks attractive.",
+      "kind": "thesis",
+      "horizon": "next 12 to 24 months",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Manny Roman",
+      "speaker_role": "guest",
+      "theme": "dollar_fx",
+      "subject": "US dollar versus Australian dollar and sterling",
+      "claim": "Pimco sees a theme of a weaker dollar and likes Australian dollars and British pounds because those economies are slowing with high rates and room to cut, but only as a partial allocation.",
+      "quote": "Yes, there is a theme that the dollar may get weaker, in which case you want to have other currency.",
+      "kind": "forecast",
+      "horizon": "next 12 to 24 months",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Manny Roman",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "AI data center debt credit quality",
+      "claim": "Large data center financings are safe because the biggest users, like Oracle or Meta, are AA-or-better borrowers with capital structures backed by large market caps.",
+      "quote": "the big data center user may actually be a AA or better rated company.",
+      "kind": "thesis",
+      "horizon": "current",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Joe Weisenthal",
+      "speaker_role": "host",
+      "theme": "rates_bonds_fiscal",
+      "subject": "Neutral interest rate",
+      "claim": "The neutral rate is higher than before because of heavy remilitarization spending that is less efficient amid trade friction.",
+      "quote": "we're throwing sand in the gears of trade.",
+      "kind": "thesis",
+      "horizon": "structural",
+      "specificity": "vague",
+      "checkable_by_dec_2026": false
+    }
+  ],
+  "best_analogy": {"speaker": "Manny Roman", "quote": "The great man coming down from the mountain and thinking that all this great macro trend are going to happen, that doesn't quite work."},
+  "funny_moment": {"quote": "Abu Dhabi is the LA of the world?", "context": "Tracy reacting to Roman's claim that flying from LA to Abu Dhabi feels like going around the world and back to Newport Beach."}
+}

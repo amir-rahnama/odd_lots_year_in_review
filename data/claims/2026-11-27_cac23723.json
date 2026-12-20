@@ -1,0 +1,96 @@
+{
+  "slug": "2026-11-27_cac23723",
+  "date": "2026-11-27",
+  "title": "Isabella Weber's Vision for an Affordability Agenda",
+  "guests": [{"name": "Isabella Weber", "affiliation": "University of Massachusetts Amherst"}],
+  "summary": "Weber argues that affordability is a distribution-of-essentials problem that the plutocratic CPI hides, and that governments should pair short-run price stabilization (capped basic-needs bundles, basket deals, strategic reserves) with public build-out of supply. The hosts add that AI and data-center build-out are inflationary and that prices are unlikely to return to old levels without a recession.",
+  "themes": ["inflation", "us_politics", "oil_energy", "fed_policy"],
+  "claims": [
+    {
+      "speaker": "Joe Weisenthal",
+      "speaker_role": "host",
+      "theme": "us_politics",
+      "subject": "affordability politics",
+      "claim": "American politics may become endless back-and-forth between parties offering affordability agendas while prices keep rising.",
+      "quote": "It's very possible that the future of American politics is just endless back and forths where various parties have their, quote, affordability agendas",
+      "kind": "forecast",
+      "horizon": "coming election cycles",
+      "specificity": "vague",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Isabella Weber",
+      "speaker_role": "guest",
+      "theme": "inflation",
+      "subject": "US CPI inflation",
+      "claim": "Headline CPI is a misleading measure because it is weighted by dollars spent, so it hides the surge in essentials like rent, food and energy that squeezes lower-income households.",
+      "quote": "the CPI is what economists like to call a plutocratic index, right? I mean, measures every dollar in spending.",
+      "kind": "thesis",
+      "horizon": "",
+      "specificity": "vague",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Isabella Weber",
+      "speaker_role": "guest",
+      "theme": "fed_policy",
+      "subject": "Fed funds rate",
+      "claim": "Hiking interest rates in response to an oil price shock is hard to justify because it cuts real wages further and raises the cost of financing renewable buildout.",
+      "quote": "Right now, we have a stabilization regime that relies on hiking interest rates in response to an oil price shock, which, I mean, quite frankly, is hard to justify",
+      "kind": "thesis",
+      "horizon": "",
+      "specificity": "vague",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Isabella Weber",
+      "speaker_role": "guest",
+      "theme": "inflation",
+      "subject": "grocery price controls",
+      "claim": "Mexico-style government-negotiated food basket price agreements with the handful of big grocers are a smart short-run way to stabilize essentials.",
+      "quote": "the Mexican government did is to draw up a basket of food staples and then negotiate a deal between the government and the largest grocery stores that the grocery stores have to keep the price of this basket as a whole stable. And I think that's smart.",
+      "kind": "thesis",
+      "horizon": "",
+      "specificity": "vague",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Isabella Weber",
+      "speaker_role": "guest",
+      "theme": "us_politics",
+      "subject": "sectoral industrial policy",
+      "claim": "The age of affordability means moving from macro management of the economy to sector-by-sector policy for essential sectors.",
+      "quote": "as we move into the age of affordability, in a way we are leaving the world of macro policy will manage our economies to the world of sectoral policies, especially for essential sectors.",
+      "kind": "forecast",
+      "horizon": "coming years",
+      "specificity": "vague",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Joe Weisenthal",
+      "speaker_role": "host",
+      "theme": "ai_jobs_economy",
+      "subject": "AI and inflation",
+      "claim": "The economic impulse of AI and the data center build-out is inflationary in the near term, colliding with the push to boost electricity and other supply.",
+      "quote": "overall, the impulse, the economic impulse of AI is inflationary.",
+      "kind": "thesis",
+      "horizon": "",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Joe Weisenthal",
+      "speaker_role": "host",
+      "theme": "inflation",
+      "subject": "US price level",
+      "claim": "Grocery and car prices are very unlikely to fall back to earlier levels unless there is a major recession, since even hitting the 2% inflation target means prices keep rising.",
+      "quote": "if we're in a world in which grocery prices and car prices and stuff like that are 20, 10 levels, we probably had a major recession",
+      "kind": "forecast",
+      "horizon": "no timeframe given",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    }
+  ],
+  "best_analogy": {"speaker": "Isabella Weber", "quote": "this is your example of perfect competition in your neoclassical model as close to real world that I've ever seen it."},
+  "funny_moment": {"quote": "Chinese economists joke that CPI stands for the China Pork Index because it drives the CPI so much.", "context": "Weber on how volatile pork prices dominate China's inflation data."}
+}

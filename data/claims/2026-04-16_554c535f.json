@@ -1,0 +1,96 @@
+{
+  "slug": "2026-04-16_554c535f",
+  "date": "2026-04-16",
+  "title": "Brad Setser on the War in Iran and the Future of the US Dollar",
+  "guests": [{"name": "Brad Setser", "affiliation": "Council on Foreign Relations"}],
+  "summary": "Setser argues the Iran war oil shock is physically as large as the 1970s shocks but far smaller in price terms, and that futures are pricing a split between oil falling back toward $60 and a persistent $150 outcome. He argues de-dollarization is overhyped: the world's holdings of dollar assets keep rising, reserves are a small and less dollar-heavy slice of the picture, and the real shift is toward US equities over bonds.",
+  "themes": ["iran_war", "oil_energy", "dollar_fx", "europe"],
+  "claims": [
+    {
+      "speaker": "Brad Setser",
+      "speaker_role": "guest",
+      "theme": "oil_energy",
+      "subject": "Brent oil price",
+      "claim": "Futures are balancing between oil heading back toward $60 if the chokepoint reopens and $150 or above if the disruption persists, and the physical shortfall implies a much bigger price rise than seen if it were sustained.",
+      "quote": "and oil is on a trajectory, not immediately because of the damage and everything else, back to 60. and another possibility where this persists in oils at 150 or above.",
+      "kind": "forecast",
+      "horizon": "depends on whether the Strait of Hormuz stays strangled",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Brad Setser",
+      "speaker_role": "guest",
+      "theme": "oil_energy",
+      "subject": "Gulf oil exporters' current account",
+      "claim": "The usual petrodollar winners in the Gulf are not capturing the windfall this time; non-Gulf exporters like Kazakhstan, Nigeria, Angola, Norway and North America are the winners.",
+      "quote": "But the Gulf countries are just not the winners. Russia should win.",
+      "kind": "thesis",
+      "horizon": "during the Hormuz disruption",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Brad Setser",
+      "speaker_role": "guest",
+      "theme": "dollar_fx",
+      "subject": "De-dollarization",
+      "claim": "De-dollarization is not happening: global dollar claims on the US kept rising in 2025 and the dollar is strong, so a credible de-dollarization story is hard to make.",
+      "quote": "it is very difficult to have a credible story around de-dollarization when the dollar is strong, not weak relative to history, and when the total dollar claims on the US, including dollar-dominated equity claims, have continued to increase.",
+      "kind": "thesis",
+      "horizon": "ongoing",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Brad Setser",
+      "speaker_role": "guest",
+      "theme": "dollar_fx",
+      "subject": "Dollar reserve share and US equity overweight",
+      "claim": "What looks like de-dollarization is really a modest rotation by foreign investors toward US equities and away from bonds, not an exit from dollar assets.",
+      "quote": "And so what you really end up seeing is not de-dollarization. It's just more a little bit of a rotation towards holding U.S. equities and a little less bonds.",
+      "kind": "thesis",
+      "horizon": "ongoing",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Brad Setser",
+      "speaker_role": "guest",
+      "theme": "dollar_fx",
+      "subject": "Saudi Arabia current account / petrodollars",
+      "claim": "Saudi Arabia's balance-of-payments breakeven is now roughly $95 oil, so it has flipped from a source of petrodollars to a drain on the eurodollar system after borrowing $100 billion last year.",
+      "quote": "The balance of payments breakeven of Saudi went from 60 to 90 to 100.",
+      "kind": "thesis",
+      "horizon": "2026",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Brad Setser",
+      "speaker_role": "guest",
+      "theme": "europe",
+      "subject": "Europe energy shock",
+      "claim": "The Iran-war energy shock is manageable and only modestly negative for Europe, far smaller than losing Russian pipeline gas in 2022; the bigger problem is the China shock, with the hit concentrated in oil-importing Asia.",
+      "quote": "But where we are now, this is a manageable shock. This is a much, much smaller shock than the loss of Russian pipeline gas in 22",
+      "kind": "thesis",
+      "horizon": "2026",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Brad Setser",
+      "speaker_role": "guest",
+      "theme": "dollar_fx",
+      "subject": "Korean won",
+      "claim": "Korea's memory-chip boom and oil shock are pulling in opposite directions and keeping the won weak near 1,500, which Setser says is bad for the world economy if it persists.",
+      "quote": "The world economy does not benefit from one at 1,500 and an even bigger Korean surplus over time.",
+      "kind": "thesis",
+      "horizon": "2026",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": true
+    }
+  ],
+  "best_analogy": {"speaker": "Brad Setser", "quote": "in some sense, the Emiratis can they are they are like the Rockefellers if they had not given their money away."},
+  "funny_moment": {"quote": "We need a catchy nickname for Dollar Tenge, like cable.", "context": "Tracy and Joe try to coin an acronym and nickname for non-Gulf oil winners like Kazakhstan, Nigeria and Angola."}
+}

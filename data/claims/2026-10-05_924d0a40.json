@@ -1,0 +1,72 @@
+{
+  "slug": "2026-10-05_924d0a40",
+  "date": "2026-10-05",
+  "title": "Why Treasuries Are 'Risky' Again",
+  "guests": [{"name": "Carolin Pflueger", "affiliation": "University of Chicago Harris School; Chicago Fed"}],
+  "summary": "Pflueger argues that Treasuries have become more stock-like since 2020, so investors demand higher yields, and that this change in bond risk, not a shift in long-run inflation expectations, explains most of the rise in the 10-year yield since 2020. She says returning to 1980s-style risky bonds needs a perfect storm of inflationary supply shocks and a Fed forced into recession, and that central-bank credibility supporting gradual policy keeps bonds bond-like.",
+  "themes": ["rates_bonds_fiscal", "fed_policy", "dollar_fx"],
+  "claims": [
+    {
+      "speaker": "Carolin Pflueger",
+      "speaker_role": "guest",
+      "theme": "rates_bonds_fiscal",
+      "subject": "10-year Treasury yield",
+      "claim": "Most of the 2020-2025 rise in the 10-year yield is explained by Treasuries becoming more stock-like, rather than by inflation expectations, which stayed stable.",
+      "quote": "the increase in the 10-year yield was really the majority was you can explain with changes in bonds becoming more stock-like.",
+      "kind": "thesis",
+      "horizon": "2020 to 2025",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Carolin Pflueger",
+      "speaker_role": "guest",
+      "theme": "rates_bonds_fiscal",
+      "subject": "10-year Treasury yield",
+      "claim": "Roughly a quarter of the fall in the 10-year yield from the mid-1980s to the 2010s was due to Treasuries becoming better stock hedges.",
+      "quote": "roughly maybe a quarter of the decline between the mid-80s and 2010s in the 10-year yield was due to treasury bonds becoming better hedges.",
+      "kind": "thesis",
+      "horizon": "mid-1980s to 2010s",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Carolin Pflueger",
+      "speaker_role": "guest",
+      "theme": "rates_bonds_fiscal",
+      "subject": "Treasury bond risk and stock-bond correlation",
+      "claim": "A full return to 1980s-style risky bond markets would take a perfect storm of inflationary supply shocks and a Fed forced into accepting recession, which has not yet happened.",
+      "quote": "it really requires a perfect storm to go back to the 1980s risky bond markets.",
+      "kind": "forecast",
+      "horizon": "unspecified",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Carolin Pflueger",
+      "speaker_role": "guest",
+      "theme": "fed_policy",
+      "subject": "Fed credibility and gradual policy",
+      "claim": "A credible Fed that is priced to move gradually keeps bonds bond-like, because a soft landing means stocks need not fall when bond yields rise.",
+      "quote": "having a more gradual approach to monetary policy priced in helps in keeping the bonds bond-like.",
+      "kind": "thesis",
+      "horizon": "ongoing",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Carolin Pflueger",
+      "speaker_role": "guest",
+      "theme": "dollar_fx",
+      "subject": "US dollar and Treasury safe-asset hegemony",
+      "claim": "In her model with a co-author, a hegemonic transition in financial safety could occur without war, driven purely by bond-market expectations becoming self-fulfilling, though she treats that case as hypothetical.",
+      "quote": "there could be a hegemonic transition that doesn't even involve war. It's just financial markets deciding and pricing in their expectations.",
+      "kind": "thesis",
+      "horizon": "long run",
+      "specificity": "vague",
+      "checkable_by_dec_2026": false
+    }
+  ],
+  "best_analogy": {"speaker": "Joe Weisenthal", "quote": "maybe they'll go out and buy a boat, and then the boat owner will buy some stock, and then the stockholder will buy some treasuries."},
+  "funny_moment": {"quote": "You can meme invest your way to military superiority. You just have to come up with a better story than the other guy.", "context": "Hosts riff on financial advantage compounding into military power after the hegemony discussion."}
+}

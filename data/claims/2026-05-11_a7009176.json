@@ -1,0 +1,108 @@
+{
+  "slug": "2026-05-11_a7009176",
+  "date": "2026-05-11",
+  "title": "The Bank of England's Megan Greene on Monetary Policy in a World of Supply Shocks",
+  "guests": [{"name": "Megan Greene", "affiliation": "Bank of England Monetary Policy Committee (external member)"}],
+  "summary": "Greene argues that repeated negative supply shocks (Covid, Ukraine, Iran, tariffs) make the old habit of 'looking through' them untenable, because households and firms have become more inflation-attentive and price more often, raising second-round-effect risk. She voted to hold rates in early May while saying the risks to inflation are entirely on the upside and that the UK economy is weak on both demand and supply.",
+  "themes": ["inflation", "fed_policy", "rates_bonds_fiscal", "europe"],
+  "claims": [
+    {
+      "speaker": "Megan Greene",
+      "speaker_role": "guest",
+      "theme": "inflation",
+      "subject": "UK inflation",
+      "claim": "The risks to UK inflation and energy prices from the Iran war are skewed to the upside, with a ratchet effect, even if some restrictiveness could squeeze out second-round effects if the war ended.",
+      "quote": "In my view, the risk is entirely on the upside, though. There's kind of a ratchet here.",
+      "kind": "forecast",
+      "horizon": "next few months, depends on the Iran war and Hormuz",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Megan Greene",
+      "speaker_role": "guest",
+      "theme": "inflation",
+      "subject": "second-round inflation effects",
+      "claim": "The UK will see some second-round effects from the energy shock, somewhere between the severe 2022 episode and the milder 2011 one, though they are hard to calibrate in advance.",
+      "quote": "So right now, the economy is somewhere in between those two. So we will get some second round effects.",
+      "kind": "forecast",
+      "horizon": "2026",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Megan Greene",
+      "speaker_role": "guest",
+      "theme": "inflation",
+      "subject": "central banks and supply shocks",
+      "claim": "The traditional approach of looking through negative supply shocks no longer works when they keep arriving wave after wave and households and firms are more attentive to inflation.",
+      "quote": "I don't think it works when you keep having them wave after wave.",
+      "kind": "thesis",
+      "horizon": "ongoing",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Megan Greene",
+      "speaker_role": "guest",
+      "theme": "geopolitics_other",
+      "subject": "negative supply shocks",
+      "claim": "Successive negative supply shocks (tariffs, export controls, economic statecraft, climate) are a permanent feature of the world, not a temporary phase.",
+      "quote": "I think getting hit by successive shocks is just here to stay.",
+      "kind": "forecast",
+      "horizon": "multi-year",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Megan Greene",
+      "speaker_role": "guest",
+      "theme": "real_economy_labor",
+      "subject": "UK economic growth",
+      "claim": "UK consumption and growth could come in weaker than expected because scarred consumers will save in response to the energy shock, which offsets the inflation worry.",
+      "quote": "And so there is a chance that consumption and therefore growth could be even weaker than we've been expecting as well.",
+      "kind": "forecast",
+      "horizon": "2026",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Megan Greene",
+      "speaker_role": "guest",
+      "theme": "real_economy_labor",
+      "subject": "UK productivity growth",
+      "claim": "The Bank assumes productivity growth rebounds to trend, but she thinks the risk to that is entirely to the downside given weak investment and repeated supply shocks.",
+      "quote": "I think my own view is that the risk to that is entirely on the downside",
+      "kind": "forecast",
+      "horizon": "next few years",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Megan Greene",
+      "speaker_role": "guest",
+      "theme": "ai_jobs_economy",
+      "subject": "AI and white-collar jobs",
+      "claim": "There is only nascent evidence that AI-exposed UK industries are seeing fewer openings, and little evidence that AI explains high youth unemployment.",
+      "quote": "I think there's actually very little evidence to directly make that link.",
+      "kind": "thesis",
+      "horizon": "current",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Megan Greene",
+      "speaker_role": "guest",
+      "theme": "ai_jobs_economy",
+      "subject": "AI productivity impact",
+      "claim": "AI is the one potential positive supply shock on the horizon, though the BoE has not assumed it will meaningfully lift productivity over the next three years and the timing is the hardest part.",
+      "quote": "AI represents the one potential positive supply shock that we might see coming down the pike.",
+      "kind": "thesis",
+      "horizon": "next three years",
+      "specificity": "vague",
+      "checkable_by_dec_2026": false
+    }
+  ],
+  "best_analogy": null,
+  "funny_moment": {"quote": "What does that mean once a year? Did you have like supply side week or something where you all got together and thought about it.", "context": "Joe jokes about the Bank of England only reviewing the economy's supply side once a year."}
+}

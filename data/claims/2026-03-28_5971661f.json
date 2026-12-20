@@ -1,0 +1,108 @@
+{
+  "slug": "2026-03-28_5971661f",
+  "date": "2026-03-28",
+  "title": "Anthropic, the Pentagon, and the Future of Autonomous Weapons",
+  "guests": [{"name": "Paul Scharre", "affiliation": "Center for a New American Security"}],
+  "summary": "The Anthropic-Pentagon fight is less about fully autonomous weapons today than about who gets to set the rules for AI use in war. Scharre argues LLMs are currently used under tight human direction for target-finding and strike planning, but that trends point toward humans being slowly pulled out of the loop, with real escalation risk and no circuit breakers in war.",
+  "themes": ["ai_industry", "geopolitics_other", "iran_war"],
+  "claims": [
+    {
+      "speaker": "Paul Scharre",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "Pentagon-Anthropic dispute",
+      "claim": "The Anthropic-Pentagon dispute is mainly about who sets the rules for AI use, not a near-term plan to build fully autonomous weapons.",
+      "quote": "what's at dispute here is a more fundamental disagreement about, well, who sets the rules?",
+      "kind": "thesis",
+      "horizon": "",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Paul Scharre",
+      "speaker_role": "guest",
+      "theme": "geopolitics_other",
+      "subject": "autonomous weapons",
+      "claim": "The US military has no current intention of using AI to make fully autonomous weapons, because LLMs are not reliable enough for life-and-death decisions.",
+      "quote": "Literally everyone I've spoken with has said that there's no intention by the military to use AI to make fully autonomous weapons today.",
+      "kind": "thesis",
+      "horizon": "today",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Paul Scharre",
+      "speaker_role": "guest",
+      "theme": "iran_war",
+      "subject": "AI in military targeting",
+      "claim": "In the Maven Smart System humans are currently pretty involved in reviewing AI output and giving specific guidance, though rubber-stamping is a real risk.",
+      "quote": "I think humans are pretty involved right now in terms of actually looking at the output from AI, giving pretty specific guidance to the AI systems.",
+      "kind": "thesis",
+      "horizon": "",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Paul Scharre",
+      "speaker_role": "guest",
+      "theme": "geopolitics_other",
+      "subject": "autonomous weapons",
+      "claim": "Trends in multimodal, general-purpose AI, agent networks and onboard drone autonomy are taking militaries toward autonomous weapons, and the Pentagon wants to preserve that option.",
+      "quote": "Yeah, I mean, I certainly think the trends are taking us there.",
+      "kind": "forecast",
+      "horizon": "coming years",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Paul Scharre",
+      "speaker_role": "guest",
+      "theme": "geopolitics_other",
+      "subject": "AI-driven escalation risk",
+      "claim": "Autonomous systems interacting at machine speed, especially in cyber, could cause flash-crash-like unintended escalation, and war has no circuit-breaker referee.",
+      "quote": "the like model that I have for this are things like flash crashes that we've seen in financial markets due to the interactions of different algorithms that are executing trades",
+      "kind": "forecast",
+      "horizon": "as autonomy increases",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Paul Scharre",
+      "speaker_role": "guest",
+      "theme": "geopolitics_other",
+      "subject": "robots in warfare",
+      "claim": "Future wars of robots fighting robots with no humans involved are unrealistic; militaries will still need forward-deployed people and wars need a human price to end.",
+      "quote": "I think a vision of like future wars of just robots fighting robots, there's no humans involved, is not realistic for a couple of reasons.",
+      "kind": "forecast",
+      "horizon": "long-run",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Joe Weisenthal",
+      "speaker_role": "host",
+      "theme": "geopolitics_other",
+      "subject": "autonomous weapons",
+      "claim": "Joe predicts fully autonomous weapons will become a real tension point sooner rather than later.",
+      "quote": "maybe nobody is talking about currently autonomous weapons right now, fully autonomous, but it can't be long.",
+      "kind": "forecast",
+      "horizon": "sooner rather than later",
+      "specificity": "vague",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Joe Weisenthal",
+      "speaker_role": "host",
+      "theme": "ai_industry",
+      "subject": "Pentagon-Anthropic dispute",
+      "claim": "Joe argues the OpenAI and Anthropic Pentagon agreements were not very different, and politics (Anthropic seen as the last liberal-coded tech company) also drove the fight.",
+      "quote": "that the agreement that open ai signed was that different at least than what the agreement that anthropic had",
+      "kind": "thesis",
+      "horizon": "",
+      "specificity": "vague",
+      "checkable_by_dec_2026": true
+    }
+  ],
+  "best_analogy": {"speaker": "Paul Scharre", "quote": "So in a way, it's kind of like the opposite of stealth technology that was invented in secret defense labs and doesn't have a lot of commercial applications."},
+  "funny_moment": {"quote": "I've seen the robots at the grocery store and they end up like chasing me while I'm trying to buy like carrots or something.", "context": "Tracy riffing on subway and grocery-store robots when asked about the merger of AI and robotics."}
+}

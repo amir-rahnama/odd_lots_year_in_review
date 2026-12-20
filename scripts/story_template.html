@@ -1,0 +1,709 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Odd Lots 2026: A Year of Calls, Checked</title>
+<style>
+.viz-root {
+  color-scheme: light;
+  --surface-1: #ffffff; --surface-2: #f6f6f4; --surface-3: #ececea;
+  --text-primary: #191919; --text-secondary: #666666; --rule: #dddddd; --grid: #ececec;
+  --accent: #257de0;
+  --v-right: #1b64be; --v-mostly_right: #84b9f3; --v-mixed: #e6e6e6;
+  --v-mostly_wrong: #ee7a7b; --v-wrong: #b3292b; --v-unscored: #9c9c9c; --mixed-stroke: #b5b5b5;
+  --seq-0: #ffffff; --seq-1: #cce3fd; --seq-2: #84b9f3; --seq-3: #338ced; --seq-4: #1b64be; --seq-5: #0e3d7e;
+  --line: #257de0; --ref: #b3292b; --extra: #f47230;
+}
+@media (prefers-color-scheme: dark) {
+  :root:where(:not([data-theme="light"])) .viz-root {
+    color-scheme: dark;
+    --surface-1: #191919; --surface-2: #222222; --surface-3: #2c2c2c;
+    --text-primary: #efefef; --text-secondary: #9c9c9c; --rule: #3a3a3a; --grid: #2a2a2a;
+    --accent: #338ced;
+    --v-right: #6aabf1; --v-mostly_right: #2f66ad; --v-mixed: #333333;
+    --v-mostly_wrong: #b04a4b; --v-wrong: #f08585; --v-unscored: #6f6f6f; --mixed-stroke: #555555;
+    --seq-0: #191919; --seq-1: #0e3d7e; --seq-2: #1757ac; --seq-3: #2370cd; --seq-4: #519ced; --seq-5: #9dc8f7;
+    --line: #338ced; --ref: #eb6263; --extra: #e76624;
+  }
+}
+:root[data-theme="dark"] .viz-root {
+  color-scheme: dark;
+  --surface-1: #191919; --surface-2: #222222; --surface-3: #2c2c2c;
+  --text-primary: #efefef; --text-secondary: #9c9c9c; --rule: #3a3a3a; --grid: #2a2a2a;
+  --accent: #338ced;
+  --v-right: #6aabf1; --v-mostly_right: #2f66ad; --v-mixed: #333333;
+  --v-mostly_wrong: #b04a4b; --v-wrong: #f08585; --v-unscored: #6f6f6f; --mixed-stroke: #555555;
+  --seq-0: #191919; --seq-1: #0e3d7e; --seq-2: #1757ac; --seq-3: #2370cd; --seq-4: #519ced; --seq-5: #9dc8f7;
+  --line: #338ced; --ref: #eb6263; --extra: #e76624;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; }
+.viz-root { background: var(--surface-1); color: var(--text-primary); min-height: 100vh;
+  font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, sans-serif; }
+.wrap { max-width: 900px; margin: 0 auto; padding: 0 22px; }
+header.hero { padding: 72px 0 36px; border-bottom: 1px solid var(--rule); }
+.kicker { text-transform: uppercase; letter-spacing: .12em; font-size: 12px; color: var(--text-secondary); font-weight: 600; }
+h1 { font-size: clamp(34px, 6vw, 56px); line-height: 1.05; margin: 10px 0 16px; letter-spacing: -0.02em; }
+h2 { font-size: 30px; line-height: 1.15; margin: 0 0 12px; letter-spacing: -0.01em; }
+h3 { font-size: 18px; margin: 28px 0 8px; }
+p { margin: 0 0 14px; }
+.lede { font-size: 20px; color: var(--text-secondary); max-width: 720px; }
+.muted { color: var(--text-secondary); }
+.small { font-size: 13px; }
+section.chapter { padding: 56px 0 24px; border-bottom: 1px solid var(--rule); }
+.chapnum { font-variant-numeric: tabular-nums; color: var(--accent); font-weight: 700; font-size: 13px; letter-spacing: .1em; }
+.tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; margin: 26px 0 8px; }
+.tile { background: var(--surface-2); border-radius: 10px; padding: 14px 16px; }
+.tile .num { font-size: 30px; font-weight: 700; font-variant-numeric: tabular-nums; letter-spacing: -0.01em; }
+.tile .lbl { font-size: 13px; color: var(--text-secondary); }
+.chart { margin: 18px 0 6px; position: relative; }
+.chart svg { width: 100%; height: auto; display: block; overflow: visible; }
+.chart text { fill: var(--text-secondary); font-size: 11px; }
+.chart .title { fill: var(--text-primary); font-size: 13px; font-weight: 600; }
+.caption { font-size: 13px; color: var(--text-secondary); margin: 4px 0 18px; }
+.legend { display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: 13px; color: var(--text-secondary); margin: 8px 0; }
+.legend .sw { display: inline-block; width: 12px; height: 12px; border-radius: 3px; vertical-align: -1px; margin-right: 5px; }
+.legend .sw.mixed { outline: 1px solid var(--mixed-stroke); outline-offset: -1px; }
+.legend .sw.ring { background: transparent; border: 2px solid var(--v-unscored); border-radius: 50%; }
+#tip { position: fixed; pointer-events: none; z-index: 50; max-width: 340px; background: var(--surface-1);
+  color: var(--text-primary); border: 1px solid var(--rule); border-radius: 8px; padding: 10px 12px;
+  font-size: 13px; line-height: 1.45; box-shadow: 0 6px 24px rgba(0,0,0,.18); opacity: 0; transition: opacity .08s; }
+#tip .tt { font-weight: 600; margin-bottom: 3px; }
+#tip .tm { color: var(--text-secondary); font-size: 12px; }
+.vchip { display: inline-flex; align-items: center; gap: 5px; font-size: 11px; font-weight: 600; padding: 1px 8px 1px 6px;
+  border-radius: 99px; white-space: nowrap; color: var(--text-primary); background: var(--surface-3); }
+.vchip i { width: 9px; height: 9px; border-radius: 50%; display: inline-block; }
+.vchip i.mixed { box-shadow: inset 0 0 0 1px var(--mixed-stroke); }
+.vchip i.unscored { background: transparent !important; box-shadow: inset 0 0 0 2px var(--v-unscored); }
+blockquote { margin: 14px 0; padding: 4px 0 4px 16px; border-left: 3px solid var(--accent); color: var(--text-primary); font-style: italic; }
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 12px; margin: 14px 0; }
+.cards.four { grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); }
+.card { background: var(--surface-2); border-radius: 10px; padding: 14px 16px; font-size: 14px; }
+.card .who { font-weight: 600; }
+.card .when { color: var(--text-secondary); font-size: 12px; }
+.card .claim { margin: 8px 0; }
+.card .out { color: var(--text-secondary); font-size: 13px; margin-top: 8px; }
+.card .out summary { cursor: pointer; color: var(--text-primary); font-weight: 600; }
+/* "Called it" and misses: a single readable column; the claim leads, attribution sits underneath like a quote's byline */
+.calls { display: grid; gap: 26px; margin: 20px 0 14px; max-width: 720px; }
+.call { border-left: 3px solid var(--v-right); padding: 2px 0 2px 18px; }
+.calls.bad .call { border-left-color: var(--v-wrong); }
+.call .claim { font-size: 17px; line-height: 1.55; color: var(--text-primary); }
+.call .by { font-size: 13px; color: var(--text-secondary); margin-top: 6px; }
+.call .by strong { color: var(--text-primary); font-weight: 600; }
+.call .out { font-size: 14px; color: var(--text-secondary); margin-top: 8px; line-height: 1.5; }
+.call .out summary { cursor: pointer; color: var(--accent); font-weight: 600; font-size: 13px; list-style: none; }
+.call .out summary::-webkit-details-marker { display: none; }
+.call .out summary::after { content: " ↓"; } .call .out[open] summary::after { content: " ↑"; }
+.bars .row { display: grid; grid-template-columns: minmax(0, 1fr) 46% 58px; gap: 10px; align-items: center;
+  padding: 5px 4px; border-radius: 6px; cursor: pointer; font-size: 13.5px; }
+.bars .row:hover, .bars .row:focus-visible { background: var(--surface-2); outline: none; }
+.bars .name { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.bars .stack { display: flex; height: 16px; gap: 2px; }
+.bars .seg { height: 100%; border-radius: 0; }
+.bars .seg:first-child { border-radius: 4px 0 0 4px; } .bars .seg:last-child { border-radius: 0 4px 4px 0; }
+.bars .seg.mixed { box-shadow: inset 0 0 0 1px var(--mixed-stroke); }
+.bars .score { font-variant-numeric: tabular-nums; text-align: right; color: var(--text-secondary); }
+.bars .detail { padding: 6px 4px 16px 4px; font-size: 13.5px; }
+.bars .detail li { margin-bottom: 7px; }
+button, select, input[type=search] { font: inherit; font-size: 14px; color: var(--text-primary); background: var(--surface-2);
+  border: 1px solid var(--rule); border-radius: 8px; padding: 7px 12px; }
+button { cursor: pointer; } button.more { margin: 4px 0 10px; } button:hover { background: var(--surface-3); }
+.controls { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0; align-items: center; }
+table { width: 100%; border-collapse: collapse; font-size: 13.5px; }
+th, td { text-align: left; padding: 7px 8px; border-bottom: 1px solid var(--rule); vertical-align: top; }
+th { font-size: 12px; text-transform: uppercase; letter-spacing: .06em; color: var(--text-secondary); position: sticky; top: 0; background: var(--surface-1); }
+tbody tr.claimrow { cursor: pointer; } tbody tr.claimrow:hover { background: var(--surface-2); }
+tr.expand td { background: var(--surface-2); color: var(--text-secondary); font-size: 13px; }
+.tablewrap { max-height: 640px; overflow: auto; border: 1px solid var(--rule); border-radius: 10px; }
+.quotes { list-style: none; padding: 0; margin: 12px 0; display: grid; gap: 8px; }
+.quotes li { background: var(--surface-2); border-radius: 10px; padding: 12px 16px; }
+.quotes .q { font-size: 16px; font-style: italic; }
+.quotes .m { color: var(--text-secondary); font-size: 13px; margin-top: 4px; }
+.pager button:disabled { opacity: .4; cursor: default; } .pager .n { color: var(--text-secondary); font-size: 13px; font-variant-numeric: tabular-nums; }
+.toggle { position: fixed; top: 14px; right: 14px; z-index: 40; }
+.hbar { display: grid; grid-template-columns: 110px 1fr 70px; gap: 10px; align-items: center; font-size: 14px; margin: 4px 0; }
+.hbar .b { height: 14px; background: var(--accent); border-radius: 0 4px 4px 0; }
+.hbar .n { font-variant-numeric: tabular-nums; color: var(--text-secondary); }
+ol.rank { padding-left: 20px; font-size: 14.5px; } ol.rank li { margin-bottom: 4px; }
+a { color: var(--accent); }
+.howto { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 16px 0 6px; font-size: 14px; }
+.howto > div { background: var(--surface-2); border-radius: 10px; padding: 12px 14px; }
+.ramp { display: inline-block; width: 90px; height: 10px; border-radius: 3px; vertical-align: -1px; margin-top: 6px;
+  background: linear-gradient(90deg, var(--seq-0), var(--seq-1), var(--seq-2), var(--seq-3), var(--seq-4), var(--seq-5));
+  box-shadow: inset 0 0 0 1px var(--rule); }
+@media (max-width: 640px) { .howto { grid-template-columns: 1fr; } }
+th.sortable { cursor: pointer; white-space: nowrap; } th.sortable .sortdir { font-weight: 400; text-transform: none; letter-spacing: 0; color: var(--text-secondary); }
+.tabs { display: flex; flex-wrap: wrap; gap: 6px; margin: 12px 0 14px; }
+.tabs button[aria-selected="true"], .controls button[aria-pressed="true"] { background: var(--text-primary); color: var(--surface-1); border-color: var(--text-primary); }
+.topichead { display: grid; grid-template-columns: 1fr 46% 58px; gap: 10px; align-items: center; margin: 4px 0 10px; font-size: 14px; }
+.topichead .stack { display: flex; height: 18px; gap: 2px; }
+.topichead .seg.mixed { box-shadow: inset 0 0 0 1px var(--mixed-stroke); }
+.topichead .seg:first-child { border-radius: 4px 0 0 4px; } .topichead .seg:last-child { border-radius: 0 4px 4px 0; }
+.topichead .score { font-variant-numeric: tabular-nums; text-align: right; font-weight: 700; font-size: 18px; }
+footer { padding: 40px 0 80px; font-size: 13px; color: var(--text-secondary); }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+@media (max-width: 640px) { .bars .row { grid-template-columns: 1fr 40% 44px; } .hbar { grid-template-columns: 80px 1fr 56px; } }
+</style>
+</head>
+<body>
+<div class="viz-root">
+<button class="toggle" id="themeToggle" aria-label="Toggle light or dark theme">◐ Theme</button>
+<div id="tip" role="tooltip"></div>
+
+<header class="hero"><div class="wrap">
+  <div class="kicker">Odd Lots · The 2026 review</div>
+  <h1>Every call Odd Lots made in 2026, checked against what happened</h1>
+  <p class="lede">We transcribed all 200 episodes of the year, pulled out every forecast and bold claim, grouped them into the
+    storylines the year kept arguing about, and graded them against reality with web research. Here's how it turned out.</p>
+  <div class="tiles" id="heroTiles" style="grid-template-columns:repeat(3,1fr)"></div>
+</div></header>
+
+<main>
+<section class="chapter"><div class="wrap">
+  <div class="chapnum">CHAPTER 1</div>
+  <h2>The year in topics</h2>
+  <p>Odd Lots never stays on one subject, but 2026 had a clear plot. January was Venezuela and the Fed. February
+    was the "SaaSpocalypse" and tariffs. Then on February 28 the US and Israel struck Iran, and for two months the
+    show was about the war: oil, shipping, fertilizer, helium, plastics, missile stockpiles. AI ran underneath all year
+    and took over by the end, with the Nvidia crisis in November.</p>
+  <div class="howto">
+    <div><strong>The number</strong> = how many times the topic came up <strong>per hour of conversation</strong> that month.</div>
+    <div><strong>The shade</strong> = how busy that month was <em>for that topic</em>, compared with its own busiest month. It shows
+      <em>when</em> each topic peaked, even small ones, so compare shades along a row, not between rows.
+      <span class="ramp" aria-hidden="true"></span> <span class="small muted">quiet → that topic's busiest month</span></div>
+  </div>
+  <div class="controls"><label class="small"><input type="checkbox" id="heatNums" checked> Show the number in every cell</label></div>
+  <div class="chart" id="heatmap"></div>
+  <div class="caption">Counted with keyword lists over all 200 transcripts (e.g. "Oil" counts oil, crude, Brent, OPEC, barrel), divided by
+    that month's hours of audio, so months with more or longer episodes don't look busier just because there was more talk.</div>
+  <details><summary class="small muted">Show the heatmap as a table</summary><div id="heatTable"></div></details>
+
+  <h3>The biggest topics: what was said, and how it turned out</h3>
+  <p class="muted">The seven topics with the most airtime, plus every graded claim under "All topics". Pick one (or click its row in the
+    heatmap). Claims are sorted by how they turned out; click one for the quote, what happened and the sources.</p>
+  <div class="tabs" role="tablist" id="topicTabs"></div>
+  <div class="controls">
+    <input type="search" id="q" placeholder="Search claims, speakers, episodes…" aria-label="Search claims" style="flex:1;min-width:220px">
+    <button id="sortBest" aria-pressed="true">Most right first</button><button id="sortWorst" aria-pressed="false">Most wrong first</button>
+  </div>
+  <div id="topicPanel"></div>
+</div></section>
+
+<section class="chapter"><div class="wrap">
+  <div class="chapnum">CHAPTER 2</div>
+  <h2>Four stories that defined the year</h2>
+  <p>Most of what Odd Lots discussed this year came back to four stories. Here is what guests expected, and what actually happened.</p>
+  <div class="cards four">
+    <div class="card"><div class="when">Oil</div><div class="who">They knew prices would jump, but guessed too high</div>
+      <p class="claim">After the US and Israel struck Iran on February 28, the Strait of Hormuz was effectively shut. In March, oil analyst <strong>Rory Johnston</strong> said that if it stayed shut, oil would have
+        to reach <strong>$200 a barrel</strong> before people cut back enough on fuel. The strait did stay mostly closed, but the world's
+        benchmark oil price peaked at about <strong>$126</strong>.</p>
+      <p class="claim">Guests did better at predicting <em>who</em> would feel the pain. They said poorer countries would run out of fuel while
+        richer ones simply paid more, and that is what happened: Pakistan, Bangladesh, Sri Lanka and Kenya had to ration fuel.</p></div>
+    <div class="card"><div class="when">The Strait of Hormuz</div><div class="who">The pessimists were right</div>
+      <p class="claim">Stock markets kept betting that ships would soon be moving through the strait again. The oil traders on the show doubted it. They were right. A deal in June partly reopened the route, but it fell apart on July 8.
+        By December only a handful of ships a day were getting through, compared with about 85 a day before the war.</p>
+      <p class="claim">The year's most accurate set of predictions was about the knock-on shortages of other goods that come from the region. In
+        March, industrial gas consultant <strong>Nicholas Snyder</strong> warned that "the real helium shortage has not yet hit." Helium is
+        needed to make computer chips, and a month later chip factories in Korea were rationing it. He got all four of his calls right.</p></div>
+    <div class="card"><div class="when">The Fed</div><div class="who">The year's biggest surprise</div>
+      <p class="claim">When President Trump picked Kevin Warsh to lead the Fed, the common view on the show was that he would
+        <strong>cut</strong> interest rates, as Trump wanted. Instead, with inflation climbing to 4.2% in May, the Warsh Fed
+        <strong>raised</strong> rates twice, in September and December.</p>
+      <p class="claim">One call about the Fed was spot on. In January, law professor <strong>Lev Menand</strong> predicted that the Supreme Court
+        would rule in June on whether Trump could fire Fed governor Lisa Cook, and that the Fed would be protected. On June 29 the Court ruled
+        that Cook could not be removed, at least for now.</p></div>
+    <div class="card"><div class="when">AI</div><div class="who">The best calls were about chips</div>
+      <p class="claim">AI was the year's biggest topic. The most accurate predictions weren't about what AI can do, but about the physical stuff
+        it needs. In February, chip analyst <strong>Ray Wang</strong> said AI data centers were soaking up so many memory chips that there
+        would be a shortage all year. He said that would make laptops and phones more expensive and hurt Apple.</p>
+      <p class="claim">All three parts came true. Memory chip prices roughly quadrupled, sales of PCs and phones fell about 14%, and Apple raised
+        the price of every iPhone by $100. Bigger, broader estimates did worse: one guest said tech companies were spending about 12% of the
+        US economy on AI; the real figure was closer to 2%.</p></div>
+  </div>
+  <p class="muted small">Every claim behind these stories is listed under "The biggest topics" in Chapter 1.</p>
+</div></section>
+
+<section class="chapter"><div class="wrap">
+  <div class="chapnum">CHAPTER 3</div>
+  <h2>When the calls were made, and how they turned out</h2>
+  <p class="muted small">Each bar is one week of episodes. Calls that turned out right stack <strong>up</strong>, calls that turned out wrong stack
+    <strong>down</strong>; mixed calls straddle the line. The small ticks under the bars mark the publish date of each episode with graded calls. Hover a week to read its calls.</p>
+  <div class="legend" id="tlLegend"></div>
+  <div class="chart" id="verdictTimeline"></div>
+  <div class="caption">Claims that couldn't be scored (too early, unverifiable, condition never happened) aren't drawn. The row of numbers under
+    the months is that month's average grade (right = 1 … wrong = 0, explained in Chapter 6).</div>
+</div></section>
+
+<section class="chapter"><div class="wrap">
+  <div class="chapnum">CHAPTER 4</div>
+  <h2>Called it</h2>
+  <p>Ten calls that were specific, made early, and right.</p>
+  <div class="calls good" id="calledCards"></div>
+  <h3>And the misses</h3>
+  <p class="muted">Every claim graded flat-out wrong. Several are about oil and the Fed; a few missed on facts that had already changed.</p>
+  <div class="calls bad" id="missCards"></div>
+</div></section>
+
+<section class="chapter"><div class="wrap">
+  <div class="chapnum">CHAPTER 5</div>
+  <h2>Speaker leaderboard</h2>
+  <p class="muted small">The number is each speaker's <strong>average grade from 0 to 1</strong> (right = 1 … wrong = 0, explained in Chapter 6);
+    n is how many of their claims were scored. Only speakers with 3+ scored claims, and most have just 3–6, so treat this as entertainment,
+    not a ranking of skill.</p>
+  <div class="controls"><button id="spkTop">Top 12</button><button id="spkBottom">Bottom 12</button></div>
+  <div id="speakerBars"></div>
+</div></section>
+
+<section class="chapter"><div class="wrap">
+  <div class="chapnum">CHAPTER 6</div>
+  <h2>The full scorecard</h2>
+  <p>Every recurring storyline, ranked by how well its calls held up. <strong>Click a row</strong> to read every graded claim in it.</p>
+  <div class="card" style="margin:14px 0">
+    <div class="who">How the number on the right works</div>
+    <p class="claim">It's an <strong>average grade from 0 to 1</strong>. Each claim in the storyline gets points for its verdict:
+      right = 1, mostly right = 0.75, mixed = 0.5, mostly wrong = 0.25, wrong = 0. Add them up and divide by the number of claims.
+      Claims whose condition never happened, whose time hasn't come yet, or that couldn't be checked get no points and aren't counted.</p>
+    <p class="claim" id="scoreExample"></p>
+    <div class="out">Hover any score for its own sum. Storylines with fewer than 4 scored claims are left out.</div>
+  </div>
+  <div class="legend" id="verdictLegend"></div>
+  <div class="bars" id="scoreBars"></div>
+</div></section>
+
+<section class="chapter"><div class="wrap">
+  <div class="chapnum">CHAPTER 7</div>
+  <h2>The fun stuff</h2>
+  <h3>Funny moments</h3>
+  <p class="muted small">One per episode, picked during extraction. Shown 5 at a time in a random order that changes on each visit.</p>
+  <ul class="quotes" id="momentList"></ul>
+  <div class="controls pager" id="momentPager"></div>
+  <h3>Catchy analogies</h3>
+  <p class="muted small">The most memorable comparison from each episode, 5 at a time.</p>
+  <ul class="quotes" id="analogyList"></ul>
+  <div class="controls pager" id="analogyPager"></div>
+</div></section>
+
+</main>
+
+<footer><div class="wrap">
+  <h3 style="color:var(--text-primary)">How this was made</h3>
+  <p>All 204 episodes in the 2026 feed were transcribed locally with Whisper (large-v3-turbo). Sponsored episodes and shows reposted from
+    elsewhere were dropped, leaving 200. AI agents read each transcript and extracted forecasts and contestable claims with a verbatim quote
+    (every quote was checked against its transcript). Claims were clustered into 41 recurring storylines. 597 checkable claims (those in a
+    storyline plus every numeric forecast) were graded against outcomes using web search, with sources cited for each. A handful of verdicts
+    resting on circular or thin evidence were manually reclassified as unverifiable.</p>
+  <p><strong>Caveats.</strong> Transcripts have no speaker labels, so attribution is inferred from context. Grading is an AI judgment call
+    backed by sources, and hedged claims may be graded a little generously. Quotes are short excerpts for analysis; the podcast belongs to Bloomberg.</p>
+</div></footer>
+</div>
+
+<script>
+const D = /*__DATA__*/null;
+
+// ---------- helpers ----------
+const $ = (s) => document.querySelector(s);
+const NS = "http://www.w3.org/2000/svg";
+function h(tag, attrs = {}, ...kids) {           // build DOM safely: data only ever goes in as text
+  const e = document.createElement(tag);
+  for (const [k, v] of Object.entries(attrs)) {
+    if (k === "class") e.className = v; else if (k === "style") e.style.cssText = v;
+    else if (k.startsWith("on")) e.addEventListener(k.slice(2), v); else e.setAttribute(k, v);
+  }
+  for (const k of kids.flat()) if (k != null) e.append(k instanceof Node ? k : document.createTextNode(String(k)));
+  return e;
+}
+function s(tag, attrs = {}, text) {
+  const e = document.createElementNS(NS, tag);
+  for (const [k, v] of Object.entries(attrs)) e.setAttribute(k, v);
+  if (text != null) e.textContent = text;
+  return e;
+}
+const css = (v) => getComputedStyle($(".viz-root")).getPropertyValue(v).trim();
+const VERDICTS = ["right", "mostly_right", "mixed", "mostly_wrong", "wrong"];
+const UNSCORED = ["condition_not_met", "too_early", "unverifiable"];
+const VLABEL = { right: "Right", mostly_right: "Mostly right", mixed: "Mixed", mostly_wrong: "Mostly wrong", wrong: "Wrong",
+  condition_not_met: "Condition never happened", too_early: "Too early", unverifiable: "Unverifiable" };
+const vcolor = (v) => VERDICTS.includes(v) ? `var(--v-${v})` : "var(--v-unscored)";
+const fmtDate = (d) => new Date(d + "T12:00:00").toLocaleDateString("en-US", { month: "short", day: "numeric" });
+const MONTHS = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+const chip = (v) => h("span", { class: "vchip" },
+  h("i", { class: v === "mixed" ? "mixed" : VERDICTS.includes(v) ? "" : "unscored", style: `background:${vcolor(v)}` }), VLABEL[v] || v);
+const who = (c) => (!c.sp || c.sp.toLowerCase() === "unclear") ? "Unattributed" : c.sp;
+
+// tooltip
+const tip = $("#tip");
+function showTip(ev, title, lines) {
+  tip.replaceChildren(h("div", { class: "tt" }, title), ...lines.map((l) => l instanceof Node ? l : h("div", { class: "tm" }, l)));
+  tip.style.opacity = 1; moveTip(ev);
+}
+function moveTip(ev) {
+  const pad = 14, w = tip.offsetWidth, hgt = tip.offsetHeight;
+  let x = ev.clientX + pad, y = ev.clientY + pad;
+  if (x + w > innerWidth - 8) x = ev.clientX - w - pad;
+  if (y + hgt > innerHeight - 8) y = ev.clientY - hgt - pad;
+  tip.style.left = x + "px"; tip.style.top = y + "px";
+}
+const hideTip = () => (tip.style.opacity = 0);
+function hoverable(el, title, lines) {
+  el.addEventListener("mouseenter", (e) => showTip(e, title, lines()));
+  el.addEventListener("mousemove", moveTip);
+  el.addEventListener("mouseleave", hideTip);
+  el.setAttribute("tabindex", "0");
+  el.addEventListener("focus", () => { const r = el.getBoundingClientRect(); showTip({ clientX: r.right, clientY: r.top }, title, lines()); });
+  el.addEventListener("blur", hideTip);
+}
+
+const yearX = (d, x0, x1) => { const t0 = Date.parse("2026-01-01"), t1 = Date.parse("2026-12-31");
+  return x0 + (Date.parse(d) - t0) / (t1 - t0) * (x1 - x0); };
+
+function monthAxis(svg, x0, x1, y) {
+  MONTHS.forEach((m, i) => {
+    const x = yearX(`2026-${String(i + 1).padStart(2, "0")}-01`, x0, x1);
+    svg.append(s("line", { x1: x, x2: x, y1: y - 4, y2: y, stroke: "var(--rule)" }));
+    svg.append(s("text", { x: x + 3, y: y + 14 }, m));
+  });
+}
+
+// ---------- hero ----------
+function tiles(el, items) {
+  el.replaceChildren(...items.map(([n, l]) => h("div", { class: "tile" }, h("div", { class: "num" }, n), h("div", { class: "lbl" }, l))));
+}
+const S = D.stats;
+tiles($("#heroTiles"), [
+  [S.episodes, "episodes"], [Math.round(S.hours) + "h", "of audio"], [(S.words / 1e6).toFixed(2) + "M", "words transcribed"],
+  [S.claims.toLocaleString(), "claims extracted"], [S.graded, "graded against reality"], [S.score.toFixed(2), "average score (0–1)"],
+]);
+
+// ---------- heatmap ----------
+function heatmap() {
+  const T = D.themes, rows = T.rows, W = 860, L = 150, top = 26, cw = (W - L) / T.months.length, ch = 26;
+  const H = top + rows.length * ch + 24;
+  const svg = s("svg", { viewBox: `0 0 ${W} ${H}`, role: "img", "aria-label": "Heatmap of topic intensity by month" });
+  const seq = ["--seq-0","--seq-1","--seq-2","--seq-3","--seq-4","--seq-5"].map(css);
+  const lerp = (a, b, t) => { const p = (c) => [1,3,5].map((i) => parseInt(c.slice(i, i + 2), 16));
+    const A = p(a), B = p(b); return `rgb(${A.map((v, i) => Math.round(v + (B[i] - v) * t)).join(",")})`; };
+  const color = (t) => { const x = Math.min(0.9999, Math.max(0, t)) * (seq.length - 1), i = Math.floor(x); return lerp(seq[i], seq[i + 1], x - i); };
+  T.months.forEach((m, j) => svg.append(s("text", { x: L + j * cw + cw / 2, y: top - 8, "text-anchor": "middle" }, MONTHS[+m.slice(5) - 1])));
+  // Pick dark or light text from the cell's own fill luminance, so labels stay readable in both themes
+  // (the dark-mode ramp runs dark->light, the opposite of light mode).
+  const ink = (rgb) => { const [r, g, b] = rgb.match(/\d+/g).map(Number);
+    return (0.2126 * r + 0.7152 * g + 0.0722 * b) / 255 > 0.55 ? "#191919" : "#ffffff"; };
+  const showNums = $("#heatNums").checked;
+  const fmtCell = (v) => v >= 10 ? v.toFixed(0) : v >= 1 ? v.toFixed(1) : v > 0 ? v.toFixed(1).replace(/^0/, "") : "0";
+  rows.forEach((r, i) => {
+    const max = Math.max(...r.values) || 1;
+    svg.append(s("text", { x: L - 10, y: top + i * ch + ch / 2 + 4, "text-anchor": "end", style: "fill:var(--text-primary);font-size:12px" }, r.theme));
+    r.values.forEach((v, j) => {
+      const fill = color(v / max);
+      const rect = s("rect", { x: L + j * cw + 1, y: top + i * ch + 1, width: cw - 2, height: ch - 2, rx: 3, fill, style: "cursor:pointer" });
+      hoverable(rect, `${r.theme} · ${MONTHS[j]}`, () => [`${v.toFixed(1)} mentions per hour of conversation`,
+        v >= 1 ? `≈ once every ${Math.round(60 / v)} minutes` : `less than once an hour`,
+        `${Math.round(v / max * 100)}% of this topic's busiest month (${MONTHS[r.values.indexOf(max)]})`]);
+      if (TOPIC_THEMES[r.theme]) rect.addEventListener("click", () => selectTopic(r.theme));
+      svg.append(rect);
+      if (showNums || v === max) svg.append(s("text", { x: L + j * cw + cw / 2, y: top + i * ch + ch / 2 + 4, "text-anchor": "middle",
+        style: `fill:${ink(fill)};font-size:10px;font-weight:${v === max ? 700 : 400};pointer-events:none` }, fmtCell(v)));
+    });
+  });
+  $("#heatmap").replaceChildren(svg);
+  const tbl = h("table", {}, h("thead", {}, h("tr", {}, h("th", {}, "Topic"), ...T.months.map((m) => h("th", {}, MONTHS[+m.slice(5) - 1])))),
+    h("tbody", {}, ...rows.map((r) => h("tr", {}, h("td", {}, r.theme), ...r.values.map((v) => h("td", {}, v.toFixed(1)))))));
+  $("#heatTable").replaceChildren(tbl);
+}
+
+// ---------- biggest topics -> their graded claims ----------
+// Heatmap topics are keyword groups; claims carry the extraction taxonomy theme. This maps one to the other.
+const TOPIC_THEMES = {
+  "AI": ["ai_industry", "ai_jobs_economy"], "China": ["china"], "Chips / compute": ["chips_compute"], "Oil": ["oil_energy"],
+  "Inflation": ["inflation"], "Fed": ["fed_policy"], "Iran / Hormuz": ["iran_war"],
+};
+const POINTS = { right: 1, mostly_right: .75, mixed: .5, mostly_wrong: .25, wrong: 0 };
+// Write a score out as its arithmetic, e.g. "8 right × 1 + 2 mostly right × 0.75 + 1 mixed × 0.5 = 10 ÷ 11 claims = 0.91".
+function scoreMath(counts) {
+  const parts = VERDICTS.filter((v) => counts[v]), n = parts.reduce((a, v) => a + counts[v], 0);
+  const pts = parts.reduce((a, v) => a + counts[v] * POINTS[v], 0);
+  const skipped = UNSCORED.reduce((a, v) => a + (counts[v] || 0), 0);
+  return { n, skipped, score: n ? pts / n : null, text: parts.map((v) => `${counts[v]} ${VLABEL[v].toLowerCase()} × ${POINTS[v]}`).join(" + ")
+    + ` = ${+pts.toFixed(2)} points ÷ ${n} claims = ${(pts / n).toFixed(2)}` };
+}
+// Rank by total airtime across the year (sum of monthly mentions per hour).
+const TOPICS = D.themes.rows.filter((r) => TOPIC_THEMES[r.theme])
+  .map((r) => ({ name: r.theme, air: r.values.reduce((a, b) => a + b, 0) / r.values.length,
+                 claims: D.claims.filter((c) => TOPIC_THEMES[r.theme].includes(c.th)).sort((a, b) => a.d.localeCompare(b.d)) }))
+  .sort((a, b) => b.air - a.air);
+TOPICS.push({ name: "All topics", air: null, claims: [...D.claims] });
+// Sort by outcome: right -> wrong (or the reverse). Unscored claims always go last; ties break by date.
+const RANK = { right: 0, mostly_right: 1, mixed: 2, mostly_wrong: 3, wrong: 4 };
+let curTopic = TOPICS[0].name, worstFirst = false;
+const byOutcome = (a, b) => {
+  const ra = RANK[a.v] ?? 99, rb = RANK[b.v] ?? 99;
+  if (ra !== rb) return ra === 99 ? 1 : rb === 99 ? -1 : (worstFirst ? rb - ra : ra - rb);
+  return a.d.localeCompare(b.d);
+};
+function srcLinks(c) {
+  return c.src.flatMap((u, i) => [i ? " · " : "",
+    /^https?:\/\//.test(u) ? h("a", { href: u, target: "_blank", rel: "noopener noreferrer" }, new URL(u).hostname.replace(/^www\./, "")) : u]);
+}
+function claimDetail(c) {
+  return h("td", { colspan: "4" },
+    h("div", {}, h("strong", {}, "Quote: "), "“" + c.q + "”"),
+    h("div", {}, h("strong", {}, "What happened: "), c.o),
+    h("div", {}, h("strong", {}, "Why this verdict: "), c.why),
+    h("div", {}, h("strong", {}, "Episode: "), c.t),
+    h("div", {}, h("strong", {}, "Sources: "), ...srcLinks(c)));
+}
+function selectTopic(name) {
+  curTopic = name;
+  document.querySelectorAll("#topicTabs button").forEach((b) => b.setAttribute("aria-selected", String(b.dataset.t === name)));
+  const t = TOPICS.find((x) => x.name === name), all = t.claims;
+  const counts = {}; all.forEach((c) => (counts[c.v] = (counts[c.v] || 0) + 1));
+  const m = scoreMath(counts), right = (counts.right || 0) + (counts.mostly_right || 0), wrong = (counts.wrong || 0) + (counts.mostly_wrong || 0);
+  const sc = h("div", { class: "score" }, (m.n ? m.score.toFixed(2) : "–"));
+  hoverable(sc, "How this score is computed", () => [m.text, m.skipped ? `${m.skipped} more claim(s) not scored` : ""]);
+  const head = h("div", { class: "topichead" },
+    h("div", {}, h("strong", {}, name), (t.air != null ? ` · ${t.air.toFixed(1)} mentions/hour on average` : "") + ` · ${all.length} graded claims`,
+      h("div", { class: "muted small" }, `${right} right or mostly right, ${counts.mixed || 0} mixed, ${wrong} wrong or mostly wrong, ${m.skipped} not scored`)),
+    h("div", { class: "stack" }, ...VERDICTS.filter((v) => counts[v]).map((v) => {
+      const seg = h("div", { class: "seg" + (v === "mixed" ? " mixed" : ""), style: `flex:${counts[v]};background:${vcolor(v)}` });
+      hoverable(seg, VLABEL[v], () => [`${counts[v]} of ${m.n} scored claims`]); seg.removeAttribute("tabindex");
+      return seg; })),
+    sc);
+  const q = $("#q").value.toLowerCase().trim();
+  const cs = all.filter((c) => !q || (c.c + " " + c.sp + " " + c.s + " " + c.t).toLowerCase().includes(q)).sort(byOutcome);
+  const tbody = h("tbody");
+  for (const c of cs) {
+    const tr = h("tr", { class: "claimrow" }, h("td", { style: "white-space:nowrap" }, fmtDate(c.d)), h("td", {}, who(c)), h("td", {}, c.c), h("td", {}, chip(c.v)));
+    let open = null;
+    tr.onclick = () => { if (open) { open.remove(); open = null; return; } open = h("tr", { class: "expand" }, claimDetail(c)); tr.after(open); };
+    tbody.append(tr);
+  }
+  $("#topicPanel").replaceChildren(head, h("div", { class: "legend" }, ...VERDICTS.map((v) => h("span", {},
+      h("span", { class: "sw" + (v === "mixed" ? " mixed" : ""), style: `background:${vcolor(v)}` }), VLABEL[v]))),
+    h("div", { class: "small muted", style: "margin:6px 0" }, q ? `${cs.length} of ${all.length} claims match` : ""),
+    h("div", { class: "tablewrap", style: "max-height:520px" }, h("table", {},
+      h("thead", {}, h("tr", {}, h("th", {}, "Date"), h("th", {}, "Speaker"), h("th", {}, "Claim"),
+        // Header spells out the current sort order; clicking it flips the order like the toggle buttons.
+        h("th", { class: "sortable", title: "Click to reverse", "aria-sort": worstFirst ? "ascending" : "descending", onclick: () => setSort(!worstFirst) },
+          "Verdict ", h("span", { class: "sortdir" }, worstFirst ? "Wrong → Right ↓" : "Right → Wrong ↓")))), tbody)));
+}
+$("#topicTabs").replaceChildren(...TOPICS.map((t) => h("button", { role: "tab", "data-t": t.name, onclick: () => selectTopic(t.name) },
+  `${t.name} (${t.claims.length})`)));
+$("#q").addEventListener("input", () => selectTopic(curTopic));
+const setSort = (w) => { worstFirst = w; $("#sortBest").setAttribute("aria-pressed", String(!w)); $("#sortWorst").setAttribute("aria-pressed", String(w)); selectTopic(curTopic); };
+$("#sortBest").onclick = () => setSort(false); $("#sortWorst").onclick = () => setSort(true);
+$("#heatNums").addEventListener("change", () => heatmap());
+heatmap();
+selectTopic(curTopic);
+
+// ---------- reality line chart ----------
+function realityChart(el, key) {
+  const R = D.reality[key], W = 860, H = 280, L = 52, Rm = 20, T = 30, B = 34;
+  const svg = s("svg", { viewBox: `0 0 ${W} ${H}`, role: "img", "aria-label": R.label });
+  const [y0, y1] = R.domain, Y = (v) => T + (1 - (v - y0) / (y1 - y0)) * (H - T - B), X = (d) => yearX(d, L, W - Rm);
+  const fmt = (v) => R.fmt === "$" ? "$" + v : R.fmt === "%" ? v + "%" : String(v);
+  svg.append(s("text", { class: "title", x: L, y: 14 }, R.label));
+  // "nice" ticks: step of 1, 2 or 5 x 10^k giving about 5 gridlines
+  const raw = (y1 - y0) / 5, mag = Math.pow(10, Math.floor(Math.log10(raw)));
+  const step = [1, 2, 5, 10].map((m) => m * mag).find((st) => st >= raw);
+  for (let v = Math.ceil(y0 / step) * step; v <= y1 + 1e-9; v += step) { const y = Y(v);
+    svg.append(s("line", { x1: L, x2: W - Rm, y1: y, y2: y, stroke: "var(--grid)" }));
+    svg.append(s("text", { x: L - 8, y: y + 4, "text-anchor": "end" }, fmt(+v.toFixed(step < 1 ? 1 : 0)))); }
+  monthAxis(svg, L, W - Rm, H - B + 4);
+  for (const [v, label] of R.refs) {
+    svg.append(s("line", { x1: L, x2: W - Rm, y1: Y(v), y2: Y(v), stroke: "var(--ref)", "stroke-width": 1.5, "stroke-dasharray": "5 4" }));
+    svg.append(s("text", { x: W - Rm, y: Y(v) - 6, "text-anchor": "end", style: "fill:var(--ref);font-size:11.5px;font-weight:600" }, label));
+  }
+  const pts = R.points;
+  let d = "";
+  pts.forEach(([dt, v], i) => {
+    const x = X(dt), y = Y(v);
+    if (R.step && i > 0) d += ` H${x} V${y}`; else d += (i ? " L" : "M") + x + " " + y;
+  });
+  svg.append(s("path", { d, fill: "none", stroke: "var(--line)", "stroke-width": 2, "stroke-dasharray": R.step ? "" : "3 4" }));
+  const dot = (dt, v, label, color) => {
+    if (!label) return;
+    const g = s("g"), x = X(dt), y = Y(v);
+    g.append(s("circle", { cx: x, cy: y, r: 14, fill: "transparent" }));
+    g.append(s("circle", { cx: x, cy: y, r: 5, fill: color, stroke: "var(--surface-1)", "stroke-width": 2 }));
+    hoverable(g, `${fmtDate(dt)} · ${fmt(v)}`, () => [label]);
+    svg.append(g);
+  };
+  pts.forEach(([dt, v, label]) => dot(dt, v, label, "var(--line)"));
+  (R.extra || []).forEach(([dt, v, label]) => {
+    dot(dt, v, label, "var(--extra)");
+    svg.append(s("text", { x: X(dt) + 9, y: Y(v) + 16, style: "fill:var(--extra);font-size:11px;font-weight:600" }, label));
+  });
+  el.replaceChildren(svg);
+}
+
+// ---------- legend ----------
+$("#verdictLegend").replaceChildren(...VERDICTS.map((v) => h("span", {}, h("span", { class: "sw" + (v === "mixed" ? " mixed" : ""), style: `background:${vcolor(v)}` }), VLABEL[v])));
+
+// ---------- verdict timeline: weekly diverging bars (right up, wrong down) ----------
+(function verdictTimeline() {
+  const W = 860, L = 70, R = 8, T = 10, plotH = 200, DAY = 864e5, J1 = Date.parse("2026-01-01");
+  const wk = (d) => Math.floor((Date.parse(d) - J1) / DAY / 7);
+  const iso = (t) => new Date(t).toISOString().slice(0, 10);
+  const bins = Array.from({ length: 53 }, (_, i) => ({ start: iso(J1 + i * 7 * DAY), counts: {}, claims: [] }));
+  for (const c of D.claims) {
+    if (!(c.v in POINTS)) continue;                       // unscored claims aren't drawn
+    const b = bins[wk(c.d)];
+    b.counts[c.v] = (b.counts[c.v] || 0) + 1;
+    b.claims.push(c);
+  }
+  const n = (b, v) => b.counts[v] || 0;
+  // Diverging stack: mixed is split half above / half below the line, then the milder verdict, then the strong one outermost.
+  const up = (b) => n(b, "mixed") / 2 + n(b, "mostly_right") + n(b, "right");
+  const down = (b) => n(b, "mixed") / 2 + n(b, "mostly_wrong") + n(b, "wrong");
+  const maxUp = Math.ceil(Math.max(...bins.map(up)) / 5) * 5, maxDown = Math.max(5, Math.ceil(Math.max(...bins.map(down)) / 5) * 5);
+  const u = plotH / (maxUp + maxDown), y0 = T + maxUp * u;   // px per claim, and the baseline
+  const H = y0 + maxDown * u + 64;
+  const svg = s("svg", { viewBox: `0 0 ${W} ${H}`, role: "img", "aria-label": "Right and wrong calls per week of 2026" });
+  for (let k = -maxDown; k <= maxUp; k += 5) {               // gridlines every 5 claims
+    const y = y0 - k * u;
+    svg.append(s("line", { x1: L, x2: W - R, y1: y, y2: y, stroke: k ? "var(--grid)" : "var(--text-secondary)" }));
+    if (k) svg.append(s("text", { x: L - 8, y: y + 4, "text-anchor": "end" }, Math.abs(k)));
+  }
+  // Direction labels sit right beside the zero line, clear of the gridline numbers.
+  svg.append(s("text", { x: 0, y: y0 - 5, style: "fill:var(--text-primary);font-size:12px" }, "▲ right"));
+  svg.append(s("text", { x: 0, y: y0 + 15, style: "fill:var(--text-primary);font-size:12px" }, "▼ wrong"));
+  // Tooltip: kept tiny — up to 4 claims, one line each (cut with …), best verdict first, each with its verdict dot.
+  const TIP_MAX = 4;
+  const tipLines = (b) => {
+    const cs = [...b.claims].sort((a, c) => RANK[a.v] - RANK[c.v] || a.d.localeCompare(c.d));
+    const lines = cs.slice(0, TIP_MAX).map((c) => h("div", { class: "tm", style: "margin:2px 0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:300px" },
+      h("span", { class: "sw" + (c.v === "mixed" ? " mixed" : ""), title: VLABEL[c.v], style: `background:${vcolor(c.v)};display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:6px` }), c.c));
+    if (cs.length > TIP_MAX) lines.push(h("div", { class: "tm" }, `+ ${cs.length - TIP_MAX} more`));
+    return lines;
+  };
+  bins.forEach((b, i) => {
+    const xa = yearX(b.start, L, W - R), xb = yearX(iso(J1 + (i + 1) * 7 * DAY), L, W - R), x = xa + 1, w = Math.max(1, xb - xa - 2);
+    if (!b.claims.length) return;
+    const g = s("g");
+    g.append(s("rect", { x: xa, y: T, width: xb - xa, height: maxUp * u + maxDown * u, fill: "transparent" }));  // big hover target
+    const seg = (v, from, cnt, dir) => { if (!cnt) return from;
+      const hgt = cnt * u, y = dir > 0 ? from - hgt : from;
+      g.append(s("rect", { x, y, width: w, height: hgt, fill: vcolor(v), stroke: v === "mixed" ? "var(--mixed-stroke)" : "none", "stroke-width": .5 }));
+      return dir > 0 ? y : y + hgt; };
+    let yu = seg("mixed", y0, n(b, "mixed") / 2, 1); yu = seg("mostly_right", yu, n(b, "mostly_right"), 1); seg("right", yu, n(b, "right"), 1);
+    let yd = seg("mixed", y0, n(b, "mixed") / 2, -1); yd = seg("mostly_wrong", yd, n(b, "mostly_wrong"), -1); seg("wrong", yd, n(b, "wrong"), -1);
+    hoverable(g, `Week of ${fmtDate(b.start)}`, () => tipLines(b));
+    g.removeAttribute("tabindex");
+    svg.append(g);
+  });
+  // Rug: one tick per episode publish date, just under the plot.
+  const yr = y0 + maxDown * u + 4;
+  new Set(D.claims.map((c) => c.d)).forEach((d) => { const x = yearX(d, L, W - R);
+    svg.append(s("line", { x1: x, x2: x, y1: yr, y2: yr + 6, stroke: "var(--text-secondary)", "stroke-opacity": .6 })); });
+  monthAxis(svg, L, W - R, yr + 12);
+  // Monthly average grade under the month labels.
+  svg.append(s("text", { x: L - 8, y: yr + 44, "text-anchor": "end" }, "avg. grade"));
+  MONTHS.forEach((_, i) => {
+    const mm = String(i + 1).padStart(2, "0"), cn = {};
+    D.claims.forEach((c) => { if (c.d.slice(5, 7) === mm) cn[c.v] = (cn[c.v] || 0) + 1; });
+    const sm = scoreMath(cn); if (!sm.n) return;
+    svg.append(s("text", { x: yearX(`2026-${mm}-01`, L, W - R) + 3, y: yr + 44, style: "fill:var(--text-primary);font-variant-numeric:tabular-nums" }, sm.score.toFixed(2)));
+  });
+  $("#verdictTimeline").replaceChildren(svg);
+  $("#tlLegend").replaceChildren(...VERDICTS.map((v) => h("span", {}, h("span", { class: "sw" + (v === "mixed" ? " mixed" : ""), style: `background:${vcolor(v)}` }), VLABEL[v])));
+})();
+
+// ---------- scorecard bars ----------
+(function bars() {
+  const box = $("#scoreBars");
+  const stories = D.storylines.filter((x) => x.n_scored >= 4 && !x.storyline.startsWith("(")).sort((a, b) => b.score - a.score);
+  { const top = stories[0], m = scoreMath(top.verdicts);
+    $("#scoreExample").replaceChildren(h("strong", {}, "Example, the top row: "), `“${top.storyline}” has ${m.n + m.skipped} graded claims. `,
+      `${m.text}.`, m.skipped ? ` The other ${m.skipped} weren't scored.` : ""); }
+  for (const st of stories) {
+    const row = h("div", { class: "row", role: "button", tabindex: "0", "aria-expanded": "false" },
+      h("div", { class: "name", title: st.storyline }, st.storyline),
+      h("div", { class: "stack" }, ...VERDICTS.filter((v) => st.verdicts[v]).map((v) => {
+        const seg = h("div", { class: "seg" + (v === "mixed" ? " mixed" : ""), style: `flex:${st.verdicts[v]};background:${vcolor(v)}` });
+        hoverable(seg, VLABEL[v], () => [`${st.verdicts[v]} of ${st.n_scored} scored claims`]);
+        seg.removeAttribute("tabindex");
+        return seg;
+      })),
+      (() => { const sc = h("div", { class: "score" }, st.score.toFixed(2)), m = scoreMath(st.verdicts);
+        hoverable(sc, "How this score is computed", () => [m.text, m.skipped ? `${m.skipped} more claim(s) not scored` : ""]);
+        return sc; })());
+    const detail = h("div", { class: "detail", hidden: "" });
+    const toggle = () => {
+      const open = detail.hidden; detail.hidden = !open; row.setAttribute("aria-expanded", String(open));
+      if (open && !detail.childElementCount) {
+        const cs = D.claims.filter((c) => c.s === st.storyline);
+        detail.append(h("p", { class: "muted" }, st.desc),
+          h("ul", {}, ...cs.map((c) => h("li", {}, h("strong", {}, `${fmtDate(c.d)} · ${who(c)}: `), c.c, " ", chip(c.v),
+            h("div", { class: "muted small" }, c.o)))));
+      }
+    };
+    row.addEventListener("click", toggle);
+    row.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); toggle(); } });
+    box.append(row, detail);
+  }
+})();
+
+// ---------- cards ----------
+// The claim text is a paraphrase written during extraction, so it is NOT shown in quotation marks.
+function card(c) {
+  return h("div", { class: "call" },
+    h("div", { class: "claim" }, c.c),
+    h("div", { class: "by" }, h("strong", {}, who(c)), ` · ${fmtDate(c.d)} · ${c.t}`),
+    h("details", { class: "out" }, h("summary", {}, "What happened"),
+      h("div", { style: "margin-top:6px" }, c.o),
+      c.src.length ? h("div", { style: "margin-top:4px" }, "News: ", ...srcLinks(c)) : null));
+}
+function cardList(el, items, initial = 6) {
+  const render = (all) => {
+    el.replaceChildren(...(all ? items : items.slice(0, initial)).map(card));
+    if (!all && items.length > initial)
+      el.after(Object.assign(h("button", { class: "more" }, `Show all ${items.length}`), { onclick: (e) => { e.target.remove(); render(true); } }));
+  };
+  render(false);
+}
+cardList($("#calledCards"), D.called.map((i) => D.claims[i]), 10);
+cardList($("#missCards"), D.claims.filter((c) => c.v === "wrong"));
+
+// ---------- roles & speakers ----------
+function speakerBars(list) {
+  $("#speakerBars").replaceChildren(...list.map((x) => h("div", { class: "hbar", style: "grid-template-columns:180px 1fr 90px" },
+    h("div", {}, x.speaker), h("div", {}, h("div", { class: "b", style: `width:${x.score * 100}%` })), h("div", { class: "n" }, `${x.score.toFixed(2)} · n=${x.n_scored}`))));
+}
+const spk = [...D.speakers].sort((a, b) => b.score - a.score || b.n_scored - a.n_scored);
+$("#spkTop").onclick = () => speakerBars(spk.slice(0, 12));
+$("#spkBottom").onclick = () => speakerBars(spk.slice(-12).reverse());
+speakerBars(spk.slice(0, 12));
+
+// ---------- fun ----------
+// Paged quote list: shuffle once per visit, then step through 5 at a time with Previous / Next.
+function pagedQuotes(list, pager, items, meta, per = 5) {
+  const order = [...items].sort(() => Math.random() - .5), pages = Math.ceil(order.length / per);
+  let p = 0;
+  const prev = h("button", { onclick: () => go(p - 1) }, "← Previous"), next = h("button", { onclick: () => go(p + 1) }, `Next ${per} →`);
+  const count = h("span", { class: "n" });
+  const go = (k) => {
+    p = Math.max(0, Math.min(pages - 1, k));
+    list.replaceChildren(...order.slice(p * per, p * per + per).map((m) =>
+      h("li", {}, h("div", { class: "q" }, "“" + m.q + "”"), h("div", { class: "m" }, meta(m)))));
+    prev.disabled = p === 0; next.disabled = p === pages - 1;
+    count.textContent = `${p * per + 1}–${Math.min(order.length, (p + 1) * per)} of ${order.length}`;
+  };
+  pager.replaceChildren(prev, next, count);
+  go(0);
+}
+pagedQuotes($("#momentList"), $("#momentPager"), D.moments, (m) => `${m.ctx} — ${m.t} (${fmtDate(m.d)})`);
+pagedQuotes($("#analogyList"), $("#analogyPager"), D.analogies, (m) => `${m.sp} — ${m.t} (${fmtDate(m.d)})`);
+
+// ---------- theme toggle: re-render charts that read computed colors ----------
+$("#themeToggle").onclick = () => {
+  const cur = document.documentElement.getAttribute("data-theme");
+  const dark = cur ? cur === "dark" : matchMedia("(prefers-color-scheme: dark)").matches;
+  document.documentElement.setAttribute("data-theme", dark ? "light" : "dark");
+  heatmap(); // the only chart that bakes computed colors into its SVG; the rest use CSS vars
+};
+</script>
+</body>
+</html>

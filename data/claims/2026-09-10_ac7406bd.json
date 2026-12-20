@@ -1,0 +1,96 @@
+{
+  "slug": "2026-09-10_ac7406bd",
+  "date": "2026-09-10",
+  "title": "The Rise of Organized Retail Crime at Big Box Stores",
+  "guests": [{"name": "Scott Glenn", "affiliation": "The Home Depot (VP of Asset Protection)"}],
+  "summary": "Glenn argues organized retail crime, run by professional boosters and fences and resold via peer-to-peer marketplaces, has become more lucrative, pervasive and dangerous since 2018, and is underreported in official crime data. Retailers accept locking up products and weigh costly tech against shrink, while a bipartisan federal bill (CORCA) is poised to finally dedicate federal resources.",
+  "themes": ["real_economy_labor", "us_politics", "other"],
+  "claims": [
+    {
+      "speaker": "Scott Glenn",
+      "speaker_role": "guest",
+      "theme": "real_economy_labor",
+      "subject": "Retail shrink and organized retail crime",
+      "claim": "Organized retail crime has become more lucrative, pervasive and dangerous, and retail shrink figures in the tens of billions are drifting up and have been underreported since COVID.",
+      "quote": "I believe they're starting to drift up. And I also believe since COVID, they've been underreported.",
+      "kind": "thesis",
+      "horizon": "",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Scott Glenn",
+      "speaker_role": "guest",
+      "theme": "us_politics",
+      "subject": "Combating Organized Retail Crime Act (CORCA)",
+      "claim": "The bipartisan CORCA, attached to the NDAA and passed by the House, will be passed by the Senate and signed by the president, giving the first dedicated federal resources against organized retail crime.",
+      "quote": "It's passed the House. It has been attached to the NDAA. It's waiting on the Senate to sign it or to pass it. The president will sign it.",
+      "kind": "forecast",
+      "horizon": "pending Senate NDAA action",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Scott Glenn",
+      "speaker_role": "guest",
+      "theme": "us_politics",
+      "subject": "Peer-to-peer marketplace loophole in INFORM Act",
+      "claim": "Stolen goods have moved from Amazon and eBay to Craigslist and Facebook Marketplace because the 2023 INFORM Act left peer-to-peer resellers uncovered, and those platforms won't police sellers unless forced.",
+      "quote": "There was a loophole in that bill that did not cover the peer-to-peer resellers.",
+      "kind": "thesis",
+      "horizon": "",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Scott Glenn",
+      "speaker_role": "guest",
+      "theme": "other",
+      "subject": "Retail RFID anti-theft adoption",
+      "claim": "RFID anti-theft technology remains too expensive to scale in stores because of reader hardware costs, though costs may change in a few years.",
+      "quote": "It is truly the hardware capabilities to be able to put it everywhere you want to be able to read the way you want it to. It's it's still a very expensive technology to this point. Three years from now, who knows?",
+      "kind": "forecast",
+      "horizon": "next three years",
+      "specificity": "vague",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Scott Glenn",
+      "speaker_role": "guest",
+      "theme": "real_economy_labor",
+      "subject": "Supply chain cargo theft",
+      "claim": "Cargo theft via diversion, trailer break-ins, fraudulent paperwork and rail yard raids is growing, with AI helping criminals forge documents; the schemes are old but the volume is new.",
+      "quote": "it's not necessarily the scheme that's new. It's the volume that seems to be new because it's a very difficult thing to go after.",
+      "kind": "thesis",
+      "horizon": "",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Scott Glenn",
+      "speaker_role": "guest",
+      "theme": "real_economy_labor",
+      "subject": "Retail lockups and sales",
+      "claim": "Locking up merchandise does not necessarily cut sales and in many categories increases them because the product is actually in stock.",
+      "quote": "There are some categories where that is true. There's also many, many categories where actually sales go up because you're in stock.",
+      "kind": "thesis",
+      "horizon": "",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Tracy Alloway",
+      "speaker_role": "host",
+      "theme": "other",
+      "subject": "Retail crime and technology",
+      "claim": "Theft will never go away because crime finds new forms, shifting from shoplifting to online and supply chain fraud, and edge AI surveillance will be implemented whether or not people like it.",
+      "quote": "the crime finds a way and new forms of crime will emerge.",
+      "kind": "forecast",
+      "horizon": "long run",
+      "specificity": "vague",
+      "checkable_by_dec_2026": false
+    }
+  ],
+  "best_analogy": {"speaker": "Scott Glenn", "quote": "We are a hardware store with basically a Faraday cage of steel throughout our stores."},
+  "funny_moment": {"quote": "Right, the misaligned robot security guard. That bolt over there is really shiny.", "context": "Closing banter about robot security guards turning into shoplifters."}
+}

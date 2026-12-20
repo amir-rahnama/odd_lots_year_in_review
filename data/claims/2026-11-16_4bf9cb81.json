@@ -1,0 +1,132 @@
+{
+  "slug": "2026-11-16_4bf9cb81",
+  "date": "2026-11-16",
+  "title": "The Impossible Trilemma That Hangs Over the Nvidia Crisis",
+  "guests": [{"name": "Tian Yang", "affiliation": "Variant Perception"}],
+  "summary": "Yang argues the US-China rivalry forces states to fund guns (AI/military) and butter (entitlements) at once, so the leg that historically gives way is sound money, producing a 1960s-style inflation, financial repression and capital-control backdrop. He thinks sovereign national security motives will keep a floor under AI spending, with governments eventually backstopping financing for the top labs and picking winners, while shocks like the Iran war and Jensen Huang's exit make financing harder.",
+  "themes": ["rates_bonds_fiscal", "ai_industry", "geopolitics_other", "inflation"],
+  "claims": [
+    {
+      "speaker": "Tian Yang",
+      "speaker_role": "guest",
+      "theme": "rates_bonds_fiscal",
+      "subject": "Guns, butter and sound money",
+      "claim": "Faced with non-negotiable guns spending and butter spending, history shows the leg that gives way is sound money, putting the US on a 1960s-style path.",
+      "quote": "then history shows that typically the leg that gives way is sound money.",
+      "kind": "thesis",
+      "horizon": "multi-year",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Tian Yang",
+      "speaker_role": "guest",
+      "theme": "rates_bonds_fiscal",
+      "subject": "Financial repression and capital controls",
+      "claim": "Financial repression of 4-5% inflation with suppressed rates could work, but the uncomfortable part for asset owners is a slow creep toward capital controls and restrictions on goods flows.",
+      "quote": "But the angle maybe we don't talk about as much that's going to be uncomfortable for asset owners is the potential for capital controls.",
+      "kind": "forecast",
+      "horizon": "multi-year",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Tian Yang",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "AI financing and government backstop",
+      "claim": "If private AI financing markets struggle, governments will probably step in to backstop the top frontier labs, changing who wins and loses.",
+      "quote": "And if the financing market struggles, I think the governments probably will step in and backstop.",
+      "kind": "forecast",
+      "horizon": "if financing stresses",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Tian Yang",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "AI capex",
+      "claim": "National-security motives will keep a floor under AI spending regardless of what private-market economics support.",
+      "quote": "Pure national defense and geopolitical security will keep a floor under AI spending regardless of what the market supports.",
+      "kind": "thesis",
+      "horizon": "multi-year",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Tian Yang",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "AI frontier lab investing",
+      "claim": "Under sovereign-backed AI investment, weaker frontier labs without enough compute are poor investments while the top labs and domestic suppliers win.",
+      "quote": "if you bought, you know, the fifth frontier AI lab that doesn't have enough compute, I don't think that's a good investment, right?",
+      "kind": "thesis",
+      "horizon": "multi-year",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Tian Yang",
+      "speaker_role": "guest",
+      "theme": "inflation",
+      "subject": "AI and inflation",
+      "claim": "AI is long-term deflationary, but each geopolitical or domestic shock in the near term is inflationary, making long-end bond trades hard.",
+      "quote": "I think the evidence probably suggests AI in the long term is deflationary.",
+      "kind": "thesis",
+      "horizon": "long term",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Tian Yang",
+      "speaker_role": "guest",
+      "theme": "commodities_metals",
+      "subject": "gold price",
+      "claim": "Gold is currently pressured by higher interest rates and meme-like trading, but the underlying sound-money pressures could eventually pop even if that takes a while.",
+      "quote": "It may take a while before that truly explodes.",
+      "kind": "forecast",
+      "horizon": "multi-year",
+      "specificity": "vague",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Tian Yang",
+      "speaker_role": "guest",
+      "theme": "fed_policy",
+      "subject": "Fed chair / Fed independence",
+      "claim": "Warsh is not Arthur Burns and could be this generation's William McChesney Martin, adjusting policy at the margin by hiking against political wishes.",
+      "quote": "Walsh is not Arthur Burns, but Walsh could be this generation's Martin",
+      "kind": "forecast",
+      "horizon": "Warsh's tenure",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Tracy Alloway",
+      "speaker_role": "host",
+      "theme": "china",
+      "subject": "China domestic consumption",
+      "claim": "Contrary to common wisdom, China doesn't actually want to boost domestic consumption.",
+      "quote": "people always talk about, oh, China wants to boost domestic consumption. I don't think they do.",
+      "kind": "thesis",
+      "horizon": "ongoing",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Joe Weisenthal",
+      "speaker_role": "host",
+      "theme": "geopolitics_other",
+      "subject": "Guns, butter and sound money",
+      "claim": "With hot inflation, two wars, US-China tension and AI spending, something has to give, though he doesn't know what.",
+      "quote": "it feels like something kind of got to give here.",
+      "kind": "thesis",
+      "horizon": "ongoing",
+      "specificity": "vague",
+      "checkable_by_dec_2026": false
+    }
+  ],
+  "best_analogy": {"speaker": "Tian Yang", "quote": "it's a marathon to have to keep financing the government, but every auction is a sprint."},
+  "funny_moment": {"quote": "I fell asleep during the movie, by the way. So I don't remember any of this.", "context": "Tracy admits she slept through Oppenheimer when the guest compares Jensen Huang to Oppenheimer."}
+}

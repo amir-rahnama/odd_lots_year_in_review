@@ -1,0 +1,96 @@
+{
+  "slug": "2026-02-19_76d0c28e",
+  "date": "2026-02-19",
+  "title": "Jared Sleeper on Which Software Companies Will Survive the \"SaaSpocalypse\"",
+  "guests": [{"name": "Jared Sleeper", "affiliation": "Avenir"}],
+  "summary": "The software selloff is driven by terminal-value fear about AI rather than current fundamentals, which have held up (median growth ~18%, net retention ~110%). But GAAP profitability is thin because of stock-based comp, so there is no valuation floor, and Sleeper expects layoffs and a company-by-company stock-picker's market.",
+  "themes": ["software_saas", "ai_jobs_economy", "equities_valuation"],
+  "claims": [
+    {
+      "speaker": "Jared Sleeper",
+      "speaker_role": "guest",
+      "theme": "software_saas",
+      "subject": "SaaS fundamentals vs AI terminal value fear",
+      "claim": "The software selloff reflects fear about long-run terminal value, not current results, which have held up: median growth is steady at about 18% and net retention about 110%.",
+      "quote": "it's very hard to argue that this is something that's happening today and showing up in the numbers.",
+      "kind": "thesis",
+      "horizon": "2026 earnings",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Jared Sleeper",
+      "speaker_role": "guest",
+      "theme": "software_saas",
+      "subject": "SaaS layoffs",
+      "claim": "He expects big layoffs across public software companies, as management teams respond to price signals and need to free up money to pay top AI-fluent talent.",
+      "quote": "Great question. I think we will. I think we've seen that management teams do respond to price signals.",
+      "kind": "forecast",
+      "horizon": "near term, 2026",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Jared Sleeper",
+      "speaker_role": "guest",
+      "theme": "software_saas",
+      "subject": "Software stock-based compensation and GAAP profitability",
+      "claim": "Excluding stock comp flatters software profitability; the median public software company earns only about a 5% non-GAAP net margin, so there is no valuation floor.",
+      "quote": "the median public software company has a 5% non-GAAP net income margin, which is not enough to value the companies on.",
+      "kind": "thesis",
+      "horizon": "current",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Jared Sleeper",
+      "speaker_role": "guest",
+      "theme": "ai_jobs_economy",
+      "subject": "AI and software engineer jobs",
+      "claim": "He is not bearish on demand for software engineers for the next three to five years because software demand is elastic and each engineer is more productive; beyond that it is hard to tell.",
+      "quote": "I'm not necessarily bearish on the demand for software engineers, at least for the next, you know, three to five years beyond that, if things get weird, hard to tell.",
+      "kind": "forecast",
+      "horizon": "next 3-5 years",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Jared Sleeper",
+      "speaker_role": "guest",
+      "theme": "software_saas",
+      "subject": "Software stock picking vs sector",
+      "claim": "Outcomes will diverge by company: enterprise software with heavy customization is most exposed, while SMB and trusted-brand products like DocuSign are relatively insulated, making it a stock-picker's market.",
+      "quote": "It's definitely a stock pickers market where there's some that are either relatively immune or have a chance to benefit. And there's others that could be in real trouble.",
+      "kind": "thesis",
+      "horizon": "2026 onward",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Jared Sleeper",
+      "speaker_role": "guest",
+      "theme": "software_saas",
+      "subject": "AI results-based pricing for software",
+      "claim": "Software companies that sell outcomes (like closed support tickets) rather than seats can raise total pricing by orders of magnitude, as Intercom's Fin has re-accelerated its business.",
+      "quote": "if you're able to do that, you get much, much higher pricing in total dollars than you did before. Orders of magnitude in some cases.",
+      "kind": "thesis",
+      "horizon": "2026-2027",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Joe Weisenthal",
+      "speaker_role": "host",
+      "theme": "software_saas",
+      "subject": "Software sector sell-off and code cost",
+      "claim": "Joe argues that cheaper code generation is also a benefit to software companies, since writing software is a cost center, so lower code costs do not clearly mean the companies are worth less.",
+      "quote": "writing software is a cost center for these companies, right? If you're Salesforce and you can trivially reduce the cost of building software, That's also a benefit for you.",
+      "kind": "thesis",
+      "horizon": "2026",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    }
+  ],
+  "best_analogy": {"speaker": "Jared Sleeper", "quote": "I think about it like almost a transition from brick and mortar retail to e-commerce where you have a brand new way of doing business. And you have a bunch of legacy companies."},
+  "funny_moment": {"quote": "I'm getting mine set up on a Mac mini with a hammer next to it.", "context": "Joe/Tracy banter about installing the Clawdbot agent and the risk of giving AI access to everything."}
+}

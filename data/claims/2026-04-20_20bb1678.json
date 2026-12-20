@@ -1,0 +1,84 @@
+{
+  "slug": "2026-04-20_20bb1678",
+  "date": "2026-04-20",
+  "title": "Jack McClendon on Why It's So Hard to Create a New American Oil Boom",
+  "guests": [{"name": "Jack McClendon", "affiliation": "Siena Natural Resources"}],
+  "summary": "McClendon argues the US shale industry has been burned by boom-bust cycles and now prioritizes capital discipline, so a price spike will not trigger a drilling surge unless WTI stays above $80 for months. He also argues that rising oil prices quickly inflate service costs and that the administration's push for both more drilling and lower prices is self-contradictory.",
+  "themes": ["oil_energy", "us_politics", "iran_war"],
+  "claims": [
+    {
+      "speaker": "Jack McClendon",
+      "speaker_role": "guest",
+      "theme": "oil_energy",
+      "subject": "US shale production response",
+      "claim": "A meaningful US supply response requires WTI sustained above $80 for roughly four to eight months, after which production could grow 300,000-500,000 barrels a day.",
+      "quote": "I think if you saw a sustainable price above 80 over a prolonged period, maybe call it four to eight months, I think you would see a supply response.",
+      "kind": "forecast",
+      "horizon": "if WTI stays above $80 for 4-8 months",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Jack McClendon",
+      "speaker_role": "guest",
+      "theme": "oil_energy",
+      "subject": "WTI oil price",
+      "claim": "Oil will not return to the $50s or $60s after the spike, and a $70-75 price would be a sweet spot for producers.",
+      "quote": "I don't think we're going back to the 50s or 60s.",
+      "kind": "forecast",
+      "horizon": "after the Iran war price spike settles",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Jack McClendon",
+      "speaker_role": "guest",
+      "theme": "iran_war",
+      "subject": "Iran war and Strait of Hormuz reopening",
+      "claim": "The oil market is pricing in that the war is over, though he is skeptical anything has really changed about Hormuz access.",
+      "quote": "the market kind of clearly thinks that the war is over.",
+      "kind": "thesis",
+      "horizon": "April 2026",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Jack McClendon",
+      "speaker_role": "guest",
+      "theme": "oil_energy",
+      "subject": "US oil rig count and capital discipline",
+      "claim": "The industry is in wait-and-see mode; despite the price spike, producers are mostly paying down debt rather than rushing to add rigs, and growth of a million barrels a day per year is gone.",
+      "quote": "the days of a million barrel a day growth year over a year are largely gone.",
+      "kind": "thesis",
+      "horizon": "ongoing",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Jack McClendon",
+      "speaker_role": "guest",
+      "theme": "oil_energy",
+      "subject": "US oilfield service costs",
+      "claim": "Costs for his business are up 25-30% over five years, and service providers raise prices quickly when oil spikes but do not cut them as fast when it falls.",
+      "quote": "So costs in general are up, I would say, about 25% to 30%. for my business really over the last five years.",
+      "kind": "thesis",
+      "horizon": "past five years",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Jack McClendon",
+      "speaker_role": "guest",
+      "theme": "us_politics",
+      "subject": "Trump administration oil policy",
+      "claim": "Behind closed doors the oil industry is frustrated that Trump jawbones oil prices down while also calling for more drilling, which are in conflict.",
+      "quote": "behind closed doors, there's a lot of frustration in the industry of Trump actively kind of trying to jawbone oil prices down.",
+      "kind": "thesis",
+      "horizon": "2026",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    }
+  ],
+  "best_analogy": {"speaker": "Jack McClendon", "quote": "the difference between an oil man and a smart oil man is the smart oil man makes his money in oil and gas and then puts it in real estate."},
+  "funny_moment": {"quote": "as I said, my wife watched two episodes of me and she said, this is ridiculous.", "context": "Asked whether oil-patch wives dislike the sexualization in the show Landman, McClendon says his wife gave up after two episodes."}
+}

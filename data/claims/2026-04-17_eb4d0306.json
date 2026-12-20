@@ -1,0 +1,60 @@
+{
+  "slug": "2026-04-17_eb4d0306",
+  "date": "2026-04-17",
+  "title": "Planet Money Turned Everyday Annoyances Into an Economics Book",
+  "guests": [{"name": "Mary Childs", "affiliation": "Planet Money"}, {"name": "Alex Mayyasi", "affiliation": "Planet Money (contributor)"}],
+  "summary": "The Planet Money authors argue that everyday frustrations like expensive childcare and commodity-trap industries trace to specific economic mechanisms such as Baumol's cost disease and cartels. They also argue that economic progress is real but gains are no longer as broadly shared, which explains the gap between sentiment and data.",
+  "themes": ["real_economy_labor", "ai_jobs_economy", "food_agriculture"],
+  "claims": [
+    {
+      "speaker": "Mary Childs",
+      "speaker_role": "guest",
+      "theme": "real_economy_labor",
+      "subject": "Childcare costs and Baumol cost disease",
+      "claim": "Childcare is expensive yet low-margin because it is a non-scalable labor-intensive service whose workers can leave for higher-paying sectors, so it needs public intervention.",
+      "quote": "And so daycares, childcare centers have to operate at like razor thin margins just to be able to get, even though it's so expensive",
+      "kind": "thesis",
+      "horizon": "ongoing",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Tracy Allaway",
+      "speaker_role": "host",
+      "theme": "ai_jobs_economy",
+      "subject": "AI and white-collar jobs",
+      "claim": "If AI displaces white-collar work, displaced workers may migrate into bespoke human-labor jobs like childcare and home health care, easing the cost-disease labor shortage there.",
+      "quote": "does AI start to change this equation at all in the sense that, OK, the problem here is that you have a bunch of child care workers who see other industries that are making big productivity gains and higher salaries and they can leave.",
+      "kind": "forecast",
+      "horizon": "as AI spreads across white-collar sectors",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Alex Mayyasi",
+      "speaker_role": "guest",
+      "theme": "real_economy_labor",
+      "subject": "Gains from economic growth shared broadly",
+      "claim": "Sentiment is overly pessimistic relative to statistics, but it captures a real truth that economic gains are no longer as broadly shared in the US.",
+      "quote": "people are right that like the average worker is not benefiting as much from economic growth in the U.S. as they used to.",
+      "kind": "thesis",
+      "horizon": "past 5-10 years",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Joe Weisenthal",
+      "speaker_role": "host",
+      "theme": "housing_cities",
+      "subject": "US housing shortage and homebuilder coordination",
+      "claim": "More coordination among homebuilders after the financial crisis might have smoothed the boom-bust cycle that left the US with a big housing shortage.",
+      "quote": "What if there had been more coordination among homebuilders to curb both the upside and the downside, et cetera? Would that be more sustainable?",
+      "kind": "thesis",
+      "horizon": "retrospective",
+      "specificity": "vague",
+      "checkable_by_dec_2026": false
+    }
+  ],
+  "best_analogy": {"speaker": "Mary Childs", "quote": "It's like a bunch of people are going to have to get into home health care because they lose their white collar job."},
+  "funny_moment": {"quote": "and you click it and everyone just gets returned the same answer, home health care aid.", "context": "Mary pitches a joke vibe-coded website that tells everyone what their job will be post-AGI."}
+}

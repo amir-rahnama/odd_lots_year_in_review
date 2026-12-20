@@ -1,0 +1,75 @@
+{
+  "slug": "2026-05-25_5eda2c06",
+  "date": "2026-05-25",
+  "title": "What It Takes to Run One of London's Most Popular Pubs",
+  "guests": [
+    {"name": "Oisin Rogers", "affiliation": "The Devonshire (co-founder, publican)"},
+    {"name": "Ashley Palmer-Watts", "affiliation": "The Devonshire (co-founder, chef)"}
+  ],
+  "summary": "The Devonshire's founders argue that pub closures reflect lost footfall and competition for leisure time rather than a death of demand, and that value pricing, volume and atmosphere keep a big pub profitable. They say input costs only ever ratchet up, but pubs offset them through purchasing and production efficiency rather than menu price hikes.",
+  "themes": ["real_economy_labor", "inflation", "europe"],
+  "claims": [
+    {
+      "speaker": "Oisin Rogers",
+      "speaker_role": "guest",
+      "theme": "europe",
+      "subject": "UK pub industry outlook",
+      "claim": "Pubs are entering a golden age as people crave the shared, in-person experience in an era of screens and AI.",
+      "quote": "I think we're entering a golden age for pubs",
+      "kind": "forecast",
+      "horizon": "coming years",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Oisin Rogers",
+      "speaker_role": "guest",
+      "theme": "real_economy_labor",
+      "subject": "Gen Z drinking",
+      "claim": "The idea that young people no longer drink is massively exaggerated; 18-25s are still piling into pubs.",
+      "quote": "I think this whole story that young people don't drink has been massively exaggerated.",
+      "kind": "thesis",
+      "horizon": "ongoing",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Oisin Rogers",
+      "speaker_role": "guest",
+      "theme": "real_economy_labor",
+      "subject": "UK pub closures",
+      "claim": "Falling footfall, not margins, is the biggest threat to pubs; a pub selling hundreds of pints a day can absorb high costs.",
+      "quote": "I think footfall has been hit the most in pubs, and that's the big killer.",
+      "kind": "thesis",
+      "horizon": "ongoing",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Oisin Rogers",
+      "speaker_role": "guest",
+      "theme": "inflation",
+      "subject": "UK pub beer prices",
+      "claim": "Pint prices are rising at the same pace as always, and a 10 pound pint is not representative of where people actually want to drink.",
+      "quote": "But I think it's rising at the same steepness that it always has.",
+      "kind": "thesis",
+      "horizon": "ongoing",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Ashley Palmer-Watts",
+      "speaker_role": "guest",
+      "theme": "inflation",
+      "subject": "UK restaurant food costs",
+      "claim": "Beef and other ingredient costs have risen sharply and do not come back down, with fuel costs now pushing up seafood prices like scallops.",
+      "quote": "Nothing ever comes down, to be fair. Occasionally fish will come down, but pretty much we're now seeing the effects like the guys were saying earlier.",
+      "kind": "thesis",
+      "horizon": "ongoing",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    }
+  ],
+  "best_analogy": {"speaker": "Oisin Rogers", "quote": "the bar is always kind of in the space where you can see it from everywhere. So it becomes like a stage in a theatre and the staff are like the players."},
+  "funny_moment": {"quote": "I sent five oranges and one apple in the middle. And I thought, this is it. He's going to be on the phone going, this is brilliant. You need to come out, see apple. Didn't hear a word.", "context": "Palmer-Watts recounts making a duck liver parfait meat fruit shaped like an apple for Jony Ive's private jet and never hearing back."}
+}

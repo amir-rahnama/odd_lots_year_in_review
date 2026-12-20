@@ -1,0 +1,96 @@
+{
+  "slug": "2026-08-24_568c6e3c",
+  "date": "2026-08-24",
+  "title": "The Nigerian Industrial Behemoth That Could Reshape the African Economy",
+  "guests": [{"name": "Joe Studwell", "affiliation": "Africa Urban Lab / ODI Global; author of How Africa Works"}],
+  "summary": "Studwell argues Africa's growth is now demand-driven by rising population density and urbanization, not a resource-curse story, and that Dangote's cement, refining and fertilizer empire is the template. He rejects the view that Chinese competition or robotics closes the manufacturing path, and says most future African export growth will be intra-continental.",
+  "themes": ["geopolitics_other", "equities_valuation", "china"],
+  "claims": [
+    {
+      "speaker": "Joe Studwell",
+      "speaker_role": "guest",
+      "theme": "equities_valuation",
+      "subject": "Dangote Refinery IPO",
+      "claim": "The Dangote listing will be heavily oversubscribed because it gives investors access to the first real quality listed industrial asset on the continent.",
+      "quote": "this listing, I think, will be pretty heavily oversubscribed because it's investor access to the first real quality listed industrial asset pack on the continent.",
+      "kind": "forecast",
+      "horizon": "at the time of the upcoming IPO",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Joe Studwell",
+      "speaker_role": "guest",
+      "theme": "geopolitics_other",
+      "subject": "Africa population density and development",
+      "claim": "Africa's sparse population density until recently is the fundamental reason it lacked economic growth, and rising urban density is now creating the markets that make Dangote-style industry viable.",
+      "quote": "when after the Second World War, Africa had 220 million people, that was the same population density as Europe in 1500. And that, to me, is the fundamental reason why you didn't have a lot of economic growth.",
+      "kind": "thesis",
+      "horizon": "",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Joe Studwell",
+      "speaker_role": "guest",
+      "theme": "ai_jobs_economy",
+      "subject": "Robotics and AI effect on manufacturing in developing countries",
+      "claim": "Robotics and AI will not foreclose manufacturing development in Africa, because cheap flexible labor beats upfront robot capex in low-wage countries.",
+      "quote": "I don't buy into the idea that there's been a change, or there is an ongoing change now based around robotics and AI that means that there will be no manufacturing development in Africa.",
+      "kind": "thesis",
+      "horizon": "coming decade",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Joe Studwell",
+      "speaker_role": "guest",
+      "theme": "china",
+      "subject": "Chinese manufacturing investment in Africa",
+      "claim": "Chinese firms are relocating low-margin manufacturing such as steel mills to Africa because African prices give better margins than China, and this FDI matters more than cheap Chinese inputs.",
+      "quote": "Steel in China at the moment sells for about $500 to $600 a ton. In Africa, it sells for about $1,000. So unsurprisingly, a number of Chinese firms have relocated steel mills to Africa.",
+      "kind": "thesis",
+      "horizon": "",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Joe Studwell",
+      "speaker_role": "guest",
+      "theme": "tariffs_trade",
+      "subject": "Intra-African trade",
+      "claim": "Most African export growth will come from exports to other African states, and data already show intra-continental exports growing faster than exports elsewhere.",
+      "quote": "most export growth in Africa, is going to come from exporting to other states within the African continent. And the data are beginning to show that.",
+      "kind": "forecast",
+      "horizon": "coming years",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Joe Studwell",
+      "speaker_role": "guest",
+      "theme": "geopolitics_other",
+      "subject": "Rwanda as African financial hub",
+      "claim": "Africa will not get a single financial center, but Kigali can become one of several, helped by its lack of capital controls and its position running money tied to Eastern DRC.",
+      "quote": "I don't think there'll be a single financial center for Africa I think that's unlikely but I think that Kigali can be one of them",
+      "kind": "forecast",
+      "horizon": "long run",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Joe Studwell",
+      "speaker_role": "guest",
+      "theme": "geopolitics_other",
+      "subject": "Capital controls and development finance in Africa",
+      "claim": "Most African countries dropped capital controls on IMF and World Bank advice, which brings in foreign banks that mostly push consumer credit rather than building industrial capacity.",
+      "quote": "most countries got rid of capital controls, and they did so on the advice of the IMF and the World Bank.",
+      "kind": "thesis",
+      "horizon": "",
+      "specificity": "vague",
+      "checkable_by_dec_2026": false
+    }
+  ],
+  "best_analogy": {"speaker": "Joe Studwell", "quote": "It's chaos, but it's productive chaos."},
+  "funny_moment": {"quote": "and suddenly I was like, oh, maybe I do get why you would want to name your highway after President Trump.", "context": "Joe Weisenthal connects Morocco's Trump highway to a pipeline seeking US Ex-Im Bank financing."}
+}

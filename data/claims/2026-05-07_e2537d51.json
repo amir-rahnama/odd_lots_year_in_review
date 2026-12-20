@@ -1,0 +1,96 @@
+{
+  "slug": "2026-05-07_e2537d51",
+  "date": "2026-05-07",
+  "title": "How an American City Can Become a Manufacturing Hub",
+  "guests": [{"name": "Matthew Tuerk", "affiliation": "Mayor of Allentown, Pennsylvania"}],
+  "summary": "Allentown's mayor argues small cities can win in manufacturing by targeting component makers and weight-gaining industries (beverages, bottling) near big consumer markets, and by rezoning to allow light industry back into neighborhoods. He is skeptical of data-center and AI hype as a local jobs story, and sees Pennsylvania as well placed for defense manufacturing.",
+  "themes": ["housing_cities", "real_economy_labor", "ai_jobs_economy"],
+  "claims": [
+    {
+      "speaker": "Matthew Tuerk",
+      "speaker_role": "guest",
+      "theme": "real_economy_labor",
+      "subject": "US reshoring and manufacturing",
+      "claim": "Component manufacturing is the right niche for cities, because it de-risks supply chains and fits small footprints as small as 40,000 square feet.",
+      "quote": "it's how do you, how do you de-risk the supply chain by diversifying your component manufacturing?",
+      "kind": "thesis",
+      "horizon": "ongoing",
+      "specificity": "vague",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Matthew Tuerk",
+      "speaker_role": "guest",
+      "theme": "housing_cities",
+      "subject": "zoning reform",
+      "claim": "More cities should rezone to allow light, high-tech industry in residential neighborhoods, since modern manufacturing is no longer smoggy.",
+      "quote": "making sure that your zoning allows for light industrial to take place in residential neighborhoods",
+      "kind": "thesis",
+      "horizon": "ongoing",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Matthew Tuerk",
+      "speaker_role": "guest",
+      "theme": "real_economy_labor",
+      "subject": "US defense manufacturing",
+      "claim": "Pennsylvania is well situated to become a center of defense manufacturing given Iran-related demand for munitions, and Allentown can compete via Mack Defense.",
+      "quote": "Pennsylvania seems like it's well situated to be a center of defense manufacturing in this new world.",
+      "kind": "forecast",
+      "horizon": "coming years",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Matthew Tuerk",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "data centers and electricity bills",
+      "claim": "Mayors worry about data centers mainly because utility bills are rising, not because of land use or jobs.",
+      "quote": "I know that most mayors are concerned about data centers, not because they're worried about land use or a lack of jobs, but because utility bills are significantly rising.",
+      "kind": "thesis",
+      "horizon": "current",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Matthew Tuerk",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "data center footprint",
+      "claim": "Data centers are getting smaller and do not need huge tracts of land, so they could even exist in downtowns, and the furor about them may be misplaced.",
+      "quote": "The data centers do not have to exist to take up lots and lots of land. They can exist perhaps in downtowns.",
+      "kind": "thesis",
+      "horizon": "current",
+      "specificity": "vague",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Matthew Tuerk",
+      "speaker_role": "guest",
+      "theme": "ai_jobs_economy",
+      "subject": "AI and manufacturing jobs",
+      "claim": "Consumers are developing a preference for handmade goods and a rejection of robots and AI, a vibe mayors pick up before it becomes national.",
+      "quote": "there's like a strong like handmade or like a rejection of the robots and ai",
+      "kind": "thesis",
+      "horizon": "current trend",
+      "specificity": "vague",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "unclear",
+      "speaker_role": "host",
+      "theme": "housing_cities",
+      "subject": "zoning reform",
+      "claim": "High-tech manufacturing is clean and quiet enough that mixed-use neighborhoods with factories are feasible once zoning is updated.",
+      "quote": "in an era of high tech manufacturing, you absolutely could have mixed use neighborhoods and buildings.",
+      "kind": "thesis",
+      "horizon": "ongoing",
+      "specificity": "vague",
+      "checkable_by_dec_2026": false
+    }
+  ],
+  "best_analogy": {"speaker": "Matthew Tuerk", "quote": "There was a kind of gravity flow model of manufacturing where you would load in raw material at the top of the building. And as it gained weight, it would drop down the building for final finishing"},
+  "funny_moment": {"quote": "Weight-gain industry is, I think, what we're both doing in Madrid. That's what we're both doing in Madrid. That's jamon-gaining.", "context": "Hosts riff on weight-gaining industries by joking about eating jamon in Madrid."}
+}

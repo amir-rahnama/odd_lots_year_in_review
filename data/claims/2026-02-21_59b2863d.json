@@ -1,0 +1,60 @@
+{
+  "slug": "2026-02-21_59b2863d",
+  "date": "2026-02-21",
+  "title": "Jamee Moudud on the Intellectual Roots of Zohranomics",
+  "guests": [{"name": "Jamee Moudud", "affiliation": "Sarah Lawrence College"}],
+  "summary": "Moudud argues neoclassical economics treats the economy as a pre-political machine and that 'market failure' is really a product of legally designed property rights, so interventions like rent caps and billionaire taxes are not heterodox outliers but have long precedent. The hosts push back that the same framework can still lead to supply-side housing policy rather than rent control.",
+  "themes": ["us_politics", "housing_cities", "other"],
+  "claims": [
+    {
+      "speaker": "Jamee Moudud",
+      "speaker_role": "guest",
+      "theme": "us_politics",
+      "subject": "Mamdani billionaire tax",
+      "claim": "The idea that a small tax increase on billionaires will tank the economy is wrong, since far more progressive taxation in the 1950s-60s coexisted with the golden age of capitalism.",
+      "quote": "this small increase in the billionaire stock is going to tank the economy. And my response is, well, geez, then capitalism would have been dead a long time ago",
+      "kind": "thesis",
+      "horizon": "Mamdani administration",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Jamee Moudud",
+      "speaker_role": "guest",
+      "theme": "housing_cities",
+      "subject": "Rent control policy design",
+      "claim": "Rent caps can work if small landlords with limited cash flow are compensated with tax credits or public subsidies, while large corporate landlords absorb the costs.",
+      "quote": "if you're a smaller landlord, then you could be given some kind of a tax credit. You could be given some kind of public subsidy that could deal with that kind of an issue",
+      "kind": "thesis",
+      "horizon": "policy design",
+      "specificity": "vague",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Jamee Moudud",
+      "speaker_role": "guest",
+      "theme": "other",
+      "subject": "Neoclassical economics and market failure",
+      "claim": "Market failures like pollution are not exceptions but are ubiquitous outcomes of the legal design of property rights, so the market failure framework is the wrong lens.",
+      "quote": "They are the legal design of the property rights that enabled the owner of the factory to actually dump chemical waste or for Google to take your and my private data.",
+      "kind": "thesis",
+      "horizon": "n/a",
+      "specificity": "vague",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Joe Weisenthal",
+      "speaker_role": "host",
+      "theme": "housing_cities",
+      "subject": "NYC housing affordability and rent regulation",
+      "claim": "Joe argues that even if one accepts the political-economy framing, the solution to affordability could be liberalizing zoning and building rather than rent control.",
+      "quote": "the solution to affordability is getting rid of some of these zoning laws, et cetera.",
+      "kind": "thesis",
+      "horizon": "n/a",
+      "specificity": "vague",
+      "checkable_by_dec_2026": false
+    }
+  ],
+  "best_analogy": {"speaker": "Jamee Moudud", "quote": "rather like the kernel of a walnut, in which the walnut, which is the shell, is if you think is constitutional law or politics or law that emanates from politics."},
+  "funny_moment": {"quote": "I'm going to take what you said and make it what I meant to say.", "context": "Joe reframes Jamee's reading of his question about economists as war-planning technicians, then cheerfully accepts the better version."}
+}

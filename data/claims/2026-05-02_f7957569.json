@@ -1,0 +1,108 @@
+{
+  "slug": "2026-05-02_f7957569",
+  "date": "2026-05-02",
+  "title": "Inside the Booming Market for Dinosaur Fossils",
+  "guests": [{"name": "Salomon Aaron", "affiliation": "David Aaron (London gallery)"}],
+  "summary": "The private dinosaur fossil market exploded after the 2020 sale of Stan, with record prices (Apex at about $45 million) pulling in tech-wealthy buyers and in turn increasing supply by making digs financially viable. Aaron argues the market is immature on provenance and completeness standards, expects more scrutiny and a flight to quality, and warns buyers against speculation.",
+  "themes": ["other"],
+  "claims": [
+    {
+      "speaker": "Salomon Aaron",
+      "speaker_role": "guest",
+      "theme": "other",
+      "subject": "dinosaur fossil market",
+      "claim": "Record fossil prices are a self-reinforcing loop: higher prices make expeditions financially feasible, which is increasing the supply of fossils reaching the market.",
+      "quote": "the rising prices are hugely increasing the supply of dinosaur fossils",
+      "kind": "thesis",
+      "horizon": "ongoing",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Salomon Aaron",
+      "speaker_role": "guest",
+      "theme": "other",
+      "subject": "dinosaur fossil market",
+      "claim": "As the market matures he hopes for a flight to quality, with much more price differentiation between great specimens and lesser ones.",
+      "quote": "Hopefully, there's going to be a kind of a flight to quality and much more differentiation between kind of the great dinosaur fossils",
+      "kind": "forecast",
+      "horizon": "as the market matures",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Salomon Aaron",
+      "speaker_role": "guest",
+      "theme": "other",
+      "subject": "fossil composites and provenance standards",
+      "claim": "He expects buyers overpaying for composite or mis-assembled specimens to become less common as higher prices bring more scrutiny.",
+      "quote": "But that's something I expect to decrease with time because of the increased scrutiny that should be coming into these fossils as a result of kind of the higher numbers.",
+      "kind": "forecast",
+      "horizon": "over time",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Salomon Aaron",
+      "speaker_role": "guest",
+      "theme": "other",
+      "subject": "private fossil trade and science",
+      "claim": "On balance the public benefits from the private fossil trade, because many dinosaurs would never be discovered without it.",
+      "quote": "on the balance, the public is better off for the private because of the private trade",
+      "kind": "thesis",
+      "horizon": "ongoing",
+      "specificity": "vague",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Salomon Aaron",
+      "speaker_role": "guest",
+      "theme": "other",
+      "subject": "dinosaur fossil market",
+      "claim": "Fossils are a risky speculative buy: a US ban on the private trade could make a triceratops skull worth 100x, while other shocks could cut demand.",
+      "quote": "it might be that America the US decides to kind of shut the private trade down and suddenly you know you may be one of the few people in the world with a triceratops skull",
+      "kind": "forecast",
+      "horizon": "tail-risk scenario, no date",
+      "specificity": "vague",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Salomon Aaron",
+      "speaker_role": "guest",
+      "theme": "other",
+      "subject": "de-extinction",
+      "claim": "He is sure extinct species will be revived in our lifetime, though not on a scale that fills an office with triceratops.",
+      "quote": "so I'm sure it will happen in our lifetime.",
+      "kind": "forecast",
+      "horizon": "within our lifetimes",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Salomon Aaron",
+      "speaker_role": "guest",
+      "theme": "other",
+      "subject": "paleontology careers and private museums",
+      "claim": "More money in fossils will mean more private museums and more paleontology career opportunities.",
+      "quote": "If you imagine a lot of these private collectors will set up private museums",
+      "kind": "forecast",
+      "horizon": "coming years",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Salomon Aaron",
+      "speaker_role": "guest",
+      "theme": "other",
+      "subject": "dinosaur fossil market",
+      "claim": "Dinosaurs have universal appeal, especially to children, so unlike modern-art categories that fall out of favor they hold their popularity and price.",
+      "quote": "people especially children love them and they are much more universally kind of admired than a lot of the modern masters",
+      "kind": "thesis",
+      "horizon": "long-run",
+      "specificity": "vague",
+      "checkable_by_dec_2026": false
+    }
+  ],
+  "best_analogy": {"speaker": "unclear", "quote": "Venture capital for velociraptors."},
+  "funny_moment": {"quote": "I just looked on the terminal, and right now, dinosaur future fossils are in backwardation. What? No, I made that completely. There's no dinosaur futures.", "context": "Joe pranks Tracy with a fake dinosaur futures curve in backwardation."}
+}

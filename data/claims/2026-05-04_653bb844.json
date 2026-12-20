@@ -1,0 +1,108 @@
+{
+  "slug": "2026-05-04_653bb844",
+  "date": "2026-05-04",
+  "title": "How Baltimore's Mayor Is Fighting the City's Vacant Housing Crisis",
+  "guests": [{"name": "Brandon Scott", "affiliation": "Mayor of Baltimore"}],
+  "summary": "Mayor Scott argues Baltimore's vacancy problem was never a knowledge problem but a capital and continuity problem, and that block-by-block planning, state money, and non-contiguous TIF financing are finally moving it. He says falling violence is the biggest driver of renewed investment, and the hosts conclude crime is a binding constraint that zoning and capital structure cannot paper over.",
+  "themes": ["housing_cities", "real_economy_labor"],
+  "claims": [
+    {
+      "speaker": "Brandon Scott",
+      "speaker_role": "guest",
+      "theme": "housing_cities",
+      "subject": "Baltimore vacant homes",
+      "claim": "Baltimore, working with the state and private partners, will end its vacant housing crisis for good over 15 years.",
+      "quote": "we are going to end this crisis for good over the next 15 years.",
+      "kind": "forecast",
+      "horizon": "next 15 years",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Brandon Scott",
+      "speaker_role": "guest",
+      "theme": "housing_cities",
+      "subject": "Baltimore vacant homes",
+      "claim": "Earlier mayors had the know-how to handle vacants; what they lacked was capital and a strategy that outlasts one term, which state money of $50 million a year now supplies.",
+      "quote": "It's been about the capital. That's what they did not have.",
+      "kind": "thesis",
+      "horizon": "ongoing",
+      "specificity": "vague",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Brandon Scott",
+      "speaker_role": "guest",
+      "theme": "housing_cities",
+      "subject": "Baltimore vacant homes",
+      "claim": "Vacant properties in Baltimore track the 1937 redlining map almost exactly, reflecting purposeful disinvestment.",
+      "quote": "you can see that the vacants in Baltimore are a direct correlation to that, direct correlation to purposeful disinvestment into those neighborhoods",
+      "kind": "thesis",
+      "horizon": "historical, current",
+      "specificity": "vague",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Brandon Scott",
+      "speaker_role": "guest",
+      "theme": "housing_cities",
+      "subject": "tax increment financing for housing",
+      "claim": "Using TIF on non-contiguous vacant properties works: the first round offered $28 million and drew $380 million of applications, showing strong demand.",
+      "quote": "we put out in our first round $28 million worth of TIF financing. We got $380 million worth of applications.",
+      "kind": "thesis",
+      "horizon": "first round, current",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Brandon Scott",
+      "speaker_role": "guest",
+      "theme": "housing_cities",
+      "subject": "urban crime and investment",
+      "claim": "The drop in violence, with homicides falling from 300-plus to 133 and arrests from 91,000 to 17,000, is the number one reason Baltimore is attracting investment.",
+      "quote": "I think that it is the number one reason why Baltimore is so hot right now.",
+      "kind": "thesis",
+      "horizon": "current",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Brandon Scott",
+      "speaker_role": "guest",
+      "theme": "housing_cities",
+      "subject": "urban crime and policing",
+      "claim": "Smart, targeted policing and violence intervention beats zero-tolerance mass arrest at reducing homicides.",
+      "quote": "significantly less homicides with significantly less arrests because it's never been about how many people you arrest. It's always been about who and for what.",
+      "kind": "thesis",
+      "horizon": "ongoing",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Brandon Scott",
+      "speaker_role": "guest",
+      "theme": "ai_jobs_economy",
+      "subject": "AI in city government",
+      "claim": "Tech is where Baltimore expects its future growth, building on about $600 million of capital investment from Hopkins and University of Maryland spinouts, alongside light manufacturing.",
+      "quote": "we're a growing tech city, which is where we think the growth is for us.",
+      "kind": "forecast",
+      "horizon": "coming years",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Joe Weisenthal",
+      "speaker_role": "host",
+      "theme": "housing_cities",
+      "subject": "urban crime and investment",
+      "claim": "Crime is a binding constraint on city revival: zoning, tax and capital structures mean nothing if people don't want to live near high crime.",
+      "quote": "if people don't want to live in the vicinity of high crime rates, it's going to mean nothing",
+      "kind": "thesis",
+      "horizon": "ongoing",
+      "specificity": "vague",
+      "checkable_by_dec_2026": false
+    }
+  ],
+  "best_analogy": {"speaker": "Brandon Scott", "quote": "if you're a mayor, one of the best things that you have to be, in order to be a great mayor, you have to be a great thief. You have to steal from mayors across the country and steal ideas and make them better."},
+  "funny_moment": {"quote": "Do you get a daily report on that? I have a dashboard. It's a website.", "context": "Joe asks if the mayor gets a daily report on the vacant-home count; he has a public dashboard he checks every morning."}
+}

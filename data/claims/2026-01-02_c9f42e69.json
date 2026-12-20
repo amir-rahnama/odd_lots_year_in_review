@@ -1,0 +1,72 @@
+{
+  "slug": "2026-01-02_c9f42e69",
+  "date": "2026-01-02",
+  "title": "The Business of Butterworth's, the Hottest New Restaurant in Washington DC",
+  "guests": [{"name": "Bart Hutchins", "affiliation": "Butterworth's (chef-owner)"}],
+  "summary": "A DC chef-owner argues the post-COVID restaurant economy is permanently scarred: input costs never fell back, skilled kitchen labor is scarcer and far pricier as the undocumented workforce shrinks, and restaurant demand is soft outside luxury venues. The vibe, not just the food, is now the competitive advantage.",
+  "themes": ["real_economy_labor", "food_agriculture"],
+  "claims": [
+    {
+      "speaker": "Bart Hutchins",
+      "speaker_role": "guest",
+      "theme": "real_economy_labor",
+      "subject": "Restaurant kitchen labor costs and immigration",
+      "claim": "Reduced availability of undocumented workers is making good restaurant workers scarce and pushing cook and dishwasher wages to roughly double their historic premium over minimum wage.",
+      "quote": "the good restaurant workers that are left are becoming incredibly scarce.",
+      "kind": "thesis",
+      "horizon": "current / ongoing",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Bart Hutchins",
+      "speaker_role": "guest",
+      "theme": "inflation",
+      "subject": "Restaurant food costs",
+      "claim": "Food and input costs jumped during COVID and never came back down; to keep 2019 margins his fries would have to cost $25 rather than $12.",
+      "quote": "if I wanted the same sort of margins on that $9 order of fries that I have on my now $12 order of fries, they would actually be $25.",
+      "kind": "thesis",
+      "horizon": "post-2020 persistent",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Bart Hutchins",
+      "speaker_role": "guest",
+      "theme": "real_economy_labor",
+      "subject": "Restaurant demand / consumer spending",
+      "claim": "Restaurant demand is weak: industry reservations are reportedly down about 15 percent year over year, with spending down across the board, though luxury venues are insulated.",
+      "quote": "reservations are down like 15 percent from last year is what most people are reporting.",
+      "kind": "thesis",
+      "horizon": "late 2025",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Bart Hutchins",
+      "speaker_role": "guest",
+      "theme": "real_economy_labor",
+      "subject": "Luxury demand resilience",
+      "claim": "High-end restaurants behave like luxury goods and see demand and pricing hold up even when the broader restaurant industry softens.",
+      "quote": "Hermes prices never dropped once and Hermes demand never dropped once during COVID.",
+      "kind": "thesis",
+      "horizon": "ongoing",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Bart Hutchins",
+      "speaker_role": "guest",
+      "theme": "housing_cities",
+      "subject": "Restaurant permitting",
+      "claim": "Slow, multi-permit city approval (eight months in his case) is legitimately preventing new restaurants from opening.",
+      "quote": "getting 17 different permits to like have a basement or have a closet or whatever it may be is legitimately stopping new restaurants from opening.",
+      "kind": "thesis",
+      "horizon": "current",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    }
+  ],
+  "best_analogy": {"speaker": "Joe Weisenthal", "quote": "Tracy, it sort of reminds me a little bit of like our conversations that we talk about electricity and grid, which is the difference between total throughput and peak throughput."},
+  "funny_moment": {"quote": "Audience capture for ground beef.", "context": "Joe's quip after the chef explains that a great burger crowds out the rest of a restaurant's menu."}
+}

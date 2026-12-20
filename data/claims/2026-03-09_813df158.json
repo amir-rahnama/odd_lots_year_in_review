@@ -1,0 +1,84 @@
+{
+  "slug": "2026-03-09_813df158",
+  "date": "2026-03-09",
+  "title": "Robinhood CEO Vlad Tenev on Tokenization and Prediction Markets for Everything",
+  "guests": [{"name": "Vlad Tenev", "affiliation": "Robinhood"}],
+  "summary": "Tenev says Robinhood is shifting from unilateral private-stock tokens to consented vehicles like its closed-end Robinhood Ventures Fund One, expects tokenized stocks to be superior to traditional equity within a year, and says prediction markets will grow into an institutional asset class with leverage and earnings contracts. The hosts worry about the financialization of everything and the loss of disclosure that comes with trading opaque private assets.",
+  "themes": ["crypto_tokenization", "prediction_markets", "equities_valuation"],
+  "claims": [
+    {
+      "speaker": "Vlad Tenev",
+      "speaker_role": "guest",
+      "theme": "crypto_tokenization",
+      "subject": "Tokenized stocks vs traditional equity",
+      "claim": "Within the next year tokenized stocks will be superior to traditional equity in all practical ways, with tradable private-company tokens planned in Europe later this year.",
+      "quote": "I think you're going to get to the point within the next year where it's superior in all practical ways.",
+      "kind": "forecast",
+      "horizon": "within next year",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Vlad Tenev",
+      "speaker_role": "guest",
+      "theme": "crypto_tokenization",
+      "subject": "Private stock tokens tradable in Europe",
+      "claim": "Robinhood's OpenAI and SpaceX tokens, currently only gifted, are intended to be unlocked for trading later this year once regulators are comfortable.",
+      "quote": "So the intent is for that to happen later this year.",
+      "kind": "forecast",
+      "horizon": "later in 2026",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Vlad Tenev",
+      "speaker_role": "guest",
+      "theme": "prediction_markets",
+      "subject": "Prediction market leverage and growth",
+      "claim": "Prediction markets will evolve quickly into a much bigger, institutional asset class, including leverage once exchanges get regulatory clarity, and earnings (EPS and revenue) contracts.",
+      "quote": "I think it's coming. Look, I mean, I don't think you can imagine the market's still in its infancy. So you'll get all of these things introduced.",
+      "kind": "forecast",
+      "horizon": "next few years",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Vlad Tenev",
+      "speaker_role": "guest",
+      "theme": "prediction_markets",
+      "subject": "Prediction market contract fungibility and routing",
+      "claim": "Prediction market contracts will become increasingly fungible with smart order routing across many exchanges and a layer to offload risk between books.",
+      "quote": "you'll have lots and lots of destinations. You'll have smart order routing. And the contracts, I think, will be increasingly fungible.",
+      "kind": "forecast",
+      "horizon": "coming years",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Vlad Tenev",
+      "speaker_role": "guest",
+      "theme": "equities_valuation",
+      "subject": "Retail access to private markets",
+      "claim": "The accredited investor rule should go, and company reluctance to retail access will recede as it did for IPO retail allocations, making it substantially easier to get into private companies.",
+      "quote": "It's never going to be as difficult as it is right now to get companies interested in it. And I think it'll actually get substantially easier.",
+      "kind": "forecast",
+      "horizon": "coming years",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Joe Weisenthal",
+      "speaker_role": "host",
+      "theme": "equities_valuation",
+      "subject": "Disclosure and transparency in private markets",
+      "claim": "As more trading moves to instruments of opaque private companies, US capital markets' disclosure advantage erodes, and investors may regret it down the line.",
+      "quote": "we might regret like having so much traded without as much transparency at some point down the line.",
+      "kind": "forecast",
+      "horizon": "coming years",
+      "specificity": "vague",
+      "checkable_by_dec_2026": false
+    }
+  ],
+  "best_analogy": {"speaker": "Vlad Tenev", "quote": "We want this to be like the James Bond card."},
+  "funny_moment": {"quote": "Is this really bad opsec if he's like dropping his credit card?", "context": "Joe and Tracy have Vlad drop his heavy metal Robinhood Platinum card and the gold card on the table so listeners can hear the difference."}
+}

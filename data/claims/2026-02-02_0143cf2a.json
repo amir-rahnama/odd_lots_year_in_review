@@ -1,0 +1,132 @@
+{
+  "slug": "2026-02-02_0143cf2a",
+  "date": "2026-02-02",
+  "title": "The Utilities Analyst Who Says the Data Center Demand Story Doesn't Add Up",
+  "guests": [{"name": "Andy DeVries", "affiliation": "CreditSights"}],
+  "summary": "DeVries argues that US utilities are already working to connect about 110 GW of data center load (PUE-adjusted) against roughly 50 GW of new demand forecast by 2030, so the build-out will overshoot, and that forward power and gas curves are not pricing in the demand boom. He sees the risk landing on rate payers and second-tier data center credits, including private credit, rather than on big tech.",
+  "themes": ["ai_industry", "oil_energy", "private_credit", "rates_bonds_fiscal"],
+  "claims": [
+    {
+      "speaker": "Andy DeVries",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "data center power overbuild",
+      "claim": "Utilities are already working on connecting about 110 GW of data center load against only ~50 GW of third-party-estimated new demand by 2030, so capacity will be overbuilt, roughly twice what is needed.",
+      "quote": "And I think it's just going to be oversupply. We're going to overbuild these things.",
+      "kind": "forecast",
+      "horizon": "by 2030",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Andy DeVries",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "data center power overbuild",
+      "claim": "Timing is the hard part: data centers ramp over a couple of years and the oversupply shows up around 2030, so it is difficult to trade.",
+      "quote": "the oversupply is really a 2030 event.",
+      "kind": "forecast",
+      "horizon": "around 2030",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Andy DeVries",
+      "speaker_role": "guest",
+      "theme": "private_credit",
+      "subject": "private credit and data center lending",
+      "claim": "Private credit rushing into data center lending after PIMCO's windfall on the Meta Louisiana deal will erode covenants and spreads, and the risk sits in second-tier players like neoclouds and smaller data center operators.",
+      "quote": "everyone else in private credit is like, oh, these guys just made $2 billion. We need to start lending to data centers. And we all know how this ends.",
+      "kind": "forecast",
+      "horizon": "next few years",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Andy DeVries",
+      "speaker_role": "guest",
+      "theme": "oil_energy",
+      "subject": "Texas forward power prices",
+      "claim": "ERCOT forward power curves are nearly flat out to 2030, which does not reflect the roughly 20% grid demand growth that data center forecasts imply, so either the forecasts or the curve is wrong.",
+      "quote": "It's flat. It goes up $1 from here to 2030, whereas if you're going to add 20% to your grid demand, then you'd expect it to go up several dollars.",
+      "kind": "thesis",
+      "horizon": "through 2030",
+      "specificity": "quantitative",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Andy DeVries",
+      "speaker_role": "guest",
+      "theme": "oil_energy",
+      "subject": "US power as constraint on AI",
+      "claim": "Existing US grid capacity can absorb a lot of new data center load, so power will be a little tight but will not be the binding constraint on AI, unlike doomsayers claim.",
+      "quote": "It's going to be a little tight, but I'm not one of these doomsdayers.",
+      "kind": "thesis",
+      "horizon": "next few years",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Andy DeVries",
+      "speaker_role": "guest",
+      "theme": "oil_energy",
+      "subject": "small modular reactors",
+      "claim": "A small modular reactor will only reach final investment decision if big tech both buys the output and invests equity in the manufacturers.",
+      "quote": "The only way we think a small modular actor goes final investment decision, FID, is if big tech agrees to do two things.",
+      "kind": "forecast",
+      "horizon": "unspecified",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Andy DeVries",
+      "speaker_role": "guest",
+      "theme": "equities_valuation",
+      "subject": "SMR stocks (Oklo, NuScale)",
+      "claim": "SMR stocks already price in several big tech deals, so a rally on an actual deal would be a shorting opportunity.",
+      "quote": "if those stocks rally on that deal, they're all shorts because they're already reflecting several of those deals happening.",
+      "kind": "forecast",
+      "horizon": "upon a big tech SMR deal",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Joe Weisenthal",
+      "speaker_role": "host",
+      "theme": "oil_energy",
+      "subject": "US nuclear construction",
+      "claim": "Joe predicts the US will never again build a megaproject like Vogtle in the next 20 years, and DeVries agrees.",
+      "quote": "I think in the next 20 years, gun to my head, we will never have another Vogel.",
+      "kind": "forecast",
+      "horizon": "next 20 years",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Tracy Alloway",
+      "speaker_role": "host",
+      "theme": "ai_industry",
+      "subject": "AI bubble",
+      "claim": "AI can be both transformative and a bubble at the same time, as with the internet and railroads; the key issue is timing.",
+      "quote": "AI can be simultaneously underhyped and overvalued, right?",
+      "kind": "thesis",
+      "horizon": "unspecified",
+      "specificity": "vague",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Joe Weisenthal",
+      "speaker_role": "host",
+      "theme": "ai_industry",
+      "subject": "AI progress vs expectations",
+      "claim": "On efficiency gains, token cost declines and model benchmarks, even AI optimists have repeatedly been surprised to the upside.",
+      "quote": "even the optimists keep getting surprised to the upside.",
+      "kind": "thesis",
+      "horizon": "ongoing",
+      "specificity": "directional",
+      "checkable_by_dec_2026": true
+    }
+  ],
+  "best_analogy": {"speaker": "Tracy Alloway", "quote": "The internet changed the world, but it was a bubble. Think about railroads. Railroads in the 1800s changed the world, but also a bubble."},
+  "funny_moment": {"quote": "we use the original AI agent. You know what that is? A Gmail alert. They're the best.", "context": "DeVries explaining how CreditSights tracks data center demand estimates."}
+}

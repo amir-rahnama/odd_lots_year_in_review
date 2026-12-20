@@ -1,0 +1,84 @@
+{
+  "slug": "2026-06-05_02b9e5a8",
+  "date": "2026-06-05",
+  "title": "Inside Hudson River Trading's Blistering Token Burn",
+  "guests": [{"name": "Iain Dunning", "affiliation": "Hudson River Trading (head of AI)"}],
+  "summary": "Dunning argues AI progress and compute growth look exponential, that finding powered data-center capacity (not GPUs) is the binding constraint, and that HRT's AI trading models work without human-readable stories. He says token spend per employee is already $100 to $1,000 a day and will rise, and that new-generation GPUs and memory remain scarce and expensive.",
+  "themes": ["chips_compute", "ai_industry", "ai_jobs_economy"],
+  "claims": [
+    {
+      "speaker": "Iain Dunning",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "AI token spend",
+      "claim": "HRT's token spending, now roughly $100-$200 a day per employee on his team with some near $1,000, will almost certainly rise because it is delivering value.",
+      "quote": "our token spending is going to go up. That's almost guaranteed.",
+      "kind": "forecast",
+      "horizon": "coming year",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Iain Dunning",
+      "speaker_role": "guest",
+      "theme": "chips_compute",
+      "subject": "Nvidia Rubin GPU supply",
+      "claim": "Nvidia's next-generation Rubin GPUs will be sold out at least initially in 2027, so buyers must queue now.",
+      "quote": "for the next generation of GPUs, the Rubin GPUs, they, at least for the first stretch, are going to be very much sold out.",
+      "kind": "forecast",
+      "horizon": "2027 delivery",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Iain Dunning",
+      "speaker_role": "guest",
+      "theme": "chips_compute",
+      "subject": "AI inference chips",
+      "claim": "Inference is a smaller design space with many competitors, so in-house chips may not be necessary for trading firms if enough vendors compete.",
+      "quote": "So the inference space is a smaller design space. It's not clear that in-house solutions will be a necessary thing in the future if there's enough people competing.",
+      "kind": "thesis",
+      "horizon": "coming years",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Iain Dunning",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "AI progress rate",
+      "claim": "Compute and capability measures at big labs and at HRT look exponential, with model release spacing compressing.",
+      "quote": "And it's like, it looks awfully exponential to me.",
+      "kind": "thesis",
+      "horizon": "ongoing",
+      "specificity": "vague",
+      "checkable_by_dec_2026": true
+    },
+    {
+      "speaker": "Iain Dunning",
+      "speaker_role": "guest",
+      "theme": "ai_industry",
+      "subject": "AI in market prediction",
+      "claim": "Humans will prove poor at predicting markets across thousands of instruments on long timescales, so AI models may eventually trade signals no human can explain, as they already do at short horizons.",
+      "quote": "Humans probably would be pretty bad at markets where thousands of tradable instruments on, like, very long timescales.",
+      "kind": "thesis",
+      "horizon": "coming years",
+      "specificity": "directional",
+      "checkable_by_dec_2026": false
+    },
+    {
+      "speaker": "Joe Weisenthal",
+      "speaker_role": "host",
+      "theme": "ai_jobs_economy",
+      "subject": "token-rich vs token-poor productivity",
+      "claim": "Spending heavily on tokens gives a roughly 50% productivity boost that compounds, creating a have/have-not dynamic between token-rich and token-poor people and firms.",
+      "quote": "I just don't understand how people who are token poor could keep up with someone who's token rich",
+      "kind": "thesis",
+      "horizon": "ongoing",
+      "specificity": "vague",
+      "checkable_by_dec_2026": false
+    }
+  ],
+  "best_analogy": {"speaker": "Iain Dunning", "quote": "it's like looking at some very very complex thing and you can look at one facet of it and be like this is a facet i understand and that gives you some confidence"},
+  "funny_moment": {"quote": "just one more token bro", "context": "Tracy jokes about AI sycophancy telling a quant researcher he is close to cracking the market if he just spends one more token."}
+}
